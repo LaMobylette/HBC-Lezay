@@ -1,15 +1,11 @@
 // Configuration Firebase de l'onglet Présentiel (voir GUIDE-PRESENTIEL.md).
-// Tant que firebaseConfig vaut null, l'onglet propose seulement un mode démo (données sur l'appareil).
-// Ces valeurs ne sont pas secrètes : la sécurité vient des règles Firestore.
-export const firebaseConfig = null;
-
-/* Exemple, à remplacer par le bloc copié depuis la console Firebase :
+// Si firebaseConfig vaut null, l'onglet propose seulement un mode démo (données sur l'appareil).
+// Ces valeurs ne sont pas secrètes : la sécurité vient des règles Firestore (firestore.rules).
 export const firebaseConfig = {
-  apiKey: "AIza...",
+  apiKey: "AIzaSyAHaeIi2sv34SpiHyYIy0KgE0oobSSDF0c",
   authDomain: "hbc-lezay.firebaseapp.com",
   projectId: "hbc-lezay",
-  storageBucket: "hbc-lezay.appspot.com",
-  messagingSenderId: "123456789",
-  appId: "1:123456789:web:abcdef"
+  storageBucket: "hbc-lezay.firebasestorage.app",
+  messagingSenderId: "532655910202",
+  appId: "1:532655910202:web:4088d961387f2ba72cf403"
 };
-*/
