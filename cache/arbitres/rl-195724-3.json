@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711588",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGVVFL",
+        "dom":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "17",
+        "se":  "22",
+        "a1":  "1898467",
+        "a2":  null,
+        "n1":  "DUBRAY BASILE",
+        "n2":  null
+    },
+    {
+        "id":  "2711589",
+        "date":  "2026-12-19T19:00:00+01:00",
+        "code":  "WAGXULZ",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1007564",
+        "a2":  null,
+        "n1":  "COLLET LILOU",
+        "n2":  null
+    },
+    {
+        "id":  "2711590",
+        "date":  "2026-10-03T15:00:00+02:00",
+        "code":  "WAGVVFN",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "RT COURLAY-MAULEON U18F",
+        "sd":  "34",
+        "se":  "19",
+        "a1":  "3904869",
+        "a2":  "2579722",
+        "n1":  "PORTIER LOU-ANNE",
+        "n2":  "LAVAUD LOLA"
+    }
+]

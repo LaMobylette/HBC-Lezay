@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700528",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGVDYO",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "AIRVAULT FAT 1",
+        "sd":  "45",
+        "se":  "14",
+        "a1":  "1007564",
+        "a2":  "2386737",
+        "n1":  "COLLET LILOU",
+        "n2":  "COUTIN CLARA"
+    },
+    {
+        "id":  "2700529",
+        "date":  "2026-10-10T18:00:00+02:00",
+        "code":  "WAGVDYP",
+        "dom":  "HBC LEZAY 3",
+        "ext":  "MAULEON 1",
+        "sd":  "40",
+        "se":  "14",
+        "a1":  "2091565",
+        "a2":  null,
+        "n1":  "COUHET-VEZINAT LUKA",
+        "n2":  null
+    },
+    {
+        "id":  "2700530",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGVDYQ",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    },
+    {
+        "id":  "2700531",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGVDYR",
+        "dom":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "33",
+        "se":  "16",
+        "a1":  "2579722",
+        "a2":  "3904869",
+        "n1":  "LAVAUD LOLA",
+        "n2":  "PORTIER LOU-ANNE"
+    },
+    {
+        "id":  "2700533",
+        "date":  "2026-10-10T18:00:00+02:00",
+        "code":  "WAGVDYT",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "COURLAY 1",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "302689",
+        "a2":  null,
+        "n1":  "ODET MICHAEL",
+        "n2":  null
+    }
+]

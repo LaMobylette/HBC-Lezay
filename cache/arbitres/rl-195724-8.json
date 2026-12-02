@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711603",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGVVGA",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "sd":  "21",
+        "se":  "27",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711604",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAGVVGB",
+        "dom":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "3909856",
+        "a2":  null,
+        "n1":  "FONTENEAU COLINE",
+        "n2":  null
+    },
+    {
+        "id":  "2711605",
+        "date":  "2026-11-28T16:00:00+01:00",
+        "code":  "WAGVVGC",
+        "dom":  "RT COURLAY-MAULEON U18F",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "21",
+        "se":  "30",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    }
+]

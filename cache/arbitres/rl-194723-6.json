@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700540",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGVDZA",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "AIRVAULT FAT 1",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2700541",
+        "date":  "2026-11-07T20:00:00+01:00",
+        "code":  "WAGYNMC",
+        "dom":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "ext":  "HBC LEZAY 3",
+        "sd":  "23",
+        "se":  "33",
+        "a1":  "285755",
+        "a2":  "1641007",
+        "n1":  "GUENOLE YANN",
+        "n2":  "BILLAUD PIERRE"
+    },
+    {
+        "id":  "2700543",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAHASPV",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "MAULEON 1",
+        "sd":  "47",
+        "se":  "18",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2700544",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGVDZE",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "COURLAY 1",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    },
+    {
+        "id":  "2700545",
+        "date":  "2026-11-07T19:15:00+01:00",
+        "code":  "WAGVDZF",
+        "dom":  "avenir hbc brioux 1",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "40",
+        "se":  "12",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    }
+]

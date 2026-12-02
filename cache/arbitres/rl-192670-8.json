@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675984",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGTSBB",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2675985",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGTSBC",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "1565585",
+        "a2":  null,
+        "n1":  "BOISNARD AUBIN",
+        "n2":  null
+    },
+    {
+        "id":  "2675986",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGTSBD",
+        "dom":  "COURLAY 1",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "305491",
+        "a2":  null,
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2675987",
+        "date":  "2027-01-16T18:00:00+01:00",
+        "code":  "WAHBOJT",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2675988",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGTSBF",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "SAM HANDBALL MONCOUTANT 2",
+        "sd":  "43",
+        "se":  "26",
+        "a1":  "1383298",
+        "a2":  null,
+        "n1":  "PATTE MICKAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2675989",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAGTSBG",
+        "dom":  "HANDBALL SUD DEUX-SÈVRES",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

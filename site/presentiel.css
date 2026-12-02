@@ -9,6 +9,10 @@
 .pchips::-webkit-scrollbar{display:none}
 .pchip{flex:none;appearance:none;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:13px;padding:7px 13px;border-radius:999px;background:var(--surface);color:var(--fg);box-shadow:var(--shadow)}
 .pchip.on{background:var(--court);color:#fff}
+.pchip.eq{font-size:12.5px;padding:6px 12px}
+.pchip.eq.on{background:var(--fg);color:var(--bg)}
+.peq{display:inline-block;font-size:10.5px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--surface-2);color:var(--fg);white-space:nowrap;vertical-align:1px;letter-spacing:0;text-transform:none}
+.pdet .peq{font-size:11.5px;padding:2px 9px}
 .pseg{display:grid;grid-template-columns:1fr 1fr;background:var(--surface-2);border-radius:999px;padding:3px}
 .pseg.wide{grid-template-columns:repeat(3,1fr)}
 .pseg button{appearance:none;border:0;background:transparent;font:inherit;font-weight:800;font-size:13px;padding:8px 6px;border-radius:999px;color:var(--muted);cursor:pointer}

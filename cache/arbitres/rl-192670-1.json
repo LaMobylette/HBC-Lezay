@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675942",
+        "date":  "2026-09-20T14:00:00+02:00",
+        "code":  "WAGTRZL",
+        "dom":  "SAM HANDBALL MONCOUTANT 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "20",
+        "se":  "26",
+        "a1":  "302689",
+        "a2":  "302765",
+        "n1":  "ODET MICHAEL",
+        "n2":  "ODET MARION"
+    },
+    {
+        "id":  "2675943",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGTRZM",
+        "dom":  "HANDBALL SUD DEUX-SÈVRES",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "302158",
+        "a2":  null,
+        "n1":  "COUE YAN",
+        "n2":  null
+    },
+    {
+        "id":  "2675944",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGTRZN",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "45",
+        "se":  "25",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2675945",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGTRZO",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "35",
+        "se":  "40",
+        "a1":  "285755",
+        "a2":  "1641007",
+        "n1":  "GUENOLE YANN",
+        "n2":  "BILLAUD PIERRE"
+    },
+    {
+        "id":  "2675946",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGTRZP",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2675947",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGTRZQ",
+        "dom":  "COURLAY 1",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    }
+]

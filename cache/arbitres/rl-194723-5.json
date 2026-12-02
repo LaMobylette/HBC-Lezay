@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700534",
+        "date":  "2026-10-31T17:00:00+01:00",
+        "code":  "WAGVDYU",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "HBC LEZAY 3",
+        "sd":  "16",
+        "se":  "32",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2700535",
+        "date":  "2026-10-31T17:00:00+01:00",
+        "code":  "WAGVDYV",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "20",
+        "se":  "19",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2700536",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGVDYW",
+        "dom":  "MAULEON 1",
+        "ext":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "sd":  "19",
+        "se":  "22",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2700538",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGVDYY",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "11",
+        "se":  "39",
+        "a1":  "985515",
+        "a2":  "2259718",
+        "n1":  "JADEAU THEO",
+        "n2":  "CHARRIER THEO"
+    },
+    {
+        "id":  "2700539",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGVDYZ",
+        "dom":  "COURLAY 1",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "302689",
+        "a2":  null,
+        "n1":  "ODET MICHAEL",
+        "n2":  null
+    }
+]

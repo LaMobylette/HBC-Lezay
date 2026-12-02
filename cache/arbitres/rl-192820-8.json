@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712316",
+        "date":  "2026-11-28T14:00:00+01:00",
+        "code":  "WAGVWHZ",
+        "dom":  "MAULEON 1",
+        "ext":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "2098353",
+        "a2":  null,
+        "n1":  "BRARD CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2712317",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGVWIA",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "46",
+        "se":  "25",
+        "a1":  "2257161",
+        "a2":  null,
+        "n1":  "THIBAULT JEAN-CYRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2712318",
+        "date":  "2026-11-28T16:00:00+01:00",
+        "code":  "WAGVWIB",
+        "dom":  "NIORT HANDBALL SOUCHEEN 3",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "sd":  "33",
+        "se":  "52",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2712319",
+        "date":  "2026-11-28T16:30:00+01:00",
+        "code":  "WAGVWIC",
+        "dom":  "BRESSUIRE HBC1",
+        "ext":  "PRAHECQ HBC 1",
+        "sd":  "26",
+        "se":  "52",
+        "a1":  "2259718",
+        "a2":  "985515",
+        "n1":  "CHARRIER THEO",
+        "n2":  "JADEAU THEO"
+    },
+    {
+        "id":  "2712320",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGVWID",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "19",
+        "se":  "57",
+        "a1":  "302158",
+        "a2":  null,
+        "n1":  "COUE YAN",
+        "n2":  null
+    },
+    {
+        "id":  "2712321",
+        "date":  "2026-11-28T16:00:00+01:00",
+        "code":  "WAGVWIE",
+        "dom":  "CERIZAY COC 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "21",
+        "se":  "51",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    }
+]

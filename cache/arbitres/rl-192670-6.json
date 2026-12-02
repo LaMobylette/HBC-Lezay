@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675972",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGTSAP",
+        "dom":  "COURLAY 1",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "28",
+        "se":  "21",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2675973",
+        "date":  "2026-11-07T21:15:00+01:00",
+        "code":  "WAGTSAQ",
+        "dom":  "avenir hbc brioux 1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "sd":  "40",
+        "se":  "30",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2675974",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGTSAR",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2675975",
+        "date":  "2026-11-07T20:00:00+01:00",
+        "code":  "WAGTSAS",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "45",
+        "se":  "16",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2675976",
+        "date":  "2026-11-07T21:15:00+01:00",
+        "code":  "WAGTSAT",
+        "dom":  "HANDBALL SUD DEUX-SÈVRES",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "18",
+        "se":  "29",
+        "a1":  "305491",
+        "a2":  null,
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2675977",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGTSAU",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "SAM HANDBALL MONCOUTANT 2",
+        "sd":  "39",
+        "se":  "24",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    }
+]

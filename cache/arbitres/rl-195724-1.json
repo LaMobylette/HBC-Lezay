@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711582",
+        "date":  "2026-09-19T15:00:00+02:00",
+        "code":  "WAGVVFF",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711583",
+        "date":  "2026-09-20T14:00:00+02:00",
+        "code":  "WAGVVFG",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "22",
+        "se":  "25",
+        "a1":  "2088771",
+        "a2":  null,
+        "n1":  "COMPAGNON SOLENE",
+        "n2":  null
+    },
+    {
+        "id":  "2711584",
+        "date":  "2026-09-19T15:15:00+02:00",
+        "code":  "WAGVVFH",
+        "dom":  "RT COURLAY-MAULEON U18F",
+        "ext":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "sd":  "16",
+        "se":  "31",
+        "a1":  "2152307",
+        "a2":  "2352022",
+        "n1":  "TEXIER PAVEL",
+        "n2":  "HAYE JULES"
+    }
+]

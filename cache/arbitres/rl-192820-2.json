@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712280",
+        "date":  "2026-09-26T17:00:00+02:00",
+        "code":  "WAGVWGP",
+        "dom":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "ext":  "CERIZAY COC 1",
+        "sd":  "39",
+        "se":  "24",
+        "a1":  "285755",
+        "a2":  "1641007",
+        "n1":  "GUENOLE YANN",
+        "n2":  "BILLAUD PIERRE"
+    },
+    {
+        "id":  "2712281",
+        "date":  "2026-09-27T15:00:00+02:00",
+        "code":  "WAGVWGQ",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2712282",
+        "date":  "2026-09-26T16:30:00+02:00",
+        "code":  "WAGVWGR",
+        "dom":  "BRESSUIRE HBC1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2712283",
+        "date":  "2026-09-26T16:00:00+02:00",
+        "code":  "WAGVWGS",
+        "dom":  "PRAHECQ HBC 1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "302689",
+        "a2":  null,
+        "n1":  "ODET MICHAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2712284",
+        "date":  "2026-09-26T19:30:00+02:00",
+        "code":  "WAGXHWR",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "NIORT HANDBALL SOUCHEEN 3",
+        "sd":  "50",
+        "se":  "29",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2712285",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGVWGU",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "MAULEON 1",
+        "sd":  "15",
+        "se":  "34",
+        "a1":  "1365434",
+        "a2":  null,
+        "n1":  "DERES TOM",
+        "n2":  null
+    }
+]

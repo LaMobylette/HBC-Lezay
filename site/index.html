@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="HBC Lezay">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>HBC Lezay Poule C</title>
+<title>HBC Lezay</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -273,6 +273,13 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(20,33,61,.08);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 .tabs{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+/* Choix de l'équipe (accueil) */
+.eqsw{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface);border-radius:999px;padding:5px;box-shadow:var(--shadow)}
+.eqsw button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;cursor:pointer;border-radius:999px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;line-height:1.15;transition:background .2s,color .2s}
+.eqsw button b{font-family:var(--f-display);font-weight:800;font-size:15.5px}
+.eqsw button span{font-size:11px;font-weight:700}
+.eqsw button.on{background:linear-gradient(120deg,var(--court),var(--court-2));color:#fff;box-shadow:0 3px 10px rgba(42,91,215,.3)}
+.eqsw button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* Encart Planning (accueil) */
 .plancard{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--surface);border-radius:var(--r);padding:14px 14px 14px 16px;box-shadow:var(--shadow);text-decoration:none;transition:transform .18s}
 .plancard:hover{transform:translateY(-2px)}
@@ -440,7 +447,7 @@ a,button{touch-action:manipulation}
 
 <header class="top"><div class="wrap">
   <button class="back" id="back" hidden aria-label="Retour à l'accueil">‹</button>
-  <div><h1 id="ttl">HBC Lezay</h1><div class="sub" id="subttl">Excellence Régionale · Poule C</div></div>
+  <div><h1 id="ttl">HBC Lezay</h1><div class="sub" id="subttl">&nbsp;</div></div>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Chargement des données…</p></main>
 <nav class="tabbar" aria-label="Navigation principale"><div class="tabs">
@@ -454,6 +461,18 @@ a,button{touch-action:manipulation}
 
 <script>
 let D=null;
+/* Deux équipes : chacune a son fichier de données. Le choix est retenu sur l'appareil. */
+const EQUIPES={'1':{file:'data.json',comp:'Excellence Régionale'},'2':{file:'data-2.json',comp:'Pré-Région 79'}};
+let EQ=(()=>{try{return localStorage.getItem('hbc-equipe')||'1'}catch(e){return '1'}})(); if(!EQUIPES[EQ]) EQ='1';
+const compCourte=()=>(D&&D.competitionCourte)||(EQ==='1'?'Excellence Régionale · Poule C':'Pré-Région · Deux-Sèvres');
+function loadTeam(eq){
+  EQ=eq; try{localStorage.setItem('hbc-equipe',eq)}catch(e){}
+  return fetch(EQUIPES[eq].file+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
+    D=j; PRED=null; CAL=null; _TM=null; selJ=null; for(const k in BT) delete BT[k];
+    route();
+  }).catch(()=>{$('#app').innerHTML='<p class="empty">Impossible de charger les données. Rechargez la page.</p>'});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(!b||b.dataset.eq===EQ)return;$('#app').innerHTML='<p class="empty">Chargement de l\'équipe '+b.dataset.eq+'…</p>';loadTeam(b.dataset.eq).then(()=>window.scrollTo(0,0))});
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cap=w=>w.toLowerCase().replace(/(^|[\s\-\/'(])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase());
@@ -494,7 +513,11 @@ const villeOf=a=>{const x=String(a||'').match(/\d{5}\s+(.+)$/);return x?cap(x[1]
 const COMP_LABEL={'nationale-3f-territoriale':'N3F territoriale','prenationale-masculine':'Prénationale M','prenationale-feminine':'Prénationale F','excellence-regionale-masculine':'Excellence M','excellence-regionale-feminine':'Excellence F','honneur-regionale-masculine':'Honneur M','region-u-17-masculins':'U17 M région','region-u-17-feminines':'U17 F région','18-elite-feminin':'U18 F élite','17-elite-masculin':'U17 M élite','elite-18-feminin':'U18 F élite','region-elite-u17-masculins':'U17 M élite','region-u17-m':'U17 M région','region-17-f':'U17 F région','1ere-division-territoriale-u18-masculins':'U18 M territorial','1ere-division-territoriale-u18-feminines':'U18 F territorial'};
 const compLabel=s=>COMP_LABEL[String(s).replace(/-\d+$/,'')]||s;
 const REF=()=>D.arbitres||{reference:null,arbitres:{}};
-// Catégorie : indice de sévérité comparé à la moyenne de l'Excellence (±15 %)
+// Libellés de la compétition de référence (Excellence pour l'équipe 1, Pré-Région pour l'équipe 2)
+const refL=()=>(REF().reference&&REF().reference.label)||'Excellence';
+const refScope=()=>(REF().reference&&REF().reference.scope)||'compétitions régionales de la Ligue Nouvelle-Aquitaine (seniors et jeunes)';
+const refComp=()=>(REF().reference&&REF().reference.compLabel)||"toute l'Excellence Régionale Masculine";
+// Catégorie : indice de sévérité comparé à la moyenne de la compétition (±15 %)
 function refCat(indice,n){
   const B=REF().reference; if(!B||!B.indice||!n) return {lab:'Pas évalué',emo:'❔',cls:'',r:null};
   const r=indice/B.indice;
@@ -531,10 +554,10 @@ function viewRefs(matchId){
   $('#ttl').textContent='Les arbitres'; $('#subttl').textContent=`J${m.j} · ${m.dom===me?'vs':'à'} ${shortName(adv.nom)}`; $('#back').hidden=false;
   const P=pairStats(list.map(x=>x.id));
   const cmpRow=(lab,v,b)=>{if(b<0.1)return `<div class="dl">${lab}</div><div>${r1(v)}</div><div>${r1(b)}</div><div>${v>=0.1?'+'+r1(v-b):'='}</div>`;const d=v/b;return `<div class="dl">${lab}</div><div>${r1(v)}</div><div>${r1(b)}</div><div class="${d>1.15?'bad':d<0.85?'good':''}">${(d>=1?'+':'')+Math.round((d-1)*100)+'%'}</div>`};
-  const table=s=>`<div class="rcmp"><div class="dh"></div><div class="dh">Par match</div><div class="dh">Excellence</div><div class="dh">Écart</div>
+  const table=s=>`<div class="rcmp"><div class="dh"></div><div class="dh">Par match</div><div class="dh">${refL()}</div><div class="dh">Écart</div>
     ${cmpRow('Cartons jaunes',s.moy.avert,B.avert)}${cmpRow('2 minutes',s.moy.deuxMin,B.deuxMin)}${cmpRow('Cartons rouges',s.moy.rouge,B.rouge)}${cmpRow('Cartons bleus',s.moy.bleu,B.bleu)}
     <div class="dl tot">Indice de sévérité</div><div class="tot">${r1(s.indice)}</div><div class="tot">${r1(B.indice)}</div><div class="tot ${s.indice/B.indice>1.15?'bad':s.indice/B.indice<0.85?'good':''}">${(s.indice>=B.indice?'+':'')+Math.round((s.indice/B.indice-1)*100)}%</div></div>`;
-  const card=x=>{const r=refOf(x.id);if(!r||!r.n)return `<div class="card"><h3 class="rname">${esc(playerName(x.nom))}</h3><p class="empty">Aucun match trouvé dans les compétitions régionales de la ligue cette saison.</p></div>`;
+  const card=x=>{const r=refOf(x.id);if(!r||!r.n)return `<div class="card"><h3 class="rname">${esc(playerName(x.nom))}</h3><p class="empty">Aucun match trouvé cette saison dans les ${refScope()}.</p></div>`;
     const c=refCat(r.indice,r.n);
     return `<div class="card"><div class="rhead"><h3 class="rname">${esc(playerName(r.nom||x.nom))}</h3><span class="rbig ${c.cls}">${c.emo} ${c.lab}</span></div>
       <p class="note" style="margin:4px 0 0">Calculé sur ses ${r.n} dernier${r.n>1?'s':''} match${r.n>1?'s':''} trouvé${r.n>1?'s':''}.</p>
@@ -549,9 +572,9 @@ function viewRefs(matchId){
   ${P&&list.length>1?`<section><h2>Le binôme</h2><div class="card"><div class="rhead"><h3 class="rname">${list.map(x=>esc(playerName(x.nom))).join(' & ')}</h3><span class="rbig ${refCat(P.indice,P.n).cls}">${refCat(P.indice,P.n).emo} ${refCat(P.indice,P.n).lab}</span></div>
     <p class="note" style="margin:4px 0 0">Moyenne des deux arbitres, en cumulant les 5 derniers matchs de chacun (certains matchs arbitrés ensemble comptent pour les deux).</p>${table(P)}</div></section>`:''}
   <section><h2>${list.length>1?'Arbitre par arbitre':'L\'arbitre'}</h2><div class="list-p">${list.length?list.map(card).join(''):'<div class="card"><p class="empty">Pas encore désignés.</p></div>'}</div></section>
-  <section><h2>Comment c'est calculé</h2><div class="card"><p class="read" style="margin:0">Pour chaque arbitre, l'appli retrouve ses 5 derniers matchs de la saison dans les compétitions régionales de la Ligue Nouvelle-Aquitaine (seniors et jeunes) et compte, sur les feuilles de match, les cartons jaunes, les 2 minutes et les disqualifications (rouge, et bleu quand il y a rapport). Elle compare ses moyennes à celles de toute l'Excellence Régionale Masculine (${B?B.matchs:0} matchs cette saison).</p>
+  <section><h2>Comment c'est calculé</h2><div class="card"><p class="read" style="margin:0">Pour chaque arbitre, l'appli retrouve ses 5 derniers matchs de la saison dans les ${refScope()} et compte, sur les feuilles de match, les cartons jaunes, les 2 minutes et les disqualifications (rouge, et bleu quand il y a rapport). Elle compare ses moyennes à celles de ${refComp()} (${B?B.matchs:0} matchs cette saison).</p>
     <p class="read">L'<b>indice de sévérité</b> additionne les sanctions par match en les pondérant : jaune 1, 2 minutes 2, rouge 3, bleu 5.</p>
-    <ul class="keys"><li><span>😇 <b>Calme</b> : indice inférieur de plus de 15 % à la moyenne de l'Excellence.</span></li><li><span>⚖️ <b>Neutre</b> : indice à ±15 % de la moyenne.</span></li><li><span>🔫 <b>Cowboy</b> : indice supérieur de plus de 15 % à la moyenne.</span></li></ul>
+    <ul class="keys"><li><span>😇 <b>Calme</b> : indice inférieur de plus de 15 % à la moyenne de la ${refL()}.</span></li><li><span>⚖️ <b>Neutre</b> : indice à ±15 % de la moyenne.</span></li><li><span>🔫 <b>Cowboy</b> : indice supérieur de plus de 15 % à la moyenne.</span></li></ul>
     <p class="note" style="margin:10px 0 0">Les matchs arbitrés en départemental ou en national ne sont pas comptés. Le nombre de sanctions dépend aussi des équipes arbitrées : c'est une tendance, pas un jugement.</p></div></section>`;
   window.scrollTo(0,0);
 }
@@ -603,7 +626,7 @@ function matchCard(m,tid,label){
     <div class="meta"><span><b>${label}</b> · J${m.j}</span><span>${played&&R?`<span class="res ${R}">${R==='V'?'VICTOIRE':R==='D'?'DÉFAITE':'NUL'}</span>`:lieu}</span></div>
     <div class="board">
       <div class="side ${m.dom===tid?'me':''}">${logo(h)}<span class="nm">${esc(teamName(m.domNom))}</span></div>
-      ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">mi-temps ${m.sdMT??'-'}–${m.seMT??'-'}</div></div>`:`<div class="score vs">VS</div>`}
+      ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`mi-temps ${m.sdMT??'-'}–${m.seMT??'-'}`}</div></div>`:`<div class="score vs">VS</div>`}
       <div class="side ${m.ext===tid?'me':''}">${logo(a)}<span class="nm">${esc(teamName(m.extNom))}</span></div>
     </div>
     <div class="where">${fmtDate(m.date,m.j)}</div>
@@ -712,8 +735,9 @@ function viewHome(){
   const me=team(D.equipeFavorite);
   const lastJ=Math.max(...D.matchs.filter(m=>m.sd!=null).map(m=>m.j));
   const others=D.matchs.filter(m=>m.j===lastJ).sort((a,b)=>new Date(a.date)-new Date(b.date));
-  $('#ttl').textContent='HBC Lezay'; $('#subttl').textContent='Excellence Régionale · Poule C'; $('#back').hidden=true;
+  $('#ttl').textContent='HBC Lezay '+EQ; $('#subttl').textContent=compCourte(); $('#back').hidden=true;
   $('#app').innerHTML=`
+  <section class="eqsw" role="group" aria-label="Choix de l'équipe">${Object.keys(EQUIPES).map(k=>`<button type="button" class="${k===EQ?'on':''}" data-eq="${k}" aria-pressed="${k===EQ}"><b>Équipe ${k}</b><span>${EQUIPES[k].comp}</span></button>`).join('')}</section>
   <section><h2>Prochaine journée</h2>${matchCard(me.prochain,me.id,'Prochain match')}
     ${me.prochain?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
@@ -724,7 +748,7 @@ function viewHome(){
       <span class="sp">${t.place}${mvTag(T.prev?T.prev[t.id]-T.cur[t.id]:null)}</span><span class="sn">${logo(t,'xs')}<span>${esc(shortName(t.nom))}</span></span><span>${t.j}</span><span>${t.g}-${t.n}-${t.p}</span><span class="${t.diff>0?'pos':t.diff<0?'neg':''}">${sign(t.diff)}</span><span class="spts">${t.pts}</span></a>`).join('')})()}
     <p class="note" style="margin:8px 0 0">Classement officiel FFHandball (victoire 3, nul 2, défaite 1). Flèches : places gagnées <b style="color:var(--win)">▲</b> ou perdues <b style="color:var(--loss)">▼</b> depuis la journée précédente${(()=>{const T=tableMoves();return T.lastJ?` (après la J${T.lastJ-1})`:''})()}, <b style="color:var(--muted)">=</b> si l'équipe n'a pas bougé. Touchez une équipe pour voir sa fiche.</p></div></section>
   ${predTable(me)}
-  <section><h2>La poule C</h2>
+  <section><h2>La poule</h2>
     <div class="grid">${D.equipes.map(t=>`<button class="team ${t.id===me.id?'fav':''}" data-id="${t.id}" aria-label="${esc(teamName(t.nom))}, ${t.place}e">
       <span class="pl num">${t.place}</span>${logo(t)}<span class="tn">${esc(teamName(t.nom))}</span><span class="pts num">${t.pts} pts</span></button>`).join('')}</div>
   </section>
@@ -1269,7 +1293,7 @@ function squad(){
 }
 function viewSquad(){
   const S=squad();
-  $('#ttl').textContent='Mon équipe'; $('#subttl').textContent=`HBC Lezay · ${S.hs.length} matchs joués`; $('#back').hidden=true;
+  $('#ttl').textContent='Mon équipe'; $('#subttl').textContent=`HBC Lezay ${EQ} · ${S.hs.length} matchs joués`; $('#back').hidden=true;
   const field=S.list.filter(p=>!p.gk).sort((a,b)=>b.buts-a.buts||b.mj-a.mj), gks=S.list.filter(p=>p.gk).sort((a,b)=>b.arrets-a.arrets);
   const tot=field.reduce((s,p)=>s+p.buts,0);
   const row=p=>{const eff=p.buts+p.tirs?Math.round(100*p.buts/(p.buts+p.tirs)):0;
@@ -1288,7 +1312,7 @@ function viewSquad(){
 }
 function viewPlayer(s){
   const S=squad(), p=S.list.find(x=>slug(x.nom)===s); if(!p){location.hash='mon-equipe';return}
-  $('#ttl').textContent=playerName(p.nom); $('#subttl').textContent=`${p.num?'N° '+p.num+' · ':''}${p.gk?'Gardien':'Joueur de champ'} · HBC Lezay`; $('#back').hidden=false;
+  $('#ttl').textContent=playerName(p.nom); $('#subttl').textContent=`${p.num?'N° '+p.num+' · ':''}${p.gk?'Gardien':'Joueur de champ'} · HBC Lezay ${EQ}`; $('#back').hidden=false;
   const field=S.list.filter(x=>!x.gk).sort((a,b)=>b.buts-a.buts), rk=field.findIndex(x=>x.nom===p.nom)+1;
   const eff=p.buts+p.tirs?Math.round(100*p.buts/(p.buts+p.tirs)):null;
   const sv=p.arrets?Math.round(100*p.arrets/(p.arrets+p.arrEst)):null;
@@ -1451,7 +1475,7 @@ function viewVideos(){
     return `<div class="vday"><div class="vhead">${head}</div><p class="vnone">${played?'📼 Vidéo pas encore en ligne':'⏳ Match à venir'}</p></div>`;
   }).join('');
   $('#app').innerHTML=`<section><div class="vgrid">${cards}</div>
-    <p class="note" style="margin-top:10px">Les vidéos viennent de la playlist YouTube « HBC Lezay 26-27 ». Une vidéo ajoutée avec « J + numéro » dans son titre apparaît à la mise à jour suivante. Touchez une vidéo pour l'ouvrir dans YouTube.</p></section>`;
+    <p class="note" style="margin-top:10px">${EQ==='1'?'Les vidéos viennent de la playlist YouTube « HBC Lezay 26-27 ».':'Pas encore de playlist YouTube pour l\'équipe 2 : demandez à l\'ajouter.'} Une vidéo ajoutée avec « J + numéro » dans son titre apparaît à la mise à jour suivante. Touchez une vidéo pour l'ouvrir dans YouTube.</p></section>`;
   window.scrollTo(0,0);
 }
 
@@ -1486,7 +1510,7 @@ $('#back').onclick=()=>{
   const h=location.hash; location.hash=/^#joueur-/.test(h)?'mon-equipe':/^#presence-/.test(h)?'presentiel':/^#(adversaire|arbitres)-/.test(h)?'preparation':'accueil';
 };
 window.addEventListener('hashchange',route);
-fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;route()}).catch(()=>{$('#app').innerHTML='<p class="empty">Impossible de charger les données. Rechargez la page.</p>'});
+loadTeam(EQ);
 </script>
 <script type="module" src="presentiel.js"></script>
 </body></html>

@@ -27,7 +27,7 @@ concurrency:
 jobs:
   maj:
     runs-on: windows-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     outputs:
       changed: ${{ steps.diff.outputs.changed }}
     steps:
@@ -36,27 +36,38 @@ jobs:
       - name: Fuseau horaire de Paris
         run: tzutil /s "Romance Standard Time"
 
-      - name: Mise à jour des données (Update.ps1)
+      - name: Mise à jour des données (Update.ps1, équipes 1 et 2)
         shell: powershell
         run: |
-          $ok = $false
-          for ($try = 1; $try -le 2 -and -not $ok; $try++) {
-            $out = powershell -NoProfile -ExecutionPolicy Bypass -File .\Update.ps1 | Out-String
-            Write-Host $out
-            $ok = ($LASTEXITCODE -eq 0) -and ($out -match '(?m)^OK : ')
-            if (-not $ok -and $try -eq 1) { Write-Host "Echec, nouvel essai dans 5 minutes..."; Start-Sleep -Seconds 300 }
+          $fails = @()
+          foreach ($eq in '1', '2') {
+            $ok = $false
+            for ($try = 1; $try -le 2 -and -not $ok; $try++) {
+              $out = powershell -NoProfile -ExecutionPolicy Bypass -File .\Update.ps1 -Equipe $eq | Out-String
+              Write-Host $out
+              $ok = ($LASTEXITCODE -eq 0) -and ($out -match '(?m)^OK : ')
+              if (-not $ok -and $try -eq 1) { Write-Host "Equipe $eq : echec, nouvel essai dans 5 minutes..."; Start-Sleep -Seconds 300 }
+            }
+            if (-not $ok) { $fails += $eq; $f = if ($eq -eq '1') { 'data.json' } else { 'data-2.json' }; cmd /c "git checkout -- site/$f 2>nul" }
           }
-          if (-not $ok) { throw "Update.ps1 a echoue deux fois (site FFHandball indisponible ?)" }
+          # Une équipe en échec ne bloque pas l'autre ; le passage est en échec seulement si les deux ont échoué
+          if ($fails.Count -eq 2) { throw "Update.ps1 a echoue pour les deux equipes (site FFHandball indisponible ?)" }
+          if ($fails.Count) { Write-Host "::warning::Equipe(s) en echec : $($fails -join ', ')" }
 
       - name: Y a-t-il du nouveau ?
         id: diff
         shell: powershell
         run: |
           # Comparaison sur le fond (sans la date "maj" ni l'ordre des clés) : sinon chaque passage créerait une modification
-          cmd /c "git show HEAD:site/data.json > ""%RUNNER_TEMP%\old.json"" 2>nul"
-          $res = powershell -NoProfile -ExecutionPolicy Bypass -File .\Compare-Data.ps1 "$env:RUNNER_TEMP\old.json" "site\data.json"
+          $same = $true
+          foreach ($f in 'data.json', 'data-2.json') {
+            cmd /c "git show HEAD:site/$f > ""%RUNNER_TEMP%\old-$f"" 2>nul"
+            $res = powershell -NoProfile -ExecutionPolicy Bypass -File .\Compare-Data.ps1 "$env:RUNNER_TEMP\old-$f" "site\$f"
+            Write-Host "$f : $res"
+            if ($res -ne 'identique') { $same = $false }
+          }
           $force = '${{ github.event_name }}' -ne 'schedule'
-          if ($res -eq 'identique' -and -not $force) {
+          if ($same -and -not $force) {
             Write-Host "Aucune nouvelle donnee."
             git checkout -- .
             git clean -fdq -- site cache

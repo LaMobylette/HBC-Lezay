@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675954",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGTRZX",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "2152307",
+        "a2":  "2352022",
+        "n1":  "TEXIER PAVEL",
+        "n2":  "HAYE JULES"
+    },
+    {
+        "id":  "2675955",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGTRZY",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "HANDBALL SUD DEUX-SÈVRES",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2675956",
+        "date":  "2026-10-03T18:30:00+02:00",
+        "code":  "WAGTRZZ",
+        "dom":  "SAM HANDBALL MONCOUTANT 2",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "sd":  "23",
+        "se":  "21",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2675957",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGTSAA",
+        "dom":  "COURLAY 1",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "305491",
+        "a2":  "820463",
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  "RUIZ MARTINEZ THEO"
+    },
+    {
+        "id":  "2675958",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGTSAB",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "42",
+        "se":  "43",
+        "a1":  "2098353",
+        "a2":  null,
+        "n1":  "BRARD CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2675959",
+        "date":  "2026-11-21T21:00:00+01:00",
+        "code":  "WAGXSCF",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

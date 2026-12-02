@@ -51,7 +51,8 @@ Avant d'activer, tu peux essayer l'onglet en **mode démo** : les données reste
   - dans le détail d'une séance : **annuler cette séance**, **modifier cette séance** (heure, lieu, note) ou **toute la série** ;
   - répondre à la place d'un joueur (✅ ❔ ❌ à côté de son nom) ;
   - **Joueurs** : ajouter un joueur absent des feuilles de match, ou masquer ceux qui ont quitté le groupe.
-- **Matchs de championnat** : ils apparaissent automatiquement, avec la salle et l'heure de départ calculées, sans rien créer.
+- **Deux équipes, un seul présentiel** : chaque événement est pour l'**Équipe 1**, l'**Équipe 2** ou **les deux équipes** (choix « Pour » à la création). Chaque joueur voit les événements de son ou ses équipe(s), d'après les feuilles de match. Les joueurs ajoutés à la main ont une équipe choisie par le coach. Un joueur peut aussi répondre en renfort à un événement de l'autre équipe. Les filtres « Pour moi / Tout le club / Équipe 1 / Équipe 2 » sont en haut de l'onglet.
+- **Matchs de championnat** : ceux des deux équipes apparaissent automatiquement, avec la salle et l'heure de départ calculées, sans rien créer.
 - **Statistiques** : « 📊 Statistiques de présence » en bas de l'onglet. Elles comptent les présences par joueur aux entraînements et aux matchs passés.
 
 ## Bon à savoir

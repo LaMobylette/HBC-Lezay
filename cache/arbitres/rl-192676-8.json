@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2676116",
+        "date":  "2026-11-27T21:00:00+01:00",
+        "code":  "WAHBJJS",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "MAULEON 1",
+        "sd":  "24",
+        "se":  "27",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676117",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGTSGE",
+        "dom":  "HANDBALL MOTHAIS 3",
+        "ext":  "avenir hbc brioux 2",
+        "sd":  "48",
+        "se":  "18",
+        "a1":  "301606",
+        "a2":  null,
+        "n1":  "VIVIER KEVIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676118",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGTSGF",
+        "dom":  "COURLAY2",
+        "ext":  "S.C. PARTHENAY HANDBALL 2",
+        "sd":  "28",
+        "se":  "16",
+        "a1":  "1351636",
+        "a2":  null,
+        "n1":  "FAVRAU VALENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676119",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAHBOJU",
+        "dom":  "PRAHECQ HBC 3",
+        "ext":  "HANDBALL MOTHAIS 4",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676120",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAGTSGH",
+        "dom":  "THOUARS UST HB 2",
+        "ext":  "SAINT MAIXENT HBCSM 1",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2676121",
+        "date":  "2026-11-28T18:00:00+01:00",
+        "code":  "WAGTSGI",
+        "dom":  "CERIZAY COC 1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "32",
+        "se":  "38",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    }
+]

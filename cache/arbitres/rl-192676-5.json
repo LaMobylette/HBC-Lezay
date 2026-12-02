@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2676098",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGTSFL",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "HANDBALL MOTHAIS 4",
+        "sd":  "29",
+        "se":  "35",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2676099",
+        "date":  "2026-11-01T16:00:00+01:00",
+        "code":  "WAGTSFM",
+        "dom":  "COURLAY2",
+        "ext":  "THOUARS UST HB 2",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "1365434",
+        "a2":  null,
+        "n1":  "DERES TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2676100",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGTSFN",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "avenir hbc brioux 2",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2676101",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGTSFO",
+        "dom":  "MAULEON 1",
+        "ext":  "CERIZAY COC 1",
+        "sd":  "34",
+        "se":  "17",
+        "a1":  "1565585",
+        "a2":  null,
+        "n1":  "BOISNARD AUBIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676102",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGTSFP",
+        "dom":  "SAINT MAIXENT HBCSM 1",
+        "ext":  "HANDBALL MOTHAIS 3",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "301606",
+        "a2":  null,
+        "n1":  "VIVIER KEVIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676103",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGTSFQ",
+        "dom":  "S.C. PARTHENAY HANDBALL 2",
+        "ext":  "PRAHECQ HBC 3",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  "255662",
+        "a2":  null,
+        "n1":  "PAQUIER VINCENT",
+        "n2":  null
+    }
+]

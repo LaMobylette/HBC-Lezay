@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2676110",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGTSFX",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "avenir hbc brioux 2",
+        "sd":  "39",
+        "se":  "17",
+        "a1":  "305491",
+        "a2":  null,
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2676111",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGTSFY",
+        "dom":  "MAULEON 1",
+        "ext":  "COURLAY2",
+        "sd":  "44",
+        "se":  "16",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    },
+    {
+        "id":  "2676112",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAGTSFZ",
+        "dom":  "HANDBALL MOTHAIS 4",
+        "ext":  "HANDBALL MOTHAIS 3",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "302158",
+        "a2":  null,
+        "n1":  "COUE YAN",
+        "n2":  null
+    },
+    {
+        "id":  "2676113",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGTSGA",
+        "dom":  "S.C. PARTHENAY HANDBALL 2",
+        "ext":  "THOUARS UST HB 2",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "1565585",
+        "a2":  null,
+        "n1":  "BOISNARD AUBIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676114",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGTSGB",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "PRAHECQ HBC 3",
+        "sd":  "39",
+        "se":  "39",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2676115",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGTSGC",
+        "dom":  "SAINT MAIXENT HBCSM 1",
+        "ext":  "CERIZAY COC 1",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "2257161",
+        "a2":  null,
+        "n1":  "THIBAULT JEAN-CYRIL",
+        "n2":  null
+    }
+]

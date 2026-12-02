@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712310",
+        "date":  "2026-11-22T15:00:00+01:00",
+        "code":  "WAGVWHT",
+        "dom":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "1365434",
+        "a2":  null,
+        "n1":  "DERES TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2712311",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAGVWHU",
+        "dom":  "MAULEON 1",
+        "ext":  "NIORT HANDBALL SOUCHEEN 3",
+        "sd":  "39",
+        "se":  "31",
+        "a1":  "303020",
+        "a2":  "2304663",
+        "n1":  "DOYEN ANITA",
+        "n2":  "CHAUVIN MARTIN"
+    },
+    {
+        "id":  "2712312",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAGVWHV",
+        "dom":  "PRAHECQ HBC 1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "42",
+        "se":  "42",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2712313",
+        "date":  "2026-11-20T19:20:00+01:00",
+        "code":  "WAHBJJQ",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "61",
+        "se":  "37",
+        "a1":  "2098353",
+        "a2":  null,
+        "n1":  "BRARD CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2712314",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAGVWHX",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "BRESSUIRE HBC1",
+        "sd":  "47",
+        "se":  "33",
+        "a1":  "1565585",
+        "a2":  null,
+        "n1":  "BOISNARD AUBIN",
+        "n2":  null
+    },
+    {
+        "id":  "2712315",
+        "date":  "2026-11-21T19:00:00+01:00",
+        "code":  "WAGVWHY",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "CERIZAY COC 1",
+        "sd":  "39",
+        "se":  "12",
+        "a1":  "285755",
+        "a2":  "1641007",
+        "n1":  "GUENOLE YANN",
+        "n2":  "BILLAUD PIERRE"
+    }
+]

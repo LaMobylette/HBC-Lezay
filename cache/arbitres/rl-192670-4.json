@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675960",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGTSAD",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "31",
+        "se":  "20",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2675961",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGYACD",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "35",
+        "se":  "37",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2675962",
+        "date":  "2026-10-10T17:30:00+02:00",
+        "code":  "WAGTSAF",
+        "dom":  "HANDBALL SUD DEUX-SÈVRES",
+        "ext":  "COURLAY 1",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2675963",
+        "date":  "2026-10-10T20:00:00+02:00",
+        "code":  "WAGTSAG",
+        "dom":  "avenir hbc brioux 1",
+        "ext":  "SAM HANDBALL MONCOUTANT 2",
+        "sd":  "52",
+        "se":  "19",
+        "a1":  "2098353",
+        "a2":  null,
+        "n1":  "BRARD CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2675964",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGTSAH",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2675965",
+        "date":  "2026-10-10T20:00:00+02:00",
+        "code":  "WAGTSAI",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "45",
+        "se":  "36",
+        "a1":  "1383298",
+        "a2":  null,
+        "n1":  "PATTE MICKAEL",
+        "n2":  null
+    }
+]

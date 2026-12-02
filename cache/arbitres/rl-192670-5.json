@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675966",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGYNLZ",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2675967",
+        "date":  "2026-10-30T21:15:00+01:00",
+        "code":  "WAGYCWP",
+        "dom":  "COURLAY 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "25",
+        "se":  "36",
+        "a1":  "255662",
+        "a2":  null,
+        "n1":  "PAQUIER VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2675968",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGTSAL",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "34",
+        "se":  "54",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    },
+    {
+        "id":  "2675969",
+        "date":  "2026-10-31T20:00:00+01:00",
+        "code":  "WAGTSAM",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "HANDBALL SUD DEUX-SÈVRES",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "1848572",
+        "a2":  "2360856",
+        "n1":  "LOUIS SIXTINE",
+        "n2":  "LOUIS JEANNE"
+    },
+    {
+        "id":  "2675970",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGTSAN",
+        "dom":  "SAM HANDBALL MONCOUTANT 2",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "21",
+        "se":  "37",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2675971",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGTSAO",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "40",
+        "se":  "22",
+        "a1":  "255662",
+        "a2":  null,
+        "n1":  "PAQUIER VINCENT",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712286",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGVWGV",
+        "dom":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "29",
+        "se":  "42",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    },
+    {
+        "id":  "2712287",
+        "date":  "2026-10-03T18:00:00+02:00",
+        "code":  "WAGVWGW",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "CERIZAY COC 1",
+        "sd":  "40",
+        "se":  "30",
+        "a1":  "302131",
+        "a2":  null,
+        "n1":  "CLUSEAU MICKAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2712288",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGXMOE",
+        "dom":  "PRAHECQ HBC 1",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2712289",
+        "date":  "2026-10-03T16:00:00+02:00",
+        "code":  "WAGVWGY",
+        "dom":  "NIORT HANDBALL SOUCHEEN 3",
+        "ext":  "BRESSUIRE HBC1",
+        "sd":  "29",
+        "se":  "41",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2712290",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGXSCE",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "57",
+        "se":  "12",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    },
+    {
+        "id":  "2712291",
+        "date":  "2026-10-17T18:00:00+02:00",
+        "code":  "WAGXUMC",
+        "dom":  "MAULEON 1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "39",
+        "se":  "40",
+        "a1":  "2739907",
+        "a2":  "3351315",
+        "n1":  "DENISE QUENTIN",
+        "n2":  "BALESTRA LUCAS"
+    }
+]

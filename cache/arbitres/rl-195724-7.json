@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711600",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAGVVFX",
+        "dom":  "RT COURLAY-MAULEON U18F",
+        "ext":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "3100961",
+        "a2":  null,
+        "n1":  "LANDAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2711601",
+        "date":  "2026-11-21T14:00:00+01:00",
+        "code":  "WAGVVFY",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "2304668",
+        "a2":  null,
+        "n1":  "JAUREGUI IBAN",
+        "n2":  null
+    },
+    {
+        "id":  "2711602",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAHBJJL",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    }
+]

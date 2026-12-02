@@ -9,18 +9,15 @@ $saveComp = $script:FfhbComp.Clone()
 
 # Compétitions régionales de la ligue (saison 2026-2027). À mettre à jour à chaque nouvelle saison.
 # Compétitions régionales de la saison en cours (22). On garde les 5 derniers matchs de chaque arbitre.
-$refComps = @(
-  @('22','nationale-3f-territoriale-32431'),@('22','prenationale-masculine-32442'),@('22','prenationale-feminine-32432'),
-  @('22','excellence-regionale-masculine-32443'),@('22','excellence-regionale-feminine-32433'),@('22','honneur-regionale-masculine-32478'),
-  @('22','region-u-17-masculins-33172'),@('22','region-u-17-feminines-33173'),@('22','18-elite-feminin-32475'),@('22','17-elite-masculin-32474')
-)
+# La liste (saison, type, compétition) vient des réglages de l'équipe dans Update.ps1 ($CFG.refComps).
+$refComps = $CFG.refComps
 $REF_N = 5
 $today = (Get-Date).Date
 
-function Get-RefPoules([string]$saison,[string]$comp){
+function Get-RefPoules([string]$saison,[string]$type,[string]$comp){
   $f = Join-Path $refCache "poules-$comp.json"
   if(Test-Path $f){ return (Get-Content $f -Raw -Encoding utf8 | ConvertFrom-Json) }
-  $script:FfhbComp.saison=$saison; $script:FfhbComp.comp=$comp; $script:FfhbComp.poule=''
+  $script:FfhbComp.saison=$saison; $script:FfhbComp.type=$type; $script:FfhbComp.comp=$comp; $script:FfhbComp.poule=''
   $b = Get-FfhbBlock 'competitions---poule-selector'
   $x = @($b) | Where-Object { $_.poules } | Select-Object -First 1
   $res = @($x.poules | ForEach-Object { [ordered]@{ id=$_.ext_pouleId; libelle=$_.libelle; journees=($_.journees | ConvertFrom-Json) } })
@@ -31,8 +28,8 @@ function Get-RefPoules([string]$saison,[string]$comp){
 # 1. Base des matchs arbitrés (avec identifiants des arbitres)
 $refMatches = New-Object System.Collections.Generic.List[object]
 foreach($rc in $refComps){
-  $saison=$rc[0]; $comp=$rc[1]
-  try { $poules = @(Get-RefPoules $saison $comp) } catch { Write-Warning "  poules $comp : $_"; continue }
+  $saison=$rc[0]; $ctype=$rc[1]; $comp=$rc[2]
+  try { $poules = @(Get-RefPoules $saison $ctype $comp) } catch { Write-Warning "  poules $comp : $_"; continue }
   foreach($p in $poules){
     $jl = if($p.journees.value){ @($p.journees.value) } else { @($p.journees) }   # ConvertTo-Json (PS 5.1) peut emballer le tableau dans {value,Count}
     foreach($j in $jl){
@@ -45,7 +42,7 @@ foreach($rc in $refComps){
       if((Test-Path $f) -and $frozen){ $rl = Get-Content $f -Raw -Encoding utf8 | ConvertFrom-Json }
       else {
         try {
-          $script:FfhbComp.saison=$saison; $script:FfhbComp.comp=$comp; $script:FfhbComp.poule=$p.id
+          $script:FfhbComp.saison=$saison; $script:FfhbComp.type=$ctype; $script:FfhbComp.comp=$comp; $script:FfhbComp.poule=$p.id
           $blk = Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee="$($j.journee_numero)" }
           $rl = @($blk.rencontres | ForEach-Object { [ordered]@{ id=$_.ext_rencontreId; date=$_.date; code=$_.fdmCode; dom=$_.equipe1Libelle; ext=$_.equipe2Libelle; sd=$_.equipe1Score; se=$_.equipe2Score; a1=$_.arbitre1Id; a2=$_.arbitre2Id; n1=$_.arbitre1; n2=$_.arbitre2 } })
           ($rl | ConvertTo-Json -Depth 4) | Out-File $f -Encoding utf8
@@ -89,10 +86,12 @@ function Get-Sanctions([string]$code){
 }
 
 # 3. Moyennes de référence : Excellence Régionale Masculine, toutes poules
-$erm = @($refMatches | Where-Object { $_.comp -eq 'excellence-regionale-masculine-32443' -and $_.code -and "$($_.sd)" -ne '' })
+# Matchs avec score et feuille ; les forfaits ("FO") n'ont pas de vraie feuille de match
+function Test-RefJoue($m){ $m.code -and "$($m.sd)" -ne '' -and "$($m.sd)$($m.se)" -notmatch '[A-Za-z]' }
+$erm = @($refMatches | Where-Object { $_.comp -eq $CFG.comp -and (Test-RefJoue $_) })
 $tot=[ordered]@{ avert=0; deuxMin=0; rouge=0; bleu=0 }; $nb=0
 foreach($m in $erm){ $c=Get-Sanctions $m.code; if($c){ $nb++; foreach($k in @('avert','deuxMin','rouge','bleu')){ $tot[$k]+=$c.$k } } }
-$base=[ordered]@{ matchs=$nb }
+$base=[ordered]@{ matchs=$nb; label=$CFG.refLabel; compLabel=$CFG.refCompLabel; scope=$CFG.refScope }
 foreach($k in @('avert','deuxMin','rouge','bleu')){ $base[$k]= if($nb){ [Math]::Round($tot[$k]/$nb,2) } else { 0 } }
 # Indice de sévérité : jaune 1, 2 min 2, rouge 3, bleu 5 points
 function Get-Indice($s){ $s.avert*1 + $s.deuxMin*2 + $s.rouge*3 + $s.bleu*5 }
@@ -106,7 +105,7 @@ foreach($m in ($allMatches | Where-Object { $_.sd -eq $null -and ($_.dom -eq $fa
 }
 $refs=[ordered]@{}
 foreach($rid in $targets.Keys){
-  $hist = @($refMatches | Where-Object { ($_.a1 -eq $rid -or $_.a2 -eq $rid) -and $_.code -and "$($_.sd)" -ne '' } | Sort-Object { [datetime]$_.date } -Descending | Select-Object -First $REF_N)
+  $hist = @($refMatches | Where-Object { ($_.a1 -eq $rid -or $_.a2 -eq $rid) -and (Test-RefJoue $_) } | Sort-Object { [datetime]$_.date } -Descending | Select-Object -First $REF_N)
   $list=New-Object System.Collections.Generic.List[object]; $s=[ordered]@{ avert=0; deuxMin=0; rouge=0; bleu=0 }
   foreach($m in $hist){
     $c=Get-Sanctions $m.code; if(-not $c){ continue }

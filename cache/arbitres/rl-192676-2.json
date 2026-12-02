@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2676080",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGTSET",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "CERIZAY COC 1",
+        "sd":  "33",
+        "se":  "20",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2676081",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGTSEU",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "SAINT MAIXENT HBCSM 1",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2676082",
+        "date":  "2026-09-26T18:00:00+02:00",
+        "code":  "WAGTSEV",
+        "dom":  "PRAHECQ HBC 3",
+        "ext":  "THOUARS UST HB 2",
+        "sd":  "30",
+        "se":  "19",
+        "a1":  "964358",
+        "a2":  null,
+        "n1":  "BRAZIL CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676083",
+        "date":  "2026-09-26T17:00:00+02:00",
+        "code":  "WAGTSEW",
+        "dom":  "HANDBALL MOTHAIS 4",
+        "ext":  "S.C. PARTHENAY HANDBALL 2",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2676084",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGTSEX",
+        "dom":  "HANDBALL MOTHAIS 3",
+        "ext":  "COURLAY2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676085",
+        "date":  "2027-01-16T17:15:00+01:00",
+        "code":  "WAHBLJW",
+        "dom":  "avenir hbc brioux 2",
+        "ext":  "MAULEON 1",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

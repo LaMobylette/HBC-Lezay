@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700522",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGVDYI",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "MAULEON 1",
+        "sd":  "18",
+        "se":  "20",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2700523",
+        "date":  "2026-11-21T17:00:00+01:00",
+        "code":  "WAGXTMX",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "22",
+        "se":  "19",
+        "a1":  "2088771",
+        "a2":  null,
+        "n1":  "COMPAGNON SOLENE",
+        "n2":  null
+    },
+    {
+        "id":  "2700524",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGXHIT",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "HBC LEZAY 3",
+        "sd":  "9",
+        "se":  "41",
+        "a1":  "2088771",
+        "a2":  null,
+        "n1":  "COMPAGNON SOLENE",
+        "n2":  null
+    },
+    {
+        "id":  "2700525",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGVDYL",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "22",
+        "se":  "39",
+        "a1":  "2257161",
+        "a2":  null,
+        "n1":  "THIBAULT JEAN-CYRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2700526",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGVDYM",
+        "dom":  "COURLAY 1",
+        "ext":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "3326375",
+        "a2":  null,
+        "n1":  "BAZOIN JOLAN",
+        "n2":  null
+    }
+]

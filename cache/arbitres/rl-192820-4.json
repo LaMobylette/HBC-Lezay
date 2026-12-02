@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712292",
+        "date":  "2026-10-10T18:00:00+02:00",
+        "code":  "WAGVWHB",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "sd":  "23",
+        "se":  "43",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2712293",
+        "date":  "2026-10-10T15:00:00+02:00",
+        "code":  "WAGVWHC",
+        "dom":  "PRAHECQ HBC 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "38",
+        "se":  "45",
+        "a1":  "2259718",
+        "a2":  "985515",
+        "n1":  "CHARRIER THEO",
+        "n2":  "JADEAU THEO"
+    },
+    {
+        "id":  "2712294",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGVWHD",
+        "dom":  "CERIZAY COC 1",
+        "ext":  "NIORT HANDBALL SOUCHEEN 3",
+        "sd":  "21",
+        "se":  "37",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2712295",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGVWHE",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "14",
+        "se":  "35",
+        "a1":  "302131",
+        "a2":  null,
+        "n1":  "CLUSEAU MICKAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2712296",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGVWHF",
+        "dom":  "BRESSUIRE HBC1",
+        "ext":  "MAULEON 1",
+        "sd":  "38",
+        "se":  "43",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2712297",
+        "date":  "2026-10-10T14:00:00+02:00",
+        "code":  "WAGVWHG",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "sd":  "37",
+        "se":  "42",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    }
+]

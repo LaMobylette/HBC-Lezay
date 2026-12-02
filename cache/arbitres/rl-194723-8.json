@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700553",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGVDZN",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "820463",
+        "a2":  null,
+        "n1":  "RUIZ MARTINEZ THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2700554",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGVDZO",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "COURLAY 1",
+        "sd":  "23",
+        "se":  "32",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    },
+    {
+        "id":  "2700555",
+        "date":  "2026-11-28T19:15:00+01:00",
+        "code":  "WAGVDZP",
+        "dom":  "avenir hbc brioux 1",
+        "ext":  "HBC LEZAY 3",
+        "sd":  "43",
+        "se":  "18",
+        "a1":  null,
+        "a2":  "2900881",
+        "n1":  null,
+        "n2":  "MAINSON MATIS"
+    },
+    {
+        "id":  "2700556",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGVDZQ",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2700557",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGVDZR",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "MAULEON 1",
+        "sd":  "24",
+        "se":  "13",
+        "a1":  "1848572",
+        "a2":  null,
+        "n1":  "LOUIS SIXTINE",
+        "n2":  null
+    }
+]

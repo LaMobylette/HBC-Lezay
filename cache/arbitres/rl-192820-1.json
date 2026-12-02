@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712274",
+        "date":  "2026-10-17T17:30:00+02:00",
+        "code":  "WAGWPUM",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2712275",
+        "date":  "2026-09-19T16:00:00+02:00",
+        "code":  "WAGVWGK",
+        "dom":  "CERIZAY COC 1",
+        "ext":  "BRESSUIRE HBC1",
+        "sd":  "20",
+        "se":  "55",
+        "a1":  "2259718",
+        "a2":  null,
+        "n1":  "CHARRIER THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2712276",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGVWGL",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "56",
+        "se":  "40",
+        "a1":  "283369",
+        "a2":  null,
+        "n1":  "BORDE JEREMY",
+        "n2":  null
+    },
+    {
+        "id":  "2712277",
+        "date":  "2026-09-20T14:00:00+02:00",
+        "code":  "WAGVWGM",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "24",
+        "se":  "49",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    },
+    {
+        "id":  "2712278",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGVWGN",
+        "dom":  "MAULEON 1",
+        "ext":  "PRAHECQ HBC 1",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "2152307",
+        "a2":  "2352022",
+        "n1":  "TEXIER PAVEL",
+        "n2":  "HAYE JULES"
+    },
+    {
+        "id":  "2712279",
+        "date":  "2026-09-19T14:00:00+02:00",
+        "code":  "WAGVWGO",
+        "dom":  "NIORT HANDBALL SOUCHEEN 3",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "25",
+        "se":  "19",
+        "a1":  "1898467",
+        "a2":  null,
+        "n1":  "DUBRAY BASILE",
+        "n2":  null
+    }
+]

@@ -1,15 +1,45 @@
-﻿# Mise à jour des données de l'appli HBC Lezay (Excellence Régionale Masculine - Poule C)
-# Usage : powershell -ExecutionPolicy Bypass -File Update.ps1
-# Produit data.json (toutes les données) puis index.html (appli) à partir de template.html
+﻿# Mise à jour des données de l'appli HBC Lezay
+# Usage : powershell -ExecutionPolicy Bypass -File Update.ps1 [-Equipe 1|2]
+#   Équipe 1 : Excellence Régionale Masculine - Poule C  -> site\data.json
+#   Équipe 2 : Pré-Région Masculine Deux-Sèvres          -> site\data-2.json
+param([string]$Equipe = '1')
 $ErrorActionPreference = 'Stop'
 $Root = $PSScriptRoot
 . "$Root\Ffhb.ps1"
 . "$Root\PdfText.ps1"
+
+# Réglages par équipe. refComps : compétitions où l'on cherche les matchs des arbitres (saison, type, compétition)
+$refRegion = @(
+  @('22','regional','nationale-3f-territoriale-32431'),@('22','regional','prenationale-masculine-32442'),@('22','regional','prenationale-feminine-32432'),
+  @('22','regional','excellence-regionale-masculine-32443'),@('22','regional','excellence-regionale-feminine-32433'),@('22','regional','honneur-regionale-masculine-32478'),
+  @('22','regional','region-u-17-masculins-33172'),@('22','regional','region-u-17-feminines-33173'),@('22','regional','18-elite-feminin-32475'),@('22','regional','17-elite-masculin-32474')
+)
+$ref79 = @(
+  @('22','departemental','pre-region-masculine-32344'),@('22','departemental','pre-region-feminine-32345'),@('22','departemental','excellence-masculine-32375'),
+  @('22','departemental','u18-masculins-32376'),@('22','departemental','u18-feminines-32377')
+)
+$EQUIPES = @{
+  '1' = @{ type='regional'; comp='excellence-regionale-masculine-32443'; poule='190625'; out='data.json'
+           label='Excellence Régionale Masculine — Poule C'; court='Excellence Régionale · Poule C'; playlist='PLUig_EmWIVCM'
+           refComps=$refRegion; refLabel='Excellence'; refCompLabel="toute l'Excellence Régionale Masculine"
+           refScope='compétitions régionales de la Ligue Nouvelle-Aquitaine (seniors et jeunes)' }
+  '2' = @{ type='departemental'; comp='pre-region-masculine-32344'; poule='192670'; out='data-2.json'
+           label='Pré-Région Masculine — Deux-Sèvres'; court='Pré-Région · Deux-Sèvres'; playlist=''
+           refComps=($ref79 + $refRegion); refLabel='Pré-Région'; refCompLabel='toute la Pré-Région Masculine des Deux-Sèvres'
+           refScope='compétitions départementales des Deux-Sèvres et régionales de la Ligue Nouvelle-Aquitaine' }
+}
+$CFG = $EQUIPES[$Equipe]; if(-not $CFG){ throw "Equipe inconnue : $Equipe (1 ou 2)" }
+$script:FfhbComp = @{ saison='22'; type=$CFG.type; comp=$CFG.comp; poule=$CFG.poule }
+$compUrl = "https://www.ffhandball.fr/competitions/saison-2026-2027-22/$($CFG.type)/$($CFG.comp)/poule-$($CFG.poule)"
+Write-Host "Equipe $Equipe : $($CFG.label)"
 $cache = Join-Path $Root 'cache'; New-Item -ItemType Directory -Force $cache | Out-Null
 $ci = [Globalization.CultureInfo]::InvariantCulture
 
 function Get-Sec([string]$t){ $p=$t.Split(':'); [int]$p[0]*60+[int]$p[1] }
 function Normalize([string]$n){ ($n -replace '\s+',' ').Trim().ToUpperInvariant() }
+# Score : nombre, vide (pas joué) ou lettres en cas de forfait ("FO" = forfait, compté 0 comme dans le règlement)
+function To-Score($v){ $s="$v".Trim(); if($s -eq ''){ return $null }; $n=0; if([int]::TryParse($s,[ref]$n)){ return $n }; return 0 }
+function Test-Forfait($r){ "$($r.equipe1Score)$($r.equipe2Score)" -match '[A-Za-z]' }
 
 # ---------- 1. Calendrier complet ----------
 Write-Host "Calendrier..."
@@ -79,7 +109,7 @@ function Parse-Fdm([string[]]$lines){
 }
 
 $parsed=@{}
-$played = $matches_ | Where-Object { $_.fdmCode -and $_.equipe1Score -ne $null -and $_.equipe1Score -ne '' }
+$played = $matches_ | Where-Object { $_.fdmCode -and $_.equipe1Score -ne $null -and $_.equipe1Score -ne '' -and -not (Test-Forfait $_) }
 $n=0
 foreach($r in $played){
   $n++
@@ -114,13 +144,14 @@ foreach($c in $cl){
 }
 function Get-PdfUrl($code){ if(-not $code){return ''}; "https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf" }
 $allMatches = foreach($r in $matches_){
+  $fo = Test-Forfait $r
   [ordered]@{ id=$r.ext_rencontreId; j=[int]$r.journeeNumero; date=$r.date; dom=$r.equipe1Id; ext=$r.equipe2Id
     domNom=$r.equipe1Libelle; extNom=$r.equipe2Libelle
-    sd= if("$($r.equipe1Score)" -ne ''){[int]$r.equipe1Score}else{$null}; se= if("$($r.equipe2Score)" -ne ''){[int]$r.equipe2Score}else{$null}
-    sdMT= if("$($r.equipe1ScoreMT)" -ne ''){[int]$r.equipe1ScoreMT}else{$null}; seMT= if("$($r.equipe2ScoreMT)" -ne ''){[int]$r.equipe2ScoreMT}else{$null}
-    pdf=(Get-PdfUrl $r.fdmCode); code=$r.fdmCode
+    sd=(To-Score $r.equipe1Score); se=(To-Score $r.equipe2Score)
+    sdMT=(To-Score $r.equipe1ScoreMT); seMT=(To-Score $r.equipe2ScoreMT); forfait=$fo
+    pdf= if($fo){ '' } else { (Get-PdfUrl $r.fdmCode) }; code= if($fo){ $null } else { $r.fdmCode }
     a1=$r.arbitre1Id; a2=$r.arbitre2Id; n1=$r.arbitre1; n2=$r.arbitre2
-    url="https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32443/poule-190625/rencontre-$($r.ext_rencontreId)/" }
+    url="$compUrl/rencontre-$($r.ext_rencontreId)/" }
 }
 
 # Reclassement des actions depuis le texte brut (corrige les cellules fusionnées et les tirs "Tir NOM")
@@ -305,7 +336,7 @@ $lezayLeft=@($allMatches | Where-Object { $_.sd -eq $null -and ($_.dom -eq $favI
 $nextIds=@(@($teams.Values | ForEach-Object { $_.prochain } | Where-Object { $_ } | ForEach-Object { $_.id }) + $lezayLeft | Select-Object -Unique)
 foreach($rid in $nextIds){
   try {
-    $h=Invoke-Http "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32443/poule-190625/rencontre-$rid/"
+    $h=Invoke-Http "$compUrl/rencontre-$rid/"
     $get={ param($n) $mm=[regex]::Match($h,"name='competitions---$n' attributes=`"([^`"]*)`""); if($mm.Success){ [Web.HttpUtility]::HtmlDecode($mm.Groups[1].Value) | ConvertFrom-Json } }
     $s=& $get 'rencontre-salle'; $a=& $get 'rencontre-arbitres'
     $eq=$s.equipement
@@ -327,7 +358,7 @@ foreach($tid in @($teams.Keys)){
   $hm=$allMatches | Where-Object { $_.dom -eq $tid -and $_.sd -ne $null } | Sort-Object { $_.j } | Select-Object -Last 1
   if(-not $hm){ continue }
   try {
-    $h=Invoke-Http "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32443/poule-190625/rencontre-$($hm.id)/"
+    $h=Invoke-Http "$compUrl/rencontre-$($hm.id)/"
     $mm=[regex]::Match($h,"name='competitions---rencontre-salle' attributes=`"([^`"]*)`"")
     if($mm.Success){ $eq=([Web.HttpUtility]::HtmlDecode($mm.Groups[1].Value) | ConvertFrom-Json).equipement
       if($eq){ $salles[$tid]=[ordered]@{ salle=(($eq.libelle) -replace '\s+',' ').Trim(); adresse=((("$($eq.rue), $($eq.codePostal) $($eq.ville)") -replace '\s+',' ').Trim(' ',',')); lat=$eq.latitude; lng=$eq.longitude } } }
@@ -344,14 +375,18 @@ try { . (Join-Path $Root 'Referees.ps1') } catch { Write-Warning "  arbitres : $
 $videos=@()
 try { . (Join-Path $Root 'Videos.ps1') } catch { Write-Warning "  videos : $_" }
 
+# Le cache des salles est commun aux deux équipes : on ne garde que les équipes de cette poule
+$sallesPoule=[ordered]@{}; foreach($tid in ($teams.Keys | Sort-Object)){ if($salles.ContainsKey($tid)){ $sallesPoule[$tid]=$salles[$tid] } }
 $data=[ordered]@{
   videos=@($videos)
   arbitres=$refData
   infos=$infos
-  salles=$salles
+  salles=$sallesPoule
   journees=@($journees | ForEach-Object { [ordered]@{ j=[int]$_.journee_numero; debut=$_.date_debut; fin=$_.date_fin } })
   maj=(Get-Date).ToString('yyyy-MM-ddTHH:mm:ss')
-  competition='Excellence Régionale Masculine — Poule C'
+  equipe=$Equipe
+  competition=$CFG.label
+  competitionCourte=$CFG.court
   ligue='Ligue Nouvelle-Aquitaine'
   equipeFavorite=($teams.Values | Where-Object { $_.nom -like '*LEZAY*' } | Select-Object -First 1).id
   equipes=@($teams.Values | Sort-Object { $_.place })
@@ -367,5 +402,5 @@ foreach($T in $data.equipes){
   }
 }
 $json=$data | ConvertTo-Json -Depth 8 -Compress
-[IO.File]::WriteAllText((Join-Path $site 'data.json'), $json, (New-Object Text.UTF8Encoding($false)))
-Write-Host "OK : $($played.Count) matchs joues, $($parsed.Count) feuilles analysees -> site\data.json"
+[IO.File]::WriteAllText((Join-Path $site $CFG.out), $json, (New-Object Text.UTF8Encoding($false)))
+Write-Host "OK : $($played.Count) matchs joues, $($parsed.Count) feuilles analysees -> site\$($CFG.out)"

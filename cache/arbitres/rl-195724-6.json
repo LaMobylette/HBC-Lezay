@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711597",
+        "date":  "2026-11-07T15:00:00+01:00",
+        "code":  "WAGVVFU",
+        "dom":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "35",
+        "se":  "15",
+        "a1":  null,
+        "a2":  "3904869",
+        "n1":  null,
+        "n2":  "PORTIER LOU-ANNE"
+    },
+    {
+        "id":  "2711598",
+        "date":  "2026-11-08T14:00:00+01:00",
+        "code":  "WAGVVFV",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "17",
+        "se":  "12",
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2711599",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGVVFW",
+        "dom":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "ext":  "RT COURLAY-MAULEON U18F",
+        "sd":  "26",
+        "se":  "20",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675978",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGTSAV",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "23",
+        "se":  "39",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2675979",
+        "date":  "2026-11-14T20:00:00+01:00",
+        "code":  "WAGTSAW",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "COURLAY 1",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "964358",
+        "a2":  null,
+        "n1":  "BRAZIL CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2675980",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGTSAX",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "27",
+        "se":  "36",
+        "a1":  "302689",
+        "a2":  null,
+        "n1":  "ODET MICHAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2675981",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGTSAY",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "2098353",
+        "a2":  null,
+        "n1":  "BRARD CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2675982",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGTSAZ",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "37",
+        "se":  "41",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2675983",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAGTSBA",
+        "dom":  "SAM HANDBALL MONCOUTANT 2",
+        "ext":  "HANDBALL SUD DEUX-SÈVRES",
+        "sd":  "26",
+        "se":  "35",
+        "a1":  "2328776",
+        "a2":  null,
+        "n1":  "MOREAU LENY",
+        "n2":  null
+    }
+]

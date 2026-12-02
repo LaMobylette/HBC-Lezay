@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711591",
+        "date":  "2026-10-10T11:00:00+02:00",
+        "code":  "WAGVVFO",
+        "dom":  "RT COURLAY-MAULEON U18F",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "2310575",
+        "a2":  null,
+        "n1":  "PINGANAUD KILLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2711592",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGVVFP",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "sd":  "24",
+        "se":  "20",
+        "a1":  "2088771",
+        "a2":  null,
+        "n1":  "COMPAGNON SOLENE",
+        "n2":  null
+    },
+    {
+        "id":  "2711593",
+        "date":  "2026-10-10T16:00:00+02:00",
+        "code":  "WAGVVFQ",
+        "dom":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  "2257161",
+        "a2":  null,
+        "n1":  "THIBAULT JEAN-CYRIL",
+        "n2":  null
+    }
+]

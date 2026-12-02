@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700546",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGVDZG",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2700548",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGVDZI",
+        "dom":  "HBC LEZAY 3",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "23",
+        "se":  "31",
+        "a1":  "2352022",
+        "a2":  "2152307",
+        "n1":  "HAYE JULES",
+        "n2":  "TEXIER PAVEL"
+    },
+    {
+        "id":  "2700549",
+        "date":  "2026-11-14T19:15:00+01:00",
+        "code":  "WAGVDZJ",
+        "dom":  "COURLAY 1",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "36",
+        "se":  "16",
+        "a1":  "2259718",
+        "a2":  "985515",
+        "n1":  "CHARRIER THEO",
+        "n2":  "JADEAU THEO"
+    },
+    {
+        "id":  "2700550",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGVDZK",
+        "dom":  "MAULEON 1",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "19",
+        "se":  "27",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    },
+    {
+        "id":  "2700551",
+        "date":  "2026-11-14T18:00:00+01:00",
+        "code":  "WAGVDZL",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "17",
+        "se":  "45",
+        "a1":  "303020",
+        "a2":  null,
+        "n1":  "DOYEN ANITA",
+        "n2":  null
+    }
+]

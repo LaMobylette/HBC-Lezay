@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700510",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGVDXW",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "AIRVAULT FAT 1",
+        "sd":  "14",
+        "se":  "22",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2700511",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGVDXX",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "21",
+        "se":  "36",
+        "a1":  "1848572",
+        "a2":  null,
+        "n1":  "LOUIS SIXTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2700512",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGVDXY",
+        "dom":  "COURLAY 1",
+        "ext":  "MAULEON 1",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2700513",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGVDXZ",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "17",
+        "se":  "31",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    },
+    {
+        "id":  "2700515",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGVDYB",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "3326375",
+        "a2":  "2900881",
+        "n1":  "BAZOIN JOLAN",
+        "n2":  "MAINSON MATIS"
+    }
+]
