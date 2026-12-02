@@ -1,0 +1,28 @@
+﻿[
+    {
+        "id":  "2676476",
+        "date":  "2026-10-03T16:00:00+02:00",
+        "code":  "WAGWNRC",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 1",
+        "ext":  "HANDBALL SUD DEUX-SÈVRES",
+        "sd":  "30",
+        "se":  "22",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676477",
+        "date":  "2026-10-03T14:00:00+02:00",
+        "code":  "WAGTSWI",
+        "dom":  "NIORT HB SOUCHEEN 1",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

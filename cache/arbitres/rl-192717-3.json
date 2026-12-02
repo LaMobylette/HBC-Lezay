@@ -1,0 +1,28 @@
+﻿[
+    {
+        "id":  "2676472",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGTSWD",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "13",
+        "se":  "38",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676473",
+        "date":  "2026-10-10T16:00:00+02:00",
+        "code":  "WAGXZSQ",
+        "dom":  "RT LEZAY-AVENIR BRIOUX U13M",
+        "ext":  "PRAHECQ HBC 1",
+        "sd":  "27",
+        "se":  "46",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

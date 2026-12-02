@@ -1,0 +1,28 @@
+﻿[
+    {
+        "id":  "2676464",
+        "date":  "2026-10-03T14:45:00+02:00",
+        "code":  "WAGTSVV",
+        "dom":  "SAM HANDBALL MONCOUTANT 1",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "sd":  "29",
+        "se":  "35",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676465",
+        "date":  "2026-10-03T14:30:00+02:00",
+        "code":  "WAGTSVW",
+        "dom":  "SAINT MAIXENT HBCSM 1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "19",
+        "se":  "31",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

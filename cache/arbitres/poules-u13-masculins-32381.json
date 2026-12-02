@@ -1,0 +1,200 @@
+﻿[
+    {
+        "id":  "192715",
+        "libelle":  "POULE A",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-09-26",
+                                           "date_fin":  "2026-09-27"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-10-03",
+                                           "date_fin":  "2026-10-04"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-10-10",
+                                           "date_fin":  "2026-10-11"
+                                       }
+                                   ],
+                         "Count":  3
+                     }
+    },
+    {
+        "id":  "192716",
+        "libelle":  "POULE B",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-09-26",
+                                           "date_fin":  "2026-09-27"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-10-03",
+                                           "date_fin":  "2026-10-04"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-10-10",
+                                           "date_fin":  "2026-10-11"
+                                       }
+                                   ],
+                         "Count":  3
+                     }
+    },
+    {
+        "id":  "192717",
+        "libelle":  "POULE C",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-09-26",
+                                           "date_fin":  "2026-09-27"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-10-03",
+                                           "date_fin":  "2026-10-04"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-10-10",
+                                           "date_fin":  "2026-10-11"
+                                       }
+                                   ],
+                         "Count":  3
+                     }
+    },
+    {
+        "id":  "192718",
+        "libelle":  "POULE D",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-09-26",
+                                           "date_fin":  "2026-09-27"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-10-03",
+                                           "date_fin":  "2026-10-04"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-10-10",
+                                           "date_fin":  "2026-10-11"
+                                       }
+                                   ],
+                         "Count":  3
+                     }
+    },
+    {
+        "id":  "199497",
+        "libelle":  "POULE A",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-11-07",
+                                           "date_fin":  "2026-11-08"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-11-14",
+                                           "date_fin":  "2026-11-15"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-11-21",
+                                           "date_fin":  "2026-11-22"
+                                       },
+                                       {
+                                           "journee_numero":  4,
+                                           "date_debut":  "2026-11-28",
+                                           "date_fin":  "2026-11-29"
+                                       },
+                                       {
+                                           "journee_numero":  5,
+                                           "date_debut":  "2026-12-05",
+                                           "date_fin":  "2026-12-06"
+                                       }
+                                   ],
+                         "Count":  5
+                     }
+    },
+    {
+        "id":  "199498",
+        "libelle":  "POULE B",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-11-07",
+                                           "date_fin":  "2026-11-08"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-11-14",
+                                           "date_fin":  "2026-11-15"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-11-21",
+                                           "date_fin":  "2026-11-22"
+                                       },
+                                       {
+                                           "journee_numero":  4,
+                                           "date_debut":  "2026-11-28",
+                                           "date_fin":  "2026-11-29"
+                                       },
+                                       {
+                                           "journee_numero":  5,
+                                           "date_debut":  "2026-12-05",
+                                           "date_fin":  "2026-12-06"
+                                       }
+                                   ],
+                         "Count":  5
+                     }
+    },
+    {
+        "id":  "199499",
+        "libelle":  "POULE C",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-11-07",
+                                           "date_fin":  "2026-11-08"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-11-14",
+                                           "date_fin":  "2026-11-15"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-11-21",
+                                           "date_fin":  "2026-11-22"
+                                       },
+                                       {
+                                           "journee_numero":  4,
+                                           "date_debut":  "2026-11-28",
+                                           "date_fin":  "2026-11-29"
+                                       },
+                                       {
+                                           "journee_numero":  5,
+                                           "date_debut":  "2026-12-05",
+                                           "date_fin":  "2026-12-06"
+                                       }
+                                   ],
+                         "Count":  5
+                     }
+    }
+]

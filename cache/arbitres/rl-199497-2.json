@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2757613",
+        "date":  "2026-11-14T15:00:00+01:00",
+        "code":  "WAGYWEQ",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "BRESSUIRE HBC1",
+        "sd":  "17",
+        "se":  "37",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2757614",
+        "date":  "2026-11-14T13:15:00+01:00",
+        "code":  "WAGYWER",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "20",
+        "se":  "37",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2757615",
+        "date":  "2026-11-15T11:00:00+01:00",
+        "code":  "WAHAGGG",
+        "dom":  "SAM HANDBALL MONCOUTANT 1",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "25",
+        "se":  "33",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

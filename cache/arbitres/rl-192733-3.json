@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2676497",
+        "date":  "2026-10-03T14:00:00+02:00",
+        "code":  "WAGTSXD",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 1",
+        "ext":  "RT CHAMPDENIERS-PARTHENAY U15F",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676498",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGTSXE",
+        "dom":  "RT MAULEON-BRESSUIRE-COURLAY U15F",
+        "ext":  "NIORT HB SOUCHEEN 1",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676499",
+        "date":  "2026-10-16T19:00:00+02:00",
+        "code":  "WAGXSCG",
+        "dom":  "RT THOUARS-AIRVAULT U15F",
+        "ext":  "SAM HANDBALL MONCOUTANT 2",
+        "sd":  "21",
+        "se":  "12",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676500",
+        "date":  "2026-10-03T15:00:00+02:00",
+        "code":  "WAGTSXG",
+        "dom":  "RT SUD 79-PRAHECQ-CHAURAY LA CRECHE U15F",
+        "ext":  "hbc lezay 1",
+        "sd":  "9",
+        "se":  "44",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

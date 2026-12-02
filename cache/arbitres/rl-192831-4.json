@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711502",
+        "date":  "2026-10-10T11:00:00+02:00",
+        "code":  "WAGVVBX",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "ext":  "RT AIRVAULT-PARTHENAY U15M",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711503",
+        "date":  "2026-10-10T16:00:00+02:00",
+        "code":  "WAGVVBY",
+        "dom":  "RT BRESSUIRE-MAULEON U15M",
+        "ext":  "RT LEZAY-AVENIR BRIOUX U15M",
+        "sd":  "16",
+        "se":  "63",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711504",
+        "date":  "2026-10-10T14:00:00+02:00",
+        "code":  "WAGVVBZ",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 1",
+        "sd":  "34",
+        "se":  "21",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

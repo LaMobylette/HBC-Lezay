@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2757649",
+        "date":  "2026-11-28T13:30:00+01:00",
+        "code":  "WAGYWGA",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "COURLAY 1",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2757650",
+        "date":  "2026-11-28T13:00:00+01:00",
+        "code":  "WAGYWGB",
+        "dom":  "PRAHECQ HBC 1",
+        "ext":  "NIORT HB SOUCHEEN 1",
+        "sd":  "38",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2757651",
+        "date":  "2026-11-28T11:30:00+01:00",
+        "code":  "WAGYWGC",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "ext":  "MAULEON 1",
+        "sd":  "53",
+        "se":  "15",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]
