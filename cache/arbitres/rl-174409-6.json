@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466068",
+        "date":  "2025-11-15T14:00:00+01:00",
+        "code":  "VAGFGQI",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "42",
+        "se":  "27",
+        "a1":  "1354432",
+        "a2":  "2050122",
+        "n1":  "COUCURET VINCENT",
+        "n2":  "VILLA HUGO"
+    },
+    {
+        "id":  "2466069",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGFNLW",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "44",
+        "se":  "27",
+        "a1":  "1628550",
+        "a2":  "1672148",
+        "n1":  "AROTCARENA NAIA",
+        "n2":  "LACABE IDOIA"
+    },
+    {
+        "id":  "2466070",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGFGQK",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "29",
+        "se":  "19",
+        "a1":  "2750666",
+        "a2":  "395797",
+        "n1":  "PETIT NEO",
+        "n2":  "GAUZERE LUCAS"
+    }
+]

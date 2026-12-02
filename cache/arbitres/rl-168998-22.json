@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386087",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGPQSF",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "40",
+        "se":  "24",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    },
+    {
+        "id":  "2386088",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGQCIF",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "39",
+        "se":  "31",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2386089",
+        "date":  "2026-05-09T20:30:00+02:00",
+        "code":  "VAGPHKZ",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2386090",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGPYXI",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "24",
+        "se":  "31",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386091",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGANFK",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "35",
+        "se":  "46",
+        "a1":  "297198",
+        "a2":  null,
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386092",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGANFL",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "39",
+        "se":  "28",
+        "a1":  "739585",
+        "a2":  null,
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  null
+    }
+]

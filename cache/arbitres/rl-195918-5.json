@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720607",
+        "date":  "2026-11-07T16:30:00+01:00",
+        "code":  "WAGWJGE",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "TERRITOIRE NIORTAIS (U17 M)",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2527927",
+        "a2":  "2085410",
+        "n1":  "LAFOSSE NINO",
+        "n2":  "PRECLIN TEOFIL"
+    },
+    {
+        "id":  "2720608",
+        "date":  "2026-11-07T16:00:00+01:00",
+        "code":  "WAGXIKM",
+        "dom":  "SAINTES",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "32",
+        "se":  "43",
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    },
+    {
+        "id":  "2720609",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWJGG",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "1875808",
+        "a2":  null,
+        "n1":  "DUVAL CLEMENT",
+        "n2":  null
+    }
+]

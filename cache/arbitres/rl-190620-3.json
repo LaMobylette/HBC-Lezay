@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648066",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGSBMO",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "2358285",
+        "a2":  null,
+        "n1":  "SILLON PRUNE",
+        "n2":  null
+    },
+    {
+        "id":  "2648067",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSBMP",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "BIARD HBC 2",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2648069",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSBMR",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2648070",
+        "date":  "2026-10-03T20:45:00+02:00",
+        "code":  "WAGSBMS",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2648071",
+        "date":  "2026-10-03T20:30:00+02:00",
+        "code":  "WAGSBMT",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "33",
+        "se":  "21",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    }
+]

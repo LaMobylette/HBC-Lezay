@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386339",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGANOY",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "21",
+        "se":  "41",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2386340",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGANOZ",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "25",
+        "se":  "42",
+        "a1":  "1434876",
+        "a2":  null,
+        "n1":  "MONREPOS ALICIA",
+        "n2":  null
+    },
+    {
+        "id":  "2386341",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGANPA",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "43",
+        "se":  "34",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386343",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGPVCW",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "27",
+        "se":  "35",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386344",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGPQCC",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "28",
+        "se":  "42",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    }
+]

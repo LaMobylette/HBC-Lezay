@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720395",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGWIXY",
+        "dom":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "ext":  "AL AGEN HB",
+        "sd":  "39",
+        "se":  "23",
+        "a1":  "3330878",
+        "a2":  "2512778",
+        "n1":  "AMATHIEU MAXIME",
+        "n2":  "MAURANGE CYPRIEN"
+    },
+    {
+        "id":  "2720396",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGWIXZ",
+        "dom":  "ST LOUBES HB",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "36",
+        "se":  "36",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "GONCALVES MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2720397",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGWIYA",
+        "dom":  "LEOGNAN - TALENCE (U17F)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "33",
+        "se":  "39",
+        "a1":  "2074095",
+        "a2":  "2052828",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "CORFEC LOUIS"
+    }
+]

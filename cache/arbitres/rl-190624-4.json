@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645751",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRYBL",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "PANA LOISIRS",
+        "sd":  "40",
+        "se":  "22",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2645752",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRYBM",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "22",
+        "se":  "28",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645753",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRYBN",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "44",
+        "se":  "25",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2645754",
+        "date":  "2026-10-10T18:00:00+02:00",
+        "code":  "WAGTWKC",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "1620384",
+        "a2":  "1815615",
+        "n1":  "TOURAUD LUCAS",
+        "n2":  "VILLARS LUCAS"
+    },
+    {
+        "id":  "2645755",
+        "date":  "2026-10-10T18:30:00+02:00",
+        "code":  "WAGRYBP",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    },
+    {
+        "id":  "2645756",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGRYBQ",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "STADE PESSACAIS UNION CLUB HB 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "1652890",
+        "a2":  "2534686",
+        "n1":  "LOPEZ PACO",
+        "n2":  "BAILLET MAXIME"
+    }
+]

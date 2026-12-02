@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385259",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGALZK",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "18",
+        "se":  "34",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2385260",
+        "date":  "2026-03-07T20:00:00+01:00",
+        "code":  "VAGALZL",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "HBC LEZAY",
+        "sd":  "41",
+        "se":  "22",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    },
+    {
+        "id":  "2385261",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGALZM",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "30",
+        "se":  "18",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2385262",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGALZN",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2385264",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGALZP",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "COGNAC ALJO",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    }
+]

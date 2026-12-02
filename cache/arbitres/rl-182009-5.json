@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579430",
+        "date":  "2026-03-07T18:00:00+01:00",
+        "code":  "VAGMPFT",
+        "dom":  "OLERON U18F",
+        "ext":  "BRUGES 33 HANDBALL 1",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "1330992",
+        "a2":  null,
+        "n1":  "LUCAS MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2579431",
+        "date":  "2026-03-08T11:45:00+01:00",
+        "code":  "VAGMPFU",
+        "dom":  "AUNIS 2",
+        "ext":  "HANDBALL MOTHAIS",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    },
+    {
+        "id":  "2579432",
+        "date":  "2026-03-07T17:00:00+01:00",
+        "code":  "VAGMPFV",
+        "dom":  "RUFFEC",
+        "ext":  "ACH",
+        "sd":  "36",
+        "se":  "40",
+        "a1":  "2564434",
+        "a2":  null,
+        "n1":  "GOUNIN AMBRE",
+        "n2":  null
+    }
+]

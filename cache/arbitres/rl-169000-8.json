@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385739",
+        "date":  "2025-11-30T16:00:00+01:00",
+        "code":  "VAGKBDK",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    },
+    {
+        "id":  "2385740",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMRX",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  null,
+        "a2":  "737741",
+        "n1":  null,
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385741",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMRY",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "364104",
+        "a2":  null,
+        "n1":  "HIRT GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2385742",
+        "date":  "2025-11-29T17:00:00+01:00",
+        "code":  "VAGAMRZ",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "BIARD HBC",
+        "sd":  "22",
+        "se":  "28",
+        "a1":  "123993",
+        "a2":  null,
+        "n1":  "DEMATTE EMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2385744",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGAMSB",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    }
+]

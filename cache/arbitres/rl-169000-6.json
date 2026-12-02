@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385727",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMRK",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MAREKS"
+    },
+    {
+        "id":  "2385728",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMRL",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "BIARD HBC",
+        "sd":  "22",
+        "se":  "32",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385729",
+        "date":  "2025-11-08T20:30:00+01:00",
+        "code":  "VAGAMRM",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "33",
+        "se":  "23",
+        "a1":  "299075",
+        "a2":  null,
+        "n1":  "PRAUD WILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2385730",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMRN",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "218868",
+        "a2":  "218866",
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  "MOUDER FRANCOIS"
+    },
+    {
+        "id":  "2385731",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGAMRO",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "2107974",
+        "a2":  "1019221",
+        "n1":  "GOURIER ELSA",
+        "n2":  "BABINOT LOUANE"
+    }
+]

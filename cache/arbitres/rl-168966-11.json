@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386417",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGANRY",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386419",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGANSA",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "25",
+        "se":  "40",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2386420",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGANSB",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "1401070",
+        "a2":  "122524",
+        "n1":  "WATSON ANDREW",
+        "n2":  "ABRICHE MORADE"
+    },
+    {
+        "id":  "2386421",
+        "date":  "2026-01-17T17:30:00+01:00",
+        "code":  "VAGANSC",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "AL AGEN HB",
+        "sd":  "33",
+        "se":  "20",
+        "a1":  "1141818",
+        "a2":  null,
+        "n1":  "ROCHE SOPHIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386422",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGANSD",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "22",
+        "se":  "32",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    }
+]

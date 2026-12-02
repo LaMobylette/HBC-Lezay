@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579289",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGPTYA",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2579290",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGMPAI",
+        "dom":  "ASSON SPORTS",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "2734649",
+        "a2":  null,
+        "n1":  "CAMPION ISMAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2579291",
+        "date":  "2026-04-25T16:00:00+02:00",
+        "code":  "VAGMPAJ",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    }
+]

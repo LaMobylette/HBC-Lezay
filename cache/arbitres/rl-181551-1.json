@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579328",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGMPBV",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "34",
+        "se":  "38",
+        "a1":  "2141595",
+        "a2":  "2133057",
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  "OXOBY JULES"
+    },
+    {
+        "id":  "2579329",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMPBW",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "40",
+        "se":  "19",
+        "a1":  "1172857",
+        "a2":  "2746372",
+        "n1":  "CARRE ANAELE",
+        "n2":  "GOULARD MAELE"
+    },
+    {
+        "id":  "2579330",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGMPBX",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    }
+]

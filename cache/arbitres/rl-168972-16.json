@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387239",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAOXO",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "3116183",
+        "a2":  "1365434",
+        "n1":  "GUYODO EVAN",
+        "n2":  "DERES TOM"
+    },
+    {
+        "id":  "2387240",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGAOXP",
+        "dom":  "BIARD HBC 2",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "44",
+        "se":  "26",
+        "a1":  "618675",
+        "a2":  "305316",
+        "n1":  "COUSIN ROXANE",
+        "n2":  "BOULDOIRES CLEMENT"
+    },
+    {
+        "id":  "2387241",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAOXQ",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2387242",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAOXR",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "41",
+        "se":  "23",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2387244",
+        "date":  "2026-03-07T17:00:00+01:00",
+        "code":  "VAGAOXT",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  null,
+        "a2":  "1017477",
+        "n1":  null,
+        "n2":  "BARIL ENZO"
+    }
+]

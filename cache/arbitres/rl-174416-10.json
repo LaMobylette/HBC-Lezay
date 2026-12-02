@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466170",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGFGUG",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "42",
+        "se":  "36",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2466171",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGFGUH",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "23",
+        "se":  "14",
+        "a1":  "297431",
+        "a2":  null,
+        "n1":  "JEROME DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2466172",
+        "date":  "2026-01-17T16:30:00+01:00",
+        "code":  "VAGNNZS",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "38",
+        "se":  "18",
+        "a1":  "2538126",
+        "a2":  null,
+        "n1":  "CAILLAUD LOLA",
+        "n2":  null
+    }
+]

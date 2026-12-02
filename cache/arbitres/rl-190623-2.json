@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645607",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRXVX",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645608",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRXVY",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "134945",
+        "a2":  null,
+        "n1":  "MUZICA MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2645609",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRXVZ",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    },
+    {
+        "id":  "2645610",
+        "date":  "2026-09-26T16:15:00+02:00",
+        "code":  "WAGRXWA",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "LORMONT HB HAUTS DE GARONNE 2",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "549157",
+        "a2":  "671061",
+        "n1":  "BUENO ELSA",
+        "n2":  "CAZENAVE CHARLENE"
+    },
+    {
+        "id":  "2645611",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGRXWB",
+        "dom":  "BUROS HB",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "251454",
+        "a2":  null,
+        "n1":  "LAUTOUR ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645612",
+        "date":  "2026-09-26T16:30:00+02:00",
+        "code":  "WAGWMNZ",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "397395",
+        "a2":  null,
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  null
+    }
+]

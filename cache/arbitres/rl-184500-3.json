@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601572",
+        "date":  "2026-03-21T18:00:00+01:00",
+        "code":  "VAGOLPZ",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    },
+    {
+        "id":  "2601573",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGOLQA",
+        "dom":  "ST LOUBES HB",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    },
+    {
+        "id":  "2601574",
+        "date":  "2026-03-21T14:30:00+01:00",
+        "code":  "VAGOLQB",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "23",
+        "se":  "37",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2601575",
+        "date":  "2026-03-21T18:30:00+01:00",
+        "code":  "VAGOLQC",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "ASSON SPORTS",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    }
+]

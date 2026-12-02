@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647274",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGVDDH",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "1167353",
+        "a2":  "959241",
+        "n1":  "OUDARD CORANTIN",
+        "n2":  "JOYEUX CLEMENT"
+    },
+    {
+        "id":  "2647275",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSAID",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "sd":  "44",
+        "se":  "21",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2647277",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSAIF",
+        "dom":  "AL AGEN HB",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "38",
+        "se":  "19",
+        "a1":  "1218615",
+        "a2":  null,
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  null
+    },
+    {
+        "id":  "2647278",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSAIG",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "52",
+        "se":  "27",
+        "a1":  "2316523",
+        "a2":  null,
+        "n1":  "GREA JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647279",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSAIH",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "38",
+        "se":  "38",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    }
+]

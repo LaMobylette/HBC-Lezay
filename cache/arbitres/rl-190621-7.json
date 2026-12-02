@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644859",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRWSW",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "385844",
+        "a2":  "289794",
+        "n1":  "BALLINI DORIAN",
+        "n2":  "RAVAUD KEVIN"
+    },
+    {
+        "id":  "2644860",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRWSX",
+        "dom":  "CANEJAN HBC",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "300515",
+        "a2":  "300519",
+        "n1":  "BRAUD ROMAIN",
+        "n2":  "LEMBERT GEOFFROY"
+    },
+    {
+        "id":  "2644861",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRWSY",
+        "dom":  "STADE MONTOIS",
+        "ext":  "HBC OLORON",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "2068084",
+        "a2":  "2090317",
+        "n1":  "MONLLOR LEO",
+        "n2":  "PONS KYLLIAN"
+    },
+    {
+        "id":  "2644862",
+        "date":  "2026-11-14T19:30:00+01:00",
+        "code":  "WAGRWSZ",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "43",
+        "se":  "26",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2644863",
+        "date":  "2026-11-15T13:00:00+01:00",
+        "code":  "WAGYYSP",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "2520788",
+        "a2":  "2053959",
+        "n1":  "NAMANE MENELLE",
+        "n2":  "GAUZERE BAPTISTE"
+    },
+    {
+        "id":  "2644864",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRWTB",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "25",
+        "se":  "32",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    }
+]

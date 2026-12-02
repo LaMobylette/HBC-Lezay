@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466062",
+        "date":  "2025-10-18T15:30:00+02:00",
+        "code":  "VAGFGQC",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "27",
+        "se":  "40",
+        "a1":  "2285748",
+        "a2":  "2123774",
+        "n1":  "PIERRE ALYSON",
+        "n2":  "ZAIA CELIA"
+    },
+    {
+        "id":  "2466063",
+        "date":  "2025-11-29T14:00:00+01:00",
+        "code":  "VAGJKZO",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "30",
+        "se":  "38",
+        "a1":  "2288503",
+        "a2":  "2488277",
+        "n1":  "GUMNY-FRIESS--DONAS ENZO",
+        "n2":  "GAHOUACHI ZAKARIYA"
+    },
+    {
+        "id":  "2466064",
+        "date":  "2025-10-18T16:30:00+02:00",
+        "code":  "VAGFGQE",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "1242300",
+        "a2":  null,
+        "n1":  "FISCHER COLINO RAPHAEL",
+        "n2":  null
+    }
+]

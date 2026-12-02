@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720535",
+        "date":  "2026-09-27T13:00:00+02:00",
+        "code":  "WAGWJDK",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "29",
+        "se":  "43",
+        "a1":  "2541581",
+        "a2":  "3508391",
+        "n1":  "BOUIC TITOUAN",
+        "n2":  "HARTMANN SAMUEL"
+    },
+    {
+        "id":  "2720536",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGWJDL",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "ext":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "2749317",
+        "a2":  "2996289",
+        "n1":  "LECOSSOIS NOE",
+        "n2":  "ISO AURELIEN"
+    },
+    {
+        "id":  "2720537",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGWJDM",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "sd":  "37",
+        "se":  "36",
+        "a1":  "2550684",
+        "a2":  "3603949",
+        "n1":  "AUDU CLEMENT",
+        "n2":  "LOPEZ GRUOT PABLO"
+    }
+]

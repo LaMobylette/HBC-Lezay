@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643735",
+        "date":  "2026-11-21T17:45:00+01:00",
+        "code":  "WAHBIAL",
+        "dom":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "ext":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "2955277",
+        "a2":  "3106261",
+        "n1":  "CARO NATHAN",
+        "n2":  "BURREN--DAMOUR THEODORE"
+    },
+    {
+        "id":  "2643736",
+        "date":  "2026-11-22T12:00:00+01:00",
+        "code":  "WAGZLVM",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    },
+    {
+        "id":  "2643737",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAGRVBC",
+        "dom":  "ASSON SPORTS",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "2878165",
+        "a2":  "2363163",
+        "n1":  "FONTANEAU AMBRE",
+        "n2":  "VERGARA LILOU"
+    }
+]

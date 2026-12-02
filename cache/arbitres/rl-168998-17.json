@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386057",
+        "date":  "2026-03-15T15:00:00+01:00",
+        "code":  "VAGOXDL",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "21",
+        "se":  "31",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2386058",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANED",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "30",
+        "se":  "41",
+        "a1":  "218062",
+        "a2":  null,
+        "n1":  "DOMENZI LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386059",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGANEE",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386060",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGANEF",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386061",
+        "date":  "2026-03-14T18:30:00+01:00",
+        "code":  "VAGANEG",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "40",
+        "se":  "27",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386062",
+        "date":  "2026-03-31T20:45:00+02:00",
+        "code":  "VAGPIHH",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "23",
+        "se":  "35",
+        "a1":  "2604754",
+        "a2":  "223404",
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  "BOUCHON GREGORY"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720628",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWJGZ",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "sd":  "39",
+        "se":  "35",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2720629",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGWJHA",
+        "dom":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "ext":  "VERNEUIL SAINT G. HBC",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2720630",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWJHB",
+        "dom":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "sd":  "33",
+        "se":  "46",
+        "a1":  "2935150",
+        "a2":  "3268620",
+        "n1":  "HUART CANDELA",
+        "n2":  "JOYEUX ROMANE"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386279",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGANMQ",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "17",
+        "se":  "41",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386280",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANMR",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2386282",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGANMT",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "25",
+        "se":  "31",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386283",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANMU",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386284",
+        "date":  "2025-12-13T17:30:00+01:00",
+        "code":  "VAGANMV",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "20",
+        "se":  "36",
+        "a1":  "943656",
+        "a2":  "1141818",
+        "n1":  "ROUANET MARGAUX",
+        "n2":  "ROCHE SOPHIE"
+    }
+]

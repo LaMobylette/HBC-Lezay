@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579349",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGPKTM",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "36",
+        "se":  "33",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2579350",
+        "date":  "2026-04-25T14:45:00+02:00",
+        "code":  "VAGMPCR",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "3346809",
+        "a2":  "3050238",
+        "n1":  "TONNELLIER MATHYS",
+        "n2":  "BLAIZEAU LILOU"
+    },
+    {
+        "id":  "2579351",
+        "date":  "2026-04-25T17:00:00+02:00",
+        "code":  "VAGMPCS",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "1553834",
+        "a2":  null,
+        "n1":  "VALLET MAXENCE",
+        "n2":  null
+    }
+]

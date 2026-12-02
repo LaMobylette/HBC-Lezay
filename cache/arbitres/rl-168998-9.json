@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386009",
+        "date":  "2025-12-07T15:00:00+01:00",
+        "code":  "VAGANCG",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2386010",
+        "date":  "2025-12-06T18:30:00+01:00",
+        "code":  "VAGANCH",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2386011",
+        "date":  "2025-12-06T19:30:00+01:00",
+        "code":  "VAGANCI",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "35",
+        "se":  "40",
+        "a1":  "1903591",
+        "a2":  "146782",
+        "n1":  "SGATNI SOUFIENNE",
+        "n2":  "MARTIN JEAN-CLAUDE"
+    },
+    {
+        "id":  "2386012",
+        "date":  "2025-12-06T19:30:00+01:00",
+        "code":  "VAGANCJ",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2386013",
+        "date":  "2025-12-06T20:00:00+01:00",
+        "code":  "VAGANCK",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "1354972",
+        "a2":  "2278823",
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  "GAILLARD CHLOE"
+    },
+    {
+        "id":  "2386014",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGANCL",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  null,
+        "a2":  "300232",
+        "n1":  null,
+        "n2":  "RAFFOUX PHILIPPE"
+    }
+]

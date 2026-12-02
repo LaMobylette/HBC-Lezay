@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385769",
+        "date":  "2026-01-10T18:00:00+01:00",
+        "code":  "VAGJSSH",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MAREKS"
+    },
+    {
+        "id":  "2385771",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMTC",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2385772",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMTD",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "BIARD HBC",
+        "sd":  "13",
+        "se":  "29",
+        "a1":  "2107974",
+        "a2":  "1019221",
+        "n1":  "GOURIER ELSA",
+        "n2":  "BABINOT LOUANE"
+    },
+    {
+        "id":  "2385773",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAMTE",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2385774",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGNWQO",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "29",
+        "se":  "18",
+        "a1":  "302001",
+        "a2":  "215787",
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  "LARRIERE EMILIEN"
+    }
+]

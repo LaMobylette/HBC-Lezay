@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720553",
+        "date":  "2026-11-21T16:00:00+01:00",
+        "code":  "WAGWJEC",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "1871062",
+        "a2":  "1890679",
+        "n1":  "OSSAU-TRESAUGUE MANON",
+        "n2":  "BOUTRAIS CHLOE"
+    },
+    {
+        "id":  "2720554",
+        "date":  "2026-11-22T16:00:00+01:00",
+        "code":  "WAHBKVW",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "sd":  "23",
+        "se":  "43",
+        "a1":  "2812022",
+        "a2":  "1892142",
+        "n1":  "BOUCHET--GUIDICELLI CELIAN",
+        "n2":  "GUGLIELMINO HUGO"
+    },
+    {
+        "id":  "2720555",
+        "date":  "2026-11-21T17:00:00+01:00",
+        "code":  "WAGWJEE",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "ext":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  null,
+        "a2":  "3238495",
+        "n1":  null,
+        "n2":  "MAIGNAN--FORET KAISU"
+    }
+]

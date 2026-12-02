@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386153",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGANHU",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386154",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGANHV",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2386155",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGANHW",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2386156",
+        "date":  "2026-01-17T20:00:00+01:00",
+        "code":  "VAGNGED",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    },
+    {
+        "id":  "2386157",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGANHY",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "55",
+        "se":  "37",
+        "a1":  "299075",
+        "a2":  null,
+        "n1":  "PRAUD WILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386158",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGMWRF",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "HBC LEZAY",
+        "sd":  "38",
+        "se":  "30",
+        "a1":  "298862",
+        "a2":  "300232",
+        "n1":  "NGOME JEAN",
+        "n2":  "RAFFOUX PHILIPPE"
+    }
+]

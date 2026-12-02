@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386483",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGPYHG",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386485",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGQBYV",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "43",
+        "se":  "24",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386486",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGANUP",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386487",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGANUQ",
+        "dom":  "AL AGEN HB",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "25",
+        "se":  "21",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386488",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGANUR",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    }
+]

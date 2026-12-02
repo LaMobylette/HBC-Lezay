@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595565",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGNXHH",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "PE2M HB",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "3125501",
+        "a2":  "3085730",
+        "n1":  "LAFONTAINE ETHAN",
+        "n2":  "MEUNISSIER MAHE"
+    },
+    {
+        "id":  "2595566",
+        "date":  "2026-05-02T15:30:00+02:00",
+        "code":  "VAGNXHI",
+        "dom":  "AL AGEN HB",
+        "ext":  "HBC OLORON",
+        "sd":  "31",
+        "se":  "41",
+        "a1":  "740511",
+        "a2":  "1659016",
+        "n1":  "AMELAINE FABRICE",
+        "n2":  "MESSELOT DORIAN"
+    },
+    {
+        "id":  "2595567",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGPSQX",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "3106261",
+        "a2":  "2955277",
+        "n1":  "BURREN--DAMOUR THEODORE",
+        "n2":  "CARO NATHAN"
+    }
+]

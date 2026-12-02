@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720470",
+        "date":  "2026-11-28T18:00:00+01:00",
+        "code":  "WAGWJAV",
+        "dom":  "ENT. CHAURAY LA CRECHE",
+        "ext":  "FILIERE 87 / LH87 (U17F R)",
+        "sd":  "37",
+        "se":  "38",
+        "a1":  "1848572",
+        "a2":  null,
+        "n1":  "LOUIS SIXTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2720471",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGWJAW",
+        "dom":  "RUFFEC",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "2836635",
+        "a2":  "3277469",
+        "n1":  "SAVARY ELEA",
+        "n2":  "TAMISIER ROMANE"
+    },
+    {
+        "id":  "2720472",
+        "date":  "2026-11-28T16:00:00+01:00",
+        "code":  "WAHAWHB",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "COGNAC ALJO 17F",
+        "sd":  "59",
+        "se":  "39",
+        "a1":  "1815615",
+        "a2":  null,
+        "n1":  "VILLARS LUCAS",
+        "n2":  null
+    }
+]

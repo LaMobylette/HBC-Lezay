@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385295",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGAMAU",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "1585499",
+        "a2":  null,
+        "n1":  "MICHON ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2385297",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAMAW",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2385298",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGAMAX",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "20",
+        "se":  "23",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385299",
+        "date":  "2026-05-07T21:00:00+02:00",
+        "code":  "VAGPVHG",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "43",
+        "se":  "23",
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    },
+    {
+        "id":  "2385300",
+        "date":  "2026-05-23T20:00:00+02:00",
+        "code":  "VAGAMAZ",
+        "dom":  "HBC LEZAY",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    }
+]

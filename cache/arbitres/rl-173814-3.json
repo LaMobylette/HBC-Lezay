@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453545",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGGJMB",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "27",
+        "se":  "40",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2453546",
+        "date":  "2025-10-04T16:30:00+02:00",
+        "code":  "VAGEMPN",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "2323368",
+        "a2":  null,
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  null
+    },
+    {
+        "id":  "2453547",
+        "date":  "2025-10-04T16:30:00+02:00",
+        "code":  "VAGEMPO",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "32",
+        "se":  "41",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    }
+]

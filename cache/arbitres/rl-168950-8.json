@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385211",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGALXO",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "24",
+        "se":  "23",
+        "a1":  "1559400",
+        "a2":  "2358285",
+        "n1":  "BABINOT CALI",
+        "n2":  "SILLON PRUNE"
+    },
+    {
+        "id":  "2385212",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGALXP",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "2510488",
+        "a2":  "2740054",
+        "n1":  "ZABALETA CLEMENT",
+        "n2":  "ZABALETA ANDONI"
+    },
+    {
+        "id":  "2385213",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGALXQ",
+        "dom":  "HBC LEZAY",
+        "ext":  "COGNAC ALJO",
+        "sd":  "30",
+        "se":  "20",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2385214",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGALXR",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2385216",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGALXT",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    }
+]

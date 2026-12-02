@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453569",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGEMQK",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2453570",
+        "date":  "2025-09-21T14:00:00+02:00",
+        "code":  "VAGEMQL",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "21",
+        "se":  "48",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2453571",
+        "date":  "2025-09-20T17:00:00+02:00",
+        "code":  "VAGEMQM",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    }
+]

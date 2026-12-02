@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579373",
+        "date":  "2026-03-14T18:00:00+01:00",
+        "code":  "VAGOTDE",
+        "dom":  "S.A SAINT SEVERIN HANDBALL",
+        "ext":  "SAINT PEE UNION CLUB",
+        "sd":  "23",
+        "se":  "44",
+        "a1":  "2288503",
+        "a2":  null,
+        "n1":  "GUMNY-FRIESS--DONAS ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2579374",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGMPDP",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "ENTENTE LEE OUSSE",
+        "sd":  "22",
+        "se":  "32",
+        "a1":  "463260",
+        "a2":  null,
+        "n1":  "KAUFFER JULIE",
+        "n2":  null
+    },
+    {
+        "id":  "2579375",
+        "date":  "2026-03-21T15:30:00+01:00",
+        "code":  "VAGMPDQ",
+        "dom":  "GRANDS LACS HANDBALL U18F",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "26",
+        "se":  "38",
+        "a1":  "740767",
+        "a2":  "128975",
+        "n1":  "DARDEY DAVID",
+        "n2":  "WEIDER SABRINA"
+    }
+]

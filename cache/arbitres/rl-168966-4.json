@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386375",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANQI",
+        "dom":  "AL AGEN HB",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "23",
+        "se":  "29",
+        "a1":  "122524",
+        "a2":  null,
+        "n1":  "ABRICHE MORADE",
+        "n2":  null
+    },
+    {
+        "id":  "2386376",
+        "date":  "2025-10-05T15:00:00+02:00",
+        "code":  "VAGFVUB",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386377",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANQK",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386379",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANQM",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "41",
+        "se":  "32",
+        "a1":  "1365834",
+        "a2":  null,
+        "n1":  "NAUD TIPHENE",
+        "n2":  null
+    },
+    {
+        "id":  "2386380",
+        "date":  "2025-10-04T20:00:00+02:00",
+        "code":  "VAGANQN",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "21",
+        "se":  "28",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    }
+]

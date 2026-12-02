@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466182",
+        "date":  "2025-10-18T16:00:00+02:00",
+        "code":  "VAGGYGQ",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "36",
+        "se":  "16",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2466183",
+        "date":  "2025-10-18T16:30:00+02:00",
+        "code":  "VAGFGUY",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "1870629",
+        "a2":  "2320793",
+        "n1":  "PARISOT JULES",
+        "n2":  "BERRE GABRIEL"
+    },
+    {
+        "id":  "2466184",
+        "date":  "2025-10-18T16:30:00+02:00",
+        "code":  "VAGFGUZ",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "28",
+        "se":  "34",
+        "a1":  "301151",
+        "a2":  null,
+        "n1":  "BRAND JEREMY",
+        "n2":  null
+    }
+]

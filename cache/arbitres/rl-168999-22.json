@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386219",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGANKI",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "51",
+        "se":  "34",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    },
+    {
+        "id":  "2386220",
+        "date":  "2026-05-23T20:00:00+02:00",
+        "code":  "VAGANKJ",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386221",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGANKK",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "22",
+        "se":  "30",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386222",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGANKL",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2386223",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGANKM",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "37",
+        "se":  "42",
+        "a1":  "1336018",
+        "a2":  null,
+        "n1":  "CORDE LOGAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386224",
+        "date":  "2026-05-23T18:00:00+02:00",
+        "code":  "VAGKHTS",
+        "dom":  "HBC LEZAY",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "46",
+        "se":  "27",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    }
+]

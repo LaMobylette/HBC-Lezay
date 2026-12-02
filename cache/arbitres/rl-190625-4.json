@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645883",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGYADT",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645884",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGRYGO",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "42",
+        "se":  "31",
+        "a1":  "151453",
+        "a2":  null,
+        "n1":  "LESPAGNOL MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2645885",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRYGP",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2645886",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRYGQ",
+        "dom":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "39",
+        "se":  "31",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2645887",
+        "date":  "2026-10-10T19:30:00+02:00",
+        "code":  "WAGRYGR",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "1167353",
+        "a2":  "959241",
+        "n1":  "OUDARD CORANTIN",
+        "n2":  "JOYEUX CLEMENT"
+    },
+    {
+        "id":  "2645888",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRYGS",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "32",
+        "se":  "39",
+        "a1":  "379934",
+        "a2":  null,
+        "n1":  "MARCINIAK ANTOINE",
+        "n2":  null
+    }
+]

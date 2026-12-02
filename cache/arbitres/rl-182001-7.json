@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580011",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGMQCI",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "sd":  "35",
+        "se":  "42",
+        "a1":  "2102390",
+        "a2":  null,
+        "n1":  "BEGUE CAMILLE",
+        "n2":  null
+    },
+    {
+        "id":  "2580012",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGMQCJ",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "128975",
+        "a2":  "740767",
+        "n1":  "WEIDER SABRINA",
+        "n2":  "DARDEY DAVID"
+    },
+    {
+        "id":  "2580013",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGMQCK",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN",
+        "ext":  "AS URRUNARRAK 2",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "2917355",
+        "a2":  "2165276",
+        "n1":  "LAVILLE LUCIE",
+        "n2":  "SAUBUSSE MELINE"
+    }
+]

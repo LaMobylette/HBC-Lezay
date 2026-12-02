@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579361",
+        "date":  "2026-01-24T18:00:00+01:00",
+        "code":  "VAGMPDC",
+        "dom":  "S.A SAINT SEVERIN HANDBALL",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579362",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGMVIX",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "49",
+        "se":  "25",
+        "a1":  "2301356",
+        "a2":  null,
+        "n1":  "DESCHEEMAKER NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2579363",
+        "date":  "2026-01-24T16:30:00+01:00",
+        "code":  "VAGMPDE",
+        "dom":  "GRANDS LACS HANDBALL U18F",
+        "ext":  "ENTENTE LEE OUSSE",
+        "sd":  "18",
+        "se":  "44",
+        "a1":  "2748263",
+        "a2":  null,
+        "n1":  "ASSEEFF ANTONIN",
+        "n2":  null
+    }
+]

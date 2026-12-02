@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466002",
+        "date":  "2025-10-18T16:30:00+02:00",
+        "code":  "VAGFGNU",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "HBC OLORON",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "836988",
+        "a2":  null,
+        "n1":  "BORDE-BAYLACQ HUGO",
+        "n2":  null
+    },
+    {
+        "id":  "2466003",
+        "date":  "2025-10-18T18:00:00+02:00",
+        "code":  "VAGFGNV",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "17",
+        "se":  "43",
+        "a1":  "3249819",
+        "a2":  "2426411",
+        "n1":  "DULUARD MAXENCE",
+        "n2":  "LAMARQUE NATHAN"
+    },
+    {
+        "id":  "2466004",
+        "date":  "2025-10-18T17:00:00+02:00",
+        "code":  "VAGFGNW",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "25",
+        "se":  "39",
+        "a1":  "2791877",
+        "a2":  "2791870",
+        "n1":  "COLIN CLEMENT",
+        "n2":  "COLIN ANTONIN"
+    }
+]

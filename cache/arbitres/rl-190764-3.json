@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643720",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRVAL",
+        "dom":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "ext":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "sd":  "30",
+        "se":  "43",
+        "a1":  "3085730",
+        "a2":  "3125501",
+        "n1":  "MEUNISSIER MAHE",
+        "n2":  "LAFONTAINE ETHAN"
+    },
+    {
+        "id":  "2643721",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGTUGG",
+        "dom":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2643722",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRVAN",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "ASSON SPORTS",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "3267847",
+        "a2":  "2745579",
+        "n1":  "GHORRA MAYA",
+        "n2":  "LAVIALLE TEA"
+    }
+]

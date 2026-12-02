@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385265",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGALZQ",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "HBC LEZAY",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "127453",
+        "a2":  null,
+        "n1":  "ALTET ANTONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385266",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGALZR",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2385267",
+        "date":  "2026-03-14T18:30:00+01:00",
+        "code":  "VAGALZS",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385268",
+        "date":  "2026-03-14T20:30:00+01:00",
+        "code":  "VAGALZT",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "19",
+        "se":  "33",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2385269",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGALZU",
+        "dom":  "COGNAC ALJO",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    }
+]

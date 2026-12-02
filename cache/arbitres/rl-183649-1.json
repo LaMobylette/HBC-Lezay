@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595541",
+        "date":  "2026-02-01T14:00:00+01:00",
+        "code":  "VAGNXGJ",
+        "dom":  "HBC OLORON",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  null,
+        "a2":  "2105670",
+        "n1":  null,
+        "n2":  "VERGELY LOUIS"
+    },
+    {
+        "id":  "2595542",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGNXGK",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "3346809",
+        "a2":  "3050238",
+        "n1":  "TONNELLIER MATHYS",
+        "n2":  "BLAIZEAU LILOU"
+    },
+    {
+        "id":  "2595543",
+        "date":  "2026-02-01T14:30:00+01:00",
+        "code":  "VAGOBLS",
+        "dom":  "PE2M HB",
+        "ext":  "AL AGEN HB",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    }
+]

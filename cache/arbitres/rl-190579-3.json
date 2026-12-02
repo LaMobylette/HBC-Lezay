@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645231",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGRXHE",
+        "dom":  "PALAIS - AMBAZAC (PRN F)",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "15",
+        "se":  "22",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    },
+    {
+        "id":  "2645232",
+        "date":  "2026-10-03T18:00:00+02:00",
+        "code":  "WAGRXHF",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "22",
+        "se":  "23",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    },
+    {
+        "id":  "2645233",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRXHG",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "21",
+        "se":  "40",
+        "a1":  null,
+        "a2":  "1553834",
+        "n1":  null,
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2645234",
+        "date":  "2026-10-03T18:00:00+02:00",
+        "code":  "WAGRXHH",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2727071",
+        "a2":  "239004",
+        "n1":  "DAUBERT THOMAS",
+        "n2":  "ATINDEHOU JEAN-CLAUDE"
+    },
+    {
+        "id":  "2645235",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGRXHI",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "36",
+        "se":  "42",
+        "a1":  null,
+        "a2":  "1354972",
+        "n1":  null,
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2645236",
+        "date":  "2026-10-03T21:15:00+02:00",
+        "code":  "WAGRXHJ",
+        "dom":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "151453",
+        "a2":  null,
+        "n1":  "LESPAGNOL MAXIME",
+        "n2":  null
+    }
+]

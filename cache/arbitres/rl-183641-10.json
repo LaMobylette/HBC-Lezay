@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595628",
+        "date":  "2026-05-23T16:00:00+02:00",
+        "code":  "VAGQADT",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2595629",
+        "date":  "2026-05-23T16:30:00+02:00",
+        "code":  "VAGNXJT",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "23",
+        "se":  "20",
+        "a1":  "1621329",
+        "a2":  "130101",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "BRANENX MICHEL"
+    },
+    {
+        "id":  "2595630",
+        "date":  "2026-05-23T16:30:00+02:00",
+        "code":  "VAGNXJU",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "35",
+        "se":  "14",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

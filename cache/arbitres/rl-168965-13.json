@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386297",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANNI",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "16",
+        "se":  "37",
+        "a1":  "130595",
+        "a2":  null,
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386299",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGANNK",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2386300",
+        "date":  "2026-01-31T19:30:00+01:00",
+        "code":  "VAGANNL",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "16",
+        "se":  "37",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2386301",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGANNM",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386302",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANNN",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "36",
+        "se":  "49",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    }
+]

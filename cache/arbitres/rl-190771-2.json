@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647532",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGSASA",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "218432",
+        "a2":  null,
+        "n1":  "PASQUET BRIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647534",
+        "date":  "2026-09-26T20:45:00+02:00",
+        "code":  "WAGSASC",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "TERRE MARITIME HANDBALL (HNR M)",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2647535",
+        "date":  "2026-09-26T20:00:00+02:00",
+        "code":  "WAGSASD",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647536",
+        "date":  "2026-09-26T14:30:00+02:00",
+        "code":  "WAGSASE",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "22",
+        "se":  "28",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2647537",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGSASF",
+        "dom":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "ext":  "AS LA SOUTERRAINE HANDBALL",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    }
+]

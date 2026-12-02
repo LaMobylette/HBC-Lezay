@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387077",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAORI",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "37",
+        "se":  "32",
+        "a1":  "1914363",
+        "a2":  "2322842",
+        "n1":  "MONTHARU FLORENT",
+        "n2":  "DROUARD SAMUEL"
+    },
+    {
+        "id":  "2387079",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGAORK",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "39",
+        "se":  "25",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2387080",
+        "date":  "2026-01-17T21:30:00+01:00",
+        "code":  "VAGAORL",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "42",
+        "se":  "23",
+        "a1":  "1652890",
+        "a2":  "2534686",
+        "n1":  "LOPEZ PACO",
+        "n2":  "BAILLET MAXIME"
+    },
+    {
+        "id":  "2387081",
+        "date":  "2026-01-17T18:45:00+01:00",
+        "code":  "VAGAORM",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "1872707",
+        "a2":  null,
+        "n1":  "DEGUY LOU",
+        "n2":  null
+    },
+    {
+        "id":  "2387082",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAORN",
+        "dom":  "PE2M HB",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    }
+]

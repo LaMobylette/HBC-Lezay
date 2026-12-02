@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385457",
+        "date":  "2025-10-11T21:15:00+02:00",
+        "code":  "VAGAMHA",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "BIARD HBC",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385458",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGAMHB",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "2068084",
+        "a2":  "2102341",
+        "n1":  "MONLLOR LEO",
+        "n2":  "GOURSAUD THOMAS"
+    },
+    {
+        "id":  "2385459",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAMHC",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385460",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGGYQK",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2385461",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGAMHE",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2385462",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGAMHF",
+        "dom":  "PANA LOISIRS",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    }
+]

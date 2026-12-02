@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720410",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGWIYN",
+        "dom":  "AL AGEN HB",
+        "ext":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "sd":  "20",
+        "se":  "30",
+        "a1":  "3267847",
+        "a2":  "2745579",
+        "n1":  "GHORRA MAYA",
+        "n2":  "LAVIALLE TEA"
+    },
+    {
+        "id":  "2720411",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAHAXBP",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "ST LOUBES HB",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "3252814",
+        "a2":  null,
+        "n1":  "MARGELLI GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2720412",
+        "date":  "2026-11-28T18:00:00+01:00",
+        "code":  "WAGWIYP",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "LEOGNAN - TALENCE (U17F)",
+        "sd":  "43",
+        "se":  "34",
+        "a1":  "3019962",
+        "a2":  null,
+        "n1":  "TERRIS--ROUGIER LEO",
+        "n2":  null
+    }
+]

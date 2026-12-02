@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466167",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGFGUD",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "28",
+        "se":  "44",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2466168",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGFGUE",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "sd":  "25",
+        "se":  "49",
+        "a1":  "218062",
+        "a2":  null,
+        "n1":  "DOMENZI LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2466169",
+        "date":  "2025-12-13T16:30:00+01:00",
+        "code":  "VAGFGUF",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "35",
+        "se":  "37",
+        "a1":  "2274808",
+        "a2":  "3255869",
+        "n1":  "EVANO JULES",
+        "n2":  "LORIEU LOAN"
+    }
+]

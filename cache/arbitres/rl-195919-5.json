@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720637",
+        "date":  "2026-11-07T15:00:00+01:00",
+        "code":  "WAGWJHI",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "ext":  "VERNEUIL SAINT G. HBC",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2720638",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWJHJ",
+        "dom":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "1853326",
+        "a2":  null,
+        "n1":  "MAIRE KILLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2720639",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWJHK",
+        "dom":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "35",
+        "se":  "40",
+        "a1":  "2531954",
+        "a2":  "3160243",
+        "n1":  "DAHMANI NEILA",
+        "n2":  "ZIAD SAIMA"
+    }
+]

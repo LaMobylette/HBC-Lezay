@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645733",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGRYAT",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "PANA LOISIRS",
+        "sd":  "37",
+        "se":  "22",
+        "a1":  "218707",
+        "a2":  "218062",
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  "DOMENZI LAURENT"
+    },
+    {
+        "id":  "2645734",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRYAU",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "36",
+        "se":  "33",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    },
+    {
+        "id":  "2645735",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGRYAV",
+        "dom":  "STADE PESSACAIS UNION CLUB HB 2",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2645736",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGTESY",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645737",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRYAX",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "35",
+        "se":  "22",
+        "a1":  "364104",
+        "a2":  "1556153",
+        "n1":  "HIRT GREGORY",
+        "n2":  "ALVES VICTOR"
+    },
+    {
+        "id":  "2645738",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGUJHS",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    }
+]

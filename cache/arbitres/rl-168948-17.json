@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385133",
+        "date":  "2026-03-14T18:30:00+01:00",
+        "code":  "VAGALUO",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "28",
+        "se":  "34",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2385134",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGALUP",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "26",
+        "se":  "19",
+        "a1":  "127522",
+        "a2":  "123993",
+        "n1":  "BILLY SOPHIE",
+        "n2":  "DEMATTE EMELINE"
+    },
+    {
+        "id":  "2385135",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGALUQ",
+        "dom":  "US TYROSSE",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "26",
+        "se":  "37",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2385136",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGALUR",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "133511",
+        "a2":  null,
+        "n1":  "PERICOU-HABAILLOU FREDERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385137",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGOQUK",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "42",
+        "se":  "18",
+        "a1":  "2292211",
+        "a2":  "2068084",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "MONLLOR LEO"
+    }
+]

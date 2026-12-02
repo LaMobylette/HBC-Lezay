@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385733",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAMRQ",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2385734",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGDEZO",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2385735",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGAMRS",
+        "dom":  "BIARD HBC",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385736",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGCYYY",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "23",
+        "se":  "19",
+        "a1":  "1019221",
+        "a2":  "2107974",
+        "n1":  "BABINOT LOUANE",
+        "n2":  "GOURIER ELSA"
+    },
+    {
+        "id":  "2385737",
+        "date":  "2025-11-22T20:00:00+01:00",
+        "code":  "VAGAMRU",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    }
+]

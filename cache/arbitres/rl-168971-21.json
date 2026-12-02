@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387137",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGAOTQ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387138",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAOTR",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2387140",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAOTT",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2387141",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGAOTU",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  null,
+        "a2":  "1040549",
+        "n1":  null,
+        "n2":  "FERREIRA ANGEL"
+    },
+    {
+        "id":  "2387142",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAOTV",
+        "dom":  "PE2M HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "29",
+        "se":  "34",
+        "a1":  "2266944",
+        "a2":  null,
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385721",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMRE",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "BIARD HBC",
+        "sd":  "30",
+        "se":  "24",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385722",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMRF",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "23",
+        "se":  "22",
+        "a1":  "298997",
+        "a2":  null,
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2385723",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGAMRG",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "23",
+        "se":  "20",
+        "a1":  "2510488",
+        "a2":  "2740054",
+        "n1":  "ZABALETA CLEMENT",
+        "n2":  "ZABALETA ANDONI"
+    },
+    {
+        "id":  "2385724",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGGZRZ",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "302001",
+        "a2":  "1648197",
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  "COURILLEAU TANGUY"
+    },
+    {
+        "id":  "2385726",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAMRJ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "18",
+        "se":  "20",
+        "a1":  "305316",
+        "a2":  "303638",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "HEINESCH BASTIEN"
+    }
+]

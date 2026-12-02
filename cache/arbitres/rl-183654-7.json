@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595682",
+        "date":  "2026-03-28T17:30:00+01:00",
+        "code":  "VAGOATI",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "40",
+        "se":  "27",
+        "a1":  "2514076",
+        "a2":  "2745126",
+        "n1":  "REBAUD LUCAS",
+        "n2":  "MARTELETTI GABRIEL"
+    },
+    {
+        "id":  "2595683",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGNXMK",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "395797",
+        "a2":  null,
+        "n1":  "GAUZERE LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2595684",
+        "date":  "2026-03-28T18:45:00+01:00",
+        "code":  "VAGNXML",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "37",
+        "se":  "36",
+        "a1":  "3354340",
+        "a2":  "3365292",
+        "n1":  "TZVETKOVITCH LUKA",
+        "n2":  "CHASSAGNE MARIUS"
+    }
+]

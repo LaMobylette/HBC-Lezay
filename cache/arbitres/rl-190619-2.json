@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647928",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGSBHG",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "sd":  "35",
+        "se":  "35",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647929",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGSBHH",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "45",
+        "se":  "16",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647930",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGSBHI",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2647931",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSBHJ",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "47",
+        "se":  "18",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2647932",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGSBHK",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "45",
+        "se":  "24",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    }
+]

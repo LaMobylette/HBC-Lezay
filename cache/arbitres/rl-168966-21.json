@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386477",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGANUG",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "959241",
+        "a2":  null,
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386478",
+        "date":  "2026-05-02T19:30:00+02:00",
+        "code":  "VAGPWXF",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "739585",
+        "a2":  null,
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  null
+    },
+    {
+        "id":  "2386480",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANUJ",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "36",
+        "se":  "38",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386481",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGANUK",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "16",
+        "se":  "34",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386482",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGPVRZ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "AL AGEN HB",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "1652890",
+        "a2":  null,
+        "n1":  "LOPEZ PACO",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386424",
+        "date":  "2026-01-24T21:30:00+01:00",
+        "code":  "VAGANSF",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "27",
+        "se":  "37",
+        "a1":  "297198",
+        "a2":  null,
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386425",
+        "date":  "2026-01-25T14:00:00+01:00",
+        "code":  "VAGANSG",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "20",
+        "se":  "25",
+        "a1":  "1141818",
+        "a2":  null,
+        "n1":  "ROCHE SOPHIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386426",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGANSH",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "AL AGEN HB",
+        "sd":  "26",
+        "se":  "36",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386427",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGCOKD",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "19",
+        "se":  "29",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2386428",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGANSJ",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "12",
+        "se":  "29",
+        "a1":  "1201529",
+        "a2":  null,
+        "n1":  "DUCHENE VALENTIN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466053",
+        "date":  "2025-09-27T17:00:00+02:00",
+        "code":  "VAGFGPT",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "2279329",
+        "a2":  "3238495",
+        "n1":  "PAIGNAC-ZANCAN ANAE",
+        "n2":  "MAIGNAN--FORET KAISU"
+    },
+    {
+        "id":  "2466054",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGFNLV",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2443317",
+        "a2":  "3035945",
+        "n1":  "CASTERA PAUL",
+        "n2":  "SOLIGNAC YOURI"
+    },
+    {
+        "id":  "2466055",
+        "date":  "2025-09-27T17:30:00+02:00",
+        "code":  "VAGFGPV",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "19",
+        "se":  "34",
+        "a1":  "2955277",
+        "a2":  "3106261",
+        "n1":  "CARO NATHAN",
+        "n2":  "BURREN--DAMOUR THEODORE"
+    }
+]

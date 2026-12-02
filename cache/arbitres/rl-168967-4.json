@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386508",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANVL",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386509",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANVM",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2386511",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANVO",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "24",
+        "se":  "11",
+        "a1":  "127522",
+        "a2":  "123993",
+        "n1":  "BILLY SOPHIE",
+        "n2":  "DEMATTE EMELINE"
+    },
+    {
+        "id":  "2386512",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGANVP",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    }
+]

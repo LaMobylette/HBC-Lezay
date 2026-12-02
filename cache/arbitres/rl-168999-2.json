@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386099",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANFS",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "27",
+        "se":  "20",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386100",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGANFT",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2386101",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGANFU",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2386102",
+        "date":  "2025-09-20T20:00:00+02:00",
+        "code":  "VAGANFV",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386103",
+        "date":  "2025-09-20T20:45:00+02:00",
+        "code":  "VAGANFW",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "HBC LEZAY",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386104",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGCHIU",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "36",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MAREKS"
+    }
+]

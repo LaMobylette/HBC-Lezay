@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466230",
+        "date":  "2026-01-17T15:45:00+01:00",
+        "code":  "VAGFGWT",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "27",
+        "se":  "24",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2466231",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGFGWU",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "HB EULALIEN",
+        "sd":  "25",
+        "se":  "41",
+        "a1":  "2919331",
+        "a2":  null,
+        "n1":  "GUILLAUME HUGO",
+        "n2":  null
+    },
+    {
+        "id":  "2466232",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGFGWV",
+        "dom":  "2 PAM",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "15",
+        "se":  "37",
+        "a1":  "2745956",
+        "a2":  "2615438",
+        "n1":  "CHARAZAC ZOE",
+        "n2":  "LEPRESLE SARAH"
+    }
+]

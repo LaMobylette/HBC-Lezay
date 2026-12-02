@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595724",
+        "date":  "2026-01-31T18:00:00+01:00",
+        "code":  "VAGNXNZ",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "977832",
+        "a2":  null,
+        "n1":  "VANDENBON CHLOE",
+        "n2":  null
+    },
+    {
+        "id":  "2595725",
+        "date":  "2026-02-01T14:00:00+01:00",
+        "code":  "VAGNXOA",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "35",
+        "se":  "36",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2595726",
+        "date":  "2026-01-31T18:00:00+01:00",
+        "code":  "VAGNXOB",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "COGNAC ALJO",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "2539834",
+        "a2":  null,
+        "n1":  "ARDOUIN CLEMENT",
+        "n2":  null
+    }
+]

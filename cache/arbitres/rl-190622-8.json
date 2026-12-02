@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644997",
+        "date":  "2026-11-28T21:15:00+01:00",
+        "code":  "WAGRWYE",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "BIARD HBC",
+        "sd":  "28",
+        "se":  "35",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2644998",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRWYF",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2644999",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGRWYG",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "36",
+        "se":  "22",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2645000",
+        "date":  "2026-11-28T19:30:00+01:00",
+        "code":  "WAHAVEB",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2645001",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGRWYI",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "29",
+        "se":  "43",
+        "a1":  "385844",
+        "a2":  "289794",
+        "n1":  "BALLINI DORIAN",
+        "n2":  "RAVAUD KEVIN"
+    },
+    {
+        "id":  "2645002",
+        "date":  "2026-11-28T20:45:00+01:00",
+        "code":  "WAGRWYJ",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "HAND BALL MOTHAIS 1",
+        "sd":  "23",
+        "se":  "22",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    }
+]

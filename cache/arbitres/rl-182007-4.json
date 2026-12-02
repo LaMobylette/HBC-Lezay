@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579367",
+        "date":  "2026-02-28T16:45:00+01:00",
+        "code":  "VAGMPDI",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "ENTENTE LEE OUSSE",
+        "sd":  "25",
+        "se":  "31",
+        "a1":  "3327149",
+        "a2":  "2052828",
+        "n1":  "FLAMENT--GORSE MATTHYS",
+        "n2":  "CORFEC LOUIS"
+    },
+    {
+        "id":  "2579368",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGMPDJ",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "GRANDS LACS HANDBALL U18F",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "2146136",
+        "a2":  "2921565",
+        "n1":  "ETCHEVERRY JULEN",
+        "n2":  "MIURA XAN"
+    },
+    {
+        "id":  "2579369",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGMPDK",
+        "dom":  "S.A SAINT SEVERIN HANDBALL",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "383762",
+        "a2":  null,
+        "n1":  "FIGUREAU SAMUEL",
+        "n2":  null
+    }
+]

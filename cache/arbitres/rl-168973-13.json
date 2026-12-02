@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388632",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAQZJ",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2388633",
+        "date":  "2026-01-25T14:15:00+01:00",
+        "code":  "VAGAQZK",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "40",
+        "se":  "26",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2388634",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAQZL",
+        "dom":  "ASSON SPORTS",
+        "ext":  "LESCAR HB",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "3035945",
+        "a2":  null,
+        "n1":  "SOLIGNAC YOURI",
+        "n2":  null
+    },
+    {
+        "id":  "2388635",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAQZM",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "36",
+        "se":  "14",
+        "a1":  "133622",
+        "a2":  null,
+        "n1":  "UGARTEMENDIA AMAIA",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579286",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGMPAE",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ASSON SPORTS",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "3310184",
+        "a2":  "2081352",
+        "n1":  "FERMAT--MARCHAND JULES",
+        "n2":  "CHARPENTIER ALEX"
+    },
+    {
+        "id":  "2579287",
+        "date":  "2026-03-29T15:00:00+02:00",
+        "code":  "VAGMPAF",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "1893137",
+        "a2":  "1870554",
+        "n1":  "NOGUERO IBAN",
+        "n2":  "CAMPS VICTOR"
+    },
+    {
+        "id":  "2579288",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGMPAG",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645895",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRYGZ",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "26",
+        "se":  "32",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645896",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRYHA",
+        "dom":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "40",
+        "se":  "35",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2645897",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRYHB",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "37",
+        "se":  "21",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2645898",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGYAII",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "39",
+        "se":  "26",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2645899",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRYHD",
+        "dom":  "BIARD HBC 2",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "379934",
+        "a2":  "303516",
+        "n1":  "MARCINIAK ANTOINE",
+        "n2":  "SOETART DENIS"
+    },
+    {
+        "id":  "2645900",
+        "date":  "2026-11-07T19:15:00+01:00",
+        "code":  "WAGRYHE",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "39",
+        "se":  "23",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    }
+]

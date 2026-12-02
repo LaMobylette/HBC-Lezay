@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385445",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAMGO",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385446",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGAMGP",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "32",
+        "se":  "41",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385447",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGAMGQ",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "BIARD HBC",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "2283358",
+        "a2":  "2053952",
+        "n1":  "VALLEE MARIUS",
+        "n2":  "RAGON MAXENCE"
+    },
+    {
+        "id":  "2385448",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGAMGR",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "36",
+        "se":  "22",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2385449",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGAMGS",
+        "dom":  "PANA LOISIRS",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "21",
+        "se":  "34",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385450",
+        "date":  "2025-12-18T20:00:00+01:00",
+        "code":  "VAGFNMB",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "218432",
+        "a2":  "215787",
+        "n1":  "PASQUET BRIAN",
+        "n2":  "LARRIERE EMILIEN"
+    }
+]

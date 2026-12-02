@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387233",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGAOXI",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "BIARD HBC 2",
+        "sd":  "24",
+        "se":  "33",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2387234",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAOXJ",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "32",
+        "se":  "18",
+        "a1":  "1367154",
+        "a2":  "1148157",
+        "n1":  "DENOS ELIOTT",
+        "n2":  "BELLINA ARTHUR"
+    },
+    {
+        "id":  "2387235",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAOXK",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2387237",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAOXM",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "28",
+        "se":  "38",
+        "a1":  "2737170",
+        "a2":  "2546325",
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  "LENFANT SCODELLARO CYPRIEN"
+    },
+    {
+        "id":  "2387238",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAOXN",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "THOUARS UST",
+        "sd":  "39",
+        "se":  "36",
+        "a1":  "3116183",
+        "a2":  "1365434",
+        "n1":  "GUYODO EVAN",
+        "n2":  "DERES TOM"
+    }
+]

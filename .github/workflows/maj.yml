@@ -1,0 +1,99 @@
+# Mise à jour automatique de l'appli HBC Lezay et publication sur GitHub Pages
+# - toutes les 20 min du samedi 18h au dimanche soir (heure de Paris), pour attraper les feuilles de match
+# - tous les jours vers 16h (désignations d'arbitres, horaires, vidéos)
+# - à la demande (onglet Actions > "Mise à jour appli" > Run workflow) et à chaque envoi de modifications
+# Les horaires cron sont en UTC : Paris = UTC+1 en hiver, UTC+2 en été. GitHub peut retarder un passage de quelques minutes.
+name: Mise à jour appli
+
+on:
+  schedule:
+    - cron: '0 15 * * *'        # tous les jours, 16h à Paris (17h en été)
+    - cron: '*/20 17-23 * * 6'  # samedi 18h -> minuit
+    - cron: '*/20 0-22 * * 0'   # dimanche 1h -> 23h40
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['site/index.html', 'Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', '.github/workflows/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: maj-appli
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fuseau horaire de Paris
+        run: tzutil /s "Romance Standard Time"
+
+      - name: Mise à jour des données (Update.ps1)
+        shell: powershell
+        run: |
+          $ok = $false
+          for ($try = 1; $try -le 2 -and -not $ok; $try++) {
+            $out = powershell -NoProfile -ExecutionPolicy Bypass -File .\Update.ps1 | Out-String
+            Write-Host $out
+            $ok = ($LASTEXITCODE -eq 0) -and ($out -match '(?m)^OK : ')
+            if (-not $ok -and $try -eq 1) { Write-Host "Echec, nouvel essai dans 5 minutes..."; Start-Sleep -Seconds 300 }
+          }
+          if (-not $ok) { throw "Update.ps1 a echoue deux fois (site FFHandball indisponible ?)" }
+
+      - name: Y a-t-il du nouveau ?
+        id: diff
+        shell: powershell
+        run: |
+          # Comparaison sur le fond (sans la date "maj" ni l'ordre des clés) : sinon chaque passage créerait une modification
+          cmd /c "git show HEAD:site/data.json > ""%RUNNER_TEMP%\old.json"" 2>nul"
+          $res = powershell -NoProfile -ExecutionPolicy Bypass -File .\Compare-Data.ps1 "$env:RUNNER_TEMP\old.json" "site\data.json"
+          $force = '${{ github.event_name }}' -ne 'schedule'
+          if ($res -eq 'identique' -and -not $force) {
+            Write-Host "Aucune nouvelle donnee."
+            git checkout -- .
+            git clean -fdq -- site cache
+            "changed=false" >> $env:GITHUB_OUTPUT
+          } else {
+            Write-Host "Nouvelles donnees : enregistrement et publication."
+            "changed=true" >> $env:GITHUB_OUTPUT
+          }
+
+      - name: Enregistrer les données dans le dépôt
+        if: steps.diff.outputs.changed == 'true'
+        shell: powershell
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site cache
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) {
+            git commit -q -m "Données du $(Get-Date -Format 'dd/MM/yyyy HH:mm')"
+            git pull -q --rebase -X theirs origin main
+            git push -q origin HEAD:main
+          }
+          exit 0
+
+      - name: Préparer la publication
+        if: steps.diff.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  publier:
+    needs: maj
+    if: needs.maj.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

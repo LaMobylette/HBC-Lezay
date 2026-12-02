@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595625",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGPSBZ",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "17",
+        "se":  "33",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595626",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGNXJQ",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "33",
+        "se":  "20",
+        "a1":  "1815433",
+        "a2":  null,
+        "n1":  "MALHARIN BRANDON",
+        "n2":  null
+    },
+    {
+        "id":  "2595627",
+        "date":  "2026-05-02T16:00:00+02:00",
+        "code":  "VAGNXJR",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "21",
+        "se":  "52",
+        "a1":  "2540652",
+        "a2":  "2516704",
+        "n1":  "SARRAZIN NATHAEL",
+        "n2":  "PETYT LEANDRE"
+    }
+]

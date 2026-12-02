@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385067",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGALSA",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "LEGE CAP-FERRET HANDBALL 2",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385068",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGALSB",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385069",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGALSC",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "US TYROSSE",
+        "sd":  "27",
+        "se":  "21",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385070",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGALSD",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "sd":  "27",
+        "se":  "40",
+        "a1":  "2053952",
+        "a2":  "2061268",
+        "n1":  "RAGON MAXENCE",
+        "n2":  "CARRILLON HELIO"
+    },
+    {
+        "id":  "2385071",
+        "date":  "2025-11-08T20:30:00+01:00",
+        "code":  "VAGDLRD",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "30",
+        "se":  "39",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    }
+]

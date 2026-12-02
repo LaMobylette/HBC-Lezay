@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386315",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANOA",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "130957",
+        "a2":  null,
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386316",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANOB",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "23",
+        "se":  "36",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386317",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANOC",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386318",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANOD",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "38",
+        "se":  "15",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386320",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANOF",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "31",
+        "se":  "18",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    }
+]

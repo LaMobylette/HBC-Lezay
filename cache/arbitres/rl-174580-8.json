@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466224",
+        "date":  "2025-12-06T18:00:00+01:00",
+        "code":  "VAGFGWN",
+        "dom":  "HB EULALIEN",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "2287944",
+        "a2":  "2928967",
+        "n1":  "USCHE ELISE",
+        "n2":  "FORESTIER LEA"
+    },
+    {
+        "id":  "2466225",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGWO",
+        "dom":  "2 PAM",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "27",
+        "se":  "39",
+        "a1":  "2740629",
+        "a2":  "2545265",
+        "n1":  "DOUMEIX ARTHUR",
+        "n2":  "DOYEN TOM"
+    },
+    {
+        "id":  "2466226",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGWP",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "28",
+        "se":  "35",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    }
+]

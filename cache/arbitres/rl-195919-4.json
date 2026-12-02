@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720634",
+        "date":  "2026-10-17T15:00:00+02:00",
+        "code":  "WAGWJHF",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "sd":  "22",
+        "se":  "42",
+        "a1":  "2836635",
+        "a2":  "3277469",
+        "n1":  "SAVARY ELEA",
+        "n2":  "TAMISIER ROMANE"
+    },
+    {
+        "id":  "2720635",
+        "date":  "2026-10-17T19:00:00+02:00",
+        "code":  "WAGYGFC",
+        "dom":  "VERNEUIL SAINT G. HBC",
+        "ext":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "sd":  "59",
+        "se":  "40",
+        "a1":  "3330878",
+        "a2":  "2512778",
+        "n1":  "AMATHIEU MAXIME",
+        "n2":  "MAURANGE CYPRIEN"
+    },
+    {
+        "id":  "2720636",
+        "date":  "2026-10-17T18:30:00+02:00",
+        "code":  "WAGWJHH",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "220271",
+        "a2":  null,
+        "n1":  "CUISINIER PASCAL",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466029",
+        "date":  "2025-10-11T14:00:00+02:00",
+        "code":  "VAGFGOV",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "21",
+        "se":  "29",
+        "a1":  "3258829",
+        "a2":  "3490970",
+        "n1":  "MALTEZ TEIXEIRA LORIS",
+        "n2":  "SAINTMARTIN SASHA"
+    },
+    {
+        "id":  "2466030",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGFGOW",
+        "dom":  "AL AGEN HB",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "24",
+        "se":  "15",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    },
+    {
+        "id":  "2466031",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGFGOX",
+        "dom":  "PE2M HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    }
+]

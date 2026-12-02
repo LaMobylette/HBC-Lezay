@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647664",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSAXC",
+        "dom":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2647666",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSAXE",
+        "dom":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "ext":  "PE2M HB",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "2087063",
+        "a2":  null,
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647667",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGUQFF",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647668",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSAXG",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "2353878",
+        "a2":  "1400275",
+        "n1":  "RODRIGO LOAN",
+        "n2":  "LESBOYRIES NOAH"
+    },
+    {
+        "id":  "2647669",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGSAXH",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "19",
+        "se":  "20",
+        "a1":  "130370",
+        "a2":  null,
+        "n1":  "SALMON GILLES",
+        "n2":  null
+    }
+]

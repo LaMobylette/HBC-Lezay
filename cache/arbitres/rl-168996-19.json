@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386729",
+        "date":  "2026-03-28T21:15:00+01:00",
+        "code":  "VAGAODY",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "29",
+        "se":  "13",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386730",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGCDQX",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "1365434",
+        "a2":  null,
+        "n1":  "DERES TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2386731",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGAOEA",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "31",
+        "se":  "20",
+        "a1":  "1401945",
+        "a2":  "1812389",
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2386732",
+        "date":  "2026-03-28T20:00:00+01:00",
+        "code":  "VAGAOEB",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386734",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGAOED",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "21",
+        "se":  "25",
+        "a1":  "1365834",
+        "a2":  "218432",
+        "n1":  "NAUD TIPHENE",
+        "n2":  "PASQUET BRIAN"
+    }
+]

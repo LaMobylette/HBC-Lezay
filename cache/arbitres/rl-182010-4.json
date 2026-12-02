@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579457",
+        "date":  "2026-02-28T15:15:00+01:00",
+        "code":  "VAGOALN",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "ETEC",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2579458",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGMPGV",
+        "dom":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2579459",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGMPGW",
+        "dom":  "VERNEUIL ST GENCE HBC",
+        "ext":  "CIVRAY US HB",
+        "sd":  "30",
+        "se":  "43",
+        "a1":  "1689950",
+        "a2":  null,
+        "n1":  "BRIDIER CAMILLE",
+        "n2":  null
+    }
+]

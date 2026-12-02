@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386711",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGAODG",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "23",
+        "se":  "33",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386712",
+        "date":  "2026-03-08T14:00:00+01:00",
+        "code":  "VAGAODH",
+        "dom":  "BIARD HBC 2",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "20",
+        "se":  "26",
+        "a1":  "767885",
+        "a2":  "300612",
+        "n1":  "DAZET PIERRE",
+        "n2":  "BOUHOURS CLEMENT"
+    },
+    {
+        "id":  "2386713",
+        "date":  "2026-03-07T20:00:00+01:00",
+        "code":  "VAGAODI",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386714",
+        "date":  "2026-03-07T18:45:00+01:00",
+        "code":  "VAGAODJ",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "18",
+        "se":  "13",
+        "a1":  "1401945",
+        "a2":  null,
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  null
+    },
+    {
+        "id":  "2386716",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAODL",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "30",
+        "se":  "19",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    }
+]

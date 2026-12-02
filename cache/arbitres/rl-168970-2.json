@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386891",
+        "date":  "2025-09-21T17:00:00+02:00",
+        "code":  "VAGCSBS",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    },
+    {
+        "id":  "2386893",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOKG",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "45",
+        "se":  "26",
+        "a1":  "121705",
+        "a2":  "1336018",
+        "n1":  "BISCAY JEAN",
+        "n2":  "CORDE LOGAN"
+    },
+    {
+        "id":  "2386894",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOKH",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "2744959",
+        "a2":  null,
+        "n1":  "GOMEZ AXEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386895",
+        "date":  "2025-09-20T19:30:00+02:00",
+        "code":  "VAGAOKI",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "34",
+        "se":  "21",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386896",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOKJ",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "24",
+        "se":  "16",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    }
+]

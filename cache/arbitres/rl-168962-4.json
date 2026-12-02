@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385583",
+        "date":  "2025-10-04T20:30:00+02:00",
+        "code":  "VAGAMLW",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "38",
+        "se":  "20",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2385586",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMLZ",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "BORDES SPORTS 2",
+        "sd":  "22",
+        "se":  "34",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385587",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAMMA",
+        "dom":  "LESCAR HB",
+        "ext":  "CANEJAN HBC",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "549157",
+        "a2":  "671061",
+        "n1":  "BUENO ELSA",
+        "n2":  "CAZENAVE CHARLENE"
+    },
+    {
+        "id":  "2385588",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAMMB",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "41",
+        "se":  "36",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    }
+]

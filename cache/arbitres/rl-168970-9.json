@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386933",
+        "date":  "2025-12-07T17:00:00+01:00",
+        "code":  "VAGAOLU",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "1336018",
+        "a2":  null,
+        "n1":  "CORDE LOGAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386934",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGAOLV",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386935",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOLW",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "25",
+        "se":  "17",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2386937",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGEQNH",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "19",
+        "se":  "42",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386938",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOLZ",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    }
+]

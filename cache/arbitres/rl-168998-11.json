@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386021",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGNOKF",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "29",
+        "se":  "35",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2386022",
+        "date":  "2026-01-17T21:30:00+01:00",
+        "code":  "VAGANCT",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386023",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGANCU",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2386024",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGANCV",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    },
+    {
+        "id":  "2386025",
+        "date":  "2026-01-17T19:30:00+01:00",
+        "code":  "VAGANCW",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "1614432",
+        "a2":  null,
+        "n1":  "CASSAN ROBERT CYRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2386026",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGANCX",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    }
+]

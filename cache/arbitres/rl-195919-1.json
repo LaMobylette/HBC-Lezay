@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720625",
+        "date":  "2026-09-27T15:00:00+02:00",
+        "code":  "WAGWJGW",
+        "dom":  "VERNEUIL SAINT G. HBC",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "49",
+        "se":  "31",
+        "a1":  null,
+        "a2":  "3019962",
+        "n1":  null,
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2720626",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGWJGX",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "ext":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "sd":  "29",
+        "se":  "41",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2720627",
+        "date":  "2026-09-26T14:00:00+02:00",
+        "code":  "WAGWJGY",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "ext":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "sd":  "34",
+        "se":  "44",
+        "a1":  "2531954",
+        "a2":  null,
+        "n1":  "DAHMANI NEILA",
+        "n2":  null
+    }
+]

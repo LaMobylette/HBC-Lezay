@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386669",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGAOBQ",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "21",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2386670",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGAOBR",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "17",
+        "se":  "28",
+        "a1":  "297198",
+        "a2":  null,
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386671",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOBS",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "18",
+        "se":  "38",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386673",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGAOBU",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "14",
+        "se":  "28",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2386674",
+        "date":  "2025-12-06T18:00:00+01:00",
+        "code":  "VAGAOBV",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "BIARD HBC 2",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "300612",
+        "a2":  "767885",
+        "n1":  "BOUHOURS CLEMENT",
+        "n2":  "DAZET PIERRE"
+    }
+]

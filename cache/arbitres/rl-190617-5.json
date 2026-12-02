@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647682",
+        "date":  "2026-11-01T15:00:00+01:00",
+        "code":  "WAGSAXU",
+        "dom":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "2105670",
+        "a2":  "2087063",
+        "n1":  "VERGELY LOUIS",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2647683",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGSAXV",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "PE2M HB",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2316523",
+        "a2":  null,
+        "n1":  "GREA JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647684",
+        "date":  "2026-11-01T13:00:00+01:00",
+        "code":  "WAGSAXW",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "2353878",
+        "a2":  null,
+        "n1":  "RODRIGO LOAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647685",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGSAXX",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647687",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGSAXZ",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "129534",
+        "a2":  null,
+        "n1":  "HUGUET VINCENT",
+        "n2":  null
+    }
+]

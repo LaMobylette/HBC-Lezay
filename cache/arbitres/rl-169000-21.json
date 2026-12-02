@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385817",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAMUW",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2385818",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMUX",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "35",
+        "se":  "18",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2385820",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMUZ",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385821",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGAMVA",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "29",
+        "se":  "18",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2385822",
+        "date":  "2026-05-02T20:00:00+02:00",
+        "code":  "VAGAMVB",
+        "dom":  "BIARD HBC",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "18",
+        "a1":  "1903591",
+        "a2":  "146782",
+        "n1":  "SGATNI SOUFIENNE",
+        "n2":  "MARTIN JEAN-CLAUDE"
+    }
+]

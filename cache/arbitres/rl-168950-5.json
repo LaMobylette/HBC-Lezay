@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385193",
+        "date":  "2025-10-11T18:00:00+02:00",
+        "code":  "VAGALWW",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "34",
+        "se":  "17",
+        "a1":  "133044",
+        "a2":  "401852",
+        "n1":  "BOULY ELHORIE",
+        "n2":  "BRUNE--BARGUES THEO"
+    },
+    {
+        "id":  "2385194",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGALWX",
+        "dom":  "HBC LEZAY",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "20",
+        "se":  "42",
+        "a1":  "404966",
+        "a2":  null,
+        "n1":  "VALLET CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385195",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGALWY",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "29",
+        "se":  "21",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    },
+    {
+        "id":  "2385196",
+        "date":  "2025-10-11T20:00:00+02:00",
+        "code":  "VAGALWZ",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    },
+    {
+        "id":  "2385198",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGALXB",
+        "dom":  "COGNAC ALJO",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "300515",
+        "a2":  "300519",
+        "n1":  "BRAUD ROMAIN",
+        "n2":  "LEMBERT GEOFFROY"
+    }
+]

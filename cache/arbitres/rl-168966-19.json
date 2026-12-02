@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386465",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGANTU",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "44",
+        "se":  "18",
+        "a1":  "1143260",
+        "a2":  null,
+        "n1":  "COBBAUT KIM",
+        "n2":  null
+    },
+    {
+        "id":  "2386466",
+        "date":  "2026-03-28T19:30:00+01:00",
+        "code":  "VAGANTV",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "46",
+        "se":  "17",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386467",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANTW",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386468",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGANTX",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "2168618",
+        "a2":  "2497597",
+        "n1":  "VANHOVE LUCAS",
+        "n2":  "ESPITALIER FLORIAN"
+    },
+    {
+        "id":  "2386470",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGANTZ",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "23",
+        "se":  "41",
+        "a1":  "1141818",
+        "a2":  null,
+        "n1":  "ROCHE SOPHIE",
+        "n2":  null
+    }
+]

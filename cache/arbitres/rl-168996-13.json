@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386693",
+        "date":  "2026-02-01T14:00:00+01:00",
+        "code":  "VAGAOCO",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "22",
+        "se":  "29",
+        "a1":  "618675",
+        "a2":  "305316",
+        "n1":  "COUSIN ROXANE",
+        "n2":  "BOULDOIRES CLEMENT"
+    },
+    {
+        "id":  "2386695",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGAOCQ",
+        "dom":  "BIARD HBC 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "18",
+        "se":  "32",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2386696",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGAOCR",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2386697",
+        "date":  "2026-01-31T20:45:00+01:00",
+        "code":  "VAGAOCS",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2386698",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAOCT",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "24",
+        "se":  "15",
+        "a1":  "297177",
+        "a2":  null,
+        "n1":  "RENAUD DAVID",
+        "n2":  null
+    }
+]

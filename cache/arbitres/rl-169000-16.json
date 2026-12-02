@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385787",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMTS",
+        "dom":  "BIARD HBC",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "41",
+        "se":  "24",
+        "a1":  "300515",
+        "a2":  null,
+        "n1":  "BRAUD ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385788",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMTT",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "120652",
+        "a2":  null,
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385789",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMTU",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "20",
+        "se":  "19",
+        "a1":  "1221081",
+        "a2":  "284471",
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  "BASTIEN NILS"
+    },
+    {
+        "id":  "2385790",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAMTV",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "255662",
+        "a2":  null,
+        "n1":  "PAQUIER VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385792",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMTX",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "724505",
+        "a2":  null,
+        "n1":  "MORTELECQ ALDERIC",
+        "n2":  null
+    }
+]

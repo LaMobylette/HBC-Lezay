@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645877",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRYGH",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "215787",
+        "a2":  "218432",
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  "PASQUET BRIAN"
+    },
+    {
+        "id":  "2645878",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGRYGI",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "BIARD HBC 2",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645879",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRYGJ",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "40",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2645880",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRYGK",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "138551",
+        "a2":  "297177",
+        "n1":  "BOY SANDRINE",
+        "n2":  "RENAUD DAVID"
+    },
+    {
+        "id":  "2645881",
+        "date":  "2026-10-03T19:30:00+02:00",
+        "code":  "WAGWPVI",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    },
+    {
+        "id":  "2645882",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGTYFR",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466131",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGFGST",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "COGNAC ALJO",
+        "sd":  "42",
+        "se":  "24",
+        "a1":  "1893137",
+        "a2":  "1870554",
+        "n1":  "NOGUERO IBAN",
+        "n2":  "CAMPS VICTOR"
+    },
+    {
+        "id":  "2466132",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGFGSU",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "44",
+        "se":  "33",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2466133",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGFGSV",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    }
+]

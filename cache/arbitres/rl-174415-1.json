@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466113",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGFGSB",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "COGNAC ALJO",
+        "sd":  "38",
+        "se":  "25",
+        "a1":  "1602030",
+        "a2":  "2793216",
+        "n1":  "DAHMANI NESSIA",
+        "n2":  "DESVAUX TIFANNY"
+    },
+    {
+        "id":  "2466114",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGFGSC",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "44",
+        "se":  "41",
+        "a1":  "1158427",
+        "a2":  null,
+        "n1":  "RAUD ELLIOT",
+        "n2":  null
+    },
+    {
+        "id":  "2466115",
+        "date":  "2025-09-28T12:00:00+02:00",
+        "code":  "VAGFGSD",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "2141595",
+        "a2":  "2133057",
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  "OXOBY JULES"
+    }
+]

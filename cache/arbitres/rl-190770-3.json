@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647406",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSANE",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "1620384",
+        "a2":  null,
+        "n1":  "TOURAUD LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647407",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSANF",
+        "dom":  "PE2M HB",
+        "ext":  "VILLEBOIS",
+        "sd":  "48",
+        "se":  "24",
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2647409",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSANH",
+        "dom":  "ASPOM BEGLES HB 3",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "38",
+        "se":  "25",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2647410",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGSANI",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "30",
+        "se":  "38",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2647411",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGSANJ",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "28",
+        "se":  "20",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    }
+]

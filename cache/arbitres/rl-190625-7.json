@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645901",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAHAQYZ",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "125975",
+        "a2":  null,
+        "n1":  "ARRIBOT RICHARD",
+        "n2":  null
+    },
+    {
+        "id":  "2645902",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRYHG",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2645903",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAHALTJ",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "1815615",
+        "a2":  "1620384",
+        "n1":  "VILLARS LUCAS",
+        "n2":  "TOURAUD LUCAS"
+    },
+    {
+        "id":  "2645904",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRYHI",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "41",
+        "se":  "37",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    },
+    {
+        "id":  "2645905",
+        "date":  "2026-11-15T17:00:00+01:00",
+        "code":  "WAGYYSQ",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "2513948",
+        "a2":  "2074095",
+        "n1":  "RONSSE LOUIS",
+        "n2":  "CORFEC ARYEL"
+    },
+    {
+        "id":  "2645906",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRYHK",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "BIARD HBC 2",
+        "sd":  "41",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

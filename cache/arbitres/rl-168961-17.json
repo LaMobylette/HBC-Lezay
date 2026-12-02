@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385529",
+        "date":  "2026-03-14T21:15:00+01:00",
+        "code":  "VAGAMJU",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385530",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMJV",
+        "dom":  "BIARD HBC",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2385531",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMJW",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "45",
+        "se":  "26",
+        "a1":  "300515",
+        "a2":  null,
+        "n1":  "BRAUD ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385532",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMJX",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "23",
+        "se":  "37",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    },
+    {
+        "id":  "2385533",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMJY",
+        "dom":  "PANA LOISIRS",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385534",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMJZ",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    }
+]

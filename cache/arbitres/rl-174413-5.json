@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466095",
+        "date":  "2025-11-08T18:45:00+01:00",
+        "code":  "VAGFGRJ",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "54",
+        "se":  "31",
+        "a1":  "2177809",
+        "a2":  "2935164",
+        "n1":  "DINARD--HEBERT NOAH",
+        "n2":  "GARBAN LOUIS"
+    },
+    {
+        "id":  "2466096",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGFGRK",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "44",
+        "se":  "34",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    },
+    {
+        "id":  "2466097",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGFGRL",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    }
+]

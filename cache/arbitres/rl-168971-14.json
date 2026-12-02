@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387095",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGAOSA",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "43",
+        "se":  "16",
+        "a1":  "1040549",
+        "a2":  "128068",
+        "n1":  "FERREIRA ANGEL",
+        "n2":  "CHINZI AURELIEN"
+    },
+    {
+        "id":  "2387096",
+        "date":  "2026-02-07T19:45:00+01:00",
+        "code":  "VAGAOSB",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "23",
+        "se":  "35",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2387098",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOSD",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2387099",
+        "date":  "2026-02-07T20:45:00+01:00",
+        "code":  "VAGAOSE",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387100",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGAOSF",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386843",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAOII",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2386844",
+        "date":  "2026-03-07T20:30:00+01:00",
+        "code":  "VAGAOIJ",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "41",
+        "se":  "36",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386845",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAOIK",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "29",
+        "se":  "34",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386846",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAOIL",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386848",
+        "date":  "2026-03-07T18:00:00+01:00",
+        "code":  "VAGAOIN",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    }
+]

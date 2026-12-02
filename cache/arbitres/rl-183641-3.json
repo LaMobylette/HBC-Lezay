@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595607",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGNXIX",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "29",
+        "se":  "19",
+        "a1":  "2948160",
+        "a2":  "3352849",
+        "n1":  "DUBOIS JULIA",
+        "n2":  "CUVELLIER QUENTIN"
+    },
+    {
+        "id":  "2595608",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGNXIY",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "17",
+        "se":  "46",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595609",
+        "date":  "2026-02-28T16:30:00+01:00",
+        "code":  "VAGNXIZ",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "2255496",
+        "a2":  "2027647",
+        "n1":  "BRUNEL MARIUS",
+        "n2":  "HULST-VIDARTE CYPRIEN"
+    }
+]

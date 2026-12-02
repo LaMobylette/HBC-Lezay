@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385481",
+        "date":  "2025-12-06T21:15:00+01:00",
+        "code":  "VAGAMHY",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385482",
+        "date":  "2025-12-06T20:00:00+01:00",
+        "code":  "VAGAMHZ",
+        "dom":  "PANA LOISIRS",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "19",
+        "se":  "35",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385483",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGIHPG",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2385484",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGAMIB",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385485",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAMIC",
+        "dom":  "BIARD HBC",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2385486",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAMID",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    }
+]

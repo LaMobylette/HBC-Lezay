@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386201",
+        "date":  "2026-03-28T20:00:00+01:00",
+        "code":  "VAGOXFO",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "42",
+        "se":  "30",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386202",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANJR",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2386203",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGANJS",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "HBC LEZAY",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  "1019221",
+        "a2":  "2107974",
+        "n1":  "BABINOT LOUANE",
+        "n2":  "GOURIER ELSA"
+    },
+    {
+        "id":  "2386204",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANJT",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2386205",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANJU",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386206",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGANJV",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    }
+]

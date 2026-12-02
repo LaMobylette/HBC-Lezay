@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595634",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGNXJY",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "27",
+        "se":  "42",
+        "a1":  "2772121",
+        "a2":  null,
+        "n1":  "FRESNEL TYNAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2595635",
+        "date":  "2026-02-07T15:00:00+01:00",
+        "code":  "VAGOCKD",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "268404",
+        "a2":  null,
+        "n1":  "GONON THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2595636",
+        "date":  "2026-02-07T18:00:00+01:00",
+        "code":  "VAGNXKA",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "HB EULALIEN",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    }
+]

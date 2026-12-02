@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386453",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGANTI",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "23",
+        "se":  "35",
+        "a1":  "1143260",
+        "a2":  null,
+        "n1":  "COBBAUT KIM",
+        "n2":  null
+    },
+    {
+        "id":  "2386454",
+        "date":  "2026-03-14T20:00:00+01:00",
+        "code":  "VAGANTJ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386455",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANTK",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "AL AGEN HB",
+        "sd":  "24",
+        "se":  "37",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386456",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGANTL",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386457",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGANTM",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "2278823",
+        "a2":  null,
+        "n1":  "GAILLARD CHLOE",
+        "n2":  null
+    }
+]

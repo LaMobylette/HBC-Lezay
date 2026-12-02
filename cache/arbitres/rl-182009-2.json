@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579421",
+        "date":  "2026-01-24T15:15:00+01:00",
+        "code":  "VAGMPFK",
+        "dom":  "ACH",
+        "ext":  "HANDBALL MOTHAIS",
+        "sd":  "33",
+        "se":  "16",
+        "a1":  "2505343",
+        "a2":  null,
+        "n1":  "BINCHET ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2579422",
+        "date":  "2026-01-24T16:30:00+01:00",
+        "code":  "VAGMPFL",
+        "dom":  "AUNIS 2",
+        "ext":  "BRUGES 33 HANDBALL 1",
+        "sd":  "23",
+        "se":  "22",
+        "a1":  "2539834",
+        "a2":  null,
+        "n1":  "ARDOUIN CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2579423",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMPFM",
+        "dom":  "RUFFEC",
+        "ext":  "OLERON U18F",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386615",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGANZO",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2386617",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGANZQ",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "38",
+        "se":  "30",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386618",
+        "date":  "2026-05-09T20:30:00+02:00",
+        "code":  "VAGNWCR",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "1872707",
+        "a2":  null,
+        "n1":  "DEGUY LOU",
+        "n2":  null
+    },
+    {
+        "id":  "2386620",
+        "date":  "2026-05-23T16:00:00+02:00",
+        "code":  "VAGANZT",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

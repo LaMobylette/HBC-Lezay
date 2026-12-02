@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386820",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAOHL",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "36",
+        "se":  "22",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386821",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAOHM",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "33",
+        "se":  "37",
+        "a1":  "223404",
+        "a2":  null,
+        "n1":  "BOUCHON GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386822",
+        "date":  "2026-01-24T20:30:00+01:00",
+        "code":  "VAGAOHN",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "21",
+        "se":  "30",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386823",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAOHO",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "130957",
+        "a2":  "1797164",
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  "LAMOURET THEO"
+    },
+    {
+        "id":  "2386824",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAOHP",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "33",
+        "se":  "40",
+        "a1":  "279307",
+        "a2":  "1614432",
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  "CASSAN ROBERT CYRIL"
+    }
+]

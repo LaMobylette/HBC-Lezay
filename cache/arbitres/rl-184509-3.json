@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601604",
+        "date":  "2026-03-21T14:30:00+01:00",
+        "code":  "VAGOLRF",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "LESCAR HB",
+        "sd":  "25",
+        "se":  "27",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2601605",
+        "date":  "2026-03-21T16:30:00+01:00",
+        "code":  "VAGOLRG",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "40",
+        "se":  "22",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    },
+    {
+        "id":  "2601606",
+        "date":  "2026-03-21T14:00:00+01:00",
+        "code":  "VAGOWPM",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "2443317",
+        "a2":  null,
+        "n1":  "CASTERA PAUL",
+        "n2":  null
+    },
+    {
+        "id":  "2601607",
+        "date":  "2026-03-21T19:30:00+01:00",
+        "code":  "VAGOXFJ",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    }
+]

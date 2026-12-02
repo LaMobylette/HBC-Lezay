@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643562",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGYAXB",
+        "dom":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "48",
+        "se":  "44",
+        "a1":  "1784744",
+        "a2":  "2490067",
+        "n1":  "CORANI LUCIE",
+        "n2":  "BEGUE LIVIA"
+    },
+    {
+        "id":  "2643563",
+        "date":  "2026-11-07T15:45:00+01:00",
+        "code":  "WAGRUUK",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "ext":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "sd":  "34",
+        "se":  "26",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    },
+    {
+        "id":  "2643564",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGYDDG",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "sd":  "44",
+        "se":  "31",
+        "a1":  "128927",
+        "a2":  null,
+        "n1":  "FANTIN MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2643565",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRUUM",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "US TYROSSE",
+        "sd":  "38",
+        "se":  "22",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

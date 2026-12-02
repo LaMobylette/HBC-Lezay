@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386358",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGANPR",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "2547965",
+        "a2":  null,
+        "n1":  "BARUTHEL EVAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386359",
+        "date":  "2025-09-13T18:30:00+02:00",
+        "code":  "VAGANPS",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "217748",
+        "a2":  null,
+        "n1":  "CAMINADE PATRICE",
+        "n2":  null
+    },
+    {
+        "id":  "2386360",
+        "date":  "2025-09-13T18:00:00+02:00",
+        "code":  "VAGANPT",
+        "dom":  "AL AGEN HB",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "36",
+        "se":  "19",
+        "a1":  "1162315",
+        "a2":  "2266944",
+        "n1":  "SARREAU TOM",
+        "n2":  "KIMMOUN LUCAS"
+    },
+    {
+        "id":  "2386361",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGCSBR",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "48",
+        "se":  "17",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386362",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGANPV",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "24",
+        "se":  "18",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    }
+]

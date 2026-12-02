@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386195",
+        "date":  "2026-04-04T19:00:00+02:00",
+        "code":  "VAGKQOP",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386196",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGANJL",
+        "dom":  "HBC LEZAY",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386197",
+        "date":  "2026-03-21T18:30:00+01:00",
+        "code":  "VAGANJM",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "34",
+        "se":  "18",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2386198",
+        "date":  "2026-03-21T18:30:00+01:00",
+        "code":  "VAGANJN",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386199",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGANJO",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "23",
+        "se":  "34",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386200",
+        "date":  "2026-03-21T20:15:00+01:00",
+        "code":  "VAGANJP",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "25",
+        "se":  "21",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    }
+]

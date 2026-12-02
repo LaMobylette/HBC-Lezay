@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385967",
+        "date":  "2025-09-21T15:00:00+02:00",
+        "code":  "VAGANAQ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2385968",
+        "date":  "2025-10-25T21:00:00+02:00",
+        "code":  "VAGDLRH",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "29",
+        "se":  "21",
+        "a1":  "1017477",
+        "a2":  "330809",
+        "n1":  "BARIL ENZO",
+        "n2":  "DOS REIS CALAS JORIS"
+    },
+    {
+        "id":  "2385969",
+        "date":  "2025-09-21T15:00:00+02:00",
+        "code":  "VAGEDGK",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385970",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANAT",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2385971",
+        "date":  "2025-09-20T20:30:00+02:00",
+        "code":  "VAGANAU",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2385972",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGANAV",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "37",
+        "se":  "20",
+        "a1":  "1218615",
+        "a2":  null,
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  null
+    }
+]

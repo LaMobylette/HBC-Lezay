@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466071",
+        "date":  "2025-11-29T17:00:00+01:00",
+        "code":  "VAGGBUX",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "29",
+        "se":  "47",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    },
+    {
+        "id":  "2466072",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGFGQM",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466073",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGFGQN",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "2262003",
+        "a2":  "2291122",
+        "n1":  "CLAVERIE CLEMENT",
+        "n2":  "BOUIN MATHIS"
+    }
+]

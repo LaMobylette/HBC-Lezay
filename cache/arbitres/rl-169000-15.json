@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385781",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAMTM",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "1903591",
+        "a2":  "146782",
+        "n1":  "SGATNI SOUFIENNE",
+        "n2":  "MARTIN JEAN-CLAUDE"
+    },
+    {
+        "id":  "2385782",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAMTN",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "BIARD HBC",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2385783",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAMTO",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385785",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAMTQ",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "737741",
+        "a2":  null,
+        "n1":  "BRUNET ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2385786",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGAMTR",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "19",
+        "se":  "25",
+        "a1":  "1553834",
+        "a2":  null,
+        "n1":  "VALLET MAXENCE",
+        "n2":  null
+    }
+]

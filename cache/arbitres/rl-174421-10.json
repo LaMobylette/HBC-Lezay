@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466050",
+        "date":  "2026-01-17T17:30:00+01:00",
+        "code":  "VAGFGPQ",
+        "dom":  "PE2M HB",
+        "ext":  "AL AGEN HB",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2934005",
+        "a2":  "2501518",
+        "n1":  "GONTIER LORENZO",
+        "n2":  "ASENCIO PAUL-EMILE"
+    },
+    {
+        "id":  "2466051",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGFGPR",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "14",
+        "se":  "19",
+        "a1":  "2259223",
+        "a2":  null,
+        "n1":  "JERRETIE JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2466052",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGFGPS",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "20",
+        "se":  "30",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    }
+]

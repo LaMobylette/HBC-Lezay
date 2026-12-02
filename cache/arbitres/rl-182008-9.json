@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579412",
+        "date":  "2026-05-02T18:00:00+02:00",
+        "code":  "VAGMPFB",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "ENT. -18 F OBJAT/MEYSSAC",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  null,
+        "a2":  "3327149",
+        "n1":  null,
+        "n2":  "FLAMENT--GORSE MATTHYS"
+    },
+    {
+        "id":  "2579413",
+        "date":  "2026-05-02T16:00:00+02:00",
+        "code":  "VAGMPFC",
+        "dom":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "2576979",
+        "a2":  null,
+        "n1":  "PIQUEREZ LOUISE",
+        "n2":  null
+    },
+    {
+        "id":  "2579414",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGPQEE",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "119266",
+        "a2":  null,
+        "n1":  "JUDE JULIEN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388584",
+        "date":  "2025-09-14T14:00:00+02:00",
+        "code":  "VAGAQXN",
+        "dom":  "ASSON SPORTS",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "40",
+        "se":  "30",
+        "a1":  "1784744",
+        "a2":  "2490067",
+        "n1":  "CORANI LUCIE",
+        "n2":  "BEGUE LIVIA"
+    },
+    {
+        "id":  "2388585",
+        "date":  "2025-09-13T16:30:00+02:00",
+        "code":  "VAGAQXO",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "18",
+        "se":  "31",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2388586",
+        "date":  "2025-09-13T15:00:00+02:00",
+        "code":  "VAGAQXP",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "18",
+        "se":  "47",
+        "a1":  "2356263",
+        "a2":  null,
+        "n1":  "DEFRENE HUGO",
+        "n2":  null
+    },
+    {
+        "id":  "2388587",
+        "date":  "2025-09-13T17:00:00+02:00",
+        "code":  "VAGCIGF",
+        "dom":  "LESCAR HB",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "27",
+        "se":  "36",
+        "a1":  "2265979",
+        "a2":  "2913505",
+        "n1":  "BAUER LUCAS",
+        "n2":  "BENHEBRI KHALIL"
+    }
+]

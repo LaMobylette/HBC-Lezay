@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579295",
+        "date":  "2026-05-24T17:00:00+02:00",
+        "code":  "VAGQCLI",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "30",
+        "se":  "38",
+        "a1":  "2074095",
+        "a2":  "2513948",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "RONSSE LOUIS"
+    },
+    {
+        "id":  "2579296",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGMPAO",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    },
+    {
+        "id":  "2579297",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGMPAP",
+        "dom":  "ASSON SPORTS",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    }
+]

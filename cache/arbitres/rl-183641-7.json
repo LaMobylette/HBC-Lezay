@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595619",
+        "date":  "2026-04-05T14:00:00+02:00",
+        "code":  "VAGORFE",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "26",
+        "se":  "32",
+        "a1":  "1830791",
+        "a2":  "129575",
+        "n1":  "FILIPPI VIRGILE",
+        "n2":  "CLESI BENOIT"
+    },
+    {
+        "id":  "2595620",
+        "date":  "2026-03-28T15:00:00+01:00",
+        "code":  "VAGOYWT",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "51",
+        "se":  "37",
+        "a1":  "2085410",
+        "a2":  "2527927",
+        "n1":  "PRECLIN TEOFIL",
+        "n2":  "LAFOSSE NINO"
+    },
+    {
+        "id":  "2595621",
+        "date":  "2026-03-28T16:00:00+01:00",
+        "code":  "VAGNXJL",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "16",
+        "se":  "44",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

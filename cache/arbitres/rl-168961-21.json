@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385553",
+        "date":  "2026-05-02T18:00:00+02:00",
+        "code":  "VAGAMKS",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "PANA LOISIRS",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "302041",
+        "a2":  null,
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385554",
+        "date":  "2026-05-16T20:00:00+02:00",
+        "code":  "VAGPMRM",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "40",
+        "se":  "24",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385555",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGPPGG",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385556",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMKV",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385557",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAMKW",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2385558",
+        "date":  "2026-04-04T20:00:00+02:00",
+        "code":  "VAGOKPO",
+        "dom":  "BIARD HBC",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

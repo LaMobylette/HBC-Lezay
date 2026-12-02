@@ -1,0 +1,371 @@
+﻿# Mise à jour des données de l'appli HBC Lezay (Excellence Régionale Masculine - Poule C)
+# Usage : powershell -ExecutionPolicy Bypass -File Update.ps1
+# Produit data.json (toutes les données) puis index.html (appli) à partir de template.html
+$ErrorActionPreference = 'Stop'
+$Root = $PSScriptRoot
+. "$Root\Ffhb.ps1"
+. "$Root\PdfText.ps1"
+$cache = Join-Path $Root 'cache'; New-Item -ItemType Directory -Force $cache | Out-Null
+$ci = [Globalization.CultureInfo]::InvariantCulture
+
+function Get-Sec([string]$t){ $p=$t.Split(':'); [int]$p[0]*60+[int]$p[1] }
+function Normalize([string]$n){ ($n -replace '\s+',' ').Trim().ToUpperInvariant() }
+
+# ---------- 1. Calendrier complet ----------
+Write-Host "Calendrier..."
+$first = Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee='1' }
+$journees = $first.poule.journees | ConvertFrom-Json
+$matches_ = New-Object System.Collections.Generic.List[object]
+foreach($j in $journees){
+  $blk = if($j.journee_numero -eq 1){ $first } else { Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee="$($j.journee_numero)" } }
+  foreach($r in $blk.rencontres){ $matches_.Add($r) }
+}
+Write-Host "  $($matches_.Count) rencontres"
+
+# ---------- 2. Classement ----------
+$cl = (Get-FfhbBlock 'competitions---mini-classement-or-ads').classements
+
+# ---------- 3. Feuilles de match ----------
+function Parse-Fdm([string[]]$lines){
+  $hmP=@{}; $awP=@{}; $section=0; $events=New-Object System.Collections.Generic.List[object]
+  $rxPlayer=[regex]'(?:^|\| )(\d{1,3}) \| ([^|]+?) \| (\d{13})'
+  $rxEv=[regex]'(\d{2}:\d{2}) \| (\d+) - (\d+) \| (.+?)(?= \| \d{2}:\d{2} \| \d+ - \d+ \| |$)'
+  $page=0
+  foreach($l in $lines){
+    if($l -match '^##PAGE (\d+)'){ $page=[int]$Matches[1]; continue }
+    if($page -eq 1){
+      if($l -like 'Capt | N°*'){ $section++; continue }
+      if($l -like 'Période 1*' -or $l -like 'Détail score*'){ $section=9 }
+      if($section -eq 1 -or $section -eq 2){
+        $m=$rxPlayer.Match($l)
+        if($m.Success){ $nm=Normalize $m.Groups[2].Value; if($section -eq 1){$hmP[$nm]=$m.Groups[1].Value}else{$awP[$nm]=$m.Groups[1].Value} }
+      }
+    } else {
+      foreach($m in $rxEv.Matches($l)){
+        $events.Add([pscustomobject]@{ t=Get-Sec $m.Groups[1].Value; h=[int]$m.Groups[2].Value; a=[int]$m.Groups[3].Value; act=$m.Groups[4].Value.Trim() })
+      }
+    }
+  }
+  # Classement des actions
+  $out=New-Object System.Collections.Generic.List[object]
+  $i=0
+  foreach($e in ($events | Sort-Object t)){  # Sort-Object est stable en PS 5.1 ? on ajoute l'index pour stabilité
+    $i++
+    $a=$e.act; $type='autre'; $name=''
+    if($a -match '^Temps mort (Recevant|Visiteur)'){ $type='tm'; $side= if($Matches[1] -eq 'Recevant'){'h'}else{'a'} }
+    elseif($a -match '^But 7m (.+)$'){ $type='but7'; $name=$Matches[1] }
+    elseif($a -match '^But (.+)$'){ $type='but'; $name=$Matches[1] }
+    elseif($a -match '^Arr\S+ 7m (.+)$'){ $type='arret7'; $name=$Matches[1] }
+    elseif($a -match '^Arr\S+ (.+)$'){ $type='arret'; $name=$Matches[1] }
+    elseif($a -match '^2 \| MN (.+)$' -or $a -match "^2 ?(?:'|MN|min) (.+)$"){ $type='2min'; $name=$Matches[1] }
+    elseif($a -match '^Avertissement (.+)$'){ $type='avert'; $name=$Matches[1] }
+    elseif($a -match '^(?:Disqualification|Carton rouge|Carton bleu)\S* ?(.*)$'){ $type='disq'; $name=$Matches[1] }
+    elseif($a -match '^Tir 7m non-cadr\S+ (.+)$'){ $type='tir7'; $name=$Matches[1] }
+    elseif($a -match '^Tir non-cadr\S+ (.+)$'){ $type='tir'; $name=$Matches[1] }
+    else { $name='' }
+    if($type -ne 'tm'){
+      $nn=Normalize $name; $side=$null
+      if($hmP.ContainsKey($nn)){ $side='h' } elseif($awP.ContainsKey($nn)){ $side='a' }
+      else {
+        # correspondance partielle (noms tronqués)
+        foreach($k in $hmP.Keys){ if($k.StartsWith($nn) -or $nn.StartsWith($k)){ $side='h'; break } }
+        if(-not $side){ foreach($k in $awP.Keys){ if($k.StartsWith($nn) -or $nn.StartsWith($k)){ $side='a'; break } } }
+      }
+    }
+    $out.Add([pscustomobject]@{ t=$e.t; h=$e.h; a=$e.a; ty=$type; s=$side; n=(Normalize $name); raw=$a })
+  }
+  # Correction : le côté d'un but se déduit aussi du score qui évolue
+  @{ home=$hmP; away=$awP; ev=$out }
+}
+
+$parsed=@{}
+$played = $matches_ | Where-Object { $_.fdmCode -and $_.equipe1Score -ne $null -and $_.equipe1Score -ne '' }
+$n=0
+foreach($r in $played){
+  $n++
+  $code=$r.fdmCode; $pdf=Join-Path $cache "$code.pdf"; $js=Join-Path $cache "$code.json"
+  if(Test-Path $js){ $parsed[$code]=(Get-Content $js -Raw -Encoding utf8 | ConvertFrom-Json); continue }
+  Write-Host "  FDM $n/$($played.Count) $code"
+  $url="https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf"
+  for($try=1; $try -le 5; $try++){
+    if(-not (Test-Path $pdf)){ Invoke-Http $url $pdf; Start-Sleep -Milliseconds 2500 }
+    $hd=[Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($pdf)[0..3])
+    if($hd -eq '%PDF'){ break }
+    Remove-Item $pdf; Write-Host "    serveur occupé, nouvel essai dans $(15*$try) s"; Start-Sleep -Seconds (15*$try)
+  }
+  if(-not (Test-Path $pdf)){ Write-Warning "  $code : feuille indisponible"; continue }
+  try {
+    $head=[IO.File]::ReadAllBytes($pdf)[0..3]; if([Text.Encoding]::ASCII.GetString($head) -ne '%PDF'){ throw 'pas un PDF' }
+    $res=Parse-Fdm (Get-PdfLines $pdf)
+    $obj=[pscustomobject]@{ home=$res.home; away=$res.away; ev=$res.ev }
+    $obj | ConvertTo-Json -Depth 6 -Compress | Out-File $js -Encoding utf8
+    $parsed[$code]=(Get-Content $js -Raw -Encoding utf8 | ConvertFrom-Json)
+  } catch { Write-Warning "  $code : $_"; Remove-Item $pdf -ErrorAction SilentlyContinue }
+}
+
+# ---------- 4. Statistiques par équipe ----------
+$teams=@{}
+foreach($c in $cl){
+  $teams[$c.equipeId]=[ordered]@{
+    id=$c.equipeId; nom=$c.equipe_libelle; logo= if($c.structure_logo){"https://media-logos-clubs.ffhandball.fr/128/$([IO.Path]::GetFileNameWithoutExtension($c.structure_logo)).webp"}else{''}
+    place=[int]$c.place; pts=[int]$c.point; j=[int]$c.joue; g=[int]$c.gagne; n=[int]$c.nul; p=[int]$c.perdu
+    bp=[int]$c.butPlus; bc=[int]$c.butMoins; diff=[int]$c.diff; forme=$c.dernieresRencontres
+  }
+}
+function Get-PdfUrl($code){ if(-not $code){return ''}; "https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf" }
+$allMatches = foreach($r in $matches_){
+  [ordered]@{ id=$r.ext_rencontreId; j=[int]$r.journeeNumero; date=$r.date; dom=$r.equipe1Id; ext=$r.equipe2Id
+    domNom=$r.equipe1Libelle; extNom=$r.equipe2Libelle
+    sd= if("$($r.equipe1Score)" -ne ''){[int]$r.equipe1Score}else{$null}; se= if("$($r.equipe2Score)" -ne ''){[int]$r.equipe2Score}else{$null}
+    sdMT= if("$($r.equipe1ScoreMT)" -ne ''){[int]$r.equipe1ScoreMT}else{$null}; seMT= if("$($r.equipe2ScoreMT)" -ne ''){[int]$r.equipe2ScoreMT}else{$null}
+    pdf=(Get-PdfUrl $r.fdmCode); code=$r.fdmCode
+    a1=$r.arbitre1Id; a2=$r.arbitre2Id; n1=$r.arbitre1; n2=$r.arbitre2
+    url="https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32443/poule-190625/rencontre-$($r.ext_rencontreId)/" }
+}
+
+# Reclassement des actions depuis le texte brut (corrige les cellules fusionnées et les tirs "Tir NOM")
+function Get-Side($nn,$P){
+  $hk=@($P.home.PSObject.Properties.Name); $ak=@($P.away.PSObject.Properties.Name)
+  if($hk -contains $nn){ return 'h' }; if($ak -contains $nn){ return 'a' }
+  foreach($k in $hk){ if($nn -and ($k.StartsWith($nn) -or $nn.StartsWith($k))){ return 'h' } }
+  foreach($k in $ak){ if($nn -and ($k.StartsWith($nn) -or $nn.StartsWith($k))){ return 'a' } }
+  $null
+}
+foreach($code in @($parsed.Keys)){
+  $P=$parsed[$code]; $list=New-Object System.Collections.Generic.List[object]
+  foreach($e in @($P.ev)){
+    $raw=($e.raw -replace '\s*\|\s*(Temps|Score|Action|PERIODE \d)\b.*$','').Trim()
+    if($e.t -eq 0 -and ($e.h+$e.a) -gt 1){ continue }   # ligne parasite (score final en 00:00)
+    $ty=$e.ty; $nm=$e.n
+    if($raw -match '^Temps mort (Recevant|Visiteur)'){ $ty='tm' }
+    elseif($raw -match '^Temps mort'){ $ty='autre' }
+    elseif($raw -match '^Tir (?:7m )?non-cadr\S+ (.+)$'){ $ty='tir'; $nm=Normalize $Matches[1] }
+    elseif($raw -match '^Tir (.+)$'){ $ty='tir'; $nm=Normalize $Matches[1] }
+    elseif($raw -match '^But 7m (.+)$'){ $ty='but7'; $nm=Normalize $Matches[1] }
+    elseif($raw -match '^But (.+)$'){ $ty='but'; $nm=Normalize $Matches[1] }
+    elseif($raw -match '^Arr\S+ (?:7m )?(.+)$'){ $ty='arret'; $nm=Normalize $Matches[1] }
+    elseif($raw -match '^2 \| MN (.+)$'){ $ty='2min'; $nm=Normalize $Matches[1] }
+    elseif($raw -match '^Avertissement (.+)$'){ $ty='avert'; $nm=Normalize $Matches[1] }
+    $side= if($ty -eq 'tm'){ $null } else { Get-Side $nm $P }
+    $list.Add([pscustomobject]@{ t=$e.t; h=$e.h; a=$e.a; ty=$ty; s=$side; n=$nm; raw=$raw })
+  }
+  $P.ev=$list.ToArray()
+}
+
+foreach($tid in @($teams.Keys)){
+  $T=$teams[$tid]
+  $scorers=@{}; $keepers=@{}; $pl=@{}; $hist=New-Object System.Collections.Generic.List[object]
+  $seg=@(0..5 | % { [ordered]@{ bp=0; bc=0 } })
+  $sus=[ordered]@{ nb=0; bp=0; bc=0 }; $sup=[ordered]@{ nb=0; bp=0; bc=0 }
+  $tmOwn=[ordered]@{ nb=0; bp=0; bc=0; premierBut=0; minute=0; ecart=0 }; $tmOpp=[ordered]@{ nb=0; bp=0; bc=0; premierBut=0 }
+  $X=[ordered]@{
+    dom=[ordered]@{ mj=0; v=0; n=0; d=0; bp=0; bc=0 }; ext=[ordered]@{ mj=0; v=0; n=0; d=0; bp=0; bc=0 }
+    tMene=0; tEgal=0; tMeneAdv=0
+    mt=[ordered]@{ bp1=0; bc1=0; bp2=0; bc2=0 }
+    pause=[ordered]@{ devant=[ordered]@{v=0;n=0;d=0}; egalite=[ordered]@{v=0;n=0;d=0}; derriere=[ordered]@{v=0;n=0;d=0} }
+    finSerree=[ordered]@{ v=0; n=0; d=0 }
+    premierBut=0
+    tirs=0; buts=0; buts7=0; tirsAdv=0; butsAdv=0; buts7Adv=0; arrets=0
+    buteursParMatch=0
+    deuxMin=0; deuxMinAdv=0; avert=0; disq=0
+    serieMax=0; serieMaxAdv=0; serieMoy=0; serieMoyAdv=0; disetteMoy=0; disetteMax=0
+  }
+  $nbFdm=0
+  foreach($m in ($allMatches | Where-Object { ($_.dom -eq $tid -or $_.ext -eq $tid) -and $_.code -and $parsed.ContainsKey($_.code) })){
+    $P=$parsed[$m.code]; $me= if($m.dom -eq $tid){'h'}else{'a'}; $op= if($me -eq 'h'){'a'}else{'h'}
+    $nbFdm++
+    $ev=@($P.ev)
+    # Résultat et domicile/extérieur
+    $fs= if($me -eq 'h'){$m.sd}else{$m.se}; $fc= if($me -eq 'h'){$m.se}else{$m.sd}
+    $res= if($fs -gt $fc){'v'}elseif($fs -lt $fc){'d'}else{'n'}
+    $loc= if($me -eq 'h'){$X.dom}else{$X.ext}; $loc.mj++; $loc[$res]++; $loc.bp+=$fs; $loc.bc+=$fc
+    # Buts : détermination du marqueur via l'évolution du score (plus fiable que le nom)
+    $prevH=0; $prevA=0; $goals=New-Object System.Collections.Generic.List[object]
+    foreach($e in $ev){
+      if($e.ty -eq 'but' -or $e.ty -eq 'but7'){
+        $side=$e.s
+        if($e.h -gt $prevH){ $side='h' } elseif($e.a -gt $prevA){ $side='a' }
+        $goals.Add([pscustomobject]@{ t=$e.t; s=$side; ty=$e.ty; n=$e.n })
+        if($side -eq $me){
+          if(-not $scorers.ContainsKey($e.n)){ $scorers[$e.n]=[ordered]@{ nom=$e.n; buts=0; b7=0; matchs=@{} } }
+          $scorers[$e.n].buts++; if($e.ty -eq 'but7'){ $scorers[$e.n].b7++ }; $scorers[$e.n].matchs[$m.code]=1
+        }
+      }
+      $prevH=[Math]::Max($prevH,$e.h); $prevA=[Math]::Max($prevA,$e.a)
+      if(($e.ty -eq 'arret' -or $e.ty -eq 'arret7') -and $e.s -eq $me){
+        if(-not $keepers.ContainsKey($e.n)){ $keepers[$e.n]=[ordered]@{ nom=$e.n; arrets=0; a7=0; matchs=@{} } }
+        $keepers[$e.n].arrets++; if($e.ty -eq 'arret7'){ $keepers[$e.n].a7++ }; $keepers[$e.n].matchs[$m.code]=1
+      }
+    }
+    # Temps forts / faibles par tranche de 10 min
+    foreach($g in $goals){ $k=[Math]::Min(5,[Math]::Floor($g.t/600)); if($g.s -eq $me){$seg[$k].bp++}elseif($g.s -eq $op){$seg[$k].bc++} }
+    $win={ param($t0,$dur,$st) foreach($g in $goals){ if($g.t -gt $t0 -and $g.t -le $t0+$dur){ if($g.s -eq $me){$st.bp++}elseif($g.s -eq $op){$st.bc++} } } }
+    $firstAfter={ param($t0,$st) $f=$goals | Where-Object { $_.t -gt $t0 } | Select-Object -First 1; if($f -and $f.s -eq $me){ $st.premierBut++ } }
+    foreach($e in $ev){
+      if($e.ty -eq '2min' -or $e.ty -eq 'disq'){
+        if($e.s -eq $me){ $sus.nb++; & $win $e.t 120 $sus } elseif($e.s -eq $op){ $sup.nb++; & $win $e.t 120 $sup }
+      }
+      if($e.ty -eq 'tm'){
+        $own= ($e.raw -match 'Recevant') -eq ($me -eq 'h')
+        if($own){ $tmOwn.nb++; & $win $e.t 300 $tmOwn; & $firstAfter $e.t $tmOwn
+          $tmOwn.minute+=$e.t/60.0; $tmOwn.ecart+= if($me -eq 'h'){$e.h-$e.a}else{$e.a-$e.h} }
+        else { $tmOpp.nb++; & $win $e.t 300 $tmOpp; & $firstAfter $e.t $tmOpp }
+      }
+      # Tirs, arrêts, discipline
+      if($e.ty -eq 'tir'){ if($e.s -eq $me){$X.tirs++}elseif($e.s -eq $op){$X.tirsAdv++} }
+      if($e.ty -eq 'arret' -and $e.s -eq $me){ $X.arrets++ }
+      if($e.ty -eq '2min'){ if($e.s -eq $me){$X.deuxMin++}elseif($e.s -eq $op){$X.deuxMinAdv++} }
+      if($e.ty -eq 'avert' -and $e.s -eq $me){ $X.avert++ }
+      if($e.ty -eq 'disq' -and $e.s -eq $me){ $X.disq++ }
+    }
+    # Buts, 7m, buteurs différents
+    $scorersMatch=@{}
+    foreach($g in $goals){
+      if($g.s -eq $me){ $X.buts++; if($g.ty -eq 'but7'){$X.buts7++}; $scorersMatch[$g.n]=1 } elseif($g.s -eq $op){ $X.butsAdv++; if($g.ty -eq 'but7'){$X.buts7Adv++} } }
+    $X.buteursParMatch+=$scorersMatch.Count
+    # Stats individuelles (joueurs à surveiller)
+    $ownTM=@($ev | Where-Object { $_.ty -eq 'tm' -and (($_.raw -match 'Recevant') -eq ($me -eq 'h')) } | ForEach-Object { $_.t })
+    $getPl={ param($nm) if(-not $pl.ContainsKey($nm)){ $pl[$nm]=[ordered]@{ nom=$nm; buts=0; b7=0; fin=0; mt1=0; apresTM=0; deuxMin=0; avert=0; mj=@{} } }; $pl[$nm] }
+    foreach($g in $goals){ if($g.s -eq $me -and $g.n){
+      $p_=& $getPl $g.n; $p_.buts++; $p_.mj[$m.code]=1
+      if($g.ty -eq 'but7'){$p_.b7++}; if($g.t -ge 3000){$p_.fin++}; if($g.t -le 1800){$p_.mt1++}
+      foreach($tt in $ownTM){ if($g.t -gt $tt -and $g.t -le $tt+300){ $p_.apresTM++; break } } } }
+    foreach($e in $ev){ if($e.s -eq $me -and $e.n){
+      if($e.ty -eq '2min'){ $p_=& $getPl $e.n; $p_.deuxMin++; $p_.mj[$m.code]=1 }
+      elseif($e.ty -eq 'avert'){ $p_=& $getPl $e.n; $p_.avert++; $p_.mj[$m.code]=1 } } }
+    # Historique du match : effectif présent, buts par joueur, arrêts (pour la forme des joueurs et des gardiens)
+    $roster= if($me -eq 'h'){ @($P.home.PSObject.Properties.Name) } else { @($P.away.PSObject.Properties.Name) }
+    $jm=[ordered]@{}; foreach($nm in $roster){ $jm[$nm]=0 }
+    $bM=0; $baM=0
+    foreach($g in $goals){ if($g.s -eq $me){ $bM++; if($g.n){ if($jm.Contains($g.n)){ $jm[$g.n]++ } else { $jm[$g.n]=1 } } } elseif($g.s -eq $op){ $baM++ } }
+    $arM=@($ev | Where-Object { $_.ty -eq 'arret' -and $_.s -eq $me }).Count
+    # Détail par joueur : [buts 7m, tirs ratés, arrêts, 2 min, avertissements, buts 1re mi-temps, buts 10 dernières min]
+    $dt=@{}; foreach($nm in $roster){ $dt[$nm]=@(0,0,0,0,0,0,0) }
+    foreach($g in $goals){ if($g.s -eq $me -and $g.n){ if(-not $dt.ContainsKey($g.n)){ $dt[$g.n]=@(0,0,0,0,0,0,0) }
+      if($g.ty -eq 'but7'){ $dt[$g.n][0]++ }; if($g.t -le 1800){ $dt[$g.n][5]++ }; if($g.t -ge 3000){ $dt[$g.n][6]++ } } }
+    foreach($e in $ev){ if($e.s -eq $me -and $e.n){ if(-not $dt.ContainsKey($e.n)){ $dt[$e.n]=@(0,0,0,0,0,0,0) }
+      switch($e.ty){ 'tir' { $dt[$e.n][1]++ } 'arret' { $dt[$e.n][2]++ } '2min' { $dt[$e.n][3]++ } 'avert' { $dt[$e.n][4]++ } } } }
+    $numSrc= if($me -eq 'h'){ $P.home } else { $P.away }
+    $nums=[ordered]@{}; foreach($pp in $numSrc.PSObject.Properties){ $nums[$pp.Name]=$pp.Value }
+    $hist.Add([ordered]@{ j=[int]$m.j; adv= if($me -eq 'h'){$m.ext}else{$m.dom}; dom=($me -eq 'h'); sf=$fs; sc=$fc; buts=$bM; butsAdv=$baM; arrets=$arM; joueurs=$jm; detail=$dt; num=$nums })
+    # Déroulé : temps mené, mi-temps, séries, disette, fin de match serrée
+    $sf=0; $sc=0; $last=0; $run=0; $runSide=$null; $mxF=0; $mxC=0; $lastMine=0; $gapMax=0
+    $state={ param($a,$b,$dt) if($a -gt $b){$X.tMene+=$dt}elseif($a -lt $b){$X.tMeneAdv+=$dt}else{$X.tEgal+=$dt} }
+    $ht=$null; $at50=$null; $firstDone=$false
+    foreach($g in ($goals | Sort-Object t)){
+      if($ht -eq $null -and $g.t -gt 1800){ $ht=$sf-$sc }
+      if($at50 -eq $null -and $g.t -gt 3000){ $at50=$sf-$sc }
+      & $state $sf $sc ($g.t-$last); $last=$g.t
+      if(-not $firstDone){ $firstDone=$true; if($g.s -eq $me){$X.premierBut++} }
+      if($g.s -eq $me){ $sf++; if($g.t -le 1800){$X.mt.bp1++}else{$X.mt.bp2++}
+        $gapMax=[Math]::Max($gapMax,$g.t-$lastMine); $lastMine=$g.t
+        if($runSide -eq 'f'){$run++}else{$runSide='f';$run=1}; $mxF=[Math]::Max($mxF,$run) }
+      elseif($g.s -eq $op){ $sc++; if($g.t -le 1800){$X.mt.bc1++}else{$X.mt.bc2++}
+        if($runSide -eq 'c'){$run++}else{$runSide='c';$run=1}; $mxC=[Math]::Max($mxC,$run) }
+    }
+    & $state $sf $sc ([Math]::Max(0,3600-$last))
+    $gapMax=[Math]::Max($gapMax,3600-$lastMine)
+    if($ht -eq $null){ $ht=$sf-$sc }; if($at50 -eq $null){ $at50=$sf-$sc }
+    $pk= if($ht -gt 0){'devant'}elseif($ht -lt 0){'derriere'}else{'egalite'}; $X.pause[$pk][$res]++
+    if([Math]::Abs($at50) -le 3){ $X.finSerree[$res]++ }
+    $X.serieMax=[Math]::Max($X.serieMax,$mxF); $X.serieMaxAdv=[Math]::Max($X.serieMaxAdv,$mxC)
+    $X.serieMoy+=$mxF; $X.serieMoyAdv+=$mxC
+    $X.disetteMoy+=$gapMax/60.0; $X.disetteMax=[Math]::Max($X.disetteMax,[Math]::Round($gapMax/60.0,1))
+  }
+  if($nbFdm){
+    $X.serieMoy=[Math]::Round($X.serieMoy/$nbFdm,1); $X.serieMoyAdv=[Math]::Round($X.serieMoyAdv/$nbFdm,1)
+    $X.disetteMoy=[Math]::Round($X.disetteMoy/$nbFdm,1); $X.buteursParMatch=[Math]::Round($X.buteursParMatch/$nbFdm,1)
+  }
+  if($tmOwn.nb){ $tmOwn.minute=[Math]::Round($tmOwn.minute/$tmOwn.nb,0); $tmOwn.ecart=[Math]::Round($tmOwn.ecart/$tmOwn.nb,1) }
+  $X.tMene=[Math]::Round($X.tMene/60.0); $X.tEgal=[Math]::Round($X.tEgal/60.0); $X.tMeneAdv=[Math]::Round($X.tMeneAdv/60.0)
+  $top=@($scorers.Values | Sort-Object @{e={$_.buts};Descending=$true})
+  $tot=0; foreach($s_ in $top){ $tot+=$s_.buts }
+  $t3=0; foreach($s_ in ($top | Select-Object -First 3)){ $t3+=$s_.buts }
+  $X.partTop1= if($tot){ [Math]::Round(100*$top[0].buts/$tot) } else { 0 }
+  $X.partTop3= if($tot){ [Math]::Round(100*$t3/$tot) } else { 0 }
+  $X.nbButeurs=$scorers.Count
+  $T.nbFdm=$nbFdm
+  $T.buteurs=@($scorers.Values | % { [ordered]@{ nom=$_.nom; buts=$_.buts; b7=$_.b7; mj=$_.matchs.Count } } | Sort-Object @{e={$_.buts};Descending=$true} | Select-Object -First 5)
+  $T.gardiens=@($keepers.Values | % { [ordered]@{ nom=$_.nom; arrets=$_.arrets; a7=$_.a7; mj=$_.matchs.Count } } | Sort-Object @{e={$_.arrets};Descending=$true} | Select-Object -First 3)
+  $T.scouting=[ordered]@{ tranches=$seg; inferiorite=$sus; superiorite=$sup; tmPerso=$tmOwn; tmAdverse=$tmOpp; plus=$X }
+  $T.historique=@($hist | Sort-Object @{e={$_['j']}})
+  $T.joueurs=@($pl.Values | ForEach-Object { [ordered]@{ nom=$_.nom; buts=$_.buts; b7=$_.b7; fin=$_.fin; mt1=$_.mt1; apresTM=$_.apresTM; deuxMin=$_.deuxMin; avert=$_.avert; mj=$_.mj.Count } })
+  # Dernier / prochain match
+  $mine=@($allMatches | Where-Object { $_.dom -eq $tid -or $_.ext -eq $tid } | Sort-Object { $_.j })
+  $T.dernier=($mine | Where-Object { $_.sd -ne $null } | Select-Object -Last 1)
+  $T.prochain=($mine | Where-Object { $_.sd -eq $null } | Select-Object -First 1)
+  # Dernier/prochain des feuilles de chaque équipe déjà renseignés dans matchs
+}
+
+# Infos pratiques (salle, arbitres) des prochains matchs de chaque équipe
+Add-Type -AssemblyName System.Web
+$infos=[ordered]@{}
+$favId=($teams.Values | Where-Object { $_.nom -like '*LEZAY*' } | Select-Object -First 1).id
+$lezayLeft=@($allMatches | Where-Object { $_.sd -eq $null -and ($_.dom -eq $favId -or $_.ext -eq $favId) } | ForEach-Object { $_.id })
+$nextIds=@(@($teams.Values | ForEach-Object { $_.prochain } | Where-Object { $_ } | ForEach-Object { $_.id }) + $lezayLeft | Select-Object -Unique)
+foreach($rid in $nextIds){
+  try {
+    $h=Invoke-Http "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32443/poule-190625/rencontre-$rid/"
+    $get={ param($n) $mm=[regex]::Match($h,"name='competitions---$n' attributes=`"([^`"]*)`""); if($mm.Success){ [Web.HttpUtility]::HtmlDecode($mm.Groups[1].Value) | ConvertFrom-Json } }
+    $s=& $get 'rencontre-salle'; $a=& $get 'rencontre-arbitres'
+    $eq=$s.equipement
+    $infos[$rid]=[ordered]@{
+      salle= if($eq){ (($eq.libelle) -replace '\s+',' ').Trim() } else { '' }
+      adresse= if($eq){ ((("$($eq.rue), $($eq.codePostal) $($eq.ville)") -replace '\s+',' ').Trim(' ',',')) } else { '' }
+      lat= if($eq){ $eq.latitude } else { '' }; lng= if($eq){ $eq.longitude } else { '' }
+      arbitres=@($a.arbitres | Where-Object { $_ })
+    }
+    Start-Sleep -Milliseconds 800
+  } catch { Write-Warning "  infos $rid : $_" }
+}
+
+# Salle habituelle de chaque équipe (lue sur son dernier match à domicile joué), mise en cache
+$sallesFile=Join-Path $cache 'salles.json'
+$salles=@{}; if(Test-Path $sallesFile){ (Get-Content $sallesFile -Raw -Encoding utf8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $salles[$_.Name]=$_.Value } }
+foreach($tid in @($teams.Keys)){
+  if($salles.ContainsKey($tid)){ continue }
+  $hm=$allMatches | Where-Object { $_.dom -eq $tid -and $_.sd -ne $null } | Sort-Object { $_.j } | Select-Object -Last 1
+  if(-not $hm){ continue }
+  try {
+    $h=Invoke-Http "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32443/poule-190625/rencontre-$($hm.id)/"
+    $mm=[regex]::Match($h,"name='competitions---rencontre-salle' attributes=`"([^`"]*)`"")
+    if($mm.Success){ $eq=([Web.HttpUtility]::HtmlDecode($mm.Groups[1].Value) | ConvertFrom-Json).equipement
+      if($eq){ $salles[$tid]=[ordered]@{ salle=(($eq.libelle) -replace '\s+',' ').Trim(); adresse=((("$($eq.rue), $($eq.codePostal) $($eq.ville)") -replace '\s+',' ').Trim(' ',',')); lat=$eq.latitude; lng=$eq.longitude } } }
+    Start-Sleep -Milliseconds 800
+  } catch { Write-Warning "  salle $tid : $_" }
+}
+($salles | ConvertTo-Json -Depth 4) | Out-File $sallesFile -Encoding utf8
+
+# Évaluation des arbitres désignés sur les matchs de Lezay
+$refData=$null
+try { . (Join-Path $Root 'Referees.ps1') } catch { Write-Warning "  arbitres : $_" }
+
+# Vidéos des matchs (playlist YouTube)
+$videos=@()
+try { . (Join-Path $Root 'Videos.ps1') } catch { Write-Warning "  videos : $_" }
+
+$data=[ordered]@{
+  videos=@($videos)
+  arbitres=$refData
+  infos=$infos
+  salles=$salles
+  journees=@($journees | ForEach-Object { [ordered]@{ j=[int]$_.journee_numero; debut=$_.date_debut; fin=$_.date_fin } })
+  maj=(Get-Date).ToString('yyyy-MM-ddTHH:mm:ss')
+  competition='Excellence Régionale Masculine — Poule C'
+  ligue='Ligue Nouvelle-Aquitaine'
+  equipeFavorite=($teams.Values | Where-Object { $_.nom -like '*LEZAY*' } | Select-Object -First 1).id
+  equipes=@($teams.Values | Sort-Object { $_.place })
+  matchs=@($allMatches)
+}
+# Logos : téléchargés localement (l'appli publiée ne peut pas charger d'images externes)
+$site=Join-Path $Root 'site'; $logoDir=Join-Path $site 'logos'; New-Item -ItemType Directory -Force $logoDir | Out-Null
+foreach($T in $data.equipes){
+  if($T.logo){
+    $fn=Split-Path $T.logo -Leaf; $dst=Join-Path $logoDir $fn
+    if(-not (Test-Path $dst)){ Invoke-Http $T.logo $dst; Start-Sleep -Milliseconds 500 }
+    $T.logo = if((Test-Path $dst) -and (Get-Item $dst).Length -gt 200){ "logos/$fn" } else { '' }
+  }
+}
+$json=$data | ConvertTo-Json -Depth 8 -Compress
+[IO.File]::WriteAllText((Join-Path $site 'data.json'), $json, (New-Object Text.UTF8Encoding($false)))
+Write-Host "OK : $($played.Count) matchs joues, $($parsed.Count) feuilles analysees -> site\data.json"

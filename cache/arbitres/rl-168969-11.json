@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386813",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAOHE",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "35",
+        "se":  "19",
+        "a1":  "130957",
+        "a2":  "1797164",
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  "LAMOURET THEO"
+    },
+    {
+        "id":  "2386815",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGAOHG",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "25",
+        "se":  "31",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386816",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGAOHH",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "24",
+        "se":  "35",
+        "a1":  "432395",
+        "a2":  "128449",
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  "DUBOSCQ JULES"
+    },
+    {
+        "id":  "2386817",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGAOHI",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386818",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAOHJ",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "36",
+        "se":  "27",
+        "a1":  "2738473",
+        "a2":  null,
+        "n1":  "SARGNON JULES",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579388",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGMPED",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "2298865",
+        "a2":  "2175115",
+        "n1":  "ZAARAOUI ILYES",
+        "n2":  "RABOTTEAU HUGO"
+    },
+    {
+        "id":  "2579389",
+        "date":  "2026-01-18T14:30:00+01:00",
+        "code":  "VAGMPEE",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "2285748",
+        "a2":  "2123774",
+        "n1":  "PIERRE ALYSON",
+        "n2":  "ZAIA CELIA"
+    },
+    {
+        "id":  "2579390",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGMPEF",
+        "dom":  "ENT. -18 F OBJAT/MEYSSAC",
+        "ext":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

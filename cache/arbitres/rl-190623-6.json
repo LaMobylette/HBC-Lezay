@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645631",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGXXPS",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2645632",
+        "date":  "2026-11-07T18:30:00+01:00",
+        "code":  "WAGRXWW",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "42",
+        "se":  "29",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    },
+    {
+        "id":  "2645633",
+        "date":  "2026-11-07T17:30:00+01:00",
+        "code":  "WAGRXWX",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "41",
+        "se":  "37",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    },
+    {
+        "id":  "2645634",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRXWY",
+        "dom":  "BUROS HB",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  "1434876",
+        "a2":  null,
+        "n1":  "MONREPOS ALICIA",
+        "n2":  null
+    },
+    {
+        "id":  "2645635",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRXWZ",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "LORMONT HB HAUTS DE GARONNE 2",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "1181505",
+        "a2":  "1181512",
+        "n1":  "CEDET VINCENT",
+        "n2":  "CEDET NICOLAS"
+    },
+    {
+        "id":  "2645636",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRXXA",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    }
+]

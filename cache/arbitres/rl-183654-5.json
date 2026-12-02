@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595676",
+        "date":  "2026-03-14T18:45:00+01:00",
+        "code":  "VAGNXMD",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "2745126",
+        "a2":  "2514076",
+        "n1":  "MARTELETTI GABRIEL",
+        "n2":  "REBAUD LUCAS"
+    },
+    {
+        "id":  "2595677",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGNXME",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "2480341",
+        "a2":  "2104223",
+        "n1":  "CRIBIER MAXINE",
+        "n2":  "CRIBIER NATHAN"
+    },
+    {
+        "id":  "2595678",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGOZVA",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "2520187",
+        "a2":  "3244303",
+        "n1":  "OSINSKI LOUIS",
+        "n2":  "FLAMINI NOE"
+    }
+]

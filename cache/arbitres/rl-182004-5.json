@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580065",
+        "date":  "2026-03-07T17:30:00+01:00",
+        "code":  "VAGOXFL",
+        "dom":  "GRANDS LACS HANDBALL  U18",
+        "ext":  "ALJO COGNAC HANDBALL",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2580066",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGOUQA",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ROYAN ST-GEORGES",
+        "sd":  "37",
+        "se":  "23",
+        "a1":  "2939583",
+        "a2":  "3249039",
+        "n1":  "AMBAUD MAEL",
+        "n2":  "PASSILLIER RAPHAEL"
+    },
+    {
+        "id":  "2580067",
+        "date":  "2026-03-07T17:00:00+01:00",
+        "code":  "VAGMQEM",
+        "dom":  "ROCHEFORT 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "41",
+        "se":  "47",
+        "a1":  "296958",
+        "a2":  null,
+        "n1":  "SELIN FLORIAN",
+        "n2":  null
+    }
+]

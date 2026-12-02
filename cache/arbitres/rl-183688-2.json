@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595757",
+        "date":  "2026-02-08T14:00:00+01:00",
+        "code":  "VAGNXPG",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "30",
+        "se":  "39",
+        "a1":  "1620384",
+        "a2":  "1815615",
+        "n1":  "TOURAUD LUCAS",
+        "n2":  "VILLARS LUCAS"
+    },
+    {
+        "id":  "2595758",
+        "date":  "2026-02-21T14:30:00+01:00",
+        "code":  "VAGOCOG",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "31",
+        "se":  "40",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2595759",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGNXPI",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "298127",
+        "a2":  null,
+        "n1":  "TROUVE JULIEN",
+        "n2":  null
+    }
+]

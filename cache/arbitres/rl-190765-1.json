@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643542",
+        "date":  "2026-09-12T17:30:00+02:00",
+        "code":  "WAGRUTP",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "ext":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "sd":  "38",
+        "se":  "35",
+        "a1":  "2962410",
+        "a2":  "2719744",
+        "n1":  "IMBERTIE ENZO",
+        "n2":  "HUTEAU ALEXANDRE"
+    },
+    {
+        "id":  "2643543",
+        "date":  "2026-09-12T17:00:00+02:00",
+        "code":  "WAGRUTQ",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "sd":  "25",
+        "se":  "36",
+        "a1":  "2292211",
+        "a2":  null,
+        "n1":  "KILIC MAYLIS",
+        "n2":  null
+    },
+    {
+        "id":  "2643544",
+        "date":  "2026-09-12T17:00:00+02:00",
+        "code":  "WAGRUTR",
+        "dom":  "ASSON SPORTS",
+        "ext":  "US TYROSSE",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2643545",
+        "date":  "2026-09-12T18:30:00+02:00",
+        "code":  "WAGRUTS",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "724505",
+        "a2":  null,
+        "n1":  "MORTELECQ ALDERIC",
+        "n2":  null
+    }
+]

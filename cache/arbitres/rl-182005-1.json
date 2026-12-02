@@ -1,0 +1,28 @@
+﻿[
+    {
+        "id":  "2580083",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGMQFC",
+        "dom":  "US COUHE HB",
+        "ext":  "MIGNALOUX BEAUVOIR 1",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "2331334",
+        "a2":  null,
+        "n1":  "BALITEAU ANTONIN",
+        "n2":  null
+    },
+    {
+        "id":  "2580084",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMQFD",
+        "dom":  "THOUARS",
+        "ext":  "RT ENT. CHAURAY LC",
+        "sd":  "44",
+        "se":  "43",
+        "a1":  "1852672",
+        "a2":  null,
+        "n1":  "REIGNAULT MATHEO",
+        "n2":  null
+    }
+]

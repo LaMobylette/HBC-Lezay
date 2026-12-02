@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387113",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAOSS",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2387114",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAOST",
+        "dom":  "PE2M HB",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "37",
+        "se":  "21",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387115",
+        "date":  "2026-03-15T15:00:00+01:00",
+        "code":  "VAGAOSU",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "1167353",
+        "a2":  "959241",
+        "n1":  "OUDARD CORANTIN",
+        "n2":  "JOYEUX CLEMENT"
+    },
+    {
+        "id":  "2387116",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGAOSV",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "318953",
+        "a2":  "134945",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "MUZICA MARINE"
+    },
+    {
+        "id":  "2387117",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAOSW",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    }
+]

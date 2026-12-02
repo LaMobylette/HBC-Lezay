@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720392",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWIXV",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "3414263",
+        "a2":  null,
+        "n1":  "DUPONT ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2720393",
+        "date":  "2026-10-03T15:00:00+02:00",
+        "code":  "WAGWIXW",
+        "dom":  "AL AGEN HB",
+        "ext":  "LEOGNAN - TALENCE (U17F)",
+        "sd":  "36",
+        "se":  "33",
+        "a1":  "2139811",
+        "a2":  "2606925",
+        "n1":  "ANDRAC CLEMENT",
+        "n2":  "CAZEAU LEO"
+    },
+    {
+        "id":  "2720394",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWNJZ",
+        "dom":  "ST LOUBES HB",
+        "ext":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "sd":  "29",
+        "se":  "21",
+        "a1":  "3327149",
+        "a2":  "2052828",
+        "n1":  "FLAMENT--GORSE MATTHYS",
+        "n2":  "CORFEC LOUIS"
+    }
+]

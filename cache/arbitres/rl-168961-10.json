@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385487",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGKSAQ",
+        "dom":  "PANA LOISIRS",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385488",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGAMIF",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "23",
+        "se":  "30",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385489",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGFNLZ",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "2102341",
+        "a2":  "2068084",
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  "MONLLOR LEO"
+    },
+    {
+        "id":  "2385490",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMIH",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2385491",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAMII",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2385492",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGAMIJ",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "BIARD HBC",
+        "sd":  "28",
+        "se":  "37",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    }
+]

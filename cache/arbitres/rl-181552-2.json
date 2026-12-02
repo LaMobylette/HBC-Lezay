@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579271",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMOZP",
+        "dom":  "ASSON SPORTS",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "22",
+        "se":  "31",
+        "a1":  "3035945",
+        "a2":  null,
+        "n1":  "SOLIGNAC YOURI",
+        "n2":  null
+    },
+    {
+        "id":  "2579272",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGMOZQ",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "1167353",
+        "a2":  null,
+        "n1":  "OUDARD CORANTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579273",
+        "date":  "2026-01-24T18:30:00+01:00",
+        "code":  "VAGMOZR",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    }
+]

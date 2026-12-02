@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645643",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRXXH",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2645644",
+        "date":  "2026-11-28T20:45:00+01:00",
+        "code":  "WAGRXXI",
+        "dom":  "BUROS HB",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2645645",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGRXXJ",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "LORMONT HB HAUTS DE GARONNE 2",
+        "sd":  "40",
+        "se":  "23",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2645646",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGRXXK",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "1652890",
+        "a2":  "2534686",
+        "n1":  "LOPEZ PACO",
+        "n2":  "BAILLET MAXIME"
+    },
+    {
+        "id":  "2645647",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAHBKMF",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645648",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRXXM",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    }
+]

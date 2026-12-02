@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386292",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGANND",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2386293",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGANNE",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "32",
+        "se":  "18",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386294",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGANNF",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "50",
+        "se":  "15",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386295",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGANNG",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386296",
+        "date":  "2026-01-25T16:30:00+01:00",
+        "code":  "VAGANNH",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    }
+]

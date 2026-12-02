@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385373",
+        "date":  "2026-01-31T20:30:00+01:00",
+        "code":  "VAGAMDU",
+        "dom":  "HBC OLORON",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "133044",
+        "a2":  "401852",
+        "n1":  "BOULY ELHORIE",
+        "n2":  "BRUNE--BARGUES THEO"
+    },
+    {
+        "id":  "2385374",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMDV",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    },
+    {
+        "id":  "2385375",
+        "date":  "2026-01-31T20:30:00+01:00",
+        "code":  "VAGAMDW",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "39",
+        "se":  "28",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385376",
+        "date":  "2026-01-31T20:30:00+01:00",
+        "code":  "VAGAMDX",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385377",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAMDY",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385378",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGAMDZ",
+        "dom":  "CANEJAN HBC",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "22",
+        "se":  "18",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    }
+]

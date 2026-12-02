@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643610",
+        "date":  "2026-10-03T16:30:00+02:00",
+        "code":  "WAGRUWF",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "3350627",
+        "a2":  "2502225",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "GUY VALENTIN"
+    },
+    {
+        "id":  "2643611",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRUWG",
+        "dom":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "ext":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "sd":  "32",
+        "se":  "22",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    },
+    {
+        "id":  "2643612",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRUWH",
+        "dom":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "21",
+        "se":  "34",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    },
+    {
+        "id":  "2643613",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRUWI",
+        "dom":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "ext":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "2141595",
+        "a2":  "2133057",
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  "OXOBY JULES"
+    }
+]

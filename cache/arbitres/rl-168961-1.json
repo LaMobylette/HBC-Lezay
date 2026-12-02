@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385433",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAMGC",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "36",
+        "se":  "36",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385434",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAMGD",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "134553",
+        "a2":  null,
+        "n1":  "DUPEY ELISE",
+        "n2":  null
+    },
+    {
+        "id":  "2385435",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGAMGE",
+        "dom":  "PANA LOISIRS",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2385436",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGAMGF",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "23",
+        "se":  "42",
+        "a1":  "299075",
+        "a2":  "298997",
+        "n1":  "PRAUD WILLY",
+        "n2":  "DE SOUSA OLIVIER"
+    },
+    {
+        "id":  "2385437",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGAMGG",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "BIARD HBC",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2385438",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGAMGH",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    }
+]

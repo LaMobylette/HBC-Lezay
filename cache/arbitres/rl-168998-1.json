@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385961",
+        "date":  "2025-09-13T21:30:00+02:00",
+        "code":  "VAGANAK",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "23",
+        "se":  "33",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2385962",
+        "date":  "2025-09-13T19:30:00+02:00",
+        "code":  "VAGANAL",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385963",
+        "date":  "2025-09-14T14:00:00+02:00",
+        "code":  "VAGANAM",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385964",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGEBXW",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "739585",
+        "a2":  "297198",
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  "ANTOINE JEAN-FRANCOIS"
+    },
+    {
+        "id":  "2385965",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGANAO",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "1354972",
+        "a2":  "2278823",
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  "GAILLARD CHLOE"
+    },
+    {
+        "id":  "2385966",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGCHSH",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    }
+]

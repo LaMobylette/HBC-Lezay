@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466218",
+        "date":  "2025-11-16T14:00:00+01:00",
+        "code":  "VAGFGWH",
+        "dom":  "2 PAM",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "28",
+        "se":  "41",
+        "a1":  "2753539",
+        "a2":  "2293673",
+        "n1":  "MATEUS RUDY",
+        "n2":  "PENICHOUX SACHA"
+    },
+    {
+        "id":  "2466219",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGIHNL",
+        "dom":  "HB EULALIEN",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "3244470",
+        "a2":  "2284472",
+        "n1":  "LANDAIS CLEMENCE",
+        "n2":  "QUEVAL--QUIGNON NOA"
+    },
+    {
+        "id":  "2466220",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGFGWJ",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "32",
+        "se":  "39",
+        "a1":  "3330878",
+        "a2":  "2512778",
+        "n1":  "AMATHIEU MAXIME",
+        "n2":  "MAURANGE CYPRIEN"
+    }
+]

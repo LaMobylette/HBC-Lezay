@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466047",
+        "date":  "2025-12-14T14:00:00+01:00",
+        "code":  "VAGFGPN",
+        "dom":  "AL AGEN HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "23",
+        "se":  "39",
+        "a1":  "2944147",
+        "a2":  null,
+        "n1":  "HENNEBELLE NOA",
+        "n2":  null
+    },
+    {
+        "id":  "2466048",
+        "date":  "2025-12-14T15:45:00+01:00",
+        "code":  "VAGFGPO",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "PE2M HB",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2466049",
+        "date":  "2025-12-14T14:00:00+01:00",
+        "code":  "VAGFGPP",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "36",
+        "se":  "16",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    }
+]

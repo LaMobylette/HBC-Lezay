@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453515",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGEMOI",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2453516",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGEMOJ",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "44",
+        "se":  "22",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    },
+    {
+        "id":  "2453517",
+        "date":  "2025-10-05T15:00:00+02:00",
+        "code":  "VAGEMOK",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "36",
+        "se":  "41",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    }
+]

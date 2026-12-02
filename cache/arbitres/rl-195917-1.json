@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720565",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGWNSY",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  "2825415",
+        "a2":  "3422166",
+        "n1":  "GLORON-AVOGE ANDRES",
+        "n2":  "PUBERT CLEMENT"
+    },
+    {
+        "id":  "2720566",
+        "date":  "2026-09-26T15:30:00+02:00",
+        "code":  "WAGWJEP",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "AL AGEN HB",
+        "sd":  "47",
+        "se":  "11",
+        "a1":  "2287944",
+        "a2":  null,
+        "n1":  "USCHE ELISE",
+        "n2":  null
+    },
+    {
+        "id":  "2720567",
+        "date":  "2026-09-26T16:30:00+02:00",
+        "code":  "WAGWJEQ",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "56",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

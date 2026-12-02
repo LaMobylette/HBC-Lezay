@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386039",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGANDK",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386040",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGANDL",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "42",
+        "se":  "26",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386041",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGANDM",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  null,
+        "a2":  "218868",
+        "n1":  null,
+        "n2":  "LANGENBACH GREGORY"
+    },
+    {
+        "id":  "2386042",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGANDN",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "1162315",
+        "a2":  "2266944",
+        "n1":  "SARREAU TOM",
+        "n2":  "KIMMOUN LUCAS"
+    },
+    {
+        "id":  "2386043",
+        "date":  "2026-02-07T20:30:00+01:00",
+        "code":  "VAGANDO",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2386044",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGNWJB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    }
+]

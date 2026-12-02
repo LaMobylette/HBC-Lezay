@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720434",
+        "date":  "2026-11-15T11:00:00+01:00",
+        "code":  "WAGWIZL",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "1664133",
+        "a2":  "3512012",
+        "n1":  "TOURNOU TIMEO",
+        "n2":  "MANCEL MAHE"
+    },
+    {
+        "id":  "2720435",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAGWIZM",
+        "dom":  "PE2M HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "19",
+        "se":  "45",
+        "a1":  "3365292",
+        "a2":  "3354340",
+        "n1":  "CHASSAGNE MARIUS",
+        "n2":  "TZVETKOVITCH LUKA"
+    },
+    {
+        "id":  "2720436",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGWIZN",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "3585674",
+        "a2":  null,
+        "n1":  "KRUPNIK TIANA",
+        "n2":  null
+    }
+]

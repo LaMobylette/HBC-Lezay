@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385595",
+        "date":  "2025-11-08T20:00:00+01:00",
+        "code":  "VAGAMMI",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385596",
+        "date":  "2025-11-08T18:45:00+01:00",
+        "code":  "VAGAMMJ",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "PE2M HB",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2385597",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMMK",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "CANEJAN HBC",
+        "sd":  "22",
+        "se":  "20",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2385600",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGAMMN",
+        "dom":  "LESCAR HB",
+        "ext":  "BORDES SPORTS 2",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    }
+]

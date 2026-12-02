@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386471",
+        "date":  "2026-04-25T20:00:00+02:00",
+        "code":  "VAGPSQF",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "16",
+        "se":  "32",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386472",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGANUB",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "20",
+        "se":  "38",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386473",
+        "date":  "2026-04-25T19:30:00+02:00",
+        "code":  "VAGANUC",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "41",
+        "se":  "34",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386475",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGANUE",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386476",
+        "date":  "2026-04-25T20:00:00+02:00",
+        "code":  "VAGANUF",
+        "dom":  "AL AGEN HB",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    }
+]

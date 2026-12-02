@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645769",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGYIKG",
+        "dom":  "PANA LOISIRS",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "19",
+        "se":  "38",
+        "a1":  "218062",
+        "a2":  null,
+        "n1":  "DOMENZI LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645770",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAHAFNW",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "38",
+        "se":  "30",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2645771",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRYCF",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2645772",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGRYCG",
+        "dom":  "STADE PESSACAIS UNION CLUB HB 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "25",
+        "se":  "36",
+        "a1":  "251454",
+        "a2":  null,
+        "n1":  "LAUTOUR ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645773",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRYCH",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645774",
+        "date":  "2026-11-14T18:00:00+01:00",
+        "code":  "WAGRYCI",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    }
+]

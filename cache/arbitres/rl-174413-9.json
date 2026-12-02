@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466107",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGFGRV",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "44",
+        "se":  "43",
+        "a1":  "2791870",
+        "a2":  "2791877",
+        "n1":  "COLIN ANTONIN",
+        "n2":  "COLIN CLEMENT"
+    },
+    {
+        "id":  "2466108",
+        "date":  "2025-12-13T16:30:00+01:00",
+        "code":  "VAGJTPR",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "36",
+        "se":  "42",
+        "a1":  "1621329",
+        "a2":  "1659016",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "MESSELOT DORIAN"
+    },
+    {
+        "id":  "2466109",
+        "date":  "2025-12-14T14:00:00+01:00",
+        "code":  "VAGKAHS",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "42",
+        "se":  "17",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647568",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSATK",
+        "dom":  "AS LA SOUTERRAINE HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647569",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGSATL",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "297177",
+        "a2":  "138551",
+        "n1":  "RENAUD DAVID",
+        "n2":  "BOY SANDRINE"
+    },
+    {
+        "id":  "2647570",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSATM",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "32",
+        "se":  "20",
+        "a1":  "379934",
+        "a2":  null,
+        "n1":  "MARCINIAK ANTOINE",
+        "n2":  null
+    },
+    {
+        "id":  "2647571",
+        "date":  "2026-11-28T20:45:00+01:00",
+        "code":  "WAGSATN",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "sd":  "35",
+        "se":  "21",
+        "a1":  "2103201",
+        "a2":  "2950783",
+        "n1":  "DEPARIS HUGO",
+        "n2":  "AUDIDIER MATHIS"
+    },
+    {
+        "id":  "2647573",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSATP",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "NIORT HB SOUCHEEN 3",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    }
+]

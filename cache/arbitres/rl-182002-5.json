@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580035",
+        "date":  "2026-03-07T16:00:00+01:00",
+        "code":  "VAGMQDG",
+        "dom":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "2353200",
+        "a2":  "3336969",
+        "n1":  "GOUDONNET BAPTISTE",
+        "n2":  "LABROT CLARA"
+    },
+    {
+        "id":  "2580036",
+        "date":  "2026-04-19T16:00:00+02:00",
+        "code":  "VAGPNCV",
+        "dom":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "ext":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "sd":  "38",
+        "se":  "32",
+        "a1":  "2284472",
+        "a2":  null,
+        "n1":  "QUEVAL--QUIGNON NOA",
+        "n2":  null
+    },
+    {
+        "id":  "2580037",
+        "date":  "2026-03-08T14:00:00+01:00",
+        "code":  "VAGMQDI",
+        "dom":  "VILLEBOIS HANDBALLL",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "29",
+        "se":  "37",
+        "a1":  "2505343",
+        "a2":  null,
+        "n1":  "BINCHET ARTHUR",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386759",
+        "date":  "2025-09-20T20:00:00+02:00",
+        "code":  "VAGAOFC",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386761",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOFE",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386762",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOFF",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386763",
+        "date":  "2025-09-20T20:30:00+02:00",
+        "code":  "VAGAOFG",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "1401070",
+        "a2":  "122524",
+        "n1":  "WATSON ANDREW",
+        "n2":  "ABRICHE MORADE"
+    },
+    {
+        "id":  "2386764",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOFH",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "35",
+        "se":  "43",
+        "a1":  "318953",
+        "a2":  "134945",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "MUZICA MARINE"
+    }
+]

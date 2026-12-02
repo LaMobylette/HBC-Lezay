@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579424",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMPFN",
+        "dom":  "RUFFEC",
+        "ext":  "AUNIS 2",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "587408",
+        "a2":  null,
+        "n1":  "DESSALES ANNE",
+        "n2":  null
+    },
+    {
+        "id":  "2579425",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMPFO",
+        "dom":  "OLERON U18F",
+        "ext":  "ACH",
+        "sd":  "35",
+        "se":  "38",
+        "a1":  "184790",
+        "a2":  null,
+        "n1":  "DAUTRICHE ADRIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2579426",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGNFAB",
+        "dom":  "HANDBALL MOTHAIS",
+        "ext":  "BRUGES 33 HANDBALL 1",
+        "sd":  "17",
+        "se":  "36",
+        "a1":  null,
+        "a2":  "2358285",
+        "n1":  null,
+        "n2":  "SILLON PRUNE"
+    }
+]

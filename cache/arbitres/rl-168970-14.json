@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386963",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOMY",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386964",
+        "date":  "2026-02-07T17:30:00+01:00",
+        "code":  "VAGCSSG",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386966",
+        "date":  "2026-02-07T20:30:00+01:00",
+        "code":  "VAGAONB",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386967",
+        "date":  "2026-02-07T20:00:00+01:00",
+        "code":  "VAGAONC",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "2757839",
+        "a2":  "2927985",
+        "n1":  "LARRAMENDY EMMA",
+        "n2":  "LARRODE MARIE"
+    },
+    {
+        "id":  "2386968",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOND",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "1336018",
+        "a2":  null,
+        "n1":  "CORDE LOGAN",
+        "n2":  null
+    }
+]

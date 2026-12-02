@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466020",
+        "date":  "2026-01-17T16:45:00+01:00",
+        "code":  "VAGFGOM",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "HBC OLORON",
+        "sd":  "24",
+        "se":  "42",
+        "a1":  "2154603",
+        "a2":  null,
+        "n1":  "MAITRE NOAN",
+        "n2":  null
+    },
+    {
+        "id":  "2466021",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGFGON",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "1242300",
+        "a2":  null,
+        "n1":  "FISCHER COLINO RAPHAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2466022",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGFGOO",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "26",
+        "se":  "41",
+        "a1":  "2280268",
+        "a2":  null,
+        "n1":  "LENOIR CORENTIN",
+        "n2":  null
+    }
+]

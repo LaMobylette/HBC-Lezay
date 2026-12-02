@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453557",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGEMPY",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2453558",
+        "date":  "2025-11-15T16:30:00+01:00",
+        "code":  "VAGEMPZ",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2453559",
+        "date":  "2025-11-15T19:30:00+01:00",
+        "code":  "VAGEMQA",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "23",
+        "se":  "36",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    }
+]

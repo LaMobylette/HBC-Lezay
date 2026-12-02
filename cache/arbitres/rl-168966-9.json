@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386405",
+        "date":  "2025-12-06T18:30:00+01:00",
+        "code":  "VAGANRM",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "38",
+        "se":  "12",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2386406",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGANRN",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "41",
+        "se":  "28",
+        "a1":  "1365834",
+        "a2":  null,
+        "n1":  "NAUD TIPHENE",
+        "n2":  null
+    },
+    {
+        "id":  "2386407",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGANRO",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "35",
+        "se":  "19",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2386409",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGANRQ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386410",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGANRR",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466143",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGFGTF",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2466144",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGFGTG",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "38",
+        "se":  "40",
+        "a1":  "2520084",
+        "a2":  "3350627",
+        "n1":  "YVEN AMAURY",
+        "n2":  "FONDACCI HUGO"
+    },
+    {
+        "id":  "2466145",
+        "date":  "2025-09-27T17:00:00+02:00",
+        "code":  "VAGFGTH",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "35",
+        "se":  "17",
+        "a1":  "1158947",
+        "a2":  null,
+        "n1":  "DELAGE MATHIS",
+        "n2":  null
+    }
+]

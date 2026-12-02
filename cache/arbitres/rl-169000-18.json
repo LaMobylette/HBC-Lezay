@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385799",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAMUE",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "18",
+        "se":  "24",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2385800",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGOVFB",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "29",
+        "se":  "21",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    },
+    {
+        "id":  "2385801",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAMUG",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "BIARD HBC",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2385802",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGCYYZ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "16",
+        "se":  "30",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2385803",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGAMUI",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645123",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGRXDA",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "38",
+        "se":  "30",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2645124",
+        "date":  "2026-11-14T20:00:00+01:00",
+        "code":  "WAGZLVC",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2645125",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRXDC",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "LESCAR HB",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "134945",
+        "a2":  "318953",
+        "n1":  "MUZICA MARINE",
+        "n2":  "FOURQUET ELODIE"
+    },
+    {
+        "id":  "2645126",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAGRXDD",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2645127",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRXDE",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "25",
+        "se":  "38",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645128",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAGRXDF",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "US TYROSSE",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    }
+]

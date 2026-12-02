@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386609",
+        "date":  "2026-05-09T19:00:00+02:00",
+        "code":  "VAGPHKY",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "26",
+        "se":  "27",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386610",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANZJ",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "21",
+        "se":  "42",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386612",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGANZL",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "23",
+        "se":  "46",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2386613",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGANZM",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "1914363",
+        "a2":  null,
+        "n1":  "MONTHARU FLORENT",
+        "n2":  null
+    }
+]

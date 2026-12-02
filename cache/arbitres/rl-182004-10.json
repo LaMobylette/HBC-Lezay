@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580080",
+        "date":  "2026-05-24T15:00:00+02:00",
+        "code":  "VAGPNPD",
+        "dom":  "GRANDS LACS HANDBALL  U18",
+        "ext":  "ALJO COGNAC HANDBALL",
+        "sd":  "48",
+        "se":  "35",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2580081",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGPXTA",
+        "dom":  "ROYAN ST-GEORGES",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "24",
+        "se":  "47",
+        "a1":  "374288",
+        "a2":  null,
+        "n1":  "DE SOUSA STEPHANIE",
+        "n2":  null
+    },
+    {
+        "id":  "2580082",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGMQFB",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ROCHEFORT 2",
+        "sd":  "49",
+        "se":  "41",
+        "a1":  "2285748",
+        "a2":  "2123774",
+        "n1":  "PIERRE ALYSON",
+        "n2":  "ZAIA CELIA"
+    }
+]

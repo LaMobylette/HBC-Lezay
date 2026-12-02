@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579397",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGMPEM",
+        "dom":  "ENT. -18 F OBJAT/MEYSSAC",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "16",
+        "se":  "21",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579398",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGMPEN",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "sd":  "37",
+        "se":  "22",
+        "a1":  "3365292",
+        "a2":  "3354340",
+        "n1":  "CHASSAGNE MARIUS",
+        "n2":  "TZVETKOVITCH LUKA"
+    },
+    {
+        "id":  "2579399",
+        "date":  "2026-02-28T16:15:00+01:00",
+        "code":  "VAGMPEO",
+        "dom":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "3258829",
+        "a2":  "3490970",
+        "n1":  "MALTEZ TEIXEIRA LORIS",
+        "n2":  "SAINTMARTIN SASHA"
+    }
+]

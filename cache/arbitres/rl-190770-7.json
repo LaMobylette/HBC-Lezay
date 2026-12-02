@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647430",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAHAFNV",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647431",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGSAOD",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "ext":  "ASPOM BEGLES HB 3",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2647432",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGSAOE",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    },
+    {
+        "id":  "2647433",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSAOF",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "PE2M HB",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2647434",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSAOG",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "28",
+        "se":  "17",
+        "a1":  "296987",
+        "a2":  null,
+        "n1":  "PAQUET ERIC",
+        "n2":  null
+    }
+]

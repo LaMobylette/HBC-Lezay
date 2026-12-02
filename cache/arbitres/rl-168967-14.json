@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386567",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGANXS",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "28",
+        "se":  "22",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386570",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGANXV",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386571",
+        "date":  "2026-02-06T21:00:00+01:00",
+        "code":  "VAGNPSS",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "28",
+        "se":  "41",
+        "a1":  "767885",
+        "a2":  "300612",
+        "n1":  "DAZET PIERRE",
+        "n2":  "BOUHOURS CLEMENT"
+    },
+    {
+        "id":  "2386572",
+        "date":  "2026-02-08T16:00:00+01:00",
+        "code":  "VAGANXX",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "18",
+        "se":  "18",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    }
+]

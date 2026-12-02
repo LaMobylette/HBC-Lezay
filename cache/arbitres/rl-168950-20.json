@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385283",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAMAI",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "1338473",
+        "a2":  "2292985",
+        "n1":  "FERRANDON MATHIS",
+        "n2":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO"
+    },
+    {
+        "id":  "2385284",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGAMAJ",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "COGNAC ALJO",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  null,
+        "a2":  "218745",
+        "n1":  null,
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2385285",
+        "date":  "2026-04-25T19:30:00+02:00",
+        "code":  "VAGAMAK",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385287",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAMAM",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "38",
+        "se":  "19",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385288",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGAMAN",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "42",
+        "se":  "14",
+        "a1":  "825637",
+        "a2":  null,
+        "n1":  "BARBEAU AXEL",
+        "n2":  null
+    }
+]

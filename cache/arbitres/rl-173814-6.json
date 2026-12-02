@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453554",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGEMPV",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "22",
+        "se":  "19",
+        "a1":  "3269709",
+        "a2":  "1889950",
+        "n1":  "BODEY LOIC",
+        "n2":  "GUERIN FLORIAN"
+    },
+    {
+        "id":  "2453555",
+        "date":  "2025-11-09T14:30:00+01:00",
+        "code":  "VAGEMPW",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2453556",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGIAYS",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "19",
+        "se":  "26",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    }
+]

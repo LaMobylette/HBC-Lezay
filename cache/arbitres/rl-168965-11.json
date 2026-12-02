@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386285",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGANMW",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "39",
+        "se":  "15",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386287",
+        "date":  "2026-01-17T18:45:00+01:00",
+        "code":  "VAGANMY",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "39",
+        "se":  "22",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386288",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGANMZ",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "38",
+        "se":  "17",
+        "a1":  "1434876",
+        "a2":  "1150860",
+        "n1":  "MONREPOS ALICIA",
+        "n2":  "GALAND ELSA"
+    },
+    {
+        "id":  "2386289",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGANNA",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "41",
+        "se":  "17",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386290",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGANNB",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "2757839",
+        "a2":  "2927985",
+        "n1":  "LARRAMENDY EMMA",
+        "n2":  "LARRODE MARIE"
+    }
+]

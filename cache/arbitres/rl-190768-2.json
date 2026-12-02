@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647136",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGTOPJ",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "21",
+        "se":  "28",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2647138",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSACW",
+        "dom":  "MIMIZAN HANDBALL CLUB",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "25",
+        "se":  "38",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "GONCALVES MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2647139",
+        "date":  "2026-09-26T20:00:00+02:00",
+        "code":  "WAGWXEC",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "34",
+        "se":  "39",
+        "a1":  "1389105",
+        "a2":  null,
+        "n1":  "JUMBOU--LABARTHETTE LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647140",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGSACY",
+        "dom":  "LESCAR HB",
+        "ext":  "HANDBALL BRAX 2",
+        "sd":  "21",
+        "se":  "16",
+        "a1":  "130957",
+        "a2":  null,
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647141",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSACZ",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "20",
+        "se":  "37",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385764",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMSV",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    },
+    {
+        "id":  "2385765",
+        "date":  "2026-01-24T18:00:00+01:00",
+        "code":  "VAGAMSW",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2385766",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAMSX",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "27",
+        "se":  "19",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2385767",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMSY",
+        "dom":  "BIARD HBC",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "37",
+        "se":  "16",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    },
+    {
+        "id":  "2385768",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMSZ",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "20",
+        "se":  "25",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

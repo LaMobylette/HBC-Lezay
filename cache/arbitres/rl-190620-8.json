@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648096",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGSBNS",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2648097",
+        "date":  "2026-11-28T18:00:00+01:00",
+        "code":  "WAGSBNT",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "34",
+        "se":  "8",
+        "a1":  "745690",
+        "a2":  null,
+        "n1":  "RADUREAU THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2648098",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAHALTL",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2648099",
+        "date":  "2026-11-28T18:45:00+01:00",
+        "code":  "WAGSBNV",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2648101",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSBNX",
+        "dom":  "BIARD HBC 2",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "35",
+        "se":  "19",
+        "a1":  "1158427",
+        "a2":  null,
+        "n1":  "RAUD ELLIOT",
+        "n2":  null
+    }
+]

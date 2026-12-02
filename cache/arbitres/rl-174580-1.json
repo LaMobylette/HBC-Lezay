@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466203",
+        "date":  "2025-09-27T16:00:00+02:00",
+        "code":  "VAGFGVS",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "2 PAM",
+        "sd":  "40",
+        "se":  "16",
+        "a1":  "2483192",
+        "a2":  "1369530",
+        "n1":  "BOUCHON ENZO",
+        "n2":  "DIEZ RAFAEL"
+    },
+    {
+        "id":  "2466204",
+        "date":  "2025-09-27T14:00:00+02:00",
+        "code":  "VAGFGVT",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "HB EULALIEN",
+        "sd":  "34",
+        "se":  "36",
+        "a1":  "3692934",
+        "a2":  "2309313",
+        "n1":  "MARCOUX ENZO",
+        "n2":  "COUSIN BENJAMIN"
+    },
+    {
+        "id":  "2466205",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGFWYP",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "41",
+        "se":  "36",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    }
+]

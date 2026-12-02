@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385991",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANBO",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "739585",
+        "a2":  "297198",
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  "ANTOINE JEAN-FRANCOIS"
+    },
+    {
+        "id":  "2385992",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGANBP",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    },
+    {
+        "id":  "2385993",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANBQ",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2066572",
+        "a2":  null,
+        "n1":  "SIMIER MANON",
+        "n2":  null
+    },
+    {
+        "id":  "2385994",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGANBR",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    },
+    {
+        "id":  "2385995",
+        "date":  "2025-11-08T20:00:00+01:00",
+        "code":  "VAGANBS",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385996",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGANBT",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "50",
+        "se":  "25",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    }
+]

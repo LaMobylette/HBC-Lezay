@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645237",
+        "date":  "2026-10-10T20:00:00+02:00",
+        "code":  "WAGRXHK",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "PALAIS - AMBAZAC (PRN F)",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    },
+    {
+        "id":  "2645238",
+        "date":  "2026-10-10T18:30:00+02:00",
+        "code":  "WAGRXHL",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MICHEL MAREKS"
+    },
+    {
+        "id":  "2645239",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRXHM",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  null,
+        "a2":  "296987",
+        "n1":  null,
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2645240",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRXHN",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2645241",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGRXHO",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "sd":  "38",
+        "se":  "19",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2645242",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRXHP",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "50",
+        "se":  "29",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    }
+]

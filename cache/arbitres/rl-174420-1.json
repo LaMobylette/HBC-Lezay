@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2465993",
+        "date":  "2025-09-27T16:00:00+02:00",
+        "code":  "VAGFXCR",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "32",
+        "se":  "46",
+        "a1":  "2527927",
+        "a2":  "2085410",
+        "n1":  "LAFOSSE NINO",
+        "n2":  "PRECLIN TEOFIL"
+    },
+    {
+        "id":  "2465994",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGFGNM",
+        "dom":  "HBC OLORON",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "21",
+        "se":  "36",
+        "a1":  "2265979",
+        "a2":  null,
+        "n1":  "BAUER LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2465995",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGFGNN",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "16",
+        "se":  "38",
+        "a1":  "1855307",
+        "a2":  "2925670",
+        "n1":  "MICQ-JOUANDE AMAIA",
+        "n2":  "MIRANDE-LAMANE ROMANE"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580008",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGMQCF",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "39",
+        "se":  "18",
+        "a1":  "2878165",
+        "a2":  "2363163",
+        "n1":  "FONTANEAU AMBRE",
+        "n2":  "VERGARA LILOU"
+    },
+    {
+        "id":  "2580009",
+        "date":  "2026-03-21T18:15:00+01:00",
+        "code":  "VAGPFPM",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2580010",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGPBMY",
+        "dom":  "AS URRUNARRAK 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "40",
+        "se":  "34",
+        "a1":  "2301356",
+        "a2":  null,
+        "n1":  "DESCHEEMAKER NILS",
+        "n2":  null
+    }
+]

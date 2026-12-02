@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385379",
+        "date":  "2026-02-08T16:00:00+01:00",
+        "code":  "VAGAMEA",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2385380",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAMEB",
+        "dom":  "HBC OLORON",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "29",
+        "se":  "38",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2385381",
+        "date":  "2026-02-08T13:45:00+01:00",
+        "code":  "VAGAMEC",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "1584901",
+        "a2":  "977832",
+        "n1":  "MEYRIEUX-DREVET SALOME",
+        "n2":  "VANDENBON CHLOE"
+    },
+    {
+        "id":  "2385382",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAMED",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385383",
+        "date":  "2026-02-07T20:30:00+01:00",
+        "code":  "VAGAMEE",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "37",
+        "se":  "23",
+        "a1":  "2053952",
+        "a2":  "2061268",
+        "n1":  "RAGON MAXENCE",
+        "n2":  "CARRILLON HELIO"
+    },
+    {
+        "id":  "2385384",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGAMEF",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "CANEJAN HBC",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

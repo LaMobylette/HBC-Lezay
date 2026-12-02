@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386045",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGANDQ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "138551",
+        "a2":  "297177",
+        "n1":  "BOY SANDRINE",
+        "n2":  "RENAUD DAVID"
+    },
+    {
+        "id":  "2386046",
+        "date":  "2026-02-28T19:30:00+01:00",
+        "code":  "VAGANDR",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386047",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGANDS",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "38",
+        "se":  "31",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2386048",
+        "date":  "2026-02-28T21:30:00+01:00",
+        "code":  "VAGANDT",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "42",
+        "se":  "32",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2386049",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGANDU",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "1365834",
+        "a2":  null,
+        "n1":  "NAUD TIPHENE",
+        "n2":  null
+    },
+    {
+        "id":  "2386050",
+        "date":  "2026-02-28T20:45:00+01:00",
+        "code":  "VAGANDV",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    }
+]

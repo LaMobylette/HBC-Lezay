@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595751",
+        "date":  "2026-05-23T18:00:00+02:00",
+        "code":  "VAGPVZH",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "43",
+        "se":  "32",
+        "a1":  "3385351",
+        "a2":  "2920281",
+        "n1":  "RAYBAUD JULES",
+        "n2":  "DEROUIN THOMAS"
+    },
+    {
+        "id":  "2595752",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGNXPB",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "44",
+        "se":  "37",
+        "a1":  "2122461",
+        "a2":  null,
+        "n1":  "PIERRE THIBAULT",
+        "n2":  null
+    },
+    {
+        "id":  "2595753",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGNXPC",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "COGNAC ALJO",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "463260",
+        "a2":  null,
+        "n1":  "KAUFFER JULIE",
+        "n2":  null
+    }
+]

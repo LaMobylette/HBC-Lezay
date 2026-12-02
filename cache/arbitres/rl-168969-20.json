@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386867",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGAOJG",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386868",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAOJH",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2386869",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAOJI",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386871",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGPVBH",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386872",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAOJL",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    }
+]

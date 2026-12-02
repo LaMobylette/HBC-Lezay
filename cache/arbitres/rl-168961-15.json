@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385517",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAMJI",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "39",
+        "se":  "23",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385518",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAMJJ",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "BIARD HBC",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    },
+    {
+        "id":  "2385519",
+        "date":  "2026-04-05T16:00:00+02:00",
+        "code":  "VAGPNCU",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "35",
+        "se":  "37",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2385520",
+        "date":  "2026-02-28T20:30:00+01:00",
+        "code":  "VAGOEHI",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "36",
+        "se":  "38",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2385521",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAMJM",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "42",
+        "se":  "23",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2385522",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGOAVV",
+        "dom":  "PANA LOISIRS",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "29",
+        "se":  "38",
+        "a1":  null,
+        "a2":  "305098",
+        "n1":  null,
+        "n2":  "BERNA YVES"
+    }
+]

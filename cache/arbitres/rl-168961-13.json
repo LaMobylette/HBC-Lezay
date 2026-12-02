@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385505",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGNRWY",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "38",
+        "se":  "24",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2385506",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMIX",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "40",
+        "se":  "35",
+        "a1":  "1377737",
+        "a2":  "251182",
+        "n1":  "MABED MAHFOUD",
+        "n2":  "ABOVICI ERIC"
+    },
+    {
+        "id":  "2385507",
+        "date":  "2026-01-31T20:30:00+01:00",
+        "code":  "VAGAMIY",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385508",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMIZ",
+        "dom":  "PANA LOISIRS",
+        "ext":  "BIARD HBC",
+        "sd":  "21",
+        "se":  "36",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2385509",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGAMJA",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2385510",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMJB",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2292985",
+        "a2":  "1338473",
+        "n1":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO",
+        "n2":  "FERRANDON MATHIS"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385271",
+        "date":  "2026-03-21T18:00:00+01:00",
+        "code":  "VAGALZW",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "42",
+        "se":  "32",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    },
+    {
+        "id":  "2385272",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGALZX",
+        "dom":  "HBC LEZAY",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "23",
+        "se":  "38",
+        "a1":  "302001",
+        "a2":  "215787",
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  "LARRIERE EMILIEN"
+    },
+    {
+        "id":  "2385273",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGALZY",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385274",
+        "date":  "2026-03-21T20:15:00+01:00",
+        "code":  "VAGPDHT",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "COGNAC ALJO",
+        "sd":  "22",
+        "se":  "21",
+        "a1":  "1338473",
+        "a2":  "2292985",
+        "n1":  "FERRANDON MATHIS",
+        "n2":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO"
+    },
+    {
+        "id":  "2385275",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAMAA",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    }
+]

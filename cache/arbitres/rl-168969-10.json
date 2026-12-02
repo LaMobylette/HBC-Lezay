@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386807",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAOGY",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2386808",
+        "date":  "2025-12-14T16:30:00+01:00",
+        "code":  "VAGAOGZ",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2757839",
+        "a2":  "2927985",
+        "n1":  "LARRAMENDY EMMA",
+        "n2":  "LARRODE MARIE"
+    },
+    {
+        "id":  "2386810",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGAOHB",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2386811",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAOHC",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2386812",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGAOHD",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "24",
+        "se":  "37",
+        "a1":  "122524",
+        "a2":  null,
+        "n1":  "ABRICHE MORADE",
+        "n2":  null
+    }
+]

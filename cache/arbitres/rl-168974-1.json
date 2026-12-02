@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388640",
+        "date":  "2025-09-13T14:45:00+02:00",
+        "code":  "VAGAQZR",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "2520084",
+        "a2":  "3350627",
+        "n1":  "YVEN AMAURY",
+        "n2":  "FONDACCI HUGO"
+    },
+    {
+        "id":  "2388641",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAQZS",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "2480341",
+        "a2":  "2104223",
+        "n1":  "CRIBIER MAXINE",
+        "n2":  "CRIBIER NATHAN"
+    },
+    {
+        "id":  "2388642",
+        "date":  "2025-09-13T16:30:00+02:00",
+        "code":  "VAGAQZT",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ST LOUBES HB",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    },
+    {
+        "id":  "2388643",
+        "date":  "2025-09-13T17:30:00+02:00",
+        "code":  "VAGAQZU",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "2141595",
+        "a2":  "2133057",
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  "OXOBY JULES"
+    }
+]

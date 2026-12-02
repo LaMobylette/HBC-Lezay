@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466161",
+        "date":  "2025-11-22T19:15:00+01:00",
+        "code":  "VAGFGTX",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "30",
+        "se":  "41",
+        "a1":  "2136686",
+        "a2":  "2577218",
+        "n1":  "CHEMINADE MALONE",
+        "n2":  "BREGEON GABIN"
+    },
+    {
+        "id":  "2466162",
+        "date":  "2025-11-22T16:30:00+01:00",
+        "code":  "VAGFGTY",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "36",
+        "se":  "27",
+        "a1":  "305491",
+        "a2":  "820463",
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  "RUIZ MARTINEZ THEO"
+    },
+    {
+        "id":  "2466163",
+        "date":  "2025-11-29T17:00:00+01:00",
+        "code":  "VAGGDZG",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "49",
+        "se":  "40",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    }
+]

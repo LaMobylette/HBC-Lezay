@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647952",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSBIE",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MICHEL MAREKS"
+    },
+    {
+        "id":  "2647953",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSBIF",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "27",
+        "se":  "23",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2647955",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSBIH",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "20",
+        "se":  "19",
+        "a1":  "1620384",
+        "a2":  null,
+        "n1":  "TOURAUD LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647956",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGSBII",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647957",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGSBIJ",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "1401945",
+        "a2":  "1812389",
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  "THORETON DYLAN"
+    }
+]

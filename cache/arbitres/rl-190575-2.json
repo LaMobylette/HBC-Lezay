@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643267",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRUIW",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "31",
+        "se":  "38",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2643268",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGRUIX",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2643269",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRUIY",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "sd":  "42",
+        "se":  "34",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2643270",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRUIZ",
+        "dom":  "STADE MONTOIS",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "27",
+        "se":  "35",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2643271",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRUJA",
+        "dom":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "ext":  "COTE BASQUE HANDBALL (N3F)",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2643272",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGRUJB",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "MERIGNAC GIRONDE HANDBALL 2",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    }
+]

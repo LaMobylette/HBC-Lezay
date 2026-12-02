@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386861",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGPFXM",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "26",
+        "se":  "32",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    },
+    {
+        "id":  "2386862",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOJB",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386863",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOJC",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "45",
+        "se":  "31",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386864",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAOJD",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "1637633",
+        "a2":  null,
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  null
+    },
+    {
+        "id":  "2386866",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAOJF",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "1652890",
+        "a2":  "2534686",
+        "n1":  "LOPEZ PACO",
+        "n2":  "BAILLET MAXIME"
+    }
+]

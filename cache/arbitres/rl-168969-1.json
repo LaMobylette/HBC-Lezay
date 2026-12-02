@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386754",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAOEX",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "16",
+        "se":  "28",
+        "a1":  "1201529",
+        "a2":  null,
+        "n1":  "DUCHENE VALENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386755",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGAOEY",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "31",
+        "se":  "19",
+        "a1":  "134945",
+        "a2":  null,
+        "n1":  "MUZICA MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386756",
+        "date":  "2025-09-13T18:30:00+02:00",
+        "code":  "VAGCEJB",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "23",
+        "se":  "21",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386757",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAOFA",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    },
+    {
+        "id":  "2386758",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGEMGL",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    }
+]

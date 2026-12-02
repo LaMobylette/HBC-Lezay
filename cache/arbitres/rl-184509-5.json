@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601612",
+        "date":  "2026-04-04T14:00:00+02:00",
+        "code":  "VAGPKWB",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "LESCAR HB",
+        "sd":  "36",
+        "se":  "33",
+        "a1":  "2316350",
+        "a2":  "3328419",
+        "n1":  "ERROUFY YANIS",
+        "n2":  "AMIOT MAEL"
+    },
+    {
+        "id":  "2601613",
+        "date":  "2026-04-04T17:00:00+02:00",
+        "code":  "VAGOLRO",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2767549",
+        "a2":  "2078232",
+        "n1":  "TALEB ANAS",
+        "n2":  "HAMON THEO"
+    },
+    {
+        "id":  "2601614",
+        "date":  "2026-03-14T16:30:00+01:00",
+        "code":  "VAGONLO",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "22",
+        "se":  "27",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2601615",
+        "date":  "2026-04-18T16:00:00+02:00",
+        "code":  "VAGPBNA",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  "2265979",
+        "a2":  "2913505",
+        "n1":  "BAUER LUCAS",
+        "n2":  "BENHEBRI KHALIL"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595550",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGNXGS",
+        "dom":  "PE2M HB",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "24",
+        "se":  "20",
+        "a1":  "1893137",
+        "a2":  "1870554",
+        "n1":  "NOGUERO IBAN",
+        "n2":  "CAMPS VICTOR"
+    },
+    {
+        "id":  "2595551",
+        "date":  "2026-03-07T16:45:00+01:00",
+        "code":  "VAGNXGT",
+        "dom":  "HBC OLORON",
+        "ext":  "AL AGEN HB",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2595552",
+        "date":  "2026-03-07T15:00:00+01:00",
+        "code":  "VAGOXFM",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "39",
+        "se":  "23",
+        "a1":  "3352849",
+        "a2":  "2948160",
+        "n1":  "CUVELLIER QUENTIN",
+        "n2":  "DUBOIS JULIA"
+    }
+]

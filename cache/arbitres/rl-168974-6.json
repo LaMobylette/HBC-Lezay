@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388660",
+        "date":  "2025-11-08T16:30:00+01:00",
+        "code":  "VAGGYUS",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "35",
+        "se":  "35",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2388661",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGARAM",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "27",
+        "se":  "35",
+        "a1":  "2499931",
+        "a2":  "2289519",
+        "n1":  "BOUTTEMANT ETHAN",
+        "n2":  "MARTI-MONTESSINOS HUGO"
+    },
+    {
+        "id":  "2388662",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGARAN",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "42",
+        "se":  "28",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2388663",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGARAO",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "ST LOUBES HB",
+        "sd":  "31",
+        "se":  "41",
+        "a1":  "134553",
+        "a2":  "1434876",
+        "n1":  "DUPEY ELISE",
+        "n2":  "MONREPOS ALICIA"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579343",
+        "date":  "2026-03-21T16:30:00+01:00",
+        "code":  "VAGMPCK",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "42",
+        "se":  "27",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2579344",
+        "date":  "2026-03-21T18:00:00+01:00",
+        "code":  "VAGMPCL",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "41",
+        "se":  "36",
+        "a1":  "2102341",
+        "a2":  null,
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2579345",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGMPCM",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "25",
+        "se":  "39",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    }
+]

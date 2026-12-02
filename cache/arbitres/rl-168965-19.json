@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386333",
+        "date":  "2026-03-28T19:15:00+01:00",
+        "code":  "VAGANOS",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "47",
+        "se":  "14",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386334",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANOT",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "34",
+        "se":  "39",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386335",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGANOU",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "22",
+        "se":  "28",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386336",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGANOV",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "31",
+        "se":  "27",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386338",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGANOX",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "27",
+        "se":  "19",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    }
+]

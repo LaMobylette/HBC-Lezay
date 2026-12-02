@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644829",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGRWRS",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2644830",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGRWRT",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "35",
+        "se":  "36",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2644831",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRWRU",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2644832",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRWRV",
+        "dom":  "STADE MONTOIS",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    },
+    {
+        "id":  "2644833",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRWRW",
+        "dom":  "HBC OLORON",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2644834",
+        "date":  "2026-09-26T20:15:00+02:00",
+        "code":  "WAGRWRX",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "CANEJAN HBC",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    }
+]

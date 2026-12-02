@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2465996",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGFXCS",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    },
+    {
+        "id":  "2465997",
+        "date":  "2025-10-05T16:30:00+02:00",
+        "code":  "VAGFGNP",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2465998",
+        "date":  "2025-10-04T18:00:00+02:00",
+        "code":  "VAGFGNQ",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "HBC OLORON",
+        "sd":  "40",
+        "se":  "17",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

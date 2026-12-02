@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385301",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAMBA",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385302",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAMBB",
+        "dom":  "HBC OLORON",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385303",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGAMBC",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385304",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGAMBD",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2385305",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAMBE",
+        "dom":  "CANEJAN HBC",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385306",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAMBF",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

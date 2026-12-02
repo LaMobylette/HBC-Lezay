@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579370",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGMPDL",
+        "dom":  "ENTENTE LEE OUSSE",
+        "ext":  "SAINT PEE UNION CLUB",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "2301356",
+        "a2":  null,
+        "n1":  "DESCHEEMAKER NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2579371",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGOATG",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "45",
+        "se":  "37",
+        "a1":  "1821673",
+        "a2":  null,
+        "n1":  "OSTIZ PAULINE",
+        "n2":  null
+    },
+    {
+        "id":  "2579372",
+        "date":  "2026-03-07T15:30:00+01:00",
+        "code":  "VAGMPDN",
+        "dom":  "GRANDS LACS HANDBALL U18F",
+        "ext":  "S.A SAINT SEVERIN HANDBALL",
+        "sd":  "21",
+        "se":  "17",
+        "a1":  "128975",
+        "a2":  "740767",
+        "n1":  "WEIDER SABRINA",
+        "n2":  "DARDEY DAVID"
+    }
+]

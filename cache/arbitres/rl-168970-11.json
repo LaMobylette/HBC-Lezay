@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386945",
+        "date":  "2026-01-18T17:00:00+01:00",
+        "code":  "VAGAOMG",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "23",
+        "se":  "29",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2386947",
+        "date":  "2026-02-21T19:30:00+01:00",
+        "code":  "VAGJUCI",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "43",
+        "se":  "14",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386948",
+        "date":  "2026-02-14T17:00:00+01:00",
+        "code":  "VAGOFGP",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386949",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGAOMK",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386950",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAOML",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    }
+]

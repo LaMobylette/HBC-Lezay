@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386765",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGDONQ",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386766",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGAOFJ",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2386768",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAOFL",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386769",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGDLRJ",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "33",
+        "se":  "23",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386770",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGDEZQ",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "27",
+        "se":  "21",
+        "a1":  "2497597",
+        "a2":  "2168618",
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  "VANHOVE LUCAS"
+    }
+]

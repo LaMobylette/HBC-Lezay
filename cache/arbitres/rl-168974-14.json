@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388692",
+        "date":  "2026-02-07T16:00:00+01:00",
+        "code":  "VAGARBR",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2388693",
+        "date":  "2026-02-07T16:30:00+01:00",
+        "code":  "VAGARBS",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    },
+    {
+        "id":  "2388694",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGARBT",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "23",
+        "se":  "47",
+        "a1":  "2480341",
+        "a2":  "2104223",
+        "n1":  "CRIBIER MAXINE",
+        "n2":  "CRIBIER NATHAN"
+    },
+    {
+        "id":  "2388695",
+        "date":  "2026-01-31T18:00:00+01:00",
+        "code":  "VAGJTPS",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "ST LOUBES HB",
+        "sd":  "36",
+        "se":  "43",
+        "a1":  "2109223",
+        "a2":  "2550302",
+        "n1":  "DUFAURE EVAN",
+        "n2":  "ACEDO--PORTKA ELIOTT"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643566",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGRUUN",
+        "dom":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "2363163",
+        "a2":  null,
+        "n1":  "VERGARA LILOU",
+        "n2":  null
+    },
+    {
+        "id":  "2643567",
+        "date":  "2026-11-14T15:30:00+01:00",
+        "code":  "WAGRUUO",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "25",
+        "se":  "41",
+        "a1":  "2062938",
+        "a2":  null,
+        "n1":  "ARDOIN GABIN",
+        "n2":  null
+    },
+    {
+        "id":  "2643568",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAGRUUP",
+        "dom":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "2320889",
+        "a2":  "2320899",
+        "n1":  "RIEU DIEGO",
+        "n2":  "RIEU AMAURY"
+    },
+    {
+        "id":  "2643569",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRUUQ",
+        "dom":  "US TYROSSE",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "38",
+        "se":  "40",
+        "a1":  "3124588",
+        "a2":  null,
+        "n1":  "SCHMITT RAFAEL",
+        "n2":  null
+    }
+]

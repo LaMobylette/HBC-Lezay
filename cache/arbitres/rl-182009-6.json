@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579433",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGMPFW",
+        "dom":  "ACH",
+        "ext":  "BRUGES 33 HANDBALL 1",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579434",
+        "date":  "2026-03-14T16:30:00+01:00",
+        "code":  "VAGOCRK",
+        "dom":  "AUNIS 2",
+        "ext":  "OLERON U18F",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "374288",
+        "a2":  null,
+        "n1":  "DE SOUSA STEPHANIE",
+        "n2":  null
+    },
+    {
+        "id":  "2579435",
+        "date":  "2026-03-21T15:00:00+01:00",
+        "code":  "VAGMPFY",
+        "dom":  "RUFFEC",
+        "ext":  "HANDBALL MOTHAIS",
+        "sd":  "43",
+        "se":  "33",
+        "a1":  "2505343",
+        "a2":  null,
+        "n1":  "BINCHET ARTHUR",
+        "n2":  null
+    }
+]

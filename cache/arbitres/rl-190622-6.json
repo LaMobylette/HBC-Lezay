@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644985",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRWXS",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "ext":  "BIARD HBC",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2644986",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRWXT",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "34",
+        "se":  "36",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2644987",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGRWXU",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "43",
+        "se":  "39",
+        "a1":  "385844",
+        "a2":  "289794",
+        "n1":  "BALLINI DORIAN",
+        "n2":  "RAVAUD KEVIN"
+    },
+    {
+        "id":  "2644988",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRWXV",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "HAND BALL MOTHAIS 1",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2644989",
+        "date":  "2026-11-07T18:30:00+01:00",
+        "code":  "WAGRWXW",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2644990",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGRWXX",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "27",
+        "se":  "36",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    }
+]

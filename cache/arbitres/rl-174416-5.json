@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466155",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGFGTR",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "2502225",
+        "a2":  null,
+        "n1":  "GUY VALENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466156",
+        "date":  "2025-11-08T13:00:00+01:00",
+        "code":  "VAGJEPU",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "2285748",
+        "a2":  "2123774",
+        "n1":  "PIERRE ALYSON",
+        "n2":  "ZAIA CELIA"
+    },
+    {
+        "id":  "2466157",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGFGTT",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "26",
+        "se":  "43",
+        "a1":  "2602280",
+        "a2":  "1564600",
+        "n1":  "DINESH VASANTHALAL MATHUSH",
+        "n2":  "LAPIERRE LOUIS"
+    }
+]

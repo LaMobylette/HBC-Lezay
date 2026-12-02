@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466056",
+        "date":  "2025-10-05T10:30:00+02:00",
+        "code":  "VAGFGPW",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "3238495",
+        "a2":  "2279329",
+        "n1":  "MAIGNAN--FORET KAISU",
+        "n2":  "PAIGNAC-ZANCAN ANAE"
+    },
+    {
+        "id":  "2466057",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGFGPX",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "1628550",
+        "a2":  "1672148",
+        "n1":  "AROTCARENA NAIA",
+        "n2":  "LACABE IDOIA"
+    },
+    {
+        "id":  "2466058",
+        "date":  "2025-10-04T15:00:00+02:00",
+        "code":  "VAGFGPY",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "1221490",
+        "a2":  null,
+        "n1":  "VIGOUROUX GUILLAUME",
+        "n2":  null
+    }
+]

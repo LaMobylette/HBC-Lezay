@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580017",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGMQCO",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2580018",
+        "date":  "2026-05-02T15:00:00+02:00",
+        "code":  "VAGMQCP",
+        "dom":  "AS URRUNARRAK 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "2737175",
+        "a2":  null,
+        "n1":  "ELHUYAR AMAIA",
+        "n2":  null
+    },
+    {
+        "id":  "2580019",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGPOJR",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "sd":  "28",
+        "se":  "44",
+        "a1":  "3421965",
+        "a2":  "1655818",
+        "n1":  "LOURENCO SIMOES LUIS FILIPE",
+        "n2":  "JOUNIAUX YOANN"
+    }
+]

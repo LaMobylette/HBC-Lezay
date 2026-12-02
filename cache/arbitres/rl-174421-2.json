@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466026",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGFGOS",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "23",
+        "se":  "33",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2466027",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGFGOT",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "PE2M HB",
+        "sd":  "46",
+        "se":  "28",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    },
+    {
+        "id":  "2466028",
+        "date":  "2025-10-04T15:00:00+02:00",
+        "code":  "VAGFGOU",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "AL AGEN HB",
+        "sd":  "41",
+        "se":  "22",
+        "a1":  "2968236",
+        "a2":  null,
+        "n1":  "DUCHEMANE VERET ANDY",
+        "n2":  null
+    }
+]

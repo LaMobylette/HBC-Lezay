@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466221",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGFGWK",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "2 PAM",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2466222",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGFGWL",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "HB EULALIEN",
+        "sd":  "48",
+        "se":  "40",
+        "a1":  "3509631",
+        "a2":  "3147209",
+        "n1":  "PHILIPPON KIREG",
+        "n2":  "BUZIER LUKA"
+    },
+    {
+        "id":  "2466223",
+        "date":  "2025-11-22T16:00:00+01:00",
+        "code":  "VAGFGWM",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "1627399",
+        "a2":  null,
+        "n1":  "BLAZY TOM",
+        "n2":  null
+    }
+]

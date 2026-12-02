@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385757",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAMSO",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2385759",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMSQ",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "38",
+        "se":  "24",
+        "a1":  "1354972",
+        "a2":  "2278823",
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  "GAILLARD CHLOE"
+    },
+    {
+        "id":  "2385760",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGAMSR",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    },
+    {
+        "id":  "2385761",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMSS",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "21",
+        "se":  "21",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2385762",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAMST",
+        "dom":  "BIARD HBC",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    }
+]

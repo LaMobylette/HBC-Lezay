@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385493",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAMIK",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385494",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMIL",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "PANA LOISIRS",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "724505",
+        "a2":  "1585499",
+        "n1":  "MORTELECQ ALDERIC",
+        "n2":  "MICHON ARTHUR"
+    },
+    {
+        "id":  "2385495",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGAMIM",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385496",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAMIN",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385497",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMIO",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "44",
+        "se":  "25",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385498",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMIP",
+        "dom":  "BIARD HBC",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    }
+]

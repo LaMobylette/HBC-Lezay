@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386411",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANRS",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "18",
+        "se":  "29",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2386412",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGANRT",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "26",
+        "se":  "21",
+        "a1":  "2278823",
+        "a2":  null,
+        "n1":  "GAILLARD CHLOE",
+        "n2":  null
+    },
+    {
+        "id":  "2386414",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANRV",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "1354972",
+        "a2":  null,
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  null
+    },
+    {
+        "id":  "2386415",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGANRW",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386416",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGANRX",
+        "dom":  "AL AGEN HB",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    }
+]

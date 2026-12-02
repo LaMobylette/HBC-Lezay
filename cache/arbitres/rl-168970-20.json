@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386999",
+        "date":  "2026-04-25T20:00:00+02:00",
+        "code":  "VAGAOOI",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "38",
+        "se":  "39",
+        "a1":  "1143260",
+        "a2":  null,
+        "n1":  "COBBAUT KIM",
+        "n2":  null
+    },
+    {
+        "id":  "2387000",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAOOJ",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387001",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGAOOK",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387003",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGPKWC",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "40",
+        "se":  "19",
+        "a1":  "279307",
+        "a2":  "1614432",
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  "CASSAN ROBERT CYRIL"
+    },
+    {
+        "id":  "2387004",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGAOON",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "31",
+        "se":  "41",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644847",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGRWSK",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "STADE MONTOIS",
+        "sd":  "30",
+        "se":  "24",
+        "a1":  "1143260",
+        "a2":  "2066572",
+        "n1":  "COBBAUT KIM",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2644848",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGRWSL",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "37",
+        "se":  "38",
+        "a1":  "385844",
+        "a2":  "289794",
+        "n1":  "BALLINI DORIAN",
+        "n2":  "RAVAUD KEVIN"
+    },
+    {
+        "id":  "2644849",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGRWSM",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2090317",
+        "a2":  "2068084",
+        "n1":  "PONS KYLLIAN",
+        "n2":  "MONLLOR LEO"
+    },
+    {
+        "id":  "2644850",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRWSN",
+        "dom":  "CANEJAN HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2644851",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRWSO",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "HBC OLORON",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2644852",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRWSP",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    }
+]

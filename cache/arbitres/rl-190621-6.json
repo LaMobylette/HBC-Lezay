@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644853",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRWSQ",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "1221993",
+        "a2":  null,
+        "n1":  "JOSEPH MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2644854",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRWSR",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "STADE MONTOIS",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2644855",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSUSA",
+        "dom":  "CANEJAN HBC",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "44",
+        "se":  "23",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2644856",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRWST",
+        "dom":  "HBC OLORON",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2644857",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRWSU",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2644858",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRWSV",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720467",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAHBJEK",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "RUFFEC",
+        "sd":  "54",
+        "se":  "32",
+        "a1":  "3340789",
+        "a2":  "2803451",
+        "n1":  "JAMIER  ROUVERON LOUIS",
+        "n2":  "PARADOUX NOA"
+    },
+    {
+        "id":  "2720468",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAGWJAT",
+        "dom":  "COGNAC ALJO 17F",
+        "ext":  "ENT. CHAURAY LA CRECHE",
+        "sd":  "34",
+        "se":  "37",
+        "a1":  "2935150",
+        "a2":  "3268620",
+        "n1":  "HUART CANDELA",
+        "n2":  "JOYEUX ROMANE"
+    },
+    {
+        "id":  "2720469",
+        "date":  "2026-11-21T17:00:00+01:00",
+        "code":  "WAGWPVK",
+        "dom":  "FILIERE 87 / LH87 (U17F R)",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "3141187",
+        "a2":  null,
+        "n1":  "DAURIAC BARTHELEMY",
+        "n2":  null
+    }
+]

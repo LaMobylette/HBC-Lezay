@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580029",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMQDA",
+        "dom":  "VILLEBOIS HANDBALLL",
+        "ext":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "1627399",
+        "a2":  null,
+        "n1":  "BLAZY TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2580030",
+        "date":  "2026-01-31T15:00:00+01:00",
+        "code":  "VAGOALM",
+        "dom":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "43",
+        "se":  "26",
+        "a1":  "747931",
+        "a2":  null,
+        "n1":  "GREBIL ALAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2580031",
+        "date":  "2026-02-22T16:00:00+01:00",
+        "code":  "VAGOCOA",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "2527927",
+        "a2":  "2085410",
+        "n1":  "LAFOSSE NINO",
+        "n2":  "PRECLIN TEOFIL"
+    }
+]

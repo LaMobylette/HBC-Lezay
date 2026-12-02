@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647802",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSBCK",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "30",
+        "se":  "24",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2647803",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSBCL",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "663415",
+        "a2":  null,
+        "n1":  "MORVAN THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2647805",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSBCN",
+        "dom":  "AL AGEN HB",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647806",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSBCO",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2647807",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGSBCP",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "11",
+        "se":  "35",
+        "a1":  "2576979",
+        "a2":  "3123346",
+        "n1":  "PIQUEREZ LOUISE",
+        "n2":  "DUJARDIN ROMANE"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388644",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGAQZV",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "38",
+        "se":  "38",
+        "a1":  "2074095",
+        "a2":  "2513948",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "RONSSE LOUIS"
+    },
+    {
+        "id":  "2388645",
+        "date":  "2025-09-20T17:00:00+02:00",
+        "code":  "VAGAQZW",
+        "dom":  "ST LOUBES HB",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "41",
+        "se":  "23",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2388646",
+        "date":  "2025-09-20T18:00:00+02:00",
+        "code":  "VAGAQZX",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "41",
+        "se":  "36",
+        "a1":  "2316350",
+        "a2":  null,
+        "n1":  "ERROUFY YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2388647",
+        "date":  "2025-09-20T18:30:00+02:00",
+        "code":  "VAGAQZY",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    }
+]

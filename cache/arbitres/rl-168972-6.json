@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387179",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOVG",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387180",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGAOVH",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2387181",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOVI",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2387182",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOVJ",
+        "dom":  "THOUARS UST",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "37",
+        "se":  "40",
+        "a1":  "239004",
+        "a2":  null,
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  null
+    },
+    {
+        "id":  "2387183",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOVK",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    }
+]

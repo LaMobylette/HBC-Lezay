@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386561",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGANXM",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "127024",
+        "a2":  null,
+        "n1":  "RAYNE PIERRE",
+        "n2":  null
+    },
+    {
+        "id":  "2386564",
+        "date":  "2026-01-31T18:00:00+01:00",
+        "code":  "VAGANXP",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "36",
+        "se":  "21",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386565",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGANXQ",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "1401945",
+        "a2":  null,
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  null
+    },
+    {
+        "id":  "2386566",
+        "date":  "2026-01-31T20:30:00+01:00",
+        "code":  "VAGANXR",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "26",
+        "se":  "20",
+        "a1":  "1148157",
+        "a2":  null,
+        "n1":  "BELLINA ARTHUR",
+        "n2":  null
+    }
+]

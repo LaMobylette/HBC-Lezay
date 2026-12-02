@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386165",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANIG",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "27",
+        "se":  "20",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386166",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGANIH",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2386167",
+        "date":  "2026-01-31T18:30:00+01:00",
+        "code":  "VAGANII",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "1143260",
+        "a2":  "574902",
+        "n1":  "COBBAUT KIM",
+        "n2":  "DORIDANT LAURA"
+    },
+    {
+        "id":  "2386168",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGANIJ",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "297177",
+        "a2":  "138551",
+        "n1":  "RENAUD DAVID",
+        "n2":  "BOY SANDRINE"
+    },
+    {
+        "id":  "2386169",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANIK",
+        "dom":  "HBC LEZAY",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386170",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANIL",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "36",
+        "se":  "43",
+        "a1":  "364104",
+        "a2":  null,
+        "n1":  "HIRT GREGORY",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720371",
+        "date":  "2026-11-07T18:30:00+01:00",
+        "code":  "WAGYAIJ",
+        "dom":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "ext":  "SAINT PEE UNION CLUB",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "2511711",
+        "a2":  "2748102",
+        "n1":  "VINCENT--DEKENS MORGANE",
+        "n2":  "POUDENS ANNA"
+    },
+    {
+        "id":  "2720372",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWIXB",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "sd":  "23",
+        "se":  "39",
+        "a1":  "3506842",
+        "a2":  "3346706",
+        "n1":  "ZEVA MATTYAS",
+        "n2":  "CLEMENT--STAINIER ENZO"
+    },
+    {
+        "id":  "2720373",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWIXC",
+        "dom":  "US TYROSSE 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "27",
+        "se":  "44",
+        "a1":  "2317290",
+        "a2":  "2996289",
+        "n1":  "PORET MAXENCE",
+        "n2":  "ISO AURELIEN"
+    }
+]

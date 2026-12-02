@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643705",
+        "date":  "2026-11-21T19:00:00+01:00",
+        "code":  "WAHAFNY",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "37",
+        "se":  "38",
+        "a1":  "2177809",
+        "a2":  "2935164",
+        "n1":  "DINARD--HEBERT NOAH",
+        "n2":  "GARBAN LOUIS"
+    },
+    {
+        "id":  "2643706",
+        "date":  "2026-11-21T16:00:00+01:00",
+        "code":  "WAGRUZX",
+        "dom":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "24",
+        "se":  "33",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2643707",
+        "date":  "2026-11-21T19:00:00+01:00",
+        "code":  "WAHALHZ",
+        "dom":  "2PAM(U17M ELITE)",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "sd":  "37",
+        "se":  "41",
+        "a1":  "2751323",
+        "a2":  null,
+        "n1":  "CLABAU--BONNAT HUGO",
+        "n2":  null
+    }
+]

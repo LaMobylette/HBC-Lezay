@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386051",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANDW",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "1365834",
+        "a2":  null,
+        "n1":  "NAUD TIPHENE",
+        "n2":  null
+    },
+    {
+        "id":  "2386052",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANDX",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2386053",
+        "date":  "2026-03-08T14:30:00+01:00",
+        "code":  "VAGANDY",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "43",
+        "se":  "38",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2386054",
+        "date":  "2026-03-07T20:00:00+01:00",
+        "code":  "VAGANDZ",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "34",
+        "se":  "26",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2386055",
+        "date":  "2026-03-07T20:30:00+01:00",
+        "code":  "VAGANEA",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386056",
+        "date":  "2026-03-07T20:00:00+01:00",
+        "code":  "VAGNWIU",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    }
+]

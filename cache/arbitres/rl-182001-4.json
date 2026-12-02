@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580002",
+        "date":  "2026-03-01T14:30:00+01:00",
+        "code":  "VAGMQBZ",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "2363163",
+        "a2":  "2878165",
+        "n1":  "VERGARA LILOU",
+        "n2":  "FONTANEAU AMBRE"
+    },
+    {
+        "id":  "2580003",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGMQCA",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "AS URRUNARRAK 2",
+        "sd":  "35",
+        "se":  "35",
+        "a1":  "566748",
+        "a2":  null,
+        "n1":  "POIGNART DAMIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2580004",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGMQCB",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "53",
+        "se":  "23",
+        "a1":  "1890679",
+        "a2":  "1871062",
+        "n1":  "BOUTRAIS CHLOE",
+        "n2":  "OSSAU-TRESAUGUE MANON"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388680",
+        "date":  "2025-12-13T18:00:00+01:00",
+        "code":  "VAGARBF",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "2540652",
+        "a2":  "2516704",
+        "n1":  "SARRAZIN NATHAEL",
+        "n2":  "PETYT LEANDRE"
+    },
+    {
+        "id":  "2388681",
+        "date":  "2025-12-13T16:00:00+01:00",
+        "code":  "VAGARBG",
+        "dom":  "ST LOUBES HB",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2388682",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGARBH",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "2737170",
+        "a2":  "2546325",
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  "LENFANT SCODELLARO CYPRIEN"
+    },
+    {
+        "id":  "2388683",
+        "date":  "2025-12-13T13:00:00+01:00",
+        "code":  "VAGKOBO",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "3346809",
+        "a2":  null,
+        "n1":  "TONNELLIER MATHYS",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385847",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMWA",
+        "dom":  "AL AGEN HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385848",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAMWB",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "33",
+        "se":  "23",
+        "a1":  "122344",
+        "a2":  null,
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  null
+    },
+    {
+        "id":  "2385849",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMWC",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385850",
+        "date":  "2025-10-18T19:00:00+02:00",
+        "code":  "VAGDLRM",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "47",
+        "se":  "27",
+        "a1":  "134553",
+        "a2":  null,
+        "n1":  "DUPEY ELISE",
+        "n2":  null
+    },
+    {
+        "id":  "2385851",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMWE",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2385852",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMWF",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    }
+]

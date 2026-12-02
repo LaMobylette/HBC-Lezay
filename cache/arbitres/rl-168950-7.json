@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385205",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGALXI",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2385206",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGALXJ",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "HBC LEZAY",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385207",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGALXK",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "32",
+        "se":  "35",
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    },
+    {
+        "id":  "2385208",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGALXL",
+        "dom":  "COGNAC ALJO",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385209",
+        "date":  "2025-11-22T18:30:00+01:00",
+        "code":  "VAGALXM",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    }
+]

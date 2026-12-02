@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647286",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGSAIO",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "45",
+        "se":  "21",
+        "a1":  "1336018",
+        "a2":  null,
+        "n1":  "CORDE LOGAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647287",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGSAIP",
+        "dom":  "AL AGEN HB",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "38",
+        "se":  "37",
+        "a1":  "223404",
+        "a2":  null,
+        "n1":  "BOUCHON GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2647288",
+        "date":  "2026-10-31T20:00:00+01:00",
+        "code":  "WAGSAIQ",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "38",
+        "se":  "15",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    },
+    {
+        "id":  "2647289",
+        "date":  "2026-10-31T19:30:00+01:00",
+        "code":  "WAGSAIR",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    },
+    {
+        "id":  "2647291",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGSAIT",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "41",
+        "se":  "28",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    }
+]

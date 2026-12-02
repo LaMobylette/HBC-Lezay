@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601584",
+        "date":  "2026-04-25T16:45:00+02:00",
+        "code":  "VAGOMJO",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "27",
+        "se":  "37",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2601585",
+        "date":  "2026-04-25T17:00:00+02:00",
+        "code":  "VAGPNBE",
+        "dom":  "ST LOUBES HB",
+        "ext":  "ASSON SPORTS",
+        "sd":  "41",
+        "se":  "24",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    },
+    {
+        "id":  "2601586",
+        "date":  "2026-04-25T16:45:00+02:00",
+        "code":  "VAGORJC",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "2265979",
+        "a2":  "2944147",
+        "n1":  "BAUER LUCAS",
+        "n2":  "HENNEBELLE NOA"
+    },
+    {
+        "id":  "2601587",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGOLQO",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "43",
+        "se":  "44",
+        "a1":  "2543527",
+        "a2":  "2919010",
+        "n1":  "ESPITALIER GAETAN",
+        "n2":  "ABOLIVIER SOLAL"
+    }
+]

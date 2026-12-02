@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385823",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGAMVC",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2385825",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGAMVE",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "2107974",
+        "a2":  "1019221",
+        "n1":  "GOURIER ELSA",
+        "n2":  "BABINOT LOUANE"
+    },
+    {
+        "id":  "2385826",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGPVUW",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2385827",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGAMVG",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2385828",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGAMVH",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "BIARD HBC",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601580",
+        "date":  "2026-04-04T16:00:00+02:00",
+        "code":  "VAGOLQH",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "130595",
+        "a2":  "2087063",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2601581",
+        "date":  "2026-04-04T16:45:00+02:00",
+        "code":  "VAGOLQI",
+        "dom":  "ASSON SPORTS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "1406026",
+        "a2":  "2539235",
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2601582",
+        "date":  "2026-04-04T18:00:00+02:00",
+        "code":  "VAGPJSC",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "2925670",
+        "a2":  "1784744",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2601583",
+        "date":  "2026-03-14T16:00:00+01:00",
+        "code":  "VAGPDHL",
+        "dom":  "ST LOUBES HB",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    }
+]

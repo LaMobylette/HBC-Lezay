@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643606",
+        "date":  "2026-09-26T17:30:00+02:00",
+        "code":  "WAGRUWB",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "sd":  "38",
+        "se":  "31",
+        "a1":  "2939583",
+        "a2":  "3249039",
+        "n1":  "AMBAUD MAEL",
+        "n2":  "PASSILLIER RAPHAEL"
+    },
+    {
+        "id":  "2643607",
+        "date":  "2026-09-26T14:00:00+02:00",
+        "code":  "WAGRUWC",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2643608",
+        "date":  "2026-09-26T18:00:00+02:00",
+        "code":  "WAGRUWD",
+        "dom":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "ext":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "sd":  "21",
+        "se":  "23",
+        "a1":  "2945245",
+        "a2":  "2542786",
+        "n1":  "BELKACI LUCIEN",
+        "n2":  "GUIRAO NOLAN"
+    },
+    {
+        "id":  "2643609",
+        "date":  "2026-09-26T18:00:00+02:00",
+        "code":  "WAGRUWE",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "sd":  "34",
+        "se":  "19",
+        "a1":  "2104664",
+        "a2":  "2477043",
+        "n1":  "GIRAULT DANAEL",
+        "n2":  "LAURENT CLEMENT"
+    }
+]

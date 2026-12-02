@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643654",
+        "date":  "2026-09-12T18:30:00+02:00",
+        "code":  "WAGRUXX",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "3253774",
+        "a2":  "2929550",
+        "n1":  "DUBOUCH LOUIS",
+        "n2":  "VAN CAPPEL TIMEO"
+    },
+    {
+        "id":  "2643655",
+        "date":  "2026-09-13T16:00:00+02:00",
+        "code":  "WAGVIHO",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "sd":  "41",
+        "se":  "16",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2643656",
+        "date":  "2026-09-12T16:30:00+02:00",
+        "code":  "WAGRUXZ",
+        "dom":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

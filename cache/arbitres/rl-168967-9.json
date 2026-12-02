@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386537",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGANWO",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "20",
+        "se":  "26",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386538",
+        "date":  "2025-12-06T18:00:00+01:00",
+        "code":  "VAGANWP",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386539",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGANWQ",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386541",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGANWS",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    }
+]

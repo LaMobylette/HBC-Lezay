@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720401",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGYAWZ",
+        "dom":  "ST LOUBES HB",
+        "ext":  "LEOGNAN - TALENCE (U17F)",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "2812022",
+        "a2":  "1892142",
+        "n1":  "BOUCHET--GUIDICELLI CELIAN",
+        "n2":  "GUGLIELMINO HUGO"
+    },
+    {
+        "id":  "2720402",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWIYF",
+        "dom":  "AL AGEN HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "740511",
+        "a2":  null,
+        "n1":  "AMELAINE FABRICE",
+        "n2":  null
+    },
+    {
+        "id":  "2720403",
+        "date":  "2026-11-07T16:30:00+01:00",
+        "code":  "WAHANSS",
+        "dom":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "47",
+        "se":  "36",
+        "a1":  "1681760",
+        "a2":  null,
+        "n1":  "DOREY ESTEBAN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645739",
+        "date":  "2026-09-26T20:00:00+02:00",
+        "code":  "WAGRYAZ",
+        "dom":  "PANA LOISIRS",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "sd":  "17",
+        "se":  "30",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2645740",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRYBA",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2645741",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGRYBB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645742",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRYBC",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "STADE PESSACAIS UNION CLUB HB 2",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "217755",
+        "a2":  null,
+        "n1":  "CHATAURET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2645743",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRYBD",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "30",
+        "se":  "24",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2645744",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGRYBE",
+        "dom":  "JA ISLE HANDBALL 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "1148157",
+        "a2":  "1367154",
+        "n1":  "BELLINA ARTHUR",
+        "n2":  "DENOS ELIOTT"
+    }
+]

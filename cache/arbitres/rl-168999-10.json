@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386147",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGANHO",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2386148",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGANHP",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MAREKS"
+    },
+    {
+        "id":  "2386149",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGANHQ",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    },
+    {
+        "id":  "2386150",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANHR",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "29",
+        "se":  "42",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2386151",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGANHS",
+        "dom":  "HBC LEZAY",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "27",
+        "se":  "35",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2386152",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGANHT",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "122344",
+        "a2":  null,
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  null
+    }
+]

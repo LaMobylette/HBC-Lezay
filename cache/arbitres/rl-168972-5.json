@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387173",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGGYJY",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2387174",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAOVB",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "BIARD HBC 2",
+        "sd":  "30",
+        "se":  "40",
+        "a1":  "618675",
+        "a2":  null,
+        "n1":  "COUSIN ROXANE",
+        "n2":  null
+    },
+    {
+        "id":  "2387175",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAOVC",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2387176",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAOVD",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2387178",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOVF",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "27",
+        "se":  "20",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    }
+]

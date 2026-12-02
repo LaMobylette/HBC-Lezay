@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386513",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGGYGP",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "1365834",
+        "a2":  null,
+        "n1":  "NAUD TIPHENE",
+        "n2":  null
+    },
+    {
+        "id":  "2386515",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGANVS",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "31",
+        "se":  "18",
+        "a1":  "217755",
+        "a2":  null,
+        "n1":  "CHATAURET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386516",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGANVT",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "19",
+        "se":  "26",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386518",
+        "date":  "2025-10-11T18:00:00+02:00",
+        "code":  "VAGANVV",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "36",
+        "se":  "23",
+        "a1":  "217748",
+        "a2":  null,
+        "n1":  "CAMINADE PATRICE",
+        "n2":  null
+    }
+]

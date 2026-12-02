@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579406",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGMPEV",
+        "dom":  "ENT. -18 F OBJAT/MEYSSAC",
+        "ext":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579407",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGNIHT",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2177809",
+        "a2":  "2935164",
+        "n1":  "DINARD--HEBERT NOAH",
+        "n2":  "GARBAN LOUIS"
+    },
+    {
+        "id":  "2579408",
+        "date":  "2026-03-28T13:30:00+01:00",
+        "code":  "VAGMPEX",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "sd":  "38",
+        "se":  "34",
+        "a1":  "2180282",
+        "a2":  "2280268",
+        "n1":  "COUTANT ANDREA",
+        "n2":  "LENOIR CORENTIN"
+    }
+]

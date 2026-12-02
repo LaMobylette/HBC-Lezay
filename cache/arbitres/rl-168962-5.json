@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385589",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMMC",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "PE2M HB",
+        "sd":  "22",
+        "se":  "16",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385590",
+        "date":  "2025-10-11T20:15:00+02:00",
+        "code":  "VAGAMMD",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2385593",
+        "date":  "2025-10-11T18:15:00+02:00",
+        "code":  "VAGAMMG",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "sd":  "41",
+        "se":  "35",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385594",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMMH",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "LESCAR HB",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    }
+]

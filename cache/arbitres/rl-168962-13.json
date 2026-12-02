@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385639",
+        "date":  "2026-01-31T18:30:00+01:00",
+        "code":  "VAGAMOA",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "LESCAR HB",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "123993",
+        "a2":  null,
+        "n1":  "DEMATTE EMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2385640",
+        "date":  "2026-01-31T21:30:00+01:00",
+        "code":  "VAGAMOB",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "PE2M HB",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    },
+    {
+        "id":  "2385641",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMOC",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "sd":  "38",
+        "se":  "23",
+        "a1":  "2292211",
+        "a2":  null,
+        "n1":  "KILIC MAYLIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385642",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAMOD",
+        "dom":  "CANEJAN HBC",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "31",
+        "se":  "17",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    }
+]

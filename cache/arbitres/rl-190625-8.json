@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645907",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRYHL",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645908",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAHALTM",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2645909",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGRYHN",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2645910",
+        "date":  "2026-11-28T19:15:00+01:00",
+        "code":  "WAHAXBX",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "41",
+        "se":  "32",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2645911",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRYHP",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2645912",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRYHQ",
+        "dom":  "BIARD HBC 2",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "38",
+        "se":  "28",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    }
+]

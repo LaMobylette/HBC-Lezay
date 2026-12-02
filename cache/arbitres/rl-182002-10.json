@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580050",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGQCEW",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "sd":  "39",
+        "se":  "21",
+        "a1":  "3365292",
+        "a2":  "3354340",
+        "n1":  "CHASSAGNE MARIUS",
+        "n2":  "TZVETKOVITCH LUKA"
+    },
+    {
+        "id":  "2580051",
+        "date":  "2026-05-23T18:00:00+02:00",
+        "code":  "VAGMQDW",
+        "dom":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "ext":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2580052",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGQFQO",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "VILLEBOIS HANDBALLL",
+        "sd":  "45",
+        "se":  "32",
+        "a1":  "2928974",
+        "a2":  null,
+        "n1":  "MIGEON MAEL",
+        "n2":  null
+    }
+]

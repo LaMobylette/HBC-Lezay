@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386952",
+        "date":  "2026-01-24T20:30:00+01:00",
+        "code":  "VAGAOMN",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "24",
+        "se":  "19",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386953",
+        "date":  "2026-01-25T15:30:00+01:00",
+        "code":  "VAGAOMO",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "1401070",
+        "a2":  "122524",
+        "n1":  "WATSON ANDREW",
+        "n2":  "ABRICHE MORADE"
+    },
+    {
+        "id":  "2386954",
+        "date":  "2026-01-24T19:30:00+01:00",
+        "code":  "VAGAOMP",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386955",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAOMQ",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386956",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGAOMR",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    }
+]

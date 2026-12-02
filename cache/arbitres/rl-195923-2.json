@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720422",
+        "date":  "2026-10-03T15:00:00+02:00",
+        "code":  "WAGWIYZ",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "21",
+        "se":  "42",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720423",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWIZA",
+        "dom":  "PE2M HB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "26",
+        "se":  "36",
+        "a1":  "3136443",
+        "a2":  "3015331",
+        "n1":  "PARISSE--CLOUP ARTHUR",
+        "n2":  "NEAU AIMANE"
+    },
+    {
+        "id":  "2720424",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWIZB",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "29",
+        "se":  "38",
+        "a1":  "2287944",
+        "a2":  "2928967",
+        "n1":  "USCHE ELISE",
+        "n2":  "FORESTIER LEA"
+    }
+]

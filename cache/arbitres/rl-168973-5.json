@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388600",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGAQYD",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "1221490",
+        "a2":  "2550762",
+        "n1":  "VIGOUROUX GUILLAUME",
+        "n2":  "SPRUNCK JUSTINE"
+    },
+    {
+        "id":  "2388601",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGAQYE",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "LESCAR HB",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "391758",
+        "a2":  null,
+        "n1":  "DAL POZZO LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2388602",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGAQYF",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "25",
+        "se":  "21",
+        "a1":  "1389754",
+        "a2":  null,
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  null
+    },
+    {
+        "id":  "2388603",
+        "date":  "2025-10-11T18:30:00+02:00",
+        "code":  "VAGAQYG",
+        "dom":  "ASSON SPORTS",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "43",
+        "se":  "26",
+        "a1":  "987836",
+        "a2":  null,
+        "n1":  "SIMONI MATHIS",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386688",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGNWQN",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "23",
+        "se":  "15",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386689",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGGGPJ",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "33",
+        "se":  "16",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386690",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAOCL",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "BIARD HBC 2",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386691",
+        "date":  "2026-01-24T20:00:00+01:00",
+        "code":  "VAGAOCM",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "17",
+        "se":  "10",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2386692",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAOCN",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "330809",
+        "a2":  "975408",
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  "GHERRAS MELISSA"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720595",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGWJFS",
+        "dom":  "TERRITOIRE NIORTAIS (U17 M)",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "2152307",
+        "a2":  "2352022",
+        "n1":  "TEXIER PAVEL",
+        "n2":  "HAYE JULES"
+    },
+    {
+        "id":  "2720596",
+        "date":  "2026-09-26T17:30:00+02:00",
+        "code":  "WAGWJFT",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "35",
+        "se":  "44",
+        "a1":  "2180282",
+        "a2":  "2280268",
+        "n1":  "COUTANT ANDREA",
+        "n2":  "LENOIR CORENTIN"
+    },
+    {
+        "id":  "2720597",
+        "date":  "2026-09-26T17:00:00+02:00",
+        "code":  "WAGWJFU",
+        "dom":  "SAINTES",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "2502225",
+        "a2":  null,
+        "n1":  "GUY VALENTIN",
+        "n2":  null
+    }
+]

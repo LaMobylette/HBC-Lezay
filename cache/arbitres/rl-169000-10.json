@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385751",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMSI",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "26",
+        "se":  "35",
+        "a1":  "302041",
+        "a2":  null,
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385752",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMSJ",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "25",
+        "se":  "38",
+        "a1":  "1017477",
+        "a2":  "330809",
+        "n1":  "BARIL ENZO",
+        "n2":  "DOS REIS CALAS JORIS"
+    },
+    {
+        "id":  "2385754",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGAMSL",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "31",
+        "se":  "18",
+        "a1":  "298997",
+        "a2":  null,
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2385755",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMSM",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "31",
+        "se":  "27",
+        "a1":  "300515",
+        "a2":  null,
+        "n1":  "BRAUD ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385756",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGKRTJ",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "BIARD HBC",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720610",
+        "date":  "2026-11-14T15:00:00+01:00",
+        "code":  "WAGZLVL",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "TERRITOIRE NIORTAIS (U17 M)",
+        "sd":  "45",
+        "se":  "27",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720611",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAGYVXK",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "2165276",
+        "a2":  "1374078",
+        "n1":  "SAUBUSSE MELINE",
+        "n2":  "FELIX--ANDRIEU AXEL"
+    },
+    {
+        "id":  "2720612",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGWJGJ",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "SAINTES",
+        "sd":  "31",
+        "se":  "39",
+        "a1":  "3527396",
+        "a2":  "1664128",
+        "n1":  "COUDEYRE ALBANE",
+        "n2":  "BECHE GREGORY"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387018",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAOPB",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387019",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGAOPC",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "220284",
+        "a2":  null,
+        "n1":  "CLUZAUD OLIVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2387020",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGAOPD",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "41",
+        "se":  "34",
+        "a1":  "1833502",
+        "a2":  "218753",
+        "n1":  "BONNARD GAEL",
+        "n2":  "LAROCHE ALEXANDRE"
+    },
+    {
+        "id":  "2387021",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAOPE",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "PE2M HB",
+        "sd":  "21",
+        "se":  "39",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2387022",
+        "date":  "2025-09-13T17:00:00+02:00",
+        "code":  "VAGCMRA",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "32",
+        "se":  "19",
+        "a1":  null,
+        "a2":  "2567345",
+        "n1":  null,
+        "n2":  "JACOBIN LESLY"
+    }
+]

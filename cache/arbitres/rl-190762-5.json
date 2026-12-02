@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643666",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGRUYJ",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "3106261",
+        "a2":  "2955277",
+        "n1":  "BURREN--DAMOUR THEODORE",
+        "n2":  "CARO NATHAN"
+    },
+    {
+        "id":  "2643667",
+        "date":  "2026-10-17T19:00:00+02:00",
+        "code":  "WAGRUYK",
+        "dom":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "ext":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "sd":  "22",
+        "se":  "33",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2643668",
+        "date":  "2026-10-17T16:00:00+02:00",
+        "code":  "WAGRUYL",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    }
+]

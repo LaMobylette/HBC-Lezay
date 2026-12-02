@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386897",
+        "date":  "2025-09-27T21:30:00+02:00",
+        "code":  "VAGEDGL",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "38",
+        "se":  "29",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386898",
+        "date":  "2025-09-27T17:00:00+02:00",
+        "code":  "VAGCTQU",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "134553",
+        "a2":  null,
+        "n1":  "DUPEY ELISE",
+        "n2":  null
+    },
+    {
+        "id":  "2386900",
+        "date":  "2025-09-27T19:45:00+02:00",
+        "code":  "VAGAOKN",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "29",
+        "se":  "39",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386901",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAOKO",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "35",
+        "se":  "22",
+        "a1":  "122524",
+        "a2":  null,
+        "n1":  "ABRICHE MORADE",
+        "n2":  null
+    },
+    {
+        "id":  "2386902",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAOKP",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "22",
+        "se":  "19",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    }
+]

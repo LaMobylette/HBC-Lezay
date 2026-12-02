@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453578",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGEMQT",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "35",
+        "se":  "17",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2453579",
+        "date":  "2025-10-11T18:00:00+02:00",
+        "code":  "VAGEMQU",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "1357348",
+        "a2":  null,
+        "n1":  "VEZIN UGO",
+        "n2":  null
+    },
+    {
+        "id":  "2453580",
+        "date":  "2025-10-11T18:00:00+02:00",
+        "code":  "VAGEMQV",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    }
+]

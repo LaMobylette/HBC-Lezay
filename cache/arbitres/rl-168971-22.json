@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387143",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGAOTW",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "26",
+        "se":  "38",
+        "a1":  "3116183",
+        "a2":  "1365434",
+        "n1":  "GUYODO EVAN",
+        "n2":  "DERES TOM"
+    },
+    {
+        "id":  "2387145",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGQAWD",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "1148157",
+        "a2":  null,
+        "n1":  "BELLINA ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2387146",
+        "date":  "2026-05-23T20:00:00+02:00",
+        "code":  "VAGAOTZ",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "22",
+        "se":  "32",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2387147",
+        "date":  "2026-05-22T21:00:00+02:00",
+        "code":  "VAGQADS",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "44",
+        "se":  "25",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387148",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGAOUB",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "PE2M HB",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "1162315",
+        "a2":  "2266944",
+        "n1":  "SARREAU TOM",
+        "n2":  "KIMMOUN LUCAS"
+    }
+]

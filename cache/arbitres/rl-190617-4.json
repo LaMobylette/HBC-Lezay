@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647676",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSAXO",
+        "dom":  "PE2M HB",
+        "ext":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "sd":  "32",
+        "se":  "22",
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2647677",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSAXP",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "39",
+        "se":  "34",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2647678",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSAXQ",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "49",
+        "se":  "37",
+        "a1":  "128927",
+        "a2":  null,
+        "n1":  "FANTIN MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2647680",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSAXS",
+        "dom":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "1434876",
+        "a2":  null,
+        "n1":  "MONREPOS ALICIA",
+        "n2":  null
+    },
+    {
+        "id":  "2647681",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSAXT",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "20",
+        "se":  "19",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    }
+]

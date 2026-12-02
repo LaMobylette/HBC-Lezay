@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388620",
+        "date":  "2025-12-07T12:00:00+01:00",
+        "code":  "VAGAQYX",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "22",
+        "se":  "29",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2388621",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGAQYY",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "LESCAR HB",
+        "sd":  "13",
+        "se":  "27",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2388622",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGAQYZ",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "ASSON SPORTS",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "1855307",
+        "a2":  "2925670",
+        "n1":  "MICQ-JOUANDE AMAIA",
+        "n2":  "MIRANDE-LAMANE ROMANE"
+    },
+    {
+        "id":  "2388623",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGAQZA",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    }
+]

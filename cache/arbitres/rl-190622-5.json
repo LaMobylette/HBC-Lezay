@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644979",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRWXM",
+        "dom":  "BIARD HBC",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2644980",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGRWXN",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "45",
+        "se":  "30",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2644981",
+        "date":  "2026-11-01T16:00:00+01:00",
+        "code":  "WAGRWXO",
+        "dom":  "HAND BALL MOTHAIS 1",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2644982",
+        "date":  "2026-10-31T18:45:00+01:00",
+        "code":  "WAGRWXP",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "33",
+        "se":  "24",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2644983",
+        "date":  "2026-10-31T20:00:00+01:00",
+        "code":  "WAGRWXQ",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "38",
+        "se":  "24",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2644984",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGRWXR",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    }
+]

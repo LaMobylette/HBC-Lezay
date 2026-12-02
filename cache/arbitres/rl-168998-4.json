@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385979",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANBC",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "35",
+        "se":  "40",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2385980",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANBD",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "739585",
+        "a2":  "297198",
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  "ANTOINE JEAN-FRANCOIS"
+    },
+    {
+        "id":  "2385981",
+        "date":  "2025-10-04T19:30:00+02:00",
+        "code":  "VAGANBE",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    },
+    {
+        "id":  "2385982",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGANBF",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "42",
+        "se":  "25",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2385983",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGANBG",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "41",
+        "se":  "18",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    },
+    {
+        "id":  "2385984",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGANBH",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  null,
+        "a2":  "218707",
+        "n1":  null,
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    }
+]

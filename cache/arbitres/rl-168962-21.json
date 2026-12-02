@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385685",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAMPU",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2385686",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGAMPV",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "ext":  "LESCAR HB",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385687",
+        "date":  "2026-05-02T17:30:00+02:00",
+        "code":  "VAGAMPW",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "CANEJAN HBC",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2385690",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMPZ",
+        "dom":  "PE2M HB",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "20",
+        "se":  "21",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    }
+]

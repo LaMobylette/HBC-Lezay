@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386075",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGANEU",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2386076",
+        "date":  "2026-05-09T19:00:00+02:00",
+        "code":  "VAGPLLM",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "218432",
+        "a2":  "220938",
+        "n1":  "PASQUET BRIAN",
+        "n2":  "MORIN SYLVAIN"
+    },
+    {
+        "id":  "2386077",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGANEW",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    },
+    {
+        "id":  "2386078",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGANEX",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "41",
+        "se":  "25",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386079",
+        "date":  "2026-04-25T19:45:00+02:00",
+        "code":  "VAGANEY",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "25",
+        "se":  "31",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386080",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGANEZ",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "31",
+        "se":  "40",
+        "a1":  "364104",
+        "a2":  "1556153",
+        "n1":  "HIRT GREGORY",
+        "n2":  "ALVES VICTOR"
+    }
+]

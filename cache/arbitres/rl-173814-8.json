@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453560",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGEMQB",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "2480341",
+        "a2":  "2104223",
+        "n1":  "CRIBIER MAXINE",
+        "n2":  "CRIBIER NATHAN"
+    },
+    {
+        "id":  "2453561",
+        "date":  "2025-11-22T18:00:00+01:00",
+        "code":  "VAGEMQC",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "34",
+        "se":  "37",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    },
+    {
+        "id":  "2453562",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGEMQD",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "30",
+        "se":  "18",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595574",
+        "date":  "2026-02-07T15:00:00+01:00",
+        "code":  "VAGNXHQ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2595575",
+        "date":  "2026-02-07T16:00:00+01:00",
+        "code":  "VAGNXHR",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "31",
+        "se":  "49",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2595576",
+        "date":  "2026-02-08T16:00:00+01:00",
+        "code":  "VAGNXHS",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "2 PAM",
+        "sd":  "41",
+        "se":  "20",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    }
+]

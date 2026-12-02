@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385049",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGALRI",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "sd":  "19",
+        "se":  "38",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385050",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGALRJ",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "21",
+        "se":  "25",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385052",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGALRL",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "1400275",
+        "a2":  "2353878",
+        "n1":  "LESBOYRIES NOAH",
+        "n2":  "RODRIGO LOAN"
+    },
+    {
+        "id":  "2385053",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGALRM",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "28",
+        "se":  "39",
+        "a1":  "2545644",
+        "a2":  "2061268",
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  "CARRILLON HELIO"
+    },
+    {
+        "id":  "2385054",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGALRN",
+        "dom":  "US TYROSSE",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643672",
+        "date":  "2026-11-28T16:30:00+01:00",
+        "code":  "WAGVZIF",
+        "dom":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "31",
+        "se":  "45",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2643673",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGRUYQ",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "sd":  "39",
+        "se":  "36",
+        "a1":  "2955277",
+        "a2":  "3106261",
+        "n1":  "CARO NATHAN",
+        "n2":  "BURREN--DAMOUR THEODORE"
+    },
+    {
+        "id":  "2643674",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGRUYR",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2719744",
+        "a2":  "2962410",
+        "n1":  "HUTEAU ALEXANDRE",
+        "n2":  "IMBERTIE ENZO"
+    }
+]

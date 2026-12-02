@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466188",
+        "date":  "2025-11-15T18:30:00+01:00",
+        "code":  "VAGFGVD",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "1870629",
+        "a2":  "2320793",
+        "n1":  "PARISOT JULES",
+        "n2":  "BERRE GABRIEL"
+    },
+    {
+        "id":  "2466189",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGFGVE",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "2530636",
+        "a2":  "1166549",
+        "n1":  "TURQUOIS MAELYS",
+        "n2":  "POIRIER ZOE"
+    },
+    {
+        "id":  "2466190",
+        "date":  "2025-11-15T18:00:00+01:00",
+        "code":  "VAGFGVF",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    }
+]

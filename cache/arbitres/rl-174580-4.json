@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466212",
+        "date":  "2025-10-18T19:00:00+02:00",
+        "code":  "VAGHAHO",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "31",
+        "se":  "52",
+        "a1":  "2542786",
+        "a2":  "2945245",
+        "n1":  "GUIRAO NOLAN",
+        "n2":  "BELKACI LUCIEN"
+    },
+    {
+        "id":  "2466213",
+        "date":  "2025-10-18T18:00:00+02:00",
+        "code":  "VAGFGWC",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "43",
+        "se":  "18",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466214",
+        "date":  "2025-10-18T18:00:00+02:00",
+        "code":  "VAGFGWD",
+        "dom":  "2 PAM",
+        "ext":  "HB EULALIEN",
+        "sd":  "29",
+        "se":  "41",
+        "a1":  "2091295",
+        "a2":  null,
+        "n1":  "MARCHAND ANTHONY",
+        "n2":  null
+    }
+]

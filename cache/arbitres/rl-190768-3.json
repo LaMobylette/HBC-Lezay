@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647142",
+        "date":  "2026-10-03T20:00:00+02:00",
+        "code":  "WAGSADA",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "1434876",
+        "a2":  null,
+        "n1":  "MONREPOS ALICIA",
+        "n2":  null
+    },
+    {
+        "id":  "2647143",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSADB",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "32",
+        "se":  "19",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647145",
+        "date":  "2026-10-03T18:30:00+02:00",
+        "code":  "WAGSADD",
+        "dom":  "HANDBALL BRAX 2",
+        "ext":  "MIMIZAN HANDBALL CLUB",
+        "sd":  "42",
+        "se":  "27",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647146",
+        "date":  "2026-10-03T17:45:00+02:00",
+        "code":  "WAGSADE",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "32",
+        "se":  "36",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647147",
+        "date":  "2026-10-03T19:30:00+02:00",
+        "code":  "WAGSADF",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "LESCAR HB",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    }
+]

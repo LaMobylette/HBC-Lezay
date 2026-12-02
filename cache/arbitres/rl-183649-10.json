@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595568",
+        "date":  "2026-05-23T18:00:00+02:00",
+        "code":  "VAGNXHK",
+        "dom":  "HBC OLORON",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "32",
+        "se":  "21",
+        "a1":  "1825619",
+        "a2":  null,
+        "n1":  "AGUER JUANTTO",
+        "n2":  null
+    },
+    {
+        "id":  "2595569",
+        "date":  "2026-05-23T13:30:00+02:00",
+        "code":  "VAGPZEL",
+        "dom":  "PE2M HB",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "17",
+        "se":  "41",
+        "a1":  "2052828",
+        "a2":  "3327149",
+        "n1":  "CORFEC LOUIS",
+        "n2":  "FLAMENT--GORSE MATTHYS"
+    },
+    {
+        "id":  "2595570",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGNXHM",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "AL AGEN HB",
+        "sd":  "46",
+        "se":  "35",
+        "a1":  "133612",
+        "a2":  "133622",
+        "n1":  "UGARTEMENDIA-JAUBERT JORITZ",
+        "n2":  "UGARTEMENDIA AMAIA"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386741",
+        "date":  "2026-05-02T20:00:00+02:00",
+        "code":  "VAGPLLN",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "33",
+        "se":  "21",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386742",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGAOEL",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "21",
+        "se":  "36",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386744",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGAOEN",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "23",
+        "se":  "20",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386745",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGAOEO",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "12",
+        "se":  "34",
+        "a1":  "138551",
+        "a2":  "297177",
+        "n1":  "BOY SANDRINE",
+        "n2":  "RENAUD DAVID"
+    },
+    {
+        "id":  "2386746",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGAOEP",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "BIARD HBC 2",
+        "sd":  "20",
+        "se":  "18",
+        "a1":  "1401945",
+        "a2":  null,
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  null
+    }
+]

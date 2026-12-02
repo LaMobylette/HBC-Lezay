@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385151",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGALVG",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "LEGE CAP-FERRET HANDBALL 2",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385152",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGALVH",
+        "dom":  "US TYROSSE",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "34",
+        "se":  "42",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385153",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGALVI",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385155",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGALVK",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "38",
+        "se":  "26",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2385156",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGALVL",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    }
+]

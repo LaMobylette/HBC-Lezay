@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579298",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMPAR",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2579299",
+        "date":  "2026-01-17T19:30:00+01:00",
+        "code":  "VAGNOKG",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "33",
+        "se":  "43",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579300",
+        "date":  "2026-01-17T17:15:00+01:00",
+        "code":  "VAGMPAT",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    }
+]

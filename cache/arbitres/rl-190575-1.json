@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643261",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRUIQ",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "724505",
+        "a2":  null,
+        "n1":  "MORTELECQ ALDERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2643262",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRUIR",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "1143260",
+        "a2":  "2066572",
+        "n1":  "COBBAUT KIM",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2643263",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGRUIS",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2643264",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGRUIT",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "ext":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "sd":  "33",
+        "se":  "42",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2643265",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRUIU",
+        "dom":  "MERIGNAC GIRONDE HANDBALL 2",
+        "ext":  "STADE MONTOIS",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2643266",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGTHEM",
+        "dom":  "COTE BASQUE HANDBALL (N3F)",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "133511",
+        "a2":  null,
+        "n1":  "PERICOU-HABAILLOU FREDERIC",
+        "n2":  null
+    }
+]

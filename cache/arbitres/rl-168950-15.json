@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385253",
+        "date":  "2026-02-28T20:30:00+01:00",
+        "code":  "VAGALZE",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "2068084",
+        "a2":  "2292211",
+        "n1":  "MONLLOR LEO",
+        "n2":  "KILIC MAYLIS"
+    },
+    {
+        "id":  "2385254",
+        "date":  "2026-02-28T20:30:00+01:00",
+        "code":  "VAGALZF",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "1019221",
+        "a2":  "2107974",
+        "n1":  "BABINOT LOUANE",
+        "n2":  "GOURIER ELSA"
+    },
+    {
+        "id":  "2385255",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGALZG",
+        "dom":  "HBC LEZAY",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2385257",
+        "date":  "2026-02-28T20:30:00+01:00",
+        "code":  "VAGALZI",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "330809",
+        "a2":  "1017477",
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  "BARIL ENZO"
+    },
+    {
+        "id":  "2385258",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGALZJ",
+        "dom":  "COGNAC ALJO",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "42",
+        "se":  "29",
+        "a1":  "2328776",
+        "a2":  "1875241",
+        "n1":  "MOREAU LENY",
+        "n2":  "BICHON ANTONIN"
+    }
+]

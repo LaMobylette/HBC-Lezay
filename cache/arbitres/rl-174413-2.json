@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466086",
+        "date":  "2025-10-04T15:00:00+02:00",
+        "code":  "VAGFGRA",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "35",
+        "se":  "44",
+        "a1":  "3336969",
+        "a2":  null,
+        "n1":  "LABROT CLARA",
+        "n2":  null
+    },
+    {
+        "id":  "2466087",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGFGRB",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "55",
+        "se":  "24",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2466088",
+        "date":  "2025-10-04T18:00:00+02:00",
+        "code":  "VAGFGRC",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "27",
+        "se":  "42",
+        "a1":  "1623048",
+        "a2":  "1623044",
+        "n1":  "CANCES MATHIS",
+        "n2":  "CANCES BRYAN"
+    }
+]

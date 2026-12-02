@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453527",
+        "date":  "2025-11-16T14:00:00+01:00",
+        "code":  "VAGEMOU",
+        "dom":  "ASSON SPORTS",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2453528",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGEMOV",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2453529",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGEMOW",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    }
+]

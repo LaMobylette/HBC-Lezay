@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601576",
+        "date":  "2026-03-29T14:15:00+02:00",
+        "code":  "VAGOTPL",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "ST LOUBES HB",
+        "sd":  "33",
+        "se":  "37",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2601577",
+        "date":  "2026-03-28T17:15:00+01:00",
+        "code":  "VAGOLQE",
+        "dom":  "ASSON SPORTS",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "39",
+        "se":  "35",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    },
+    {
+        "id":  "2601578",
+        "date":  "2026-03-28T17:15:00+01:00",
+        "code":  "VAGPJDK",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "44",
+        "se":  "19",
+        "a1":  "318953",
+        "a2":  null,
+        "n1":  "FOURQUET ELODIE",
+        "n2":  null
+    },
+    {
+        "id":  "2601579",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGOLQG",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

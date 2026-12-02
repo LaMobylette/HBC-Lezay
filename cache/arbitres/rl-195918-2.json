@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720598",
+        "date":  "2026-12-12T15:00:00+01:00",
+        "code":  "WAGXIKK",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "SAINTES",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2720599",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGWJFW",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "TERRITOIRE NIORTAIS (U17 M)",
+        "sd":  "42",
+        "se":  "28",
+        "a1":  "772388",
+        "a2":  null,
+        "n1":  "LABROUCHE LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2720600",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGWJFX",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "3273416",
+        "a2":  null,
+        "n1":  "POURTEAU SOLEDAD",
+        "n2":  null
+    }
+]

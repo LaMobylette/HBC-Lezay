@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595604",
+        "date":  "2026-02-08T12:00:00+01:00",
+        "code":  "VAGNXIU",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2087063",
+        "a2":  "2539235",
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2595605",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGNXIV",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "24",
+        "se":  "33",
+        "a1":  "3490970",
+        "a2":  "3258829",
+        "n1":  "SAINTMARTIN SASHA",
+        "n2":  "MALTEZ TEIXEIRA LORIS"
+    },
+    {
+        "id":  "2595606",
+        "date":  "2026-02-07T16:00:00+01:00",
+        "code":  "VAGNXIW",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "30",
+        "se":  "12",
+        "a1":  "967162",
+        "a2":  null,
+        "n1":  "CARREY DEBORAH",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386003",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGANCA",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "358613",
+        "a2":  "304019",
+        "n1":  "KELESS MAREKS",
+        "n2":  "CHEDOZEAU THIERRY"
+    },
+    {
+        "id":  "2386004",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGANCB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2386005",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGANCC",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "1620384",
+        "a2":  "1815615",
+        "n1":  "TOURAUD LUCAS",
+        "n2":  "VILLARS LUCAS"
+    },
+    {
+        "id":  "2386006",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGANCD",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2386007",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGANCE",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "739585",
+        "a2":  "297198",
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  "ANTOINE JEAN-FRANCOIS"
+    },
+    {
+        "id":  "2386008",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGANCF",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "432395",
+        "a2":  "128449",
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  "DUBOSCQ JULES"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386556",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGANXH",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "1172857",
+        "a2":  "2746372",
+        "n1":  "CARRE ANAELE",
+        "n2":  "GOULARD MAELE"
+    },
+    {
+        "id":  "2386557",
+        "date":  "2026-01-25T14:00:00+01:00",
+        "code":  "VAGANXI",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "25",
+        "se":  "41",
+        "a1":  "1367154",
+        "a2":  "1148157",
+        "n1":  "DENOS ELIOTT",
+        "n2":  "BELLINA ARTHUR"
+    },
+    {
+        "id":  "2386559",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGANXK",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2386560",
+        "date":  "2026-01-23T21:00:00+01:00",
+        "code":  "VAGNKJB",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2546325",
+        "a2":  "2737170",
+        "n1":  "LENFANT SCODELLARO CYPRIEN",
+        "n2":  "BOURSIER ARTHUR"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387119",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGAOSY",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "28",
+        "se":  "37",
+        "a1":  "218062",
+        "a2":  null,
+        "n1":  "DOMENZI LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2387120",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAOSZ",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "39",
+        "se":  "33",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2387121",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGAOTA",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "PE2M HB",
+        "sd":  "35",
+        "se":  "37",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2387122",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGAOTB",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    },
+    {
+        "id":  "2387123",
+        "date":  "2026-04-19T14:00:00+02:00",
+        "code":  "VAGOPKS",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "28",
+        "se":  "38",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    }
+]

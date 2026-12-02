@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386771",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGAOFO",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "24",
+        "se":  "31",
+        "a1":  "2497597",
+        "a2":  "2168618",
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  "VANHOVE LUCAS"
+    },
+    {
+        "id":  "2386772",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGGGAA",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386773",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAOFQ",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386775",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAOFS",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386776",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAOFT",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "134945",
+        "a2":  null,
+        "n1":  "MUZICA MARINE",
+        "n2":  null
+    }
+]

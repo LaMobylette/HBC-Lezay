@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601620",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGOLRV",
+        "dom":  "LESCAR HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "37",
+        "se":  "20",
+        "a1":  "133511",
+        "a2":  null,
+        "n1":  "PERICOU-HABAILLOU FREDERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2601621",
+        "date":  "2026-05-02T16:00:00+02:00",
+        "code":  "VAGOLRW",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "19",
+        "se":  "29",
+        "a1":  "3267847",
+        "a2":  "2745579",
+        "n1":  "GHORRA MAYA",
+        "n2":  "LAVIALLE TEA"
+    },
+    {
+        "id":  "2601622",
+        "date":  "2026-05-02T13:00:00+02:00",
+        "code":  "VAGOWPN",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "41",
+        "se":  "20",
+        "a1":  "2502225",
+        "a2":  "2522520",
+        "n1":  "GUY VALENTIN",
+        "n2":  "CHALOT GASPARD"
+    },
+    {
+        "id":  "2601623",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGOLRY",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "46",
+        "se":  "15",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388656",
+        "date":  "2025-10-11T16:00:00+02:00",
+        "code":  "VAGARAH",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "21",
+        "se":  "31",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2388657",
+        "date":  "2025-10-11T18:30:00+02:00",
+        "code":  "VAGARAI",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "35",
+        "se":  "41",
+        "a1":  "2509499",
+        "a2":  null,
+        "n1":  "DALHEN KENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2388658",
+        "date":  "2025-10-11T16:30:00+02:00",
+        "code":  "VAGARAJ",
+        "dom":  "ST LOUBES HB",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "44",
+        "se":  "24",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    },
+    {
+        "id":  "2388659",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGARAK",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "1889950",
+        "a2":  null,
+        "n1":  "GUERIN FLORIAN",
+        "n2":  null
+    }
+]

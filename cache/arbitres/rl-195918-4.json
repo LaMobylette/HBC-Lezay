@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720604",
+        "date":  "2026-10-17T18:00:00+02:00",
+        "code":  "WAGYDKK",
+        "dom":  "SAINTES",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "3151485",
+        "a2":  "2538126",
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  "CAILLAUD LOLA"
+    },
+    {
+        "id":  "2720605",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGYAMZ",
+        "dom":  "TERRITOIRE NIORTAIS (U17 M)",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720606",
+        "date":  "2026-10-18T14:00:00+02:00",
+        "code":  "WAGXNVF",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "45",
+        "se":  "38",
+        "a1":  "2541581",
+        "a2":  "3508391",
+        "n1":  "BOUIC TITOUAN",
+        "n2":  "HARTMANN SAMUEL"
+    }
+]

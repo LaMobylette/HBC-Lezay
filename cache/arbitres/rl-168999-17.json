@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386189",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANJE",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "HBC LEZAY",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "133761",
+        "a2":  null,
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  null
+    },
+    {
+        "id":  "2386190",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANJF",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "34",
+        "se":  "38",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386191",
+        "date":  "2026-03-14T20:30:00+01:00",
+        "code":  "VAGDHNE",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2386192",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGANJH",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2386193",
+        "date":  "2026-03-14T18:30:00+01:00",
+        "code":  "VAGANJI",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2386194",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANJJ",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "593602",
+        "a2":  null,
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  null
+    }
+]

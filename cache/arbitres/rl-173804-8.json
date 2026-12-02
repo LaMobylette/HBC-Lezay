@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453530",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGEMOX",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "134553",
+        "a2":  null,
+        "n1":  "DUPEY ELISE",
+        "n2":  null
+    },
+    {
+        "id":  "2453531",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGEMOY",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "34",
+        "se":  "47",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2453532",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGEMOZ",
+        "dom":  "ASSON SPORTS",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    }
+]

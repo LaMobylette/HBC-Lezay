@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466080",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGFGQU",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "32",
+        "se":  "38",
+        "a1":  "383762",
+        "a2":  null,
+        "n1":  "FIGUREAU SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2466081",
+        "date":  "2026-01-17T17:30:00+01:00",
+        "code":  "VAGFGQV",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2466082",
+        "date":  "2026-01-17T16:30:00+01:00",
+        "code":  "VAGFGQW",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "391758",
+        "a2":  null,
+        "n1":  "DAL POZZO LUCAS",
+        "n2":  null
+    }
+]

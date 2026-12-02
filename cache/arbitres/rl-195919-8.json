@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720646",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAGWJHR",
+        "dom":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "ext":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "sd":  "48",
+        "se":  "31",
+        "a1":  "2575769",
+        "a2":  "2945626",
+        "n1":  "NEEL AMBROISE",
+        "n2":  "RENAUX ANTOINE"
+    },
+    {
+        "id":  "2720647",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAGWJHS",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "sd":  "27",
+        "se":  "45",
+        "a1":  "2133057",
+        "a2":  null,
+        "n1":  "OXOBY JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2720648",
+        "date":  "2026-11-28T16:30:00+01:00",
+        "code":  "WAGWJHT",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "ext":  "VERNEUIL SAINT G. HBC",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "2531922",
+        "a2":  "2489552",
+        "n1":  "RENAUD ANTOINE",
+        "n2":  "GAUTIER MAEL"
+    }
+]

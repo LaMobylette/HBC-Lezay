@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647934",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSBHM",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "21",
+        "se":  "37",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2647935",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSBHN",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MICHEL MAREKS"
+    },
+    {
+        "id":  "2647936",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGXSDY",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "22",
+        "se":  "29",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647937",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSBHP",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "31",
+        "se":  "17",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647938",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGVLBO",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "20",
+        "se":  "39",
+        "a1":  "957771",
+        "a2":  null,
+        "n1":  "CHITESCU LOU",
+        "n2":  null
+    }
+]

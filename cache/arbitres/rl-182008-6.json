@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579403",
+        "date":  "2026-03-21T16:00:00+01:00",
+        "code":  "VAGMPES",
+        "dom":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "2051983",
+        "a2":  "1894892",
+        "n1":  "LABARSOUQUE CHLOE",
+        "n2":  "TANDIN LEA"
+    },
+    {
+        "id":  "2579404",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGMPET",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "2968236",
+        "a2":  null,
+        "n1":  "DUCHEMANE VERET ANDY",
+        "n2":  null
+    },
+    {
+        "id":  "2579405",
+        "date":  "2026-03-21T16:00:00+01:00",
+        "code":  "VAGMPEU",
+        "dom":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "ext":  "ENT. -18 F OBJAT/MEYSSAC",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "3109035",
+        "a2":  null,
+        "n1":  "DELORME KEVIN",
+        "n2":  null
+    }
+]

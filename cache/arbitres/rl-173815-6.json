@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453584",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGEMQZ",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2453585",
+        "date":  "2025-11-08T18:00:00+01:00",
+        "code":  "VAGEMRA",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "3123346",
+        "a2":  "2576979",
+        "n1":  "DUJARDIN ROMANE",
+        "n2":  "PIQUEREZ LOUISE"
+    },
+    {
+        "id":  "2453586",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGEMRB",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "2772121",
+        "a2":  "2921484",
+        "n1":  "FRESNEL TYNAEL",
+        "n2":  "FRESNEL DECLAN"
+    }
+]

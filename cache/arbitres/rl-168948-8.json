@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385079",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGALSM",
+        "dom":  "US TYROSSE",
+        "ext":  "LEGE CAP-FERRET HANDBALL 2",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2385080",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGALSN",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2385081",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGALSO",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "1584901",
+        "a2":  "977832",
+        "n1":  "MEYRIEUX-DREVET SALOME",
+        "n2":  "VANDENBON CHLOE"
+    },
+    {
+        "id":  "2385082",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGALSP",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385084",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGALSR",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "ext":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "1596883",
+        "a2":  "1387129",
+        "n1":  "CAZALA-CROUTZET NAHIA",
+        "n2":  "VERGELY CLARA"
+    }
+]

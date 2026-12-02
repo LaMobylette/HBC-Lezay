@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466200",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGFGVP",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2466201",
+        "date":  "2026-01-17T16:00:00+01:00",
+        "code":  "VAGJENM",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "26",
+        "se":  "37",
+        "a1":  "1631170",
+        "a2":  null,
+        "n1":  "MAROLLEAU ISAAC",
+        "n2":  null
+    },
+    {
+        "id":  "2466202",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGNPSQ",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "38",
+        "se":  "21",
+        "a1":  "2122461",
+        "a2":  null,
+        "n1":  "PIERRE THIBAULT",
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388684",
+        "date":  "2026-01-17T16:45:00+01:00",
+        "code":  "VAGARBJ",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "218736",
+        "a2":  null,
+        "n1":  "BLOUIN NICOLAS",
+        "n2":  null
+    },
+    {
+        "id":  "2388685",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGARBK",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "38",
+        "se":  "34",
+        "a1":  "1564600",
+        "a2":  null,
+        "n1":  "LAPIERRE LOUIS",
+        "n2":  null
+    },
+    {
+        "id":  "2388686",
+        "date":  "2026-01-17T18:45:00+01:00",
+        "code":  "VAGARBL",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "ST LOUBES HB",
+        "sd":  "18",
+        "se":  "39",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2388687",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGARBM",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    }
+]

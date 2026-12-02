@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645225",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRXGY",
+        "dom":  "PALAIS - AMBAZAC (PRN F)",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "23",
+        "se":  "32",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2645226",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRXGZ",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2645227",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGRXHA",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2645228",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGRXHB",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "39",
+        "se":  "24",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2645229",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRXHC",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "1143260",
+        "a2":  "2066572",
+        "n1":  "COBBAUT KIM",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2645230",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGRXHD",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "sd":  "23",
+        "se":  "14",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    }
+]

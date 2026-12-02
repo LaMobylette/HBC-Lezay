@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643626",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAGRUWV",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "sd":  "24",
+        "se":  "42",
+        "a1":  "3125501",
+        "a2":  "3085730",
+        "n1":  "LAFONTAINE ETHAN",
+        "n2":  "MEUNISSIER MAHE"
+    },
+    {
+        "id":  "2643627",
+        "date":  "2026-11-22T16:00:00+01:00",
+        "code":  "WAGRUWW",
+        "dom":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "ext":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "sd":  "28",
+        "se":  "40",
+        "a1":  "2112650",
+        "a2":  "3509631",
+        "n1":  "FILLOUX HUGO",
+        "n2":  "PHILIPPON KIREG"
+    },
+    {
+        "id":  "2643628",
+        "date":  "2026-11-21T19:00:00+01:00",
+        "code":  "WAGRUWX",
+        "dom":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "2141595",
+        "a2":  "2133057",
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  "OXOBY JULES"
+    },
+    {
+        "id":  "2643629",
+        "date":  "2026-11-21T15:00:00+01:00",
+        "code":  "WAHAJXC",
+        "dom":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "3350627",
+        "a2":  "2502225",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "GUY VALENTIN"
+    }
+]

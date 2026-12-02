@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579472",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGPRRR",
+        "dom":  "ETEC",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "34",
+        "se":  "21",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579473",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGMPHK",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "sd":  "21",
+        "se":  "25",
+        "a1":  "624800",
+        "a2":  null,
+        "n1":  "BERNIER DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2579474",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGMPHL",
+        "dom":  "CIVRAY US HB",
+        "ext":  "VERNEUIL ST GENCE HBC",
+        "sd":  "43",
+        "se":  "45",
+        "a1":  "745690",
+        "a2":  null,
+        "n1":  "RADUREAU THOMAS",
+        "n2":  null
+    }
+]

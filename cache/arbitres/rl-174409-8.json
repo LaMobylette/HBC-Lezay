@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466074",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGFGQO",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "16",
+        "se":  "31",
+        "a1":  "1242300",
+        "a2":  null,
+        "n1":  "FISCHER COLINO RAPHAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2466075",
+        "date":  "2025-12-06T16:30:00+01:00",
+        "code":  "VAGFGQP",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "463260",
+        "a2":  null,
+        "n1":  "KAUFFER JULIE",
+        "n2":  null
+    },
+    {
+        "id":  "2466076",
+        "date":  "2025-12-06T16:30:00+01:00",
+        "code":  "VAGFGQQ",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "36",
+        "se":  "41",
+        "a1":  "2739871",
+        "a2":  "2096625",
+        "n1":  "BARDOLLE NATHAN",
+        "n2":  "OSBERT ARTHUR"
+    }
+]

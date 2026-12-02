@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595613",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXJD",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "34",
+        "se":  "43",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595614",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXJE",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "19",
+        "se":  "28",
+        "a1":  "2919979",
+        "a2":  null,
+        "n1":  "GUILLET VALENTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2595615",
+        "date":  "2026-03-14T18:45:00+01:00",
+        "code":  "VAGNXJF",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "2357965",
+        "a2":  "1415618",
+        "n1":  "VEGA-PETIT PALOMA",
+        "n2":  "SIEGEL--GODEL TOM"
+    }
+]

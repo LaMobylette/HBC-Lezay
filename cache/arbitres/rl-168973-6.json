@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388604",
+        "date":  "2025-11-08T16:30:00+01:00",
+        "code":  "VAGJIUM",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2388605",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGAQYI",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "23",
+        "se":  "45",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2388606",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGAQYJ",
+        "dom":  "LESCAR HB",
+        "ext":  "ASSON SPORTS",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "2265979",
+        "a2":  "2913505",
+        "n1":  "BAUER LUCAS",
+        "n2":  "BENHEBRI KHALIL"
+    },
+    {
+        "id":  "2388607",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGAQYK",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "19",
+        "se":  "38",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    }
+]

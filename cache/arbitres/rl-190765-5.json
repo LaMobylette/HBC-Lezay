@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643558",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGRUUF",
+        "dom":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "ext":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "sd":  "47",
+        "se":  "24",
+        "a1":  "3035945",
+        "a2":  null,
+        "n1":  "SOLIGNAC YOURI",
+        "n2":  null
+    },
+    {
+        "id":  "2643559",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGRUUG",
+        "dom":  "ASSON SPORTS",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "2087063",
+        "a2":  null,
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2643560",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGRUUH",
+        "dom":  "US TYROSSE",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2053959",
+        "a2":  null,
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2643561",
+        "date":  "2026-10-10T18:00:00+02:00",
+        "code":  "WAGRUUI",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "20",
+        "se":  "31",
+        "a1":  "2520788",
+        "a2":  null,
+        "n1":  "NAMANE MENELLE",
+        "n2":  null
+    }
+]

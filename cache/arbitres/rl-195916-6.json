@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720550",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAGWJDZ",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "45",
+        "se":  "34",
+        "a1":  "2085410",
+        "a2":  "2527927",
+        "n1":  "PRECLIN TEOFIL",
+        "n2":  "LAFOSSE NINO"
+    },
+    {
+        "id":  "2720551",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGWJEA",
+        "dom":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2720552",
+        "date":  "2026-11-14T17:45:00+01:00",
+        "code":  "WAGWJEB",
+        "dom":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "38",
+        "se":  "35",
+        "a1":  "2994625",
+        "a2":  "2825516",
+        "n1":  "MICQ-JOUANDE BAPTISTE",
+        "n2":  "CAUHAPE ROBIN"
+    }
+]

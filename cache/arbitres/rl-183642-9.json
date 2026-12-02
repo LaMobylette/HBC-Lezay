@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595655",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGNXKT",
+        "dom":  "HB EULALIEN",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "18",
+        "se":  "41",
+        "a1":  "3244470",
+        "a2":  "3414263",
+        "n1":  "LANDAIS CLEMENCE",
+        "n2":  "DUPONT ERIC"
+    },
+    {
+        "id":  "2595656",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGNXKU",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "2502225",
+        "a2":  "2522520",
+        "n1":  "GUY VALENTIN",
+        "n2":  "CHALOT GASPARD"
+    },
+    {
+        "id":  "2595657",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGNXKV",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "3421445",
+        "a2":  null,
+        "n1":  "BERGE ENZO",
+        "n2":  null
+    }
+]

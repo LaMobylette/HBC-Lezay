@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595745",
+        "date":  "2026-04-25T17:00:00+02:00",
+        "code":  "VAGNXOU",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "COGNAC ALJO",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2595746",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGNXOV",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "2365994",
+        "a2":  null,
+        "n1":  "MALGAT JEREMY",
+        "n2":  null
+    },
+    {
+        "id":  "2595747",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGNXOW",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "34",
+        "se":  "37",
+        "a1":  "2538126",
+        "a2":  null,
+        "n1":  "CAILLAUD LOLA",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643411",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRUOK",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "BIARD HBC",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "3346809",
+        "a2":  "2792063",
+        "n1":  "TONNELLIER MATHYS",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2643412",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRUOL",
+        "dom":  "COGNAC ALJO",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2643413",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRUOM",
+        "dom":  "ENTENTE PHENIX BERGERACOIS - LA FORCE (N3F)",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    },
+    {
+        "id":  "2643414",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGTFVT",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2643415",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGRUOO",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "ENTENTE TERRITOIRE PRAHECQ (N3F)",
+        "sd":  "25",
+        "se":  "21",
+        "a1":  "305098",
+        "a2":  null,
+        "n1":  "BERNA YVES",
+        "n2":  null
+    },
+    {
+        "id":  "2643416",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGRUOP",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "44",
+        "se":  "28",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643429",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRUPC",
+        "dom":  "BIARD HBC",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2643430",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRUPD",
+        "dom":  "ENTENTE TERRITOIRE PRAHECQ (N3F)",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "1553834",
+        "a2":  null,
+        "n1":  "VALLET MAXENCE",
+        "n2":  null
+    },
+    {
+        "id":  "2643431",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRUPE",
+        "dom":  "COGNAC ALJO",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2643432",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRUPF",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "29",
+        "se":  "35",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    },
+    {
+        "id":  "2643433",
+        "date":  "2026-11-14T19:30:00+01:00",
+        "code":  "WAGYXAK",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "29",
+        "se":  "20",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2643434",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRUPH",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "ENTENTE PHENIX BERGERACOIS - LA FORCE (N3F)",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    }
+]

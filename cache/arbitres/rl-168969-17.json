@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386849",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAOIO",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "33",
+        "se":  "24",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386850",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAOIP",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386851",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGOUNE",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "50",
+        "se":  "26",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2386852",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGAOIR",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2386853",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAOIS",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    }
+]

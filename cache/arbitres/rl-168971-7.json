@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387053",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOQK",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "23",
+        "se":  "29",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2387054",
+        "date":  "2025-11-23T15:00:00+01:00",
+        "code":  "VAGAOQL",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2387055",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGAOQM",
+        "dom":  "PE2M HB",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "122524",
+        "a2":  null,
+        "n1":  "ABRICHE MORADE",
+        "n2":  null
+    },
+    {
+        "id":  "2387056",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOQN",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387057",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGAOQO",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "40",
+        "se":  "25",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    }
+]

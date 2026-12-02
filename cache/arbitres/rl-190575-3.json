@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643273",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGRUJC",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "26",
+        "se":  "27",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2643274",
+        "date":  "2026-10-03T20:30:00+02:00",
+        "code":  "WAGRUJD",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2643275",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGRUJE",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "STADE MONTOIS",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2643276",
+        "date":  "2026-10-04T15:30:00+02:00",
+        "code":  "WAGRUJF",
+        "dom":  "COTE BASQUE HANDBALL (N3F)",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2643277",
+        "date":  "2026-10-03T18:30:00+02:00",
+        "code":  "WAGRUJG",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "281022",
+        "a2":  null,
+        "n1":  "PHOMMACHANH DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2643278",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRUJH",
+        "dom":  "MERIGNAC GIRONDE HANDBALL 2",
+        "ext":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "sd":  "25",
+        "se":  "36",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    }
+]

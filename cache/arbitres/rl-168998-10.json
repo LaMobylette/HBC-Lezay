@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386015",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGKIPD",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "43",
+        "se":  "33",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386016",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGJTYY",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "38",
+        "se":  "21",
+        "a1":  "1336018",
+        "a2":  "121705",
+        "n1":  "CORDE LOGAN",
+        "n2":  "BISCAY JEAN"
+    },
+    {
+        "id":  "2386017",
+        "date":  "2026-02-21T19:00:00+01:00",
+        "code":  "VAGKUNO",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "330809",
+        "a2":  "975408",
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  "GHERRAS MELISSA"
+    },
+    {
+        "id":  "2386018",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGANCP",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386019",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANCQ",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "30",
+        "se":  "24",
+        "a1":  "1019221",
+        "a2":  "2107974",
+        "n1":  "BABINOT LOUANE",
+        "n2":  "GOURIER ELSA"
+    },
+    {
+        "id":  "2386020",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANCR",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    }
+]

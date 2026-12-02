@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387275",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGAOYY",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "975408",
+        "a2":  "304055",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "ROUDAVITCH REMY"
+    },
+    {
+        "id":  "2387277",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOZA",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "THOUARS UST",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2387278",
+        "date":  "2026-05-22T21:00:00+02:00",
+        "code":  "VAGPZBW",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "29",
+        "se":  "35",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2387279",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOZC",
+        "dom":  "BIARD HBC 2",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387280",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOZD",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "41",
+        "se":  "30",
+        "a1":  "1585499",
+        "a2":  null,
+        "n1":  "MICHON ARTHUR",
+        "n2":  null
+    }
+]

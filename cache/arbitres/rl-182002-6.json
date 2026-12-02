@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580038",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGMQDJ",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "33",
+        "se":  "49",
+        "a1":  "2928974",
+        "a2":  null,
+        "n1":  "MIGEON MAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2580039",
+        "date":  "2026-03-21T15:00:00+01:00",
+        "code":  "VAGMQDK",
+        "dom":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "ext":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "sd":  "25",
+        "se":  "39",
+        "a1":  "220457",
+        "a2":  null,
+        "n1":  "DELANNE-CUMENAL AMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2580040",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGMQDL",
+        "dom":  "VILLEBOIS HANDBALLL",
+        "ext":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "sd":  "22",
+        "se":  "35",
+        "a1":  "2793216",
+        "a2":  "1602030",
+        "n1":  "DESVAUX TIFANNY",
+        "n2":  "DAHMANI NESSIA"
+    }
+]

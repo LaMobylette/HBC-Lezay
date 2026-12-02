@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386435",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGANSQ",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386436",
+        "date":  "2026-02-07T18:00:00+01:00",
+        "code":  "VAGANSR",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "AL AGEN HB",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386438",
+        "date":  "2026-02-07T20:30:00+01:00",
+        "code":  "VAGANST",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "15",
+        "se":  "35",
+        "a1":  "218062",
+        "a2":  null,
+        "n1":  "DOMENZI LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386439",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGOAVU",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386440",
+        "date":  "2026-02-07T20:00:00+01:00",
+        "code":  "VAGANSV",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "2278823",
+        "a2":  null,
+        "n1":  "GAILLARD CHLOE",
+        "n2":  null
+    }
+]

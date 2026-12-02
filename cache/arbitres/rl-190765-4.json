@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643554",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGRUUB",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "sd":  "29",
+        "se":  "47",
+        "a1":  "2177809",
+        "a2":  "2935164",
+        "n1":  "DINARD--HEBERT NOAH",
+        "n2":  "GARBAN LOUIS"
+    },
+    {
+        "id":  "2643555",
+        "date":  "2026-10-03T18:00:00+02:00",
+        "code":  "WAGRUUC",
+        "dom":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "ext":  "US TYROSSE",
+        "sd":  "48",
+        "se":  "34",
+        "a1":  "2363163",
+        "a2":  null,
+        "n1":  "VERGARA LILOU",
+        "n2":  null
+    },
+    {
+        "id":  "2643556",
+        "date":  "2026-10-03T18:30:00+02:00",
+        "code":  "WAGRUUD",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "ASSON SPORTS",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2643557",
+        "date":  "2026-10-03T16:30:00+02:00",
+        "code":  "WAGRUUE",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "sd":  "34",
+        "se":  "19",
+        "a1":  "2316350",
+        "a2":  null,
+        "n1":  "ERROUFY YANIS",
+        "n2":  null
+    }
+]

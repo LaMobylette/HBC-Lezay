@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466011",
+        "date":  "2025-11-23T13:00:00+01:00",
+        "code":  "VAGJTPT",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "34",
+        "se":  "36",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2466012",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGJLWG",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "15",
+        "se":  "34",
+        "a1":  "3175305",
+        "a2":  "2745259",
+        "n1":  "GOUIT ELISE",
+        "n2":  "FLANDE MAYA"
+    },
+    {
+        "id":  "2466013",
+        "date":  "2025-11-22T18:30:00+01:00",
+        "code":  "VAGFGOF",
+        "dom":  "HBC OLORON",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "21",
+        "se":  "41",
+        "a1":  "2543496",
+        "a2":  "3250131",
+        "n1":  "LAHITETE SARAH",
+        "n2":  "FADON NAHIA"
+    }
+]

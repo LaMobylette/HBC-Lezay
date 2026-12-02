@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466119",
+        "date":  "2025-10-11T15:00:00+02:00",
+        "code":  "VAGFGSH",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2466120",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGFGSI",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "COGNAC ALJO",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "3104877",
+        "a2":  null,
+        "n1":  "JOFFRE CAMILLE",
+        "n2":  null
+    },
+    {
+        "id":  "2466121",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGFGSJ",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "2505343",
+        "a2":  null,
+        "n1":  "BINCHET ARTHUR",
+        "n2":  null
+    }
+]

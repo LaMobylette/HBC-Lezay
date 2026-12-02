@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385607",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAMMU",
+        "dom":  "CANEJAN HBC",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "1377737",
+        "a2":  null,
+        "n1":  "MABED MAHFOUD",
+        "n2":  null
+    },
+    {
+        "id":  "2385608",
+        "date":  "2025-11-30T16:00:00+01:00",
+        "code":  "VAGAMMV",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "35",
+        "se":  "23",
+        "a1":  "1400275",
+        "a2":  "2353878",
+        "n1":  "LESBOYRIES NOAH",
+        "n2":  "RODRIGO LOAN"
+    },
+    {
+        "id":  "2385609",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAMMW",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385610",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMMX",
+        "dom":  "LESCAR HB",
+        "ext":  "PE2M HB",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2385611",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGAMMY",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "BORDES SPORTS 2",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    }
+]

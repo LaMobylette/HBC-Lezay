@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595727",
+        "date":  "2026-02-07T18:15:00+01:00",
+        "code":  "VAGNXOC",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "42",
+        "se":  "30",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2595728",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGOFGR",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "38",
+        "se":  "47",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2595729",
+        "date":  "2026-02-08T14:00:00+01:00",
+        "code":  "VAGNXOE",
+        "dom":  "COGNAC ALJO",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    }
+]

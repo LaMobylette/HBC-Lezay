@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386639",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGAOAM",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  "215787",
+        "a2":  "218432",
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  "PASQUET BRIAN"
+    },
+    {
+        "id":  "2386640",
+        "date":  "2025-10-04T20:30:00+02:00",
+        "code":  "VAGGKVM",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386641",
+        "date":  "2025-10-04T20:45:00+02:00",
+        "code":  "VAGAOAO",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "14",
+        "se":  "17",
+        "a1":  "304563",
+        "a2":  null,
+        "n1":  "CARON JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2386643",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAOAQ",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "20",
+        "se":  "10",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386644",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAOAR",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    }
+]

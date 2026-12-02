@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645613",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRXWD",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "33",
+        "se":  "19",
+        "a1":  "1400275",
+        "a2":  "2353878",
+        "n1":  "LESBOYRIES NOAH",
+        "n2":  "RODRIGO LOAN"
+    },
+    {
+        "id":  "2645614",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRXWE",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "39",
+        "se":  "39",
+        "a1":  "2066572",
+        "a2":  "1143260",
+        "n1":  "SIMIER MANON",
+        "n2":  "COBBAUT KIM"
+    },
+    {
+        "id":  "2645615",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGRXWF",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "251454",
+        "a2":  null,
+        "n1":  "LAUTOUR ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645616",
+        "date":  "2026-10-03T20:15:00+02:00",
+        "code":  "WAGRXWG",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645617",
+        "date":  "2026-10-03T18:30:00+02:00",
+        "code":  "WAGRXWH",
+        "dom":  "LORMONT HB HAUTS DE GARONNE 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "121705",
+        "a2":  "1336018",
+        "n1":  "BISCAY JEAN",
+        "n2":  "CORDE LOGAN"
+    },
+    {
+        "id":  "2645618",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGRXWI",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "BUROS HB",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "1106212",
+        "a2":  "319414",
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  "JUANAVERRIA ANTHONY"
+    }
+]

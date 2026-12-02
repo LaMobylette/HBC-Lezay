@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579346",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGMPCN",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "39",
+        "se":  "38",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2579347",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGMPCO",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "41",
+        "se":  "39",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2579348",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGOXFN",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "1346862",
+        "a2":  "827762",
+        "n1":  "LESCA CHARLOTTE",
+        "n2":  "REDON LAURINE"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644841",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRWSE",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2644842",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRWSF",
+        "dom":  "STADE MONTOIS",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2644843",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRWSG",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "39",
+        "se":  "32",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2644844",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRWSH",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2644845",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRWSI",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "CANEJAN HBC",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2644846",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRWSJ",
+        "dom":  "HBC OLORON",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "27",
+        "se":  "37",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

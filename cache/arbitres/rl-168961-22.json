@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385559",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGAMKY",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385560",
+        "date":  "2026-05-23T19:15:00+02:00",
+        "code":  "VAGQADU",
+        "dom":  "PANA LOISIRS",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "30",
+        "se":  "40",
+        "a1":  "302041",
+        "a2":  null,
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385561",
+        "date":  "2026-05-23T19:30:00+02:00",
+        "code":  "VAGAMLA",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "25",
+        "se":  "43",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    },
+    {
+        "id":  "2385562",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGPVUV",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "32",
+        "se":  "41",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385563",
+        "date":  "2026-05-23T20:00:00+02:00",
+        "code":  "VAGAMLC",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "32",
+        "se":  "36",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385564",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGAMLD",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "BIARD HBC",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "1338473",
+        "a2":  "2292985",
+        "n1":  "FERRANDON MATHIS",
+        "n2":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO"
+    }
+]

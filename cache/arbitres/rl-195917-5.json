@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720577",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWJFA",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "40",
+        "se":  "30",
+        "a1":  "3252814",
+        "a2":  null,
+        "n1":  "MARGELLI GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2720578",
+        "date":  "2026-11-08T14:00:00+01:00",
+        "code":  "WAGWJFB",
+        "dom":  "AL AGEN HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "33",
+        "se":  "44",
+        "a1":  "129823",
+        "a2":  "129847",
+        "n1":  "MARROCCO JEREMY",
+        "n2":  "MATTHYS PIERRE"
+    },
+    {
+        "id":  "2720579",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGWJFC",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "19",
+        "se":  "37",
+        "a1":  "218235",
+        "a2":  null,
+        "n1":  "TIXIER JULIEN",
+        "n2":  null
+    }
+]

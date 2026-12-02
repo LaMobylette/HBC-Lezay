@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720538",
+        "date":  "2026-12-13T14:00:00+01:00",
+        "code":  "WAGXJYU",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2745126",
+        "a2":  "2514076",
+        "n1":  "MARTELETTI GABRIEL",
+        "n2":  "REBAUD LUCAS"
+    },
+    {
+        "id":  "2720539",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGWJDO",
+        "dom":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "53",
+        "se":  "30",
+        "a1":  "2750666",
+        "a2":  null,
+        "n1":  "PETIT NEO",
+        "n2":  null
+    },
+    {
+        "id":  "2720540",
+        "date":  "2026-10-03T20:30:00+02:00",
+        "code":  "WAGWJDP",
+        "dom":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2915648",
+        "a2":  "2737175",
+        "n1":  "AUDEBERT CASSANDRE",
+        "n2":  "ELHUYAR AMAIA"
+    }
+]

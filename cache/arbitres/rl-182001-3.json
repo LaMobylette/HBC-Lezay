@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579999",
+        "date":  "2026-01-31T18:00:00+01:00",
+        "code":  "VAGMQBW",
+        "dom":  "AS URRUNARRAK 2",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "38",
+        "se":  "37",
+        "a1":  "836988",
+        "a2":  null,
+        "n1":  "BORDE-BAYLACQ HUGO",
+        "n2":  null
+    },
+    {
+        "id":  "2580000",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMQBX",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "sd":  "25",
+        "se":  "43",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2580001",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMQBY",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "30",
+        "se":  "40",
+        "a1":  "128916",
+        "a2":  "1126668",
+        "n1":  "BLOT JEAN-BAPTISTE",
+        "n2":  "BLOT CORINNE"
+    }
+]

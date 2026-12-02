@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579409",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGMPEY",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "sd":  "42",
+        "se":  "36",
+        "a1":  "119277",
+        "a2":  null,
+        "n1":  "BOURDET TAIJI",
+        "n2":  null
+    },
+    {
+        "id":  "2579410",
+        "date":  "2026-04-25T17:00:00+02:00",
+        "code":  "VAGMPEZ",
+        "dom":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "775673",
+        "a2":  null,
+        "n1":  "DEPREZ EMMANUELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2579411",
+        "date":  "2026-04-25T16:00:00+02:00",
+        "code":  "VAGPKTL",
+        "dom":  "ENT. -18 F OBJAT/MEYSSAC",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "20",
+        "se":  "23",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

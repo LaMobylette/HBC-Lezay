@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453563",
+        "date":  "2025-12-06T18:30:00+01:00",
+        "code":  "VAGEMQE",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "22",
+        "se":  "30",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2453564",
+        "date":  "2025-12-06T16:30:00+01:00",
+        "code":  "VAGEMQF",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "39",
+        "se":  "35",
+        "a1":  "2922427",
+        "a2":  "2096567",
+        "n1":  "DEWANCKER PAUL",
+        "n2":  "MONDOUX CLEMENT"
+    },
+    {
+        "id":  "2453565",
+        "date":  "2025-12-06T16:30:00+01:00",
+        "code":  "VAGEMQG",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "44",
+        "se":  "25",
+        "a1":  "2323368",
+        "a2":  null,
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  null
+    }
+]

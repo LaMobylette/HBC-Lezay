@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647172",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSAEE",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647173",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAGSAEF",
+        "dom":  "LESCAR HB",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "977832",
+        "a2":  "2925670",
+        "n1":  "VANDENBON CHLOE",
+        "n2":  "MIRANDE-LAMANE ROMANE"
+    },
+    {
+        "id":  "2647174",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGSAEG",
+        "dom":  "HANDBALL BRAX 2",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "22",
+        "se":  "30",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647175",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSAEH",
+        "dom":  "MIMIZAN HANDBALL CLUB",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY-SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2647177",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGSAEJ",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "2316523",
+        "a2":  null,
+        "n1":  "GREA JEAN",
+        "n2":  null
+    }
+]

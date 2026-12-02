@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647395",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSAMT",
+        "dom":  "VILLEBOIS",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647396",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGSAMU",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2647397",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGSAMV",
+        "dom":  "PE2M HB",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647398",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSAMW",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "37",
+        "se":  "32",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647399",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSAMX",
+        "dom":  "ASPOM BEGLES HB 3",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    }
+]

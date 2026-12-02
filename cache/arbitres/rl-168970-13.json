@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386957",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAOMS",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "35",
+        "se":  "41",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386959",
+        "date":  "2026-01-31T18:30:00+01:00",
+        "code":  "VAGAOMU",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386960",
+        "date":  "2026-01-31T20:00:00+01:00",
+        "code":  "VAGAOMV",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386961",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAOMW",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2386962",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAOMX",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "549157",
+        "a2":  "671061",
+        "n1":  "BUENO ELSA",
+        "n2":  "CAZENAVE CHARLENE"
+    }
+]

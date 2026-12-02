@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385439",
+        "date":  "2025-09-20T21:15:00+02:00",
+        "code":  "VAGAMGI",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    },
+    {
+        "id":  "2385440",
+        "date":  "2025-09-20T20:00:00+02:00",
+        "code":  "VAGAMGJ",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    },
+    {
+        "id":  "2385441",
+        "date":  "2025-09-20T20:30:00+02:00",
+        "code":  "VAGAMGK",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385442",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAMGL",
+        "dom":  "BIARD HBC",
+        "ext":  "PANA LOISIRS",
+        "sd":  "26",
+        "se":  "22",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2385443",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGAMGM",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "300515",
+        "a2":  "300519",
+        "n1":  "BRAUD ROMAIN",
+        "n2":  "LEMBERT GEOFFROY"
+    },
+    {
+        "id":  "2385444",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAMGN",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    }
+]

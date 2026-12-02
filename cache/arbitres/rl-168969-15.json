@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386837",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAOIC",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386838",
+        "date":  "2026-02-28T20:15:00+01:00",
+        "code":  "VAGOGYX",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "19",
+        "se":  "26",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2386839",
+        "date":  "2026-02-28T20:00:00+01:00",
+        "code":  "VAGAOIE",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2386841",
+        "date":  "2026-02-28T19:30:00+01:00",
+        "code":  "VAGAOIG",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "35",
+        "se":  "31",
+        "a1":  "2744959",
+        "a2":  null,
+        "n1":  "GOMEZ AXEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386842",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAOIH",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "1797164",
+        "a2":  null,
+        "n1":  "LAMOURET THEO",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595730",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGNXOF",
+        "dom":  "COGNAC ALJO",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "43",
+        "se":  "38",
+        "a1":  "2577218",
+        "a2":  "2275911",
+        "n1":  "BREGEON GABIN",
+        "n2":  "BOIS SIMON"
+    },
+    {
+        "id":  "2595731",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGNXOG",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "25",
+        "se":  "37",
+        "a1":  "2480341",
+        "a2":  "2104223",
+        "n1":  "CRIBIER MAXINE",
+        "n2":  "CRIBIER NATHAN"
+    },
+    {
+        "id":  "2595732",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGNXOH",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "2059021",
+        "a2":  "178180",
+        "n1":  "LATRUFFE CHRISTOPHE",
+        "n2":  "DIALLO CADY-DIATOU"
+    }
+]

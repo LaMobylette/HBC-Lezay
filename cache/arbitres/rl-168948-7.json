@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385073",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGALSG",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "24",
+        "se":  "33",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    },
+    {
+        "id":  "2385074",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGALSH",
+        "dom":  "US TYROSSE",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385075",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGALSI",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2385076",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGALSJ",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "22",
+        "se":  "35",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385077",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGALSK",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    }
+]

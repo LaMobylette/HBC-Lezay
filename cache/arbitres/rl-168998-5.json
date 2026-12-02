@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385985",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGGYFQ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385986",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGANBJ",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    },
+    {
+        "id":  "2385987",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGANBK",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "215787",
+        "a2":  "218432",
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  "PASQUET BRIAN"
+    },
+    {
+        "id":  "2385988",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGGXRT",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2385989",
+        "date":  "2025-10-11T19:30:00+02:00",
+        "code":  "VAGANBM",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "32",
+        "se":  "39",
+        "a1":  "121705",
+        "a2":  "1336018",
+        "n1":  "BISCAY JEAN",
+        "n2":  "CORDE LOGAN"
+    },
+    {
+        "id":  "2385990",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGANBN",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "663415",
+        "a2":  "130100",
+        "n1":  "MORVAN THIERRY",
+        "n2":  "BERTRAND SYLVAIN"
+    }
+]

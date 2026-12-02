@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720368",
+        "date":  "2026-10-17T17:45:00+02:00",
+        "code":  "WAGWIWX",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "ext":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "3015331",
+        "a2":  "3136443",
+        "n1":  "NEAU AIMANE",
+        "n2":  "PARISSE--CLOUP ARTHUR"
+    },
+    {
+        "id":  "2720369",
+        "date":  "2026-10-18T16:30:00+02:00",
+        "code":  "WAGWIWY",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "US TYROSSE 2",
+        "sd":  "36",
+        "se":  "19",
+        "a1":  "2737175",
+        "a2":  "2915648",
+        "n1":  "ELHUYAR AMAIA",
+        "n2":  "AUDEBERT CASSANDRE"
+    },
+    {
+        "id":  "2720370",
+        "date":  "2026-10-17T18:30:00+02:00",
+        "code":  "WAGWIWZ",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "sd":  "38",
+        "se":  "20",
+        "a1":  "2306096",
+        "a2":  "2369643",
+        "n1":  "IBANEZ LEIANA",
+        "n2":  "ARANGOITS NAIARA"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466173",
+        "date":  "2025-09-27T15:00:00+02:00",
+        "code":  "VAGFGUO",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "1870629",
+        "a2":  null,
+        "n1":  "PARISOT JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2466174",
+        "date":  "2025-09-27T14:00:00+02:00",
+        "code":  "VAGFGUP",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2466175",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGFGUQ",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "35",
+        "se":  "19",
+        "a1":  "2502225",
+        "a2":  "2522520",
+        "n1":  "GUY VALENTIN",
+        "n2":  "CHALOT GASPARD"
+    }
+]

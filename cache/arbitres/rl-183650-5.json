@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595583",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGNXHZ",
+        "dom":  "2 PAM",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "18",
+        "se":  "42",
+        "a1":  "2945245",
+        "a2":  "2542786",
+        "n1":  "BELKACI LUCIEN",
+        "n2":  "GUIRAO NOLAN"
+    },
+    {
+        "id":  "2595584",
+        "date":  "2026-03-14T15:00:00+01:00",
+        "code":  "VAGNXIA",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2595585",
+        "date":  "2026-03-14T15:00:00+01:00",
+        "code":  "VAGNXIB",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "28",
+        "se":  "46",
+        "a1":  "2507071",
+        "a2":  null,
+        "n1":  "TROCADOR ANNE-LAURE",
+        "n2":  null
+    }
+]

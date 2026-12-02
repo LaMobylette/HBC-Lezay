@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580053",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGNOKE",
+        "dom":  "ALJO COGNAC HANDBALL",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "35",
+        "se":  "39",
+        "a1":  "268404",
+        "a2":  null,
+        "n1":  "GONON THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2580054",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMSSD",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "GRANDS LACS HANDBALL  U18",
+        "sd":  "36",
+        "se":  "37",
+        "a1":  "120594",
+        "a2":  null,
+        "n1":  "BLANC JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2580055",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMQEA",
+        "dom":  "ROYAN ST-GEORGES",
+        "ext":  "ROCHEFORT 2",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "2502225",
+        "a2":  "2522520",
+        "n1":  "GUY VALENTIN",
+        "n2":  "CHALOT GASPARD"
+    }
+]

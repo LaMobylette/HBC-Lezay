@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595766",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXPP",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "2957219",
+        "a2":  "2516704",
+        "n1":  "DEGAND GABRIEL",
+        "n2":  "PETYT LEANDRE"
+    },
+    {
+        "id":  "2595767",
+        "date":  "2026-03-14T16:30:00+01:00",
+        "code":  "VAGNXPQ",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2595768",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXPR",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "46",
+        "se":  "38",
+        "a1":  "1627399",
+        "a2":  null,
+        "n1":  "BLAZY TOM",
+        "n2":  null
+    }
+]

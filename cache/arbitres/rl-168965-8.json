@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386267",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGANME",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "12",
+        "se":  "46",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386268",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGANMF",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386269",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGANMG",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "1150860",
+        "a2":  null,
+        "n1":  "GALAND ELSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386270",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGANMH",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2386272",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGANMJ",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "26",
+        "se":  "22",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    }
+]

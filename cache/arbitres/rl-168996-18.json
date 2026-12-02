@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386723",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAODS",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "18",
+        "se":  "35",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386724",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGAODT",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386725",
+        "date":  "2026-04-05T16:00:00+02:00",
+        "code":  "VAGPAST",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "24",
+        "se":  "16",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2386726",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAODV",
+        "dom":  "BIARD HBC 2",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "15",
+        "se":  "22",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386727",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAODW",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "46",
+        "se":  "22",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    }
+]

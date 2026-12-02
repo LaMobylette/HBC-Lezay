@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595754",
+        "date":  "2026-02-01T14:00:00+01:00",
+        "code":  "VAGOAYC",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "2751323",
+        "a2":  "2338329",
+        "n1":  "CLABAU--BONNAT HUGO",
+        "n2":  "JEANNE NICOLAS"
+    },
+    {
+        "id":  "2595755",
+        "date":  "2026-01-31T15:00:00+01:00",
+        "code":  "VAGNXPE",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "2284472",
+        "a2":  null,
+        "n1":  "QUEVAL--QUIGNON NOA",
+        "n2":  null
+    },
+    {
+        "id":  "2595756",
+        "date":  "2026-02-01T15:00:00+01:00",
+        "code":  "VAGNXPF",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "2430290",
+        "a2":  "2430282",
+        "n1":  "VIAL NOA",
+        "n2":  "HERBRETEAU ARTHUR"
+    }
+]

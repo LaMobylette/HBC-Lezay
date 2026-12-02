@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387150",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAOUD",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2387151",
+        "date":  "2025-09-13T18:00:00+02:00",
+        "code":  "VAGAOUE",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "19",
+        "se":  "35",
+        "a1":  "2107974",
+        "a2":  "1019221",
+        "n1":  "GOURIER ELSA",
+        "n2":  "BABINOT LOUANE"
+    },
+    {
+        "id":  "2387152",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAOUF",
+        "dom":  "BIARD HBC 2",
+        "ext":  "THOUARS UST",
+        "sd":  "46",
+        "se":  "39",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2387153",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAOUG",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2387154",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAOUH",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "239004",
+        "a2":  null,
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  null
+    }
+]

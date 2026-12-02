@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601588",
+        "date":  "2026-05-02T15:00:00+02:00",
+        "code":  "VAGOLQP",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "35",
+        "se":  "40",
+        "a1":  "2265979",
+        "a2":  null,
+        "n1":  "BAUER LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2601589",
+        "date":  "2026-05-02T16:30:00+02:00",
+        "code":  "VAGOLQQ",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "ST LOUBES HB",
+        "sd":  "29",
+        "se":  "34",
+        "a1":  "130595",
+        "a2":  null,
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2601590",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGOLQR",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "39",
+        "se":  "30",
+        "a1":  "3687784",
+        "a2":  "2774251",
+        "n1":  "DEBLON NOAH",
+        "n2":  "LEDOUX BENJAMIN"
+    },
+    {
+        "id":  "2601591",
+        "date":  "2026-05-02T16:45:00+02:00",
+        "code":  "VAGOLQS",
+        "dom":  "ASSON SPORTS",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579382",
+        "date":  "2026-05-02T16:30:00+02:00",
+        "code":  "VAGMPDX",
+        "dom":  "ENTENTE LEE OUSSE",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "3603949",
+        "a2":  "2550684",
+        "n1":  "LOPEZ GRUOT PABLO",
+        "n2":  "AUDU CLEMENT"
+    },
+    {
+        "id":  "2579383",
+        "date":  "2026-05-02T16:30:00+02:00",
+        "code":  "VAGMPDY",
+        "dom":  "GRANDS LACS HANDBALL U18F",
+        "ext":  "SAINT PEE UNION CLUB",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "566748",
+        "a2":  null,
+        "n1":  "POIGNART DAMIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2579384",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGMPDZ",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "S.A SAINT SEVERIN HANDBALL",
+        "sd":  "50",
+        "se":  "24",
+        "a1":  "2365274",
+        "a2":  null,
+        "n1":  "VEGA--PETIT LOUNA",
+        "n2":  null
+    }
+]

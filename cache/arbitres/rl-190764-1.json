@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643714",
+        "date":  "2026-09-12T16:30:00+02:00",
+        "code":  "WAGRVAF",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "sd":  "39",
+        "se":  "23",
+        "a1":  "3125501",
+        "a2":  "3085730",
+        "n1":  "LAFONTAINE ETHAN",
+        "n2":  "MEUNISSIER MAHE"
+    },
+    {
+        "id":  "2643715",
+        "date":  "2026-09-12T17:00:00+02:00",
+        "code":  "WAGRVAG",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "2117045",
+        "a2":  "2136461",
+        "n1":  "BONNASSIOLLE MATHIS",
+        "n2":  "PERRIN ADELE"
+    },
+    {
+        "id":  "2643716",
+        "date":  "2026-09-13T14:00:00+02:00",
+        "code":  "WAGRVAH",
+        "dom":  "ASSON SPORTS",
+        "ext":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "sd":  "38",
+        "se":  "24",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    }
+]

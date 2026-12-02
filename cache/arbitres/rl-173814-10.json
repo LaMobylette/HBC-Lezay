@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453566",
+        "date":  "2025-12-13T16:30:00+01:00",
+        "code":  "VAGEMQH",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "36",
+        "se":  "27",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2453567",
+        "date":  "2025-12-14T15:00:00+01:00",
+        "code":  "VAGKBQB",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2453568",
+        "date":  "2025-12-14T14:00:00+01:00",
+        "code":  "VAGEMQJ",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "30",
+        "se":  "38",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    }
+]

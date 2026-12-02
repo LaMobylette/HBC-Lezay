@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579274",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMOZS",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "2792063",
+        "a2":  null,
+        "n1":  "MUHLEMATTER MATTHIEU",
+        "n2":  null
+    },
+    {
+        "id":  "2579275",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMOZT",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    },
+    {
+        "id":  "2579276",
+        "date":  "2026-01-31T17:30:00+01:00",
+        "code":  "VAGMOZU",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "33",
+        "se":  "19",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    }
+]

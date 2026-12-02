@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595616",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGNXJG",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "52",
+        "se":  "19",
+        "a1":  "2497597",
+        "a2":  "2543527",
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2595617",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGNXJH",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "2287944",
+        "a2":  "2928967",
+        "n1":  "USCHE ELISE",
+        "n2":  "FORESTIER LEA"
+    },
+    {
+        "id":  "2595618",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGNXJI",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386909",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAOKW",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "40",
+        "se":  "39",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386910",
+        "date":  "2025-10-11T19:45:00+02:00",
+        "code":  "VAGAOKX",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "1401070",
+        "a2":  "122524",
+        "n1":  "WATSON ANDREW",
+        "n2":  "ABRICHE MORADE"
+    },
+    {
+        "id":  "2386911",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOKY",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2386912",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAOKZ",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "35",
+        "se":  "21",
+        "a1":  "2757839",
+        "a2":  "2927985",
+        "n1":  "LARRAMENDY EMMA",
+        "n2":  "LARRODE MARIE"
+    },
+    {
+        "id":  "2386914",
+        "date":  "2025-10-11T20:00:00+02:00",
+        "code":  "VAGAOLB",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "739585",
+        "a2":  null,
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  null
+    }
+]

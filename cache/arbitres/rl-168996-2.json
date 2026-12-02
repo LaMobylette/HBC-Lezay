@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386627",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAOAA",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386629",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAOAC",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "BIARD HBC 2",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2386630",
+        "date":  "2025-09-20T20:00:00+02:00",
+        "code":  "VAGAOAD",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "18",
+        "se":  "17",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2386631",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOAE",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "18",
+        "se":  "23",
+        "a1":  "1338473",
+        "a2":  null,
+        "n1":  "FERRANDON MATHIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386632",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAOAF",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "22",
+        "se":  "21",
+        "a1":  "184790",
+        "a2":  null,
+        "n1":  "DAUTRICHE ADRIEN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387216",
+        "date":  "2026-01-24T14:00:00+01:00",
+        "code":  "VAGAOWR",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2387217",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAOWS",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2387218",
+        "date":  "2026-01-24T19:30:00+01:00",
+        "code":  "VAGAOWT",
+        "dom":  "THOUARS UST",
+        "ext":  "BIARD HBC 2",
+        "sd":  "25",
+        "se":  "39",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387219",
+        "date":  "2026-01-24T18:30:00+01:00",
+        "code":  "VAGNWCQ",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2387220",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAOWV",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "2546325",
+        "a2":  "2737170",
+        "n1":  "LENFANT SCODELLARO CYPRIEN",
+        "n2":  "BOURSIER ARTHUR"
+    }
+]

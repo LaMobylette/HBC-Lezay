@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648084",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGSBNG",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "34",
+        "se":  "20",
+        "a1":  "3123346",
+        "a2":  "2576979",
+        "n1":  "DUJARDIN ROMANE",
+        "n2":  "PIQUEREZ LOUISE"
+    },
+    {
+        "id":  "2648085",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSBNH",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    },
+    {
+        "id":  "2648086",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSBNI",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2648087",
+        "date":  "2026-11-07T16:00:00+01:00",
+        "code":  "WAGYCVY",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "37",
+        "se":  "22",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2648088",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSBNK",
+        "dom":  "BIARD HBC 2",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "23",
+        "se":  "17",
+        "a1":  "957771",
+        "a2":  null,
+        "n1":  "CHITESCU LOU",
+        "n2":  null
+    }
+]

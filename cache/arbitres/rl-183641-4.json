@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595610",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGNXJA",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "36",
+        "se":  "12",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    },
+    {
+        "id":  "2595611",
+        "date":  "2026-03-07T18:00:00+01:00",
+        "code":  "VAGOVTI",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "2323280",
+        "a2":  "2383982",
+        "n1":  "MARCHAND LUCAS",
+        "n2":  "POLY TIMEO"
+    },
+    {
+        "id":  "2595612",
+        "date":  "2026-03-07T17:15:00+01:00",
+        "code":  "VAGORKR",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "50",
+        "se":  "15",
+        "a1":  "2357965",
+        "a2":  null,
+        "n1":  "VEGA-PETIT PALOMA",
+        "n2":  null
+    }
+]

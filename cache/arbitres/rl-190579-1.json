@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645219",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRXGS",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "PALAIS - AMBAZAC (PRN F)",
+        "sd":  "23",
+        "se":  "31",
+        "a1":  "305098",
+        "a2":  null,
+        "n1":  "BERNA YVES",
+        "n2":  null
+    },
+    {
+        "id":  "2645220",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGVIHP",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "22",
+        "se":  "31",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2645221",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRXGU",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "25",
+        "se":  "48",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2645222",
+        "date":  "2026-09-19T20:00:00+02:00",
+        "code":  "WAGRXGV",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645223",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRXGW",
+        "dom":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "20",
+        "se":  "25",
+        "a1":  "299075",
+        "a2":  null,
+        "n1":  "PRAUD WILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2645224",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGRXGX",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "151453",
+        "a2":  null,
+        "n1":  "LESPAGNOL MAXIME",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386879",
+        "date":  "2026-05-24T16:30:00+02:00",
+        "code":  "VAGAOJS",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "18",
+        "se":  "32",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386881",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGPJDM",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386882",
+        "date":  "2026-05-22T20:30:00+02:00",
+        "code":  "VAGPYHF",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "32",
+        "se":  "14",
+        "a1":  "1637633",
+        "a2":  null,
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  null
+    },
+    {
+        "id":  "2386883",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGQDRV",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "959241",
+        "a2":  null,
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386884",
+        "date":  "2026-05-22T21:00:00+02:00",
+        "code":  "VAGPVSA",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    }
+]

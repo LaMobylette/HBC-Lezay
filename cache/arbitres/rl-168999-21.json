@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386213",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGANKC",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2386214",
+        "date":  "2026-05-02T20:45:00+02:00",
+        "code":  "VAGANKD",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "27",
+        "se":  "21",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386215",
+        "date":  "2026-05-02T16:00:00+02:00",
+        "code":  "VAGPTTI",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386216",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGANKF",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "43",
+        "se":  "30",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2386217",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGANKG",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "HBC LEZAY",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2386218",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGANKH",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "40",
+        "se":  "33",
+        "a1":  "296987",
+        "a2":  null,
+        "n1":  "PAQUET ERIC",
+        "n2":  null
+    }
+]

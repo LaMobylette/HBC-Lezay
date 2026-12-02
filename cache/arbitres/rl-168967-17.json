@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386585",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGOPOQ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "26",
+        "se":  "32",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386586",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGANYL",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2386588",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANYN",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "2322842",
+        "a2":  null,
+        "n1":  "DROUARD SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386589",
+        "date":  "2026-03-14T16:30:00+01:00",
+        "code":  "VAGANYO",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    }
+]

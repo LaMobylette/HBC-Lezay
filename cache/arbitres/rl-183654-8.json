@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595685",
+        "date":  "2026-04-25T16:30:00+02:00",
+        "code":  "VAGNXMM",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "40",
+        "se":  "36",
+        "a1":  "2741041",
+        "a2":  "3235648",
+        "n1":  "SCHMITZ REMI",
+        "n2":  "ACHHAB YASSINE"
+    },
+    {
+        "id":  "2595686",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGNXMN",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    },
+    {
+        "id":  "2595687",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGNXMO",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "3250131",
+        "a2":  "2543496",
+        "n1":  "FADON NAHIA",
+        "n2":  "LAHITETE SARAH"
+    }
+]

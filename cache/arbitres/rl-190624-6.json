@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645763",
+        "date":  "2026-11-07T20:45:00+01:00",
+        "code":  "WAGRYBX",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "PANA LOISIRS",
+        "sd":  "46",
+        "se":  "26",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2645764",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGRYBY",
+        "dom":  "JA ISLE HANDBALL 2",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "28",
+        "se":  "22",
+        "a1":  "215787",
+        "a2":  "218432",
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  "PASQUET BRIAN"
+    },
+    {
+        "id":  "2645765",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRYBZ",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2645766",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRYCA",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2645767",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRYCB",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "ext":  "STADE PESSACAIS UNION CLUB HB 2",
+        "sd":  "46",
+        "se":  "30",
+        "a1":  "300232",
+        "a2":  "298862",
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  "NGOME JEAN"
+    },
+    {
+        "id":  "2645768",
+        "date":  "2026-11-07T18:30:00+01:00",
+        "code":  "WAGRYCC",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "42",
+        "se":  "27",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386777",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAOFU",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "38",
+        "se":  "28",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386778",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGFXCN",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386779",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOFW",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2386780",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOFX",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "45",
+        "se":  "22",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386782",
+        "date":  "2025-10-11T20:00:00+02:00",
+        "code":  "VAGAOFZ",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    }
+]

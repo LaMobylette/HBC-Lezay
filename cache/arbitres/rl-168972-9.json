@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387197",
+        "date":  "2026-01-10T18:00:00+01:00",
+        "code":  "VAGKBEM",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "THOUARS UST",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "2746372",
+        "a2":  "1172857",
+        "n1":  "GOULARD MAELE",
+        "n2":  "CARRE ANAELE"
+    },
+    {
+        "id":  "2387198",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGAOVZ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2387199",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOWA",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2387201",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOWC",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2387202",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOWD",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "BIARD HBC 2",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    }
+]

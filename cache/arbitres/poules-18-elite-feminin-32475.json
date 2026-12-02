@@ -1,0 +1,160 @@
+﻿[
+    {
+        "id":  "190765",
+        "libelle":  "POULE A",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-09-12",
+                                           "date_fin":  "2026-09-13"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-09-19",
+                                           "date_fin":  "2026-09-20"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-09-26",
+                                           "date_fin":  "2026-09-27"
+                                       },
+                                       {
+                                           "journee_numero":  4,
+                                           "date_debut":  "2026-10-03",
+                                           "date_fin":  "2026-10-04"
+                                       },
+                                       {
+                                           "journee_numero":  5,
+                                           "date_debut":  "2026-10-10",
+                                           "date_fin":  "2026-10-11"
+                                       },
+                                       {
+                                           "journee_numero":  6,
+                                           "date_debut":  "2026-11-07",
+                                           "date_fin":  "2026-11-08"
+                                       },
+                                       {
+                                           "journee_numero":  7,
+                                           "date_debut":  "2026-11-14",
+                                           "date_fin":  "2026-11-15"
+                                       },
+                                       {
+                                           "journee_numero":  8,
+                                           "date_debut":  "2026-11-21",
+                                           "date_fin":  "2026-11-22"
+                                       },
+                                       {
+                                           "journee_numero":  9,
+                                           "date_debut":  "2026-12-05",
+                                           "date_fin":  "2026-12-06"
+                                       },
+                                       {
+                                           "journee_numero":  10,
+                                           "date_debut":  "2026-12-12",
+                                           "date_fin":  "2026-12-13"
+                                       },
+                                       {
+                                           "journee_numero":  11,
+                                           "date_debut":  "2027-01-16",
+                                           "date_fin":  "2027-01-17"
+                                       },
+                                       {
+                                           "journee_numero":  12,
+                                           "date_debut":  "2027-01-23",
+                                           "date_fin":  "2027-01-24"
+                                       },
+                                       {
+                                           "journee_numero":  13,
+                                           "date_debut":  "2027-01-30",
+                                           "date_fin":  "2027-01-31"
+                                       },
+                                       {
+                                           "journee_numero":  14,
+                                           "date_debut":  "2027-02-06",
+                                           "date_fin":  "2027-02-07"
+                                       }
+                                   ],
+                         "Count":  14
+                     }
+    },
+    {
+        "id":  "190766",
+        "libelle":  "POULE B",
+        "journees":  {
+                         "value":  [
+                                       {
+                                           "journee_numero":  1,
+                                           "date_debut":  "2026-09-12",
+                                           "date_fin":  "2026-09-13"
+                                       },
+                                       {
+                                           "journee_numero":  2,
+                                           "date_debut":  "2026-09-19",
+                                           "date_fin":  "2026-09-20"
+                                       },
+                                       {
+                                           "journee_numero":  3,
+                                           "date_debut":  "2026-09-26",
+                                           "date_fin":  "2026-09-27"
+                                       },
+                                       {
+                                           "journee_numero":  4,
+                                           "date_debut":  "2026-10-03",
+                                           "date_fin":  "2026-10-04"
+                                       },
+                                       {
+                                           "journee_numero":  5,
+                                           "date_debut":  "2026-10-10",
+                                           "date_fin":  "2026-10-11"
+                                       },
+                                       {
+                                           "journee_numero":  6,
+                                           "date_debut":  "2026-11-07",
+                                           "date_fin":  "2026-11-08"
+                                       },
+                                       {
+                                           "journee_numero":  7,
+                                           "date_debut":  "2026-11-14",
+                                           "date_fin":  "2026-11-15"
+                                       },
+                                       {
+                                           "journee_numero":  8,
+                                           "date_debut":  "2026-11-21",
+                                           "date_fin":  "2026-11-22"
+                                       },
+                                       {
+                                           "journee_numero":  9,
+                                           "date_debut":  "2026-12-05",
+                                           "date_fin":  "2026-12-06"
+                                       },
+                                       {
+                                           "journee_numero":  10,
+                                           "date_debut":  "2026-12-12",
+                                           "date_fin":  "2026-12-13"
+                                       },
+                                       {
+                                           "journee_numero":  11,
+                                           "date_debut":  "2027-01-16",
+                                           "date_fin":  "2027-01-17"
+                                       },
+                                       {
+                                           "journee_numero":  12,
+                                           "date_debut":  "2027-01-23",
+                                           "date_fin":  "2027-01-24"
+                                       },
+                                       {
+                                           "journee_numero":  13,
+                                           "date_debut":  "2027-01-30",
+                                           "date_fin":  "2027-01-31"
+                                       },
+                                       {
+                                           "journee_numero":  14,
+                                           "date_debut":  "2027-02-06",
+                                           "date_fin":  "2027-02-07"
+                                       }
+                                   ],
+                         "Count":  14
+                     }
+    }
+]

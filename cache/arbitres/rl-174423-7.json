@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466191",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGFGVG",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "46",
+        "se":  "23",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2466192",
+        "date":  "2025-11-23T12:00:00+01:00",
+        "code":  "VAGFGVH",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    },
+    {
+        "id":  "2466193",
+        "date":  "2025-11-22T18:00:00+01:00",
+        "code":  "VAGJVCS",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "19",
+        "se":  "30",
+        "a1":  "2055020",
+        "a2":  "1653452",
+        "n1":  "GRGA MATEO",
+        "n2":  "AUTIER RAFAEL"
+    }
+]

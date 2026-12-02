@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466140",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGFGTC",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "38",
+        "se":  "29",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2466141",
+        "date":  "2026-01-17T19:15:00+01:00",
+        "code":  "VAGFGTD",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "47",
+        "se":  "30",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466142",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGFGTE",
+        "dom":  "COGNAC ALJO",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    }
+]

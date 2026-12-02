@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648078",
+        "date":  "2026-11-01T16:00:00+01:00",
+        "code":  "WAGXZRQ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "19",
+        "se":  "33",
+        "a1":  "618675",
+        "a2":  "305316",
+        "n1":  "COUSIN ROXANE",
+        "n2":  "BOULDOIRES CLEMENT"
+    },
+    {
+        "id":  "2648079",
+        "date":  "2026-10-31T17:00:00+01:00",
+        "code":  "WAGXVAU",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "29",
+        "se":  "20",
+        "a1":  "767885",
+        "a2":  null,
+        "n1":  "DAZET PIERRE",
+        "n2":  null
+    },
+    {
+        "id":  "2648080",
+        "date":  "2026-10-31T17:00:00+01:00",
+        "code":  "WAGSBNC",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "19",
+        "se":  "18",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2648081",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGSBND",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "BIARD HBC 2",
+        "sd":  "29",
+        "se":  "17",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2648083",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGXWUT",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    }
+]

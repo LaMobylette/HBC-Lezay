@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385901",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMYC",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "41",
+        "se":  "24",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385902",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGAMYD",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "1401070",
+        "a2":  "122524",
+        "n1":  "WATSON ANDREW",
+        "n2":  "ABRICHE MORADE"
+    },
+    {
+        "id":  "2385903",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMYE",
+        "dom":  "AL AGEN HB",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "26",
+        "se":  "36",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2385904",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGAMYF",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385905",
+        "date":  "2026-01-31T19:30:00+01:00",
+        "code":  "VAGAMYG",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "318953",
+        "a2":  "134945",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "MUZICA MARINE"
+    },
+    {
+        "id":  "2385906",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAMYH",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "1143260",
+        "a2":  "574902",
+        "n1":  "COBBAUT KIM",
+        "n2":  "DORIDANT LAURA"
+    }
+]

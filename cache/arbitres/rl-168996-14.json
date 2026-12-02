@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386699",
+        "date":  "2026-02-07T18:00:00+01:00",
+        "code":  "VAGAOCU",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "30",
+        "se":  "39",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2386700",
+        "date":  "2026-02-07T18:45:00+01:00",
+        "code":  "VAGAOCV",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "BIARD HBC 2",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2386702",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOCX",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "24",
+        "se":  "17",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386703",
+        "date":  "2026-02-07T19:30:00+01:00",
+        "code":  "VAGOBPF",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "17",
+        "se":  "25",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386704",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGOFGT",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "21",
+        "se":  "17",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    }
+]

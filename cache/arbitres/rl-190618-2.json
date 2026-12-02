@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647796",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSBCE",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "40",
+        "se":  "27",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2647798",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSBCG",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "28",
+        "se":  "33",
+        "a1":  "401852",
+        "a2":  null,
+        "n1":  "BRUNE--BARGUES THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647799",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSBCH",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "739585",
+        "a2":  null,
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  null
+    },
+    {
+        "id":  "2647800",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSBCI",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "AL AGEN HB",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2647801",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSBCJ",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "31",
+        "se":  "17",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    }
+]

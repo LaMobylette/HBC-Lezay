@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643696",
+        "date":  "2026-10-17T18:00:00+02:00",
+        "code":  "WAGRUZN",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "sd":  "32",
+        "se":  "35",
+        "a1":  "3350627",
+        "a2":  "2502225",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "GUY VALENTIN"
+    },
+    {
+        "id":  "2643697",
+        "date":  "2026-10-17T16:00:00+02:00",
+        "code":  "WAGRUZO",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "ext":  "2PAM(U17M ELITE)",
+        "sd":  "44",
+        "se":  "39",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    },
+    {
+        "id":  "2643698",
+        "date":  "2026-10-17T18:00:00+02:00",
+        "code":  "WAGRUZP",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "sd":  "41",
+        "se":  "28",
+        "a1":  "3085730",
+        "a2":  "3125501",
+        "n1":  "MEUNISSIER MAHE",
+        "n2":  "LAFONTAINE ETHAN"
+    }
+]

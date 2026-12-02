@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595622",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGNXJM",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "18",
+        "se":  "36",
+        "a1":  "119759",
+        "a2":  null,
+        "n1":  "DELUGIN DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2595623",
+        "date":  "2026-04-18T17:00:00+02:00",
+        "code":  "VAGOTPM",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "57",
+        "se":  "14",
+        "a1":  "2878165",
+        "a2":  "2363163",
+        "n1":  "FONTANEAU AMBRE",
+        "n2":  "VERGARA LILOU"
+    },
+    {
+        "id":  "2595624",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGNXJO",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    }
+]

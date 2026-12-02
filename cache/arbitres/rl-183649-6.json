@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595556",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGPCEM",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "HBC OLORON",
+        "sd":  "28",
+        "se":  "38",
+        "a1":  "2306096",
+        "a2":  "2369643",
+        "n1":  "IBANEZ LEIANA",
+        "n2":  "ARANGOITS NAIARA"
+    },
+    {
+        "id":  "2595557",
+        "date":  "2026-03-21T14:30:00+01:00",
+        "code":  "VAGNXGZ",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "41",
+        "se":  "14",
+        "a1":  "3235648",
+        "a2":  null,
+        "n1":  "ACHHAB YASSINE",
+        "n2":  null
+    },
+    {
+        "id":  "2595558",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGNXHA",
+        "dom":  "AL AGEN HB",
+        "ext":  "PE2M HB",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "740511",
+        "a2":  null,
+        "n1":  "AMELAINE FABRICE",
+        "n2":  null
+    }
+]

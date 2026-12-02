@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453572",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGEMQN",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "30",
+        "se":  "38",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2453573",
+        "date":  "2025-09-27T18:00:00+02:00",
+        "code":  "VAGEMQO",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "2577218",
+        "a2":  "2275911",
+        "n1":  "BREGEON GABIN",
+        "n2":  "BOIS SIMON"
+    },
+    {
+        "id":  "2453574",
+        "date":  "2025-09-28T14:30:00+02:00",
+        "code":  "VAGFVUC",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "46",
+        "se":  "32",
+        "a1":  "1559400",
+        "a2":  "2358285",
+        "n1":  "BABINOT CALI",
+        "n2":  "SILLON PRUNE"
+    }
+]

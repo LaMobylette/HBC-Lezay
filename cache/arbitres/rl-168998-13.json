@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386033",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANDE",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2386034",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANDF",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386035",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANDG",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "21",
+        "se":  "42",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2386036",
+        "date":  "2026-01-31T19:30:00+01:00",
+        "code":  "VAGANDH",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "36",
+        "se":  "20",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386037",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGANDI",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2386038",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANDJ",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "39",
+        "se":  "34",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    }
+]

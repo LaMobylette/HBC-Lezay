@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386651",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGAOAY",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386652",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOAZ",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386653",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGAOBA",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386654",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOBB",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386655",
+        "date":  "2025-11-08T18:45:00+01:00",
+        "code":  "VAGAOBC",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    }
+]

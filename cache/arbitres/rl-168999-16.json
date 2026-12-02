@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386183",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANIY",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "47",
+        "se":  "31",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2386184",
+        "date":  "2026-03-07T18:30:00+01:00",
+        "code":  "VAGANIZ",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "HBC LEZAY",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2386185",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANJA",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2386186",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANJB",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386187",
+        "date":  "2026-03-07T20:45:00+01:00",
+        "code":  "VAGANJC",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386188",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANJD",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

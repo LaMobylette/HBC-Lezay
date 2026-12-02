@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595562",
+        "date":  "2026-04-25T16:30:00+02:00",
+        "code":  "VAGNXHE",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "AL AGEN HB",
+        "sd":  "41",
+        "se":  "24",
+        "a1":  "3365292",
+        "a2":  "3354340",
+        "n1":  "CHASSAGNE MARIUS",
+        "n2":  "TZVETKOVITCH LUKA"
+    },
+    {
+        "id":  "2595563",
+        "date":  "2026-04-25T17:30:00+02:00",
+        "code":  "VAGNXHF",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "38",
+        "se":  "20",
+        "a1":  "2301356",
+        "a2":  null,
+        "n1":  "DESCHEEMAKER NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2595564",
+        "date":  "2026-04-26T15:00:00+02:00",
+        "code":  "VAGPDSI",
+        "dom":  "HBC OLORON",
+        "ext":  "PE2M HB",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595718",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGNXNT",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "39",
+        "se":  "38",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2595719",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGNXNU",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "sd":  "40",
+        "se":  "41",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2595720",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGNXNV",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "41",
+        "se":  "25",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    }
+]

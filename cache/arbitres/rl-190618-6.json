@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647820",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSBDC",
+        "dom":  "AL AGEN HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY-SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2647821",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSBDD",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "27",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2647822",
+        "date":  "2026-11-08T14:30:00+01:00",
+        "code":  "WAGSBDE",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "2074095",
+        "a2":  null,
+        "n1":  "CORFEC ARYEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647823",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSBDF",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647824",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGSBDG",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "2276839",
+        "a2":  null,
+        "n1":  "RIVIERE ETANE",
+        "n2":  null
+    }
+]

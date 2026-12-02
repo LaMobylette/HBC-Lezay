@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643570",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAGRUUR",
+        "dom":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "sd":  "43",
+        "se":  "32",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2643571",
+        "date":  "2026-11-21T16:00:00+01:00",
+        "code":  "WAGRUUS",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "130809",
+        "a2":  null,
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2643572",
+        "date":  "2026-11-21T19:00:00+01:00",
+        "code":  "WAGRUUT",
+        "dom":  "US TYROSSE",
+        "ext":  "ASSON SPORTS",
+        "sd":  "26",
+        "se":  "45",
+        "a1":  "2878165",
+        "a2":  "2292211",
+        "n1":  "FONTANEAU AMBRE",
+        "n2":  "KILIC MAYLIS"
+    },
+    {
+        "id":  "2643573",
+        "date":  "2026-11-21T18:30:00+01:00",
+        "code":  "WAGRUUU",
+        "dom":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "39",
+        "se":  "22",
+        "a1":  "2539235",
+        "a2":  "2136461",
+        "n1":  "HORGUE-CARRERE MAXIME",
+        "n2":  "PERRIN ADELE"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579427",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGMPFQ",
+        "dom":  "HANDBALL MOTHAIS",
+        "ext":  "OLERON U18F",
+        "sd":  "15",
+        "se":  "25",
+        "a1":  "1889950",
+        "a2":  null,
+        "n1":  "GUERIN FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2579428",
+        "date":  "2026-03-01T13:00:00+01:00",
+        "code":  "VAGMPFR",
+        "dom":  "BRUGES 33 HANDBALL 1",
+        "ext":  "RUFFEC",
+        "sd":  "36",
+        "se":  "34",
+        "a1":  "2719950",
+        "a2":  "2575363",
+        "n1":  "GASTEL NATHAN",
+        "n2":  "RECAPPE THOMAS"
+    },
+    {
+        "id":  "2579429",
+        "date":  "2026-02-28T15:00:00+01:00",
+        "code":  "VAGMPFS",
+        "dom":  "ACH",
+        "ext":  "AUNIS 2",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "268404",
+        "a2":  null,
+        "n1":  "GONON THOMAS",
+        "n2":  null
+    }
+]

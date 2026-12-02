@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643684",
+        "date":  "2026-09-13T14:00:00+02:00",
+        "code":  "WAGRUZB",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "ext":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "2104664",
+        "a2":  "2477043",
+        "n1":  "GIRAULT DANAEL",
+        "n2":  "LAURENT CLEMENT"
+    },
+    {
+        "id":  "2643685",
+        "date":  "2026-09-12T16:00:00+02:00",
+        "code":  "WAGRUZC",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2643686",
+        "date":  "2026-09-12T19:00:00+02:00",
+        "code":  "WAGRUZD",
+        "dom":  "2PAM(U17M ELITE)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "1815615",
+        "a2":  null,
+        "n1":  "VILLARS LUCAS",
+        "n2":  null
+    }
+]

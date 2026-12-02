@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386501",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGANVE",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386504",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGANVH",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386505",
+        "date":  "2025-09-27T16:00:00+02:00",
+        "code":  "VAGANVI",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "38",
+        "se":  "22",
+        "a1":  "618675",
+        "a2":  null,
+        "n1":  "COUSIN ROXANE",
+        "n2":  null
+    },
+    {
+        "id":  "2386506",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGANVJ",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "18",
+        "se":  "26",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    }
+]

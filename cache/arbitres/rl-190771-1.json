@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647527",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSARV",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "385844",
+        "a2":  null,
+        "n1":  "BALLINI DORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647528",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSARW",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "NIORT HB SOUCHEEN 3",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2647529",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGTSUR",
+        "dom":  "TERRE MARITIME HANDBALL (HNR M)",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647530",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSARY",
+        "dom":  "AS LA SOUTERRAINE HANDBALL",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647531",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSARZ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    }
+]

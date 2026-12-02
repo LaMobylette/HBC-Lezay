@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387203",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGAOWE",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "975408",
+        "a2":  "1365834",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "NAUD TIPHENE"
+    },
+    {
+        "id":  "2387204",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGAOWF",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "THOUARS UST",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387206",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAOWH",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "28",
+        "se":  "34",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2387207",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGAOWI",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2387208",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAOWJ",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "41",
+        "se":  "26",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    }
+]

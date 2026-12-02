@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386855",
+        "date":  "2026-04-11T19:00:00+02:00",
+        "code":  "VAGOYOC",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2386856",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAOIV",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2386857",
+        "date":  "2026-03-21T19:30:00+01:00",
+        "code":  "VAGAOIW",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "1141818",
+        "a2":  null,
+        "n1":  "ROCHE SOPHIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386858",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAOIX",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2386859",
+        "date":  "2026-03-22T14:45:00+01:00",
+        "code":  "VAGAOIY",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "26",
+        "se":  "18",
+        "a1":  "549157",
+        "a2":  null,
+        "n1":  "BUENO ELSA",
+        "n2":  null
+    }
+]

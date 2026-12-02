@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387245",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAOXU",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2387246",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAOXV",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "28",
+        "se":  "33",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2387247",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAOXW",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "BIARD HBC 2",
+        "sd":  "21",
+        "se":  "47",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2387248",
+        "date":  "2026-03-14T20:00:00+01:00",
+        "code":  "VAGAOXX",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "THOUARS UST",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2387249",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAOXY",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    }
+]

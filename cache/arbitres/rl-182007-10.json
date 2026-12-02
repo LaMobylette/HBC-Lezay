@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579385",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGPYLD",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "ENTENTE LEE OUSSE",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "2262003",
+        "a2":  null,
+        "n1":  "CLAVERIE CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2579386",
+        "date":  "2026-05-23T14:30:00+02:00",
+        "code":  "VAGQCUC",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "46",
+        "se":  "44",
+        "a1":  null,
+        "a2":  "2511711",
+        "n1":  null,
+        "n2":  "VINCENT--DEKENS MORGANE"
+    },
+    {
+        "id":  "2579387",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGMPEC",
+        "dom":  "S.A SAINT SEVERIN HANDBALL",
+        "ext":  "GRANDS LACS HANDBALL U18F",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "1261936",
+        "a2":  null,
+        "n1":  "CHERRIER WILLIAM",
+        "n2":  null
+    }
+]

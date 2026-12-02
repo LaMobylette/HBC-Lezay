@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595544",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGNXGM",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "PE2M HB",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "1415618",
+        "a2":  "2357965",
+        "n1":  "SIEGEL--GODEL TOM",
+        "n2":  "VEGA-PETIT PALOMA"
+    },
+    {
+        "id":  "2595545",
+        "date":  "2026-02-07T14:00:00+01:00",
+        "code":  "VAGNXGN",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "HBC OLORON",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "2791877",
+        "a2":  "2791870",
+        "n1":  "COLIN CLEMENT",
+        "n2":  "COLIN ANTONIN"
+    },
+    {
+        "id":  "2595546",
+        "date":  "2026-02-07T16:30:00+01:00",
+        "code":  "VAGOBLT",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "AL AGEN HB",
+        "sd":  "31",
+        "se":  "39",
+        "a1":  "2281297",
+        "a2":  "3106770",
+        "n1":  "HERNANDEZ RUDY",
+        "n2":  "LAIB NOE"
+    }
+]

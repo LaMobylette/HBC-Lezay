@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643702",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGYIKF",
+        "dom":  "2PAM(U17M ELITE)",
+        "ext":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "2939583",
+        "a2":  "3249039",
+        "n1":  "AMBAUD MAEL",
+        "n2":  "PASSILLIER RAPHAEL"
+    },
+    {
+        "id":  "2643703",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGRUZU",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "sd":  "43",
+        "se":  "37",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2643704",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAHBKSR",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "39",
+        "se":  "26",
+        "a1":  "2542786",
+        "a2":  "2945245",
+        "n1":  "GUIRAO NOLAN",
+        "n2":  "BELKACI LUCIEN"
+    }
+]

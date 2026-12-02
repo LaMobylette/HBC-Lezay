@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647154",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGSADM",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "130957",
+        "a2":  null,
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647155",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGSADN",
+        "dom":  "HANDBALL BRAX 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647156",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGXVBC",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "39",
+        "se":  "19",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647157",
+        "date":  "2026-10-31T19:30:00+01:00",
+        "code":  "WAGSADP",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "33",
+        "se":  "17",
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2647159",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGSADR",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "MIMIZAN HANDBALL CLUB",
+        "sd":  "45",
+        "se":  "28",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    }
+]

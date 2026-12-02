@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388608",
+        "date":  "2025-11-15T18:00:00+01:00",
+        "code":  "VAGAQYL",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  null,
+        "a2":  "3035945",
+        "n1":  null,
+        "n2":  "SOLIGNAC YOURI"
+    },
+    {
+        "id":  "2388609",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGAQYM",
+        "dom":  "ASSON SPORTS",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "1654040",
+        "a2":  "2087063",
+        "n1":  "GAURRAT BASTIEN",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2388610",
+        "date":  "2025-11-15T15:30:00+01:00",
+        "code":  "VAGAQYN",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "38",
+        "se":  "17",
+        "a1":  "2265979",
+        "a2":  "2913505",
+        "n1":  "BAUER LUCAS",
+        "n2":  "BENHEBRI KHALIL"
+    },
+    {
+        "id":  "2388611",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGAQYO",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "LESCAR HB",
+        "sd":  "34",
+        "se":  "26",
+        "a1":  "1333839",
+        "a2":  "2292211",
+        "n1":  "SPELLAT CLARA",
+        "n2":  "KILIC MAYLIS"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2616877",
+        "date":  "2026-05-31T10:00:00+02:00",
+        "code":  "VAGQGHA",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "14",
+        "se":  "19",
+        "a1":  "132420",
+        "a2":  "130809",
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  "LAMAZOU-BETBEDER FLORENT"
+    },
+    {
+        "id":  "2616878",
+        "date":  "2026-05-31T11:00:00+02:00",
+        "code":  "VAGQGHB",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "26",
+        "se":  "15",
+        "a1":  "132420",
+        "a2":  "130809",
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  "LAMAZOU-BETBEDER FLORENT"
+    },
+    {
+        "id":  "2616879",
+        "date":  "2026-05-31T12:00:00+02:00",
+        "code":  "VAGQGHC",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "13",
+        "se":  "15",
+        "a1":  "220120",
+        "a2":  null,
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2616880",
+        "date":  "2026-05-31T13:00:00+02:00",
+        "code":  "VAGQGHD",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "20",
+        "se":  "24",
+        "a1":  "220120",
+        "a2":  null,
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2616881",
+        "date":  "2026-05-31T14:00:00+02:00",
+        "code":  "VAGQGHE",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "16",
+        "se":  "16",
+        "a1":  "220120",
+        "a2":  null,
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2616882",
+        "date":  "2026-05-31T15:00:00+02:00",
+        "code":  "VAGQGHF",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "18",
+        "se":  "12",
+        "a1":  "220120",
+        "a2":  null,
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  null
+    }
+]

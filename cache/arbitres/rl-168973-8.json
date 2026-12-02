@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388612",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGAQYP",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "977832",
+        "a2":  null,
+        "n1":  "VANDENBON CHLOE",
+        "n2":  null
+    },
+    {
+        "id":  "2388613",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGAQYQ",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "19",
+        "se":  "28",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2388614",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGAQYR",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "35",
+        "se":  "23",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    },
+    {
+        "id":  "2388615",
+        "date":  "2025-11-22T17:30:00+01:00",
+        "code":  "VAGAQYS",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "LESCAR HB",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643663",
+        "date":  "2026-10-10T16:30:00+02:00",
+        "code":  "WAGRUYG",
+        "dom":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "151453",
+        "a2":  null,
+        "n1":  "LESPAGNOL MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2643664",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGRUYH",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "2939583",
+        "a2":  "3249039",
+        "n1":  "AMBAUD MAEL",
+        "n2":  "PASSILLIER RAPHAEL"
+    },
+    {
+        "id":  "2643665",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGRUYI",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "sd":  "42",
+        "se":  "24",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    }
+]

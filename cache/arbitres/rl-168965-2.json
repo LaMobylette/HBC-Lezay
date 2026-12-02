@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386231",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANKU",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "57",
+        "se":  "8",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2386233",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANKW",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "52",
+        "se":  "26",
+        "a1":  "432395",
+        "a2":  null,
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2386234",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANKX",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "37",
+        "se":  "13",
+        "a1":  "2738473",
+        "a2":  null,
+        "n1":  "SARGNON JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2386235",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANKY",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "41",
+        "se":  "25",
+        "a1":  "2927985",
+        "a2":  "2757839",
+        "n1":  "LARRODE MARIE",
+        "n2":  "LARRAMENDY EMMA"
+    },
+    {
+        "id":  "2386236",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGANKZ",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    }
+]

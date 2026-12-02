@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579394",
+        "date":  "2026-01-31T16:30:00+01:00",
+        "code":  "VAGMPEJ",
+        "dom":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "35",
+        "se":  "46",
+        "a1":  "2772121",
+        "a2":  null,
+        "n1":  "FRESNEL TYNAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2579395",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMPEK",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "2962410",
+        "a2":  "2719744",
+        "n1":  "IMBERTIE ENZO",
+        "n2":  "HUTEAU ALEXANDRE"
+    },
+    {
+        "id":  "2579396",
+        "date":  "2026-03-15T11:00:00+01:00",
+        "code":  "VAGOBZG",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "ENT. -18 F OBJAT/MEYSSAC",
+        "sd":  "44",
+        "se":  "17",
+        "a1":  "3365292",
+        "a2":  "3354340",
+        "n1":  "CHASSAGNE MARIUS",
+        "n2":  "TZVETKOVITCH LUKA"
+    }
+]

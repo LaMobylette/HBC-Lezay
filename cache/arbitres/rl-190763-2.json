@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643687",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGRUZE",
+        "dom":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "ext":  "2PAM(U17M ELITE)",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "2509662",
+        "a2":  "2960951",
+        "n1":  "GROSSET PAULINE",
+        "n2":  "GROSSET JUSTINE"
+    },
+    {
+        "id":  "2643688",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRUZF",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "2945245",
+        "a2":  "2542786",
+        "n1":  "BELKACI LUCIEN",
+        "n2":  "GUIRAO NOLAN"
+    },
+    {
+        "id":  "2643689",
+        "date":  "2026-09-19T16:00:00+02:00",
+        "code":  "WAGRUZG",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "23",
+        "se":  "36",
+        "a1":  "3106261",
+        "a2":  null,
+        "n1":  "BURREN--DAMOUR THEODORE",
+        "n2":  null
+    }
+]

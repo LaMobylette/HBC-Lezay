@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595553",
+        "date":  "2026-03-15T14:30:00+01:00",
+        "code":  "VAGNXGV",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "HBC OLORON",
+        "sd":  "14",
+        "se":  "37",
+        "a1":  "1400518",
+        "a2":  null,
+        "n1":  "MAZIEUX MATIS",
+        "n2":  null
+    },
+    {
+        "id":  "2595554",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXGW",
+        "dom":  "MIOS BASSIN ARCACHON (U17F)",
+        "ext":  "PE2M HB",
+        "sd":  "33",
+        "se":  "20",
+        "a1":  "2791870",
+        "a2":  "2791877",
+        "n1":  "COLIN ANTONIN",
+        "n2":  "COLIN CLEMENT"
+    },
+    {
+        "id":  "2595555",
+        "date":  "2026-03-14T15:30:00+01:00",
+        "code":  "VAGPDHS",
+        "dom":  "AL AGEN HB",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "18",
+        "se":  "35",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    }
+]

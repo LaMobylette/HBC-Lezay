@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647292",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSAIU",
+        "dom":  "AL AGEN HB",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY-SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2647293",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGYBHH",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "2316523",
+        "a2":  null,
+        "n1":  "GREA JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647294",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGSAIW",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "36",
+        "se":  "27",
+        "a1":  "218868",
+        "a2":  "218866",
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  "MOUDER FRANCOIS"
+    },
+    {
+        "id":  "2647295",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSAIX",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "129534",
+        "a2":  "137162",
+        "n1":  "HUGUET VINCENT",
+        "n2":  "MULLER GERALDINE"
+    },
+    {
+        "id":  "2647296",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGSAIY",
+        "dom":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "24",
+        "se":  "36",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    }
+]

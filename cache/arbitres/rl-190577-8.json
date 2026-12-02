@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643435",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGRUPI",
+        "dom":  "ENTENTE TERRITOIRE PRAHECQ (N3F)",
+        "ext":  "BIARD HBC",
+        "sd":  "20",
+        "se":  "20",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2643436",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGRUPJ",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "39",
+        "se":  "28",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    },
+    {
+        "id":  "2643437",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRUPK",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    },
+    {
+        "id":  "2643438",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGRUPL",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "COGNAC ALJO",
+        "sd":  "22",
+        "se":  "43",
+        "a1":  null,
+        "a2":  "2292985",
+        "n1":  null,
+        "n2":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO"
+    },
+    {
+        "id":  "2643439",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGRUPM",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "38",
+        "se":  "20",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2643440",
+        "date":  "2026-11-28T19:30:00+01:00",
+        "code":  "WAHBIAZ",
+        "dom":  "ENTENTE PHENIX BERGERACOIS - LA FORCE (N3F)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "20",
+        "se":  "32",
+        "a1":  "130258",
+        "a2":  null,
+        "n1":  "FREYNE ANAIS",
+        "n2":  null
+    }
+]

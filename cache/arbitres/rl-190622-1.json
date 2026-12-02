@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644955",
+        "date":  "2026-10-25T16:00:00+01:00",
+        "code":  "WAGUSQN",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "BIARD HBC",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "2068084",
+        "a2":  "2090317",
+        "n1":  "MONLLOR LEO",
+        "n2":  "PONS KYLLIAN"
+    },
+    {
+        "id":  "2644956",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGRWWP",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "19",
+        "se":  "17",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2644957",
+        "date":  "2026-09-20T14:00:00+02:00",
+        "code":  "WAGRWWQ",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "HAND BALL MOTHAIS 1",
+        "sd":  "20",
+        "se":  "20",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2644958",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGRWWR",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2644959",
+        "date":  "2026-09-19T21:15:00+02:00",
+        "code":  "WAGRWWS",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2644960",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGRWWT",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    }
+]

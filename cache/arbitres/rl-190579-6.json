@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645249",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAHAJCT",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "PALAIS - AMBAZAC (PRN F)",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2645250",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRXHX",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "127024",
+        "a2":  "685145",
+        "n1":  "RAYNE PIERRE",
+        "n2":  "TRIBILLON HUGO"
+    },
+    {
+        "id":  "2645251",
+        "date":  "2026-11-07T20:00:00+01:00",
+        "code":  "WAGRXHY",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "sd":  "32",
+        "se":  "20",
+        "a1":  "297177",
+        "a2":  "138551",
+        "n1":  "RENAUD DAVID",
+        "n2":  "BOY SANDRINE"
+    },
+    {
+        "id":  "2645252",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRXHZ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2645253",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRXIA",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "975408",
+        "a2":  "304055",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "ROUDAVITCH REMY"
+    },
+    {
+        "id":  "2645254",
+        "date":  "2026-11-07T18:45:00+01:00",
+        "code":  "WAGRXIB",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "31",
+        "se":  "15",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    }
+]

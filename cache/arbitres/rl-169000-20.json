@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385811",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGAMUQ",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2385812",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGPUJX",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "26",
+        "se":  "18",
+        "a1":  "138551",
+        "a2":  "297177",
+        "n1":  "BOY SANDRINE",
+        "n2":  "RENAUD DAVID"
+    },
+    {
+        "id":  "2385813",
+        "date":  "2026-04-25T17:30:00+02:00",
+        "code":  "VAGAMUS",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385815",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGAMUU",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "BIARD HBC",
+        "sd":  "15",
+        "se":  "38",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385816",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGAMUV",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "23",
+        "se":  "20",
+        "a1":  "299075",
+        "a2":  null,
+        "n1":  "PRAUD WILLY",
+        "n2":  null
+    }
+]

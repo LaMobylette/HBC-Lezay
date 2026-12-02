@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720458",
+        "date":  "2026-12-12T14:30:00+01:00",
+        "code":  "WAGYIKD",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "HBC LEZAY 1",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2545265",
+        "a2":  "2751323",
+        "n1":  "DOYEN TOM",
+        "n2":  "CLABAU--BONNAT HUGO"
+    },
+    {
+        "id":  "2720459",
+        "date":  "2026-10-18T14:00:00+02:00",
+        "code":  "WAGWJAK",
+        "dom":  "COGNAC ALJO 17F",
+        "ext":  "FILIERE 87 / LH87 (U17F R)",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "2531922",
+        "a2":  "2489552",
+        "n1":  "RENAUD ANTOINE",
+        "n2":  "GAUTIER MAEL"
+    },
+    {
+        "id":  "2720460",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGXTFA",
+        "dom":  "RUFFEC",
+        "ext":  "ENT. CHAURAY LA CRECHE",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "2311824",
+        "a2":  "3242464",
+        "n1":  "PIJASSOU YAEL",
+        "n2":  "GIRARD NOLAN"
+    }
+]

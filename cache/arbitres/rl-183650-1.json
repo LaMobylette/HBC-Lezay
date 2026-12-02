@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595571",
+        "date":  "2026-01-31T15:00:00+01:00",
+        "code":  "VAGNXHN",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "24",
+        "se":  "22",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595572",
+        "date":  "2026-02-01T14:00:00+01:00",
+        "code":  "VAGNXHO",
+        "dom":  "2 PAM",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "33",
+        "se":  "44",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2595573",
+        "date":  "2026-01-31T17:50:00+01:00",
+        "code":  "VAGOCKC",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "30",
+        "se":  "24",
+        "a1":  "3019962",
+        "a2":  null,
+        "n1":  "TERRIS--ROUGIER LEO",
+        "n2":  null
+    }
+]

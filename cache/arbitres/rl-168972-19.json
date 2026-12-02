@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387257",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAOYG",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387258",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOYH",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "THOUARS UST",
+        "sd":  "40",
+        "se":  "38",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387259",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGAOYI",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2387260",
+        "date":  "2026-03-28T18:00:00+01:00",
+        "code":  "VAGPJSD",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "34",
+        "se":  "43",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2387262",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOYL",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    }
+]

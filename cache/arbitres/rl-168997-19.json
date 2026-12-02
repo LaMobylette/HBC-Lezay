@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385937",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGAMZM",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "1336018",
+        "a2":  "121705",
+        "n1":  "CORDE LOGAN",
+        "n2":  "BISCAY JEAN"
+    },
+    {
+        "id":  "2385938",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGAMZN",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "43",
+        "se":  "28",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    },
+    {
+        "id":  "2385939",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAMZO",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "35",
+        "se":  "21",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2385940",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAMZP",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    },
+    {
+        "id":  "2385941",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGAMZQ",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "1400518",
+        "a2":  "397395",
+        "n1":  "MAZIEUX MATIS",
+        "n2":  "MAZIEUX KEVIN"
+    },
+    {
+        "id":  "2385942",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAMZR",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "134945",
+        "a2":  "318953",
+        "n1":  "MUZICA MARINE",
+        "n2":  "FOURQUET ELODIE"
+    }
+]

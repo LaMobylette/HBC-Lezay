@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466215",
+        "date":  "2025-11-08T18:00:00+01:00",
+        "code":  "VAGFGWE",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "268404",
+        "a2":  null,
+        "n1":  "GONON THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2466216",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGFGWF",
+        "dom":  "HB EULALIEN",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "50",
+        "se":  "33",
+        "a1":  "3252814",
+        "a2":  null,
+        "n1":  "MARGELLI GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2466217",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGFGWG",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "2 PAM",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "3330878",
+        "a2":  "2512778",
+        "n1":  "AMATHIEU MAXIME",
+        "n2":  "MAURANGE CYPRIEN"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387251",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAOYA",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387252",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAOYB",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "42",
+        "se":  "23",
+        "a1":  "1019221",
+        "a2":  "2107974",
+        "n1":  "BABINOT LOUANE",
+        "n2":  "GOURIER ELSA"
+    },
+    {
+        "id":  "2387253",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAOYC",
+        "dom":  "THOUARS UST",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "38",
+        "se":  "36",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2387254",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGAOYD",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2387255",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGAOYE",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "217748",
+        "a2":  "217754",
+        "n1":  "CAMINADE PATRICE",
+        "n2":  "DERONCE JOHNNY"
+    }
+]

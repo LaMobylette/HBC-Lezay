@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580005",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGMQCC",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "2917355",
+        "a2":  "2165276",
+        "n1":  "LAVILLE LUCIE",
+        "n2":  "SAUBUSSE MELINE"
+    },
+    {
+        "id":  "2580006",
+        "date":  "2026-03-07T18:00:00+01:00",
+        "code":  "VAGMQCD",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "41",
+        "se":  "40",
+        "a1":  "130203",
+        "a2":  null,
+        "n1":  "FREYNE MICHEL",
+        "n2":  null
+    },
+    {
+        "id":  "2580007",
+        "date":  "2026-03-07T17:00:00+01:00",
+        "code":  "VAGMQCE",
+        "dom":  "AS URRUNARRAK 2",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "sd":  "24",
+        "se":  "42",
+        "a1":  "2918041",
+        "a2":  "2510189",
+        "n1":  "ARRIBOT--GUTIERREZ NOAH",
+        "n2":  "CAZENAVE ADRIEN"
+    }
+]

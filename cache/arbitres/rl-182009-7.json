@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579436",
+        "date":  "2026-03-28T18:00:00+01:00",
+        "code":  "VAGMPFZ",
+        "dom":  "HANDBALL MOTHAIS",
+        "ext":  "ACH",
+        "sd":  "20",
+        "se":  "31",
+        "a1":  "1636348",
+        "a2":  null,
+        "n1":  "LOUVET ANDREAS",
+        "n2":  null
+    },
+    {
+        "id":  "2579437",
+        "date":  "2026-03-29T13:00:00+02:00",
+        "code":  "VAGMPGA",
+        "dom":  "BRUGES 33 HANDBALL 1",
+        "ext":  "AUNIS 2",
+        "sd":  "30",
+        "se":  "19",
+        "a1":  "2719744",
+        "a2":  "2962410",
+        "n1":  "HUTEAU ALEXANDRE",
+        "n2":  "IMBERTIE ENZO"
+    },
+    {
+        "id":  "2579438",
+        "date":  "2026-03-28T15:00:00+01:00",
+        "code":  "VAGMPGB",
+        "dom":  "OLERON U18F",
+        "ext":  "RUFFEC",
+        "sd":  "45",
+        "se":  "59",
+        "a1":  "299549",
+        "a2":  null,
+        "n1":  "VALLET ROBIN",
+        "n2":  null
+    }
+]

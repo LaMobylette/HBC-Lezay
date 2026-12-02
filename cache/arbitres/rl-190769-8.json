@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647304",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSAJG",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2647305",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSAJH",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "44",
+        "se":  "26",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2647306",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSAJI",
+        "dom":  "AL AGEN HB",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "40",
+        "se":  "28",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2647307",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSAJJ",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "129612",
+        "a2":  "1185728",
+        "n1":  "ACURCIO BENOIT",
+        "n2":  "DELOURTET ALYCE"
+    },
+    {
+        "id":  "2647309",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAHBIWN",
+        "dom":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "29",
+        "se":  "40",
+        "a1":  "1585499",
+        "a2":  null,
+        "n1":  "MICHON ARTHUR",
+        "n2":  null
+    }
+]

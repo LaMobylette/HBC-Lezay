@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595652",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGNXKQ",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "39",
+        "se":  "31",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2595653",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGNXKR",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "HB EULALIEN",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2595654",
+        "date":  "2026-04-25T17:00:00+02:00",
+        "code":  "VAGPNRX",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "2122461",
+        "a2":  null,
+        "n1":  "PIERRE THIBAULT",
+        "n2":  null
+    }
+]

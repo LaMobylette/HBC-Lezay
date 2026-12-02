@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453524",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGEMOR",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  "1866073",
+        "a2":  "2105670",
+        "n1":  "GOUBY LOUIS",
+        "n2":  "VERGELY LOUIS"
+    },
+    {
+        "id":  "2453525",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGEMOS",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "20",
+        "se":  "30",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2453526",
+        "date":  "2025-11-08T18:15:00+01:00",
+        "code":  "VAGEMOT",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "ASSON SPORTS",
+        "sd":  "30",
+        "se":  "39",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    }
+]

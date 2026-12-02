@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579325",
+        "date":  "2026-05-23T18:00:00+02:00",
+        "code":  "VAGMPBS",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "32",
+        "se":  "39",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    },
+    {
+        "id":  "2579326",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGMPBT",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2579327",
+        "date":  "2026-05-10T14:00:00+02:00",
+        "code":  "VAGPXOZ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "32",
+        "se":  "42",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    }
+]

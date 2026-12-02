@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595664",
+        "date":  "2026-02-01T14:00:00+01:00",
+        "code":  "VAGNXLR",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "36",
+        "se":  "37",
+        "a1":  "2550762",
+        "a2":  null,
+        "n1":  "SPRUNCK JUSTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2595665",
+        "date":  "2026-01-31T17:30:00+01:00",
+        "code":  "VAGOALK",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "26",
+        "se":  "38",
+        "a1":  "127141",
+        "a2":  null,
+        "n1":  "BOISSIERE GAETAN",
+        "n2":  null
+    },
+    {
+        "id":  "2595666",
+        "date":  "2026-02-01T15:00:00+01:00",
+        "code":  "VAGNXLT",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "2443317",
+        "a2":  "3035945",
+        "n1":  "CASTERA PAUL",
+        "n2":  "SOLIGNAC YOURI"
+    }
+]

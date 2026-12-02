@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387191",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAOVS",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2387192",
+        "date":  "2025-11-30T16:00:00+01:00",
+        "code":  "VAGAOVT",
+        "dom":  "THOUARS UST",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "37",
+        "se":  "36",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387193",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAOVU",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387194",
+        "date":  "2025-11-29T17:00:00+01:00",
+        "code":  "VAGAOVV",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387196",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAOVX",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "33",
+        "se":  "37",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    }
+]

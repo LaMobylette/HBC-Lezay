@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580047",
+        "date":  "2026-05-03T15:00:00+02:00",
+        "code":  "VAGPOJS",
+        "dom":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "ext":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "3258829",
+        "a2":  "3377807",
+        "n1":  "MALTEZ TEIXEIRA LORIS",
+        "n2":  "JOUBIER--TECHER SASHA"
+    },
+    {
+        "id":  "2580048",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGMQDT",
+        "dom":  "VILLEBOIS HANDBALLL",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "22",
+        "se":  "32",
+        "a1":  "268404",
+        "a2":  null,
+        "n1":  "GONON THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2580049",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGPXCB",
+        "dom":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386873",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAOJM",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386874",
+        "date":  "2026-05-02T20:30:00+02:00",
+        "code":  "VAGAOJN",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "40",
+        "se":  "25",
+        "a1":  "300515",
+        "a2":  null,
+        "n1":  "BRAUD ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386876",
+        "date":  "2026-05-02T20:30:00+02:00",
+        "code":  "VAGAOJP",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "21",
+        "se":  "27",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    },
+    {
+        "id":  "2386877",
+        "date":  "2026-05-02T20:30:00+02:00",
+        "code":  "VAGPTYB",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386878",
+        "date":  "2026-05-02T19:30:00+02:00",
+        "code":  "VAGAOJR",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "42",
+        "se":  "27",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    }
+]

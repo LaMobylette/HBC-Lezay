@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388596",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGGNXB",
+        "dom":  "LESCAR HB",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "25",
+        "se":  "22",
+        "a1":  "3035945",
+        "a2":  null,
+        "n1":  "SOLIGNAC YOURI",
+        "n2":  null
+    },
+    {
+        "id":  "2388597",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGAQYA",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "133044",
+        "a2":  "401852",
+        "n1":  "BOULY ELHORIE",
+        "n2":  "BRUNE--BARGUES THEO"
+    },
+    {
+        "id":  "2388598",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAQYB",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "26",
+        "se":  "18",
+        "a1":  "2919010",
+        "a2":  null,
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  null
+    },
+    {
+        "id":  "2388599",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGAQYC",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "ASSON SPORTS",
+        "sd":  "39",
+        "se":  "45",
+        "a1":  "1221490",
+        "a2":  null,
+        "n1":  "VIGOUROUX GUILLAUME",
+        "n2":  null
+    }
+]

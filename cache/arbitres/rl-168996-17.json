@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386717",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAODM",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "33",
+        "se":  "16",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386718",
+        "date":  "2026-03-14T20:30:00+01:00",
+        "code":  "VAGAODN",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "22",
+        "se":  "19",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386719",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAODO",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "BIARD HBC 2",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "297177",
+        "a2":  null,
+        "n1":  "RENAUD DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2386720",
+        "date":  "2026-03-14T20:00:00+01:00",
+        "code":  "VAGAODP",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386721",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAODQ",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    }
+]

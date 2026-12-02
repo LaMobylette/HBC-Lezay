@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595733",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGNXOI",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595734",
+        "date":  "2026-03-07T15:00:00+01:00",
+        "code":  "VAGOXFK",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "COGNAC ALJO",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "383762",
+        "a2":  "636667",
+        "n1":  "FIGUREAU SAMUEL",
+        "n2":  "DUTHIL EMMA"
+    },
+    {
+        "id":  "2595735",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGNXOK",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  "133324",
+        "a2":  null,
+        "n1":  "DARRIEUTORT MARIE-PIERRE",
+        "n2":  null
+    }
+]

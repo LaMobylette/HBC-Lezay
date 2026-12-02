@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387227",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGAOXC",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "296987",
+        "a2":  null,
+        "n1":  "PAQUET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2387228",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOXD",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "BIARD HBC 2",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2387230",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGAOXF",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "2727071",
+        "a2":  "239004",
+        "n1":  "DAUBERT THOMAS",
+        "n2":  "ATINDEHOU JEAN-CLAUDE"
+    },
+    {
+        "id":  "2387231",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOXG",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "23",
+        "se":  "30",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387232",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOXH",
+        "dom":  "THOUARS UST",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "38",
+        "se":  "34",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    }
+]

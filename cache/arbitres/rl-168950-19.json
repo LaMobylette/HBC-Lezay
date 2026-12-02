@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385277",
+        "date":  "2026-03-28T17:45:00+01:00",
+        "code":  "VAGAMAC",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "23",
+        "se":  "30",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385278",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAMAD",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385279",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAMAE",
+        "dom":  "COGNAC ALJO",
+        "ext":  "HBC LEZAY",
+        "sd":  "38",
+        "se":  "22",
+        "a1":  "1306697",
+        "a2":  "2066572",
+        "n1":  "LECOQ SARAH",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2385280",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAMAF",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "24",
+        "se":  "27",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2385282",
+        "date":  "2026-03-28T18:00:00+01:00",
+        "code":  "VAGAMAH",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "19",
+        "se":  "24",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    }
+]

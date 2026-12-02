@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579355",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGMPCW",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "3350627",
+        "a2":  "2520084",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "YVEN AMAURY"
+    },
+    {
+        "id":  "2579356",
+        "date":  "2026-05-09T17:00:00+02:00",
+        "code":  "VAGPNPF",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "48",
+        "se":  "31",
+        "a1":  "2945245",
+        "a2":  "2542786",
+        "n1":  "BELKACI LUCIEN",
+        "n2":  "GUIRAO NOLAN"
+    },
+    {
+        "id":  "2579357",
+        "date":  "2026-05-23T16:00:00+02:00",
+        "code":  "VAGMPCY",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "51",
+        "se":  "18",
+        "a1":  "2328776",
+        "a2":  "2509499",
+        "n1":  "MOREAU LENY",
+        "n2":  "DALHEN KENZO"
+    }
+]

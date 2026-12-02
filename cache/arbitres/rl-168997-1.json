@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385829",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGCGAG",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2385830",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAMVJ",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    },
+    {
+        "id":  "2385831",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGAMVK",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "34",
+        "se":  "19",
+        "a1":  "671061",
+        "a2":  "549157",
+        "n1":  "CAZENAVE CHARLENE",
+        "n2":  "BUENO ELSA"
+    },
+    {
+        "id":  "2385832",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGAMVL",
+        "dom":  "AL AGEN HB",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385833",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGAMVM",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "32",
+        "se":  "36",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385834",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGAMVN",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "22",
+        "se":  "26",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    }
+]

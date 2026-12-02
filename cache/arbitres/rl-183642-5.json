@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595643",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXKH",
+        "dom":  "HB EULALIEN",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "28",
+        "se":  "35",
+        "a1":  "220457",
+        "a2":  null,
+        "n1":  "DELANNE-CUMENAL AMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2595644",
+        "date":  "2026-03-14T17:30:00+01:00",
+        "code":  "VAGNXKI",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2595645",
+        "date":  "2026-03-14T18:00:00+01:00",
+        "code":  "VAGOFUH",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "41",
+        "a1":  "2545265",
+        "a2":  null,
+        "n1":  "DOYEN TOM",
+        "n2":  null
+    }
+]

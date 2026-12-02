@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579454",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMPGR",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "CIVRAY US HB",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "2359569",
+        "a2":  null,
+        "n1":  "CAPERAN LUCIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2579455",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMPGS",
+        "dom":  "ETEC",
+        "ext":  "VERNEUIL ST GENCE HBC",
+        "sd":  "43",
+        "se":  "19",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579456",
+        "date":  "2026-01-31T16:00:00+01:00",
+        "code":  "VAGMPGT",
+        "dom":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    }
+]

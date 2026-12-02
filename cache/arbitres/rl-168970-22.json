@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387011",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOOU",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "44",
+        "se":  "27",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2387013",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOOW",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "28",
+        "se":  "41",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2387014",
+        "date":  "2026-05-30T20:30:00+02:00",
+        "code":  "VAGQGTN",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2387015",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGAOOY",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2387016",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGPYWO",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "32",
+        "se":  "45",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579469",
+        "date":  "2026-04-25T17:15:00+02:00",
+        "code":  "VAGMPHG",
+        "dom":  "CIVRAY US HB",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "3424499",
+        "a2":  null,
+        "n1":  "ZITTE AUGUSTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579470",
+        "date":  "2026-04-25T19:30:00+02:00",
+        "code":  "VAGMPHH",
+        "dom":  "VERNEUIL ST GENCE HBC",
+        "ext":  "ETEC",
+        "sd":  "31",
+        "se":  "47",
+        "a1":  "2560625",
+        "a2":  "2602281",
+        "n1":  "GERARDIN MATHYS",
+        "n2":  "LE GALLOUDEC CLEMENT"
+    },
+    {
+        "id":  "2579471",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGMPHI",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "sd":  "43",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

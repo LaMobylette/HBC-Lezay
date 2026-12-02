@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386831",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOHW",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386832",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOHX",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386834",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGAOHZ",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386835",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAOIA",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2386836",
+        "date":  "2026-02-07T20:30:00+01:00",
+        "code":  "VAGAOIB",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "16",
+        "se":  "36",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    }
+]

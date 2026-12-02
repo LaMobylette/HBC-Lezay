@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386327",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGANOM",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "25",
+        "se":  "44",
+        "a1":  "1797164",
+        "a2":  null,
+        "n1":  "LAMOURET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386328",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGANON",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "30",
+        "se":  "18",
+        "a1":  "2927985",
+        "a2":  "2757839",
+        "n1":  "LARRODE MARIE",
+        "n2":  "LARRAMENDY EMMA"
+    },
+    {
+        "id":  "2386329",
+        "date":  "2026-03-21T20:30:00+01:00",
+        "code":  "VAGANOO",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "22",
+        "se":  "27",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386330",
+        "date":  "2026-03-21T20:00:00+01:00",
+        "code":  "VAGANOP",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "23",
+        "se":  "22",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386331",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGANOQ",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "2744959",
+        "a2":  null,
+        "n1":  "GOMEZ AXEL",
+        "n2":  null
+    }
+]

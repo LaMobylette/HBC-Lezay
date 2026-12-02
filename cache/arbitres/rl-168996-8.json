@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386663",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAOBK",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386664",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGCDQW",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "296987",
+        "a2":  null,
+        "n1":  "PAQUET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386665",
+        "date":  "2025-11-29T18:30:00+01:00",
+        "code":  "VAGAOBM",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386666",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAOBN",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "31",
+        "se":  "14",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386668",
+        "date":  "2025-11-29T18:45:00+01:00",
+        "code":  "VAGAOBP",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "30",
+        "se":  "22",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    }
+]

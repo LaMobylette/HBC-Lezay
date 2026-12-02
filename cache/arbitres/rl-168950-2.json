@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385175",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGALWE",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2385177",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGALWG",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385178",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGALWH",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "COGNAC ALJO",
+        "sd":  "25",
+        "se":  "41",
+        "a1":  "218707",
+        "a2":  "218062",
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  "DOMENZI LAURENT"
+    },
+    {
+        "id":  "2385179",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGALWI",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "HBC LEZAY",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "302001",
+        "a2":  "1648197",
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  "COURILLEAU TANGUY"
+    },
+    {
+        "id":  "2385180",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGALWJ",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647791",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGSBBZ",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647792",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSBCA",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "18",
+        "se":  "19",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647793",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGTESX",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  "2276839",
+        "a2":  null,
+        "n1":  "RIVIERE ETANE",
+        "n2":  null
+    },
+    {
+        "id":  "2647794",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGSBCC",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "18",
+        "se":  "25",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647795",
+        "date":  "2026-09-19T18:30:00+02:00",
+        "code":  "WAGSBCD",
+        "dom":  "AL AGEN HB",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "21",
+        "se":  "16",
+        "a1":  "129534",
+        "a2":  null,
+        "n1":  "HUGUET VINCENT",
+        "n2":  null
+    }
+]

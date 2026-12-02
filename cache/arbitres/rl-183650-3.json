@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595577",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGNXHT",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2595578",
+        "date":  "2026-03-01T15:00:00+01:00",
+        "code":  "VAGOHHY",
+        "dom":  "2 PAM",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "25",
+        "se":  "37",
+        "a1":  "1872707",
+        "a2":  null,
+        "n1":  "DEGUY LOU",
+        "n2":  null
+    },
+    {
+        "id":  "2595579",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGNXHV",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "38",
+        "se":  "29",
+        "a1":  "2352022",
+        "a2":  "2152307",
+        "n1":  "HAYE JULES",
+        "n2":  "TEXIER PAVEL"
+    }
+]

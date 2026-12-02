@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453596",
+        "date":  "2025-12-13T16:00:00+01:00",
+        "code":  "VAGEMRL",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "2102341",
+        "a2":  "1564600",
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  "LAPIERRE LOUIS"
+    },
+    {
+        "id":  "2453597",
+        "date":  "2025-12-13T18:00:00+01:00",
+        "code":  "VAGEMRM",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2453598",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGEMRN",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    }
+]

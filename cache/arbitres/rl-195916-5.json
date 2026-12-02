@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720547",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGWJDW",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "2749317",
+        "a2":  "2484914",
+        "n1":  "LECOSSOIS NOE",
+        "n2":  "DUROU GABRIEL"
+    },
+    {
+        "id":  "2720548",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGWJDX",
+        "dom":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "39",
+        "se":  "24",
+        "a1":  "2288503",
+        "a2":  "3250568",
+        "n1":  "GUMNY-FRIESS--DONAS ENZO",
+        "n2":  "COUTURAT TIMEO"
+    },
+    {
+        "id":  "2720549",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGWJDY",
+        "dom":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "1890679",
+        "a2":  "1871062",
+        "n1":  "BOUTRAIS CHLOE",
+        "n2":  "OSSAU-TRESAUGUE MANON"
+    }
+]

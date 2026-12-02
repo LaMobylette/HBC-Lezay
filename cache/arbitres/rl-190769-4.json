@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647280",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSAII",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "1354972",
+        "a2":  null,
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  null
+    },
+    {
+        "id":  "2647281",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSAIJ",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "1148157",
+        "a2":  null,
+        "n1":  "BELLINA ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647282",
+        "date":  "2026-10-10T19:30:00+02:00",
+        "code":  "WAGSAIK",
+        "dom":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "ext":  "AL AGEN HB",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2647284",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSAIM",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "27",
+        "se":  "37",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647285",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSAIN",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "48",
+        "se":  "32",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    }
+]

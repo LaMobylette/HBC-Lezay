@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466149",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGHAHL",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "31",
+        "se":  "41",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2466150",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGFGTM",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "24",
+        "se":  "37",
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    },
+    {
+        "id":  "2466151",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGFGTN",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    }
+]

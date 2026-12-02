@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386237",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGANLA",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "29",
+        "se":  "15",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386238",
+        "date":  "2025-09-27T18:00:00+02:00",
+        "code":  "VAGFXCQ",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "23",
+        "se":  "30",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386240",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANLD",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2386241",
+        "date":  "2025-09-27T19:30:00+02:00",
+        "code":  "VAGANLE",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "19",
+        "se":  "20",
+        "a1":  "364104",
+        "a2":  null,
+        "n1":  "HIRT GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386242",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANLF",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    }
+]

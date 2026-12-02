@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385223",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGALYA",
+        "dom":  "COGNAC ALJO",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "299927",
+        "a2":  "562982",
+        "n1":  "LAFFONT LAURENT",
+        "n2":  "COMBES PHILIPPE"
+    },
+    {
+        "id":  "2385224",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGALYB",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    },
+    {
+        "id":  "2385226",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGALYD",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "29",
+        "se":  "45",
+        "a1":  "123993",
+        "a2":  null,
+        "n1":  "DEMATTE EMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2385227",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGALYE",
+        "dom":  "HBC LEZAY",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "25",
+        "se":  "22",
+        "a1":  "302001",
+        "a2":  "215787",
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  "LARRIERE EMILIEN"
+    },
+    {
+        "id":  "2385228",
+        "date":  "2025-12-13T20:00:00+01:00",
+        "code":  "VAGALYF",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "50",
+        "se":  "23",
+        "a1":  "2292985",
+        "a2":  null,
+        "n1":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595667",
+        "date":  "2026-02-07T14:30:00+01:00",
+        "code":  "VAGOBLY",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "2050122",
+        "a2":  null,
+        "n1":  "VILLA HUGO",
+        "n2":  null
+    },
+    {
+        "id":  "2595668",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGNXLV",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "3365292",
+        "a2":  "3354340",
+        "n1":  "CHASSAGNE MARIUS",
+        "n2":  "TZVETKOVITCH LUKA"
+    },
+    {
+        "id":  "2595669",
+        "date":  "2026-02-08T11:00:00+01:00",
+        "code":  "VAGNXLW",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "41",
+        "se":  "40",
+        "a1":  "2944147",
+        "a2":  null,
+        "n1":  "HENNEBELLE NOA",
+        "n2":  null
+    }
+]

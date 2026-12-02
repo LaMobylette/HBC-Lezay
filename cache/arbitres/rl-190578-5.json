@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645111",
+        "date":  "2026-10-31T17:00:00+01:00",
+        "code":  "WAGYAWY",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "20",
+        "se":  "29",
+        "a1":  "132866",
+        "a2":  "132766",
+        "n1":  "LONG CASSANDRE",
+        "n2":  "LONG FLAVIEN"
+    },
+    {
+        "id":  "2645112",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRXCP",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "251454",
+        "a2":  null,
+        "n1":  "LAUTOUR ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645113",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGXVAV",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645114",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGYDDF",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "US TYROSSE",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645115",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGRXCS",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "LESCAR HB",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645116",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGTAAZ",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "LEGE CAP-FERRET HANDBALL 2",
+        "sd":  "35",
+        "se":  "23",
+        "a1":  "1400518",
+        "a2":  "397395",
+        "n1":  "MAZIEUX MATIS",
+        "n2":  "MAZIEUX KEVIN"
+    }
+]

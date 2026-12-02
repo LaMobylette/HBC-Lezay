@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645871",
+        "date":  "2026-09-26T16:30:00+02:00",
+        "code":  "WAGRYGB",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "BIARD HBC 2",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "297177",
+        "a2":  "138551",
+        "n1":  "RENAUD DAVID",
+        "n2":  "BOY SANDRINE"
+    },
+    {
+        "id":  "2645872",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGRYGC",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "40",
+        "se":  "20",
+        "a1":  "1185728",
+        "a2":  "129612",
+        "n1":  "DELOURTET ALYCE",
+        "n2":  "ACURCIO BENOIT"
+    },
+    {
+        "id":  "2645873",
+        "date":  "2026-09-26T19:15:00+02:00",
+        "code":  "WAGRYGD",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2645874",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGRYGE",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2645875",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGRYGF",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  "559061",
+        "a2":  "808535",
+        "n1":  "BERBETT MARC",
+        "n2":  "RACLOT BAPTISTE"
+    },
+    {
+        "id":  "2645876",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGRYGG",
+        "dom":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    }
+]

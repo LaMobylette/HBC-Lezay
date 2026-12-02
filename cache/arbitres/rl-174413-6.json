@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466098",
+        "date":  "2025-11-15T17:30:00+01:00",
+        "code":  "VAGFGRM",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "3038511",
+        "a2":  "3253774",
+        "n1":  "DE SOUSA MANON",
+        "n2":  "DUBOUCH LOUIS"
+    },
+    {
+        "id":  "2466099",
+        "date":  "2025-11-16T16:00:00+01:00",
+        "code":  "VAGFGRN",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "40",
+        "se":  "36",
+        "a1":  "2520084",
+        "a2":  "3350627",
+        "n1":  "YVEN AMAURY",
+        "n2":  "FONDACCI HUGO"
+    },
+    {
+        "id":  "2466100",
+        "date":  "2025-11-16T16:00:00+01:00",
+        "code":  "VAGFGRO",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "25",
+        "se":  "46",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    }
+]

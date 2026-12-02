@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385104",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGALTL",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2385105",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGALTM",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "51",
+        "se":  "22",
+        "a1":  "1306697",
+        "a2":  "2066572",
+        "n1":  "LECOQ SARAH",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2385106",
+        "date":  "2026-01-24T19:15:00+01:00",
+        "code":  "VAGALTN",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "25",
+        "se":  "30",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385107",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGALTO",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "US TYROSSE",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "432395",
+        "a2":  "128449",
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  "DUBOSCQ JULES"
+    },
+    {
+        "id":  "2385108",
+        "date":  "2026-01-24T18:30:00+01:00",
+        "code":  "VAGALTP",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595781",
+        "date":  "2026-05-16T17:00:00+02:00",
+        "code":  "VAGORIZ",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "1365834",
+        "a2":  null,
+        "n1":  "NAUD TIPHENE",
+        "n2":  null
+    },
+    {
+        "id":  "2595782",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGNXQF",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "41",
+        "se":  "22",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2595783",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGPVVD",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "3255376",
+        "a2":  null,
+        "n1":  "BEL MALO",
+        "n2":  null
+    }
+]

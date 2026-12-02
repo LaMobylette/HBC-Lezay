@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385038",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGALQX",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "2053952",
+        "a2":  null,
+        "n1":  "RAGON MAXENCE",
+        "n2":  null
+    },
+    {
+        "id":  "2385039",
+        "date":  "2025-09-13T18:30:00+02:00",
+        "code":  "VAGALQY",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "sd":  "23",
+        "se":  "21",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2385040",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGALQZ",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2385041",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGALRA",
+        "dom":  "US TYROSSE",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "36",
+        "se":  "38",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385042",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGALRB",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "24",
+        "se":  "20",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    }
+]

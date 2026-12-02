@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647298",
+        "date":  "2026-11-14T20:30:00+01:00",
+        "code":  "WAGSAJA",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "38",
+        "se":  "32",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    },
+    {
+        "id":  "2647299",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGYZKK",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "AL AGEN HB",
+        "sd":  "41",
+        "se":  "25",
+        "a1":  "663415",
+        "a2":  null,
+        "n1":  "MORVAN THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2647300",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSAJC",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "23",
+        "se":  "39",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2647301",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGSAJD",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "27",
+        "se":  "33",
+        "a1":  "1389105",
+        "a2":  "1632157",
+        "n1":  "JUMBOU--LABARTHETTE LEO",
+        "n2":  "LAPRUN RUBEN"
+    },
+    {
+        "id":  "2647302",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSAJE",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "40",
+        "se":  "30",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    }
+]

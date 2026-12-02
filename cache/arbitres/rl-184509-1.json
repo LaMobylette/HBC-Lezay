@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601596",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGOQFB",
+        "dom":  "LESCAR HB",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "45",
+        "se":  "28",
+        "a1":  "2087063",
+        "a2":  "1784744",
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2601597",
+        "date":  "2026-02-28T16:00:00+01:00",
+        "code":  "VAGOLQY",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "305491",
+        "a2":  null,
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2601598",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGOLQZ",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "28",
+        "se":  "17",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2601599",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGOLRA",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "40",
+        "se":  "25",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    }
+]

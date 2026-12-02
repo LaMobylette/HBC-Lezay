@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386363",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGANPW",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386365",
+        "date":  "2025-09-20T20:30:00+02:00",
+        "code":  "VAGEYSN",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "AL AGEN HB",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "1354972",
+        "a2":  null,
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  null
+    },
+    {
+        "id":  "2386366",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGANPZ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "26",
+        "se":  "22",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386367",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANQA",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "12",
+        "se":  "36",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386368",
+        "date":  "2025-09-20T20:30:00+02:00",
+        "code":  "VAGEYSL",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "29",
+        "se":  "19",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    }
+]

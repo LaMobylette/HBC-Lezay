@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386129",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGANGW",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "35",
+        "se":  "35",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2386130",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGANGX",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "HBC LEZAY",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2386131",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGANGY",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    },
+    {
+        "id":  "2386132",
+        "date":  "2025-11-22T18:30:00+01:00",
+        "code":  "VAGANGZ",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "43",
+        "se":  "33",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2386133",
+        "date":  "2025-11-22T20:00:00+01:00",
+        "code":  "VAGIVCM",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2386134",
+        "date":  "2025-11-23T15:00:00+01:00",
+        "code":  "VAGJOBO",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    }
+]

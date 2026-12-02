@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466101",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGFGRP",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "2265979",
+        "a2":  "2913505",
+        "n1":  "BAUER LUCAS",
+        "n2":  "BENHEBRI KHALIL"
+    },
+    {
+        "id":  "2466102",
+        "date":  "2025-11-22T16:30:00+01:00",
+        "code":  "VAGFGRQ",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "19",
+        "se":  "49",
+        "a1":  "2138716",
+        "a2":  "2539615",
+        "n1":  "SIGNARBIEUX BAPTISTE",
+        "n2":  "ABADIE ELIOTT"
+    },
+    {
+        "id":  "2466103",
+        "date":  "2025-11-22T18:30:00+01:00",
+        "code":  "VAGFGRR",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "47",
+        "se":  "28",
+        "a1":  "3235648",
+        "a2":  "2741041",
+        "n1":  "ACHHAB YASSINE",
+        "n2":  "SCHMITZ REMI"
+    }
+]

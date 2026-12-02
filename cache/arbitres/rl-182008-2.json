@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579391",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMPEG",
+        "dom":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "ext":  "ENT. -18 F OBJAT/MEYSSAC",
+        "sd":  "39",
+        "se":  "14",
+        "a1":  "2353200",
+        "a2":  null,
+        "n1":  "GOUDONNET BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2579392",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGNIHS",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "28",
+        "se":  "21",
+        "a1":  "119277",
+        "a2":  null,
+        "n1":  "BOURDET TAIJI",
+        "n2":  null
+    },
+    {
+        "id":  "2579393",
+        "date":  "2026-01-24T16:00:00+01:00",
+        "code":  "VAGMPEI",
+        "dom":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "1850714",
+        "a2":  null,
+        "n1":  "DELATTRE PIERRE-LOUIS",
+        "n2":  null
+    }
+]

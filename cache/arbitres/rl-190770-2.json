@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647400",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSAMY",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "VILLEBOIS",
+        "sd":  "41",
+        "se":  "45",
+        "a1":  "364104",
+        "a2":  null,
+        "n1":  "HIRT GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2647402",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSANA",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "PE2M HB",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "663415",
+        "a2":  null,
+        "n1":  "MORVAN THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2647403",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGSANB",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647404",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGXJDD",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "ASPOM BEGLES HB 3",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MICHEL MAREKS"
+    },
+    {
+        "id":  "2647405",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSAND",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "2925670",
+        "a2":  "977832",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "VANDENBON CHLOE"
+    }
+]

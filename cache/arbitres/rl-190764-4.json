@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643723",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGRVAO",
+        "dom":  "ASSON SPORTS",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2643724",
+        "date":  "2026-10-11T14:15:00+02:00",
+        "code":  "WAGRVAP",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "sd":  "48",
+        "se":  "27",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2643725",
+        "date":  "2026-10-10T19:45:00+02:00",
+        "code":  "WAGRVAQ",
+        "dom":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "ext":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

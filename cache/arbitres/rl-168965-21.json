@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386345",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGANPE",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "42",
+        "se":  "18",
+        "a1":  "130595",
+        "a2":  null,
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386346",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGANPF",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "25",
+        "se":  "36",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386348",
+        "date":  "2026-05-02T20:30:00+02:00",
+        "code":  "VAGANPH",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386349",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANPI",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "132866",
+        "a2":  null,
+        "n1":  "LONG CASSANDRE",
+        "n2":  null
+    },
+    {
+        "id":  "2386350",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGANPJ",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "39",
+        "se":  "13",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

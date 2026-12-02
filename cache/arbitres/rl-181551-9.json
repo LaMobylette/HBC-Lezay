@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579352",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGPPBI",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    },
+    {
+        "id":  "2579353",
+        "date":  "2026-05-02T18:00:00+02:00",
+        "code":  "VAGPXNL",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579354",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGPORT",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "46",
+        "se":  "41",
+        "a1":  "1377737",
+        "a2":  null,
+        "n1":  "MABED MAHFOUD",
+        "n2":  null
+    }
+]

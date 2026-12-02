@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647556",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSASY",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    },
+    {
+        "id":  "2647557",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSASZ",
+        "dom":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "302001",
+        "a2":  "300776",
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  "BIN BENOIT"
+    },
+    {
+        "id":  "2647558",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSATA",
+        "dom":  "TERRE MARITIME HANDBALL (HNR M)",
+        "ext":  "AS LA SOUTERRAINE HANDBALL",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647559",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGYHBL",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "NIORT HB SOUCHEEN 3",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2647560",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSATC",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "593602",
+        "a2":  null,
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  null
+    }
+]

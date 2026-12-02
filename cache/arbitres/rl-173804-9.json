@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453533",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGEMPA",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "ASSON SPORTS",
+        "sd":  "31",
+        "se":  "27",
+        "a1":  "2055020",
+        "a2":  "1653452",
+        "n1":  "GRGA MATEO",
+        "n2":  "AUTIER RAFAEL"
+    },
+    {
+        "id":  "2453534",
+        "date":  "2025-12-07T12:00:00+01:00",
+        "code":  "VAGEMPB",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "37",
+        "se":  "40",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    },
+    {
+        "id":  "2453535",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGEMPC",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "2265979",
+        "a2":  null,
+        "n1":  "BAUER LUCAS",
+        "n2":  null
+    }
+]

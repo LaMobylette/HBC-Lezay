@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453509",
+        "date":  "2025-09-21T14:00:00+02:00",
+        "code":  "VAGEMOC",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2453510",
+        "date":  "2025-09-21T14:00:00+02:00",
+        "code":  "VAGEMOD",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "36",
+        "se":  "21",
+        "a1":  "2443317",
+        "a2":  "3035945",
+        "n1":  "CASTERA PAUL",
+        "n2":  "SOLIGNAC YOURI"
+    },
+    {
+        "id":  "2453511",
+        "date":  "2025-09-21T15:00:00+02:00",
+        "code":  "VAGEMOE",
+        "dom":  "ASSON SPORTS",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "46",
+        "se":  "34",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    }
+]

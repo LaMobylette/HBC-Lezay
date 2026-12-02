@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387269",
+        "date":  "2026-04-30T21:15:00+02:00",
+        "code":  "VAGPUZD",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "975408",
+        "a2":  "330809",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "DOS REIS CALAS JORIS"
+    },
+    {
+        "id":  "2387270",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGPSJR",
+        "dom":  "THOUARS UST",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "37",
+        "se":  "38",
+        "a1":  "358613",
+        "a2":  "304019",
+        "n1":  "KELESS MAREKS",
+        "n2":  "CHEDOZEAU THIERRY"
+    },
+    {
+        "id":  "2387272",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAOYV",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "41",
+        "se":  "28",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2387273",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGAOYW",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "1148157",
+        "a2":  "1367154",
+        "n1":  "BELLINA ARTHUR",
+        "n2":  "DENOS ELIOTT"
+    },
+    {
+        "id":  "2387274",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAOYX",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "BIARD HBC 2",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    }
+]

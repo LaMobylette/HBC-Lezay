@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643602",
+        "date":  "2026-09-20T14:00:00+02:00",
+        "code":  "WAGRUVX",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2643603",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGRUVY",
+        "dom":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "ext":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "sd":  "22",
+        "se":  "23",
+        "a1":  null,
+        "a2":  "2520084",
+        "n1":  null,
+        "n2":  "YVEN AMAURY"
+    },
+    {
+        "id":  "2643604",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGRUVZ",
+        "dom":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "32",
+        "se":  "36",
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    },
+    {
+        "id":  "2643605",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGRUWA",
+        "dom":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    }
+]

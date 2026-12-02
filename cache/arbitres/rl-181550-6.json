@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579313",
+        "date":  "2026-03-21T18:15:00+01:00",
+        "code":  "VAGOAGI",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "2265979",
+        "a2":  "2913505",
+        "n1":  "BAUER LUCAS",
+        "n2":  "BENHEBRI KHALIL"
+    },
+    {
+        "id":  "2579314",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGNLZT",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "2922427",
+        "a2":  "2096567",
+        "n1":  "DEWANCKER PAUL",
+        "n2":  "MONDOUX CLEMENT"
+    },
+    {
+        "id":  "2579315",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGMPBI",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "29",
+        "se":  "21",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    }
+]

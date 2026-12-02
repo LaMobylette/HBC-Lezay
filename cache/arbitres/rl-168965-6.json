@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386255",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANLS",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386256",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGANLT",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "32",
+        "se":  "42",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386257",
+        "date":  "2025-11-08T20:45:00+01:00",
+        "code":  "VAGANLU",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "2112555",
+        "a2":  "121246",
+        "n1":  "BELLOC JEROME",
+        "n2":  "VEYSSIERE ROMAIN"
+    },
+    {
+        "id":  "2386258",
+        "date":  "2025-11-08T20:30:00+01:00",
+        "code":  "VAGANLV",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "41",
+        "se":  "35",
+        "a1":  "2757839",
+        "a2":  null,
+        "n1":  "LARRAMENDY EMMA",
+        "n2":  null
+    },
+    {
+        "id":  "2386259",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGANLW",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643675",
+        "date":  "2026-11-21T19:00:00+01:00",
+        "code":  "WAGRUYS",
+        "dom":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "24",
+        "se":  "36",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2643676",
+        "date":  "2026-11-21T18:30:00+01:00",
+        "code":  "WAHATTM",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "28",
+        "se":  "37",
+        "a1":  "2320889",
+        "a2":  "2320899",
+        "n1":  "RIEU DIEGO",
+        "n2":  "RIEU AMAURY"
+    },
+    {
+        "id":  "2643677",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAGRUYU",
+        "dom":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    }
+]

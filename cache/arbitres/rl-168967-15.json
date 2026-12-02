@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386574",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGANXZ",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "21",
+        "se":  "25",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2386575",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGANYA",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "36",
+        "se":  "43",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386577",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGANYC",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386578",
+        "date":  "2026-02-28T18:00:00+01:00",
+        "code":  "VAGANYD",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "330809",
+        "a2":  "1017477",
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  "BARIL ENZO"
+    }
+]

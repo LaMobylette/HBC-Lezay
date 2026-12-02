@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579280",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGMOZY",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  null,
+        "a2":  "3328419",
+        "n1":  null,
+        "n2":  "AMIOT MAEL"
+    },
+    {
+        "id":  "2579281",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGMOZZ",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "32",
+        "se":  "36",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2579282",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGMPAA",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "3350627",
+        "a2":  "2520084",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "YVEN AMAURY"
+    }
+]

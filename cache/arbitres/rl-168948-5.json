@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385061",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGALRU",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "22",
+        "se":  "26",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385062",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGALRV",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "23",
+        "se":  "32",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2385063",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGALRW",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "COTE BASQUE HANDBALL  (N3F)",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2385064",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGALRX",
+        "dom":  "US TYROSSE",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "33",
+        "se":  "42",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385066",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGALRZ",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "1798746",
+        "a2":  "128927",
+        "n1":  "KRAK MIRZA",
+        "n2":  "FANTIN MAXIME"
+    }
+]

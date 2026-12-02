@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386321",
+        "date":  "2026-03-14T20:15:00+01:00",
+        "code":  "VAGANOG",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "31",
+        "se":  "14",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2386322",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGANOH",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "1637633",
+        "a2":  null,
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  null
+    },
+    {
+        "id":  "2386323",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGANOI",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386324",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGANOJ",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "21",
+        "se":  "28",
+        "a1":  "2927985",
+        "a2":  "2757839",
+        "n1":  "LARRODE MARIE",
+        "n2":  "LARRAMENDY EMMA"
+    },
+    {
+        "id":  "2386325",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGANOK",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "21",
+        "se":  "21",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466227",
+        "date":  "2025-12-13T15:30:00+01:00",
+        "code":  "VAGFGWQ",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "45",
+        "se":  "34",
+        "a1":  "1627399",
+        "a2":  null,
+        "n1":  "BLAZY TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2466228",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGFGWR",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2466229",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGFGWS",
+        "dom":  "HB EULALIEN",
+        "ext":  "2 PAM",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

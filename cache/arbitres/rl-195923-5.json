@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720431",
+        "date":  "2026-11-07T16:45:00+01:00",
+        "code":  "WAGWIZI",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "40",
+        "se":  "23",
+        "a1":  "2123774",
+        "a2":  "2285748",
+        "n1":  "ZAIA CELIA",
+        "n2":  "PIERRE ALYSON"
+    },
+    {
+        "id":  "2720432",
+        "date":  "2026-11-07T16:00:00+01:00",
+        "code":  "WAGWIZJ",
+        "dom":  "PE2M HB",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "2326287",
+        "a2":  "3331410",
+        "n1":  "SEELWEGER NOA",
+        "n2":  "FAURE NOAH"
+    },
+    {
+        "id":  "2720433",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGWIZK",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "43",
+        "se":  "23",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    }
+]

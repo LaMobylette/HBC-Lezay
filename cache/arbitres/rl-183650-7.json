@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595589",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGNXIF",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "34",
+        "se":  "46",
+        "a1":  "2133057",
+        "a2":  null,
+        "n1":  "OXOBY JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2595590",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGNXIG",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "41",
+        "se":  "36",
+        "a1":  "2104664",
+        "a2":  "2477043",
+        "n1":  "GIRAULT DANAEL",
+        "n2":  "LAURENT CLEMENT"
+    },
+    {
+        "id":  "2595591",
+        "date":  "2026-05-10T14:00:00+02:00",
+        "code":  "VAGPJSE",
+        "dom":  "2 PAM",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

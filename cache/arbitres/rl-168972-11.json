@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387209",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGAOWK",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "22",
+        "se":  "34",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387211",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAOWM",
+        "dom":  "THOUARS UST",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "41",
+        "se":  "38",
+        "a1":  "2546325",
+        "a2":  "2737170",
+        "n1":  "LENFANT SCODELLARO CYPRIEN",
+        "n2":  "BOURSIER ARTHUR"
+    },
+    {
+        "id":  "2387212",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAOWN",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387213",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAOWO",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "BIARD HBC 2",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2387214",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAOWP",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    }
+]

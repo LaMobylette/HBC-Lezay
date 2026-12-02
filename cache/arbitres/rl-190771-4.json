@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647544",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSASM",
+        "dom":  "TERRE MARITIME HANDBALL (HNR M)",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2647545",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGYADU",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "ext":  "NIORT HB SOUCHEEN 3",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2647546",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSASO",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647548",
+        "date":  "2026-10-10T20:45:00+02:00",
+        "code":  "WAGSASQ",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "AS LA SOUTERRAINE HANDBALL",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647549",
+        "date":  "2026-10-10T20:00:00+02:00",
+        "code":  "WAGSASR",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "35",
+        "se":  "35",
+        "a1":  "251182",
+        "a2":  null,
+        "n1":  "ABOVICI ERIC",
+        "n2":  null
+    }
+]

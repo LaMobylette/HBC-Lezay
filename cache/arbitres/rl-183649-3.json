@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595547",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGNXGP",
+        "dom":  "AL AGEN HB",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "32",
+        "se":  "39",
+        "a1":  "3267847",
+        "a2":  "2745579",
+        "n1":  "GHORRA MAYA",
+        "n2":  "LAVIALLE TEA"
+    },
+    {
+        "id":  "2595548",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGNXGQ",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "24",
+        "se":  "46",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    },
+    {
+        "id":  "2595549",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGNXGR",
+        "dom":  "HBC OLORON",
+        "ext":  "PE2M HB",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

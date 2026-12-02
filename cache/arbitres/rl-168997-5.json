@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385853",
+        "date":  "2025-10-12T14:30:00+02:00",
+        "code":  "VAGGDCV",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "1622701",
+        "a2":  "1201529",
+        "n1":  "FAURET AMANDINE",
+        "n2":  "DUCHENE VALENTIN"
+    },
+    {
+        "id":  "2385854",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMWH",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "38",
+        "se":  "22",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385855",
+        "date":  "2025-10-11T18:30:00+02:00",
+        "code":  "VAGEDGM",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "29",
+        "se":  "17",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385856",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAMWJ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385857",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGAMWK",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "432395",
+        "a2":  "128449",
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  "DUBOSCQ JULES"
+    },
+    {
+        "id":  "2385858",
+        "date":  "2025-10-11T20:00:00+02:00",
+        "code":  "VAGGYXS",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "463260",
+        "a2":  null,
+        "n1":  "KAUFFER JULIE",
+        "n2":  null
+    }
+]

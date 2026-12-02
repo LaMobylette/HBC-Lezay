@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647688",
+        "date":  "2026-11-07T20:15:00+01:00",
+        "code":  "WAGSAYA",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "sd":  "21",
+        "se":  "33",
+        "a1":  "2087063",
+        "a2":  null,
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647689",
+        "date":  "2026-11-07T19:30:00+01:00",
+        "code":  "WAGSAYB",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "29",
+        "se":  "20",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647690",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSAYC",
+        "dom":  "PE2M HB",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647691",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSAYD",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "29",
+        "se":  "37",
+        "a1":  "3238495",
+        "a2":  null,
+        "n1":  "MAIGNAN--FORET KAISU",
+        "n2":  null
+    },
+    {
+        "id":  "2647692",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGSAYE",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "42",
+        "se":  "25",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    }
+]

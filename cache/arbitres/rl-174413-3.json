@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466089",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGFGRD",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "29",
+        "se":  "58",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2466090",
+        "date":  "2025-10-11T18:30:00+02:00",
+        "code":  "VAGFGRE",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "40",
+        "se":  "18",
+        "a1":  "2825415",
+        "a2":  "3422166",
+        "n1":  "GLORON-AVOGE ANDRES",
+        "n2":  "PUBERT CLEMENT"
+    },
+    {
+        "id":  "2466091",
+        "date":  "2025-10-11T18:30:00+02:00",
+        "code":  "VAGFGRF",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "37",
+        "se":  "45",
+        "a1":  "2259223",
+        "a2":  null,
+        "n1":  "JERRETIE JULES",
+        "n2":  null
+    }
+]

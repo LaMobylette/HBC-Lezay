@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387185",
+        "date":  "2025-11-22T14:00:00+01:00",
+        "code":  "VAGAOVM",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "22",
+        "se":  "33",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387186",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOVN",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2387187",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOVO",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "THOUARS UST",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2387188",
+        "date":  "2025-11-22T20:00:00+01:00",
+        "code":  "VAGAOVP",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "BIARD HBC 2",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387189",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOVQ",
+        "dom":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "298997",
+        "a2":  null,
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  null
+    }
+]

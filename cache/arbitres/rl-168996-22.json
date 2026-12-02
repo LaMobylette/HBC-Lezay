@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386747",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOEQ",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2386749",
+        "date":  "2026-05-23T20:45:00+02:00",
+        "code":  "VAGAOES",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "33",
+        "se":  "16",
+        "a1":  "358613",
+        "a2":  null,
+        "n1":  "KELESS MAREKS",
+        "n2":  null
+    },
+    {
+        "id":  "2386750",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGAOET",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386751",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGAOEU",
+        "dom":  "BIARD HBC 2",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "26",
+        "se":  "22",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2386752",
+        "date":  "2026-05-23T20:45:00+02:00",
+        "code":  "VAGAOEV",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

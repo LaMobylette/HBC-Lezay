@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453548",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGEMPP",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "42",
+        "se":  "27",
+        "a1":  "1893137",
+        "a2":  "1870554",
+        "n1":  "NOGUERO IBAN",
+        "n2":  "CAMPS VICTOR"
+    },
+    {
+        "id":  "2453549",
+        "date":  "2025-10-11T16:30:00+02:00",
+        "code":  "VAGEMPQ",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "301151",
+        "a2":  null,
+        "n1":  "BRAND JEREMY",
+        "n2":  null
+    },
+    {
+        "id":  "2453550",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGEMPR",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "23",
+        "se":  "47",
+        "a1":  "1559400",
+        "a2":  "2358285",
+        "n1":  "BABINOT CALI",
+        "n2":  "SILLON PRUNE"
+    }
+]

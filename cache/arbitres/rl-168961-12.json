@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385499",
+        "date":  "2026-01-24T21:15:00+01:00",
+        "code":  "VAGAMIQ",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2385500",
+        "date":  "2026-01-24T20:30:00+01:00",
+        "code":  "VAGAMIR",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385501",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMIS",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "PANA LOISIRS",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2385502",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGAMIT",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "US SAINTES HANDBALL 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2385503",
+        "date":  "2026-04-11T20:00:00+02:00",
+        "code":  "VAGNYCW",
+        "dom":  "BIARD HBC",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "40",
+        "se":  "22",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385504",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMIV",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "32",
+        "se":  "22",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    }
+]

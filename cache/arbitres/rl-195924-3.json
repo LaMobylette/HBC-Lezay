@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720455",
+        "date":  "2026-10-10T16:00:00+02:00",
+        "code":  "WAGWJAG",
+        "dom":  "FILIERE 87 / LH87 (U17F R)",
+        "ext":  "ENT. CHAURAY LA CRECHE",
+        "sd":  "37",
+        "se":  "32",
+        "a1":  "2753539",
+        "a2":  "2293673",
+        "n1":  "MATEUS RUDY",
+        "n2":  "PENICHOUX SACHA"
+    },
+    {
+        "id":  "2720456",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGWJAH",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "RUFFEC",
+        "sd":  "48",
+        "se":  "38",
+        "a1":  "1898467",
+        "a2":  null,
+        "n1":  "DUBRAY BASILE",
+        "n2":  null
+    },
+    {
+        "id":  "2720457",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGWJAI",
+        "dom":  "COGNAC ALJO 17F",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "28",
+        "se":  "44",
+        "a1":  "2531922",
+        "a2":  "2489552",
+        "n1":  "RENAUD ANTOINE",
+        "n2":  "GAUTIER MAEL"
+    }
+]

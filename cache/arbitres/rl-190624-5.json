@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645757",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGWFDW",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "PANA LOISIRS",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    },
+    {
+        "id":  "2645758",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGRYBS",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "41",
+        "se":  "41",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2645759",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRYBT",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2645760",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRYBU",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645761",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGRYBV",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MICHEL MAREKS"
+    },
+    {
+        "id":  "2645762",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGRYBW",
+        "dom":  "STADE PESSACAIS UNION CLUB HB 2",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    }
+]

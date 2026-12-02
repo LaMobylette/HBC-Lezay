@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386135",
+        "date":  "2025-11-30T14:00:00+01:00",
+        "code":  "VAGGFRH",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "1400518",
+        "a2":  "397395",
+        "n1":  "MAZIEUX MATIS",
+        "n2":  "MAZIEUX KEVIN"
+    },
+    {
+        "id":  "2386136",
+        "date":  "2025-11-29T20:45:00+01:00",
+        "code":  "VAGANHD",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386137",
+        "date":  "2025-11-30T16:00:00+01:00",
+        "code":  "VAGANHE",
+        "dom":  "HBC LEZAY",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2386138",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGANHF",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386139",
+        "date":  "2025-11-29T18:30:00+01:00",
+        "code":  "VAGANHG",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "31",
+        "se":  "38",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2386140",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGANHH",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "22",
+        "se":  "37",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    }
+]

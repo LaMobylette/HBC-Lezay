@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386886",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAOJZ",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386887",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGAOKA",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "2497597",
+        "a2":  "2168618",
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  "VANHOVE LUCAS"
+    },
+    {
+        "id":  "2386888",
+        "date":  "2025-09-14T16:00:00+02:00",
+        "code":  "VAGAOKB",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "25",
+        "se":  "42",
+        "a1":  "1143260",
+        "a2":  null,
+        "n1":  "COBBAUT KIM",
+        "n2":  null
+    },
+    {
+        "id":  "2386889",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGCCKX",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "27",
+        "se":  "24",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386890",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAOKD",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "2744959",
+        "a2":  null,
+        "n1":  "GOMEZ AXEL",
+        "n2":  null
+    }
+]

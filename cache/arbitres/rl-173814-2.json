@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453542",
+        "date":  "2025-09-27T18:00:00+02:00",
+        "code":  "VAGEMPJ",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "23",
+        "se":  "35",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2453543",
+        "date":  "2025-09-27T16:30:00+02:00",
+        "code":  "VAGEMPK",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "40",
+        "se":  "19",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2453544",
+        "date":  "2025-09-27T17:00:00+02:00",
+        "code":  "VAGFGFR",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "39",
+        "se":  "22",
+        "a1":  "2078232",
+        "a2":  "2316350",
+        "n1":  "HAMON THEO",
+        "n2":  "ERROUFY YANIS"
+    }
+]

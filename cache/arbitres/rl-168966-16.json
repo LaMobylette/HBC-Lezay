@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386447",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGANTC",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "29",
+        "se":  "15",
+        "a1":  "1141818",
+        "a2":  null,
+        "n1":  "ROCHE SOPHIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386448",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGOSOS",
+        "dom":  "AL AGEN HB",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "17",
+        "se":  "29",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386449",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANTE",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    },
+    {
+        "id":  "2386450",
+        "date":  "2026-05-08T20:45:00+02:00",
+        "code":  "VAGPWIV",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "51",
+        "se":  "14",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386452",
+        "date":  "2026-03-07T20:00:00+01:00",
+        "code":  "VAGANTH",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    }
+]

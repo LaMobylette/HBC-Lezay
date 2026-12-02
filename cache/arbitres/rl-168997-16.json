@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385919",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMYU",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "40",
+        "se":  "24",
+        "a1":  "549157",
+        "a2":  "1150860",
+        "n1":  "BUENO ELSA",
+        "n2":  "GALAND ELSA"
+    },
+    {
+        "id":  "2385920",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGOTDD",
+        "dom":  "AL AGEN HB",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    },
+    {
+        "id":  "2385921",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGEDGN",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "134553",
+        "a2":  "671061",
+        "n1":  "DUPEY ELISE",
+        "n2":  "CAZENAVE CHARLENE"
+    },
+    {
+        "id":  "2385922",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAMYX",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385923",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGAMYY",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "38",
+        "se":  "37",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385924",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAMYZ",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    }
+]

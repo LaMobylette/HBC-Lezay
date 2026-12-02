@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386303",
+        "date":  "2026-02-07T18:00:00+01:00",
+        "code":  "VAGANNO",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "24",
+        "se":  "35",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386304",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGANNP",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    },
+    {
+        "id":  "2386306",
+        "date":  "2026-02-07T20:30:00+01:00",
+        "code":  "VAGANNR",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "34",
+        "se":  "26",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2386307",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGANNS",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386308",
+        "date":  "2026-02-07T19:45:00+01:00",
+        "code":  "VAGANNT",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "46",
+        "se":  "31",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    }
+]

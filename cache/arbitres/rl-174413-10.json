@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466110",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGFGRY",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "33",
+        "se":  "44",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466111",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGFGRZ",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "28",
+        "se":  "49",
+        "a1":  "1621329",
+        "a2":  "740511",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "AMELAINE FABRICE"
+    },
+    {
+        "id":  "2466112",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGFGSA",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "35",
+        "se":  "23",
+        "a1":  "2293332",
+        "a2":  "2541960",
+        "n1":  "GAILLARD JUSTINE",
+        "n2":  "DURAYSSEIX LOLA"
+    }
+]

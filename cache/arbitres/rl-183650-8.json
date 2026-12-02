@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595592",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGNXII",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "38",
+        "se":  "44",
+        "a1":  null,
+        "a2":  "1870629",
+        "n1":  null,
+        "n2":  "PARISOT JULES"
+    },
+    {
+        "id":  "2595593",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGNXIJ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "2 PAM",
+        "sd":  "39",
+        "se":  "32",
+        "a1":  "3104877",
+        "a2":  null,
+        "n1":  "JOFFRE CAMILLE",
+        "n2":  null
+    },
+    {
+        "id":  "2595594",
+        "date":  "2026-04-25T16:00:00+02:00",
+        "code":  "VAGPUVJ",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "119495",
+        "a2":  null,
+        "n1":  "LE ROUX ELISE",
+        "n2":  null
+    }
+]

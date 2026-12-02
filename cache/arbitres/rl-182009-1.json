@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579418",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGMPFH",
+        "dom":  "BRUGES 33 HANDBALL 1",
+        "ext":  "ACH",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "589804",
+        "a2":  null,
+        "n1":  "COMPIEGNE ESTEBAN",
+        "n2":  null
+    },
+    {
+        "id":  "2579419",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGMPFI",
+        "dom":  "OLERON U18F",
+        "ext":  "AUNIS 2",
+        "sd":  "37",
+        "se":  "21",
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    },
+    {
+        "id":  "2579420",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGMPFJ",
+        "dom":  "HANDBALL MOTHAIS",
+        "ext":  "RUFFEC",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "1612565",
+        "a2":  null,
+        "n1":  "FREMONT CHRISTOPHE",
+        "n2":  null
+    }
+]

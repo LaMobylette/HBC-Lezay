@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466077",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGFGQR",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  "1150860",
+        "a2":  null,
+        "n1":  "GALAND ELSA",
+        "n2":  null
+    },
+    {
+        "id":  "2466078",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGFGQS",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2466079",
+        "date":  "2025-12-14T13:00:00+01:00",
+        "code":  "VAGJLBT",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "19",
+        "se":  "38",
+        "a1":  "2499931",
+        "a2":  "2289519",
+        "n1":  "BOUTTEMANT ETHAN",
+        "n2":  "MARTI-MONTESSINOS HUGO"
+    }
+]

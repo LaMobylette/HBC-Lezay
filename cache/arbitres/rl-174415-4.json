@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466122",
+        "date":  "2025-10-19T14:00:00+02:00",
+        "code":  "VAGGUWY",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "2055020",
+        "a2":  "1653452",
+        "n1":  "GRGA MATEO",
+        "n2":  "AUTIER RAFAEL"
+    },
+    {
+        "id":  "2466123",
+        "date":  "2025-10-18T17:00:00+02:00",
+        "code":  "VAGFGSL",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "2793216",
+        "a2":  "1602030",
+        "n1":  "DESVAUX TIFANNY",
+        "n2":  "DAHMANI NESSIA"
+    },
+    {
+        "id":  "2466124",
+        "date":  "2025-10-19T16:00:00+02:00",
+        "code":  "VAGFGSM",
+        "dom":  "COGNAC ALJO",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "2520084",
+        "a2":  "3350627",
+        "n1":  "YVEN AMAURY",
+        "n2":  "FONDACCI HUGO"
+    }
+]

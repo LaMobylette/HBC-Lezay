@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466044",
+        "date":  "2025-12-06T18:30:00+01:00",
+        "code":  "VAGFGPK",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "38",
+        "se":  "11",
+        "a1":  "1621329",
+        "a2":  "1659016",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "MESSELOT DORIAN"
+    },
+    {
+        "id":  "2466045",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGPL",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "AL AGEN HB",
+        "sd":  "26",
+        "se":  "22",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2466046",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGPM",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "PE2M HB",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    }
+]

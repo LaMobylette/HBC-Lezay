@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648055",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSBMD",
+        "dom":  "BIARD HBC 2",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "12",
+        "se":  "23",
+        "a1":  "298862",
+        "a2":  "300232",
+        "n1":  "NGOME JEAN",
+        "n2":  "RAFFOUX PHILIPPE"
+    },
+    {
+        "id":  "2648056",
+        "date":  "2026-09-19T20:45:00+02:00",
+        "code":  "WAGSBME",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "19",
+        "se":  "27",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2648057",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSBMF",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "975408",
+        "a2":  "304055",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "ROUDAVITCH REMY"
+    },
+    {
+        "id":  "2648058",
+        "date":  "2026-09-19T18:30:00+02:00",
+        "code":  "WAGSBMG",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "304019",
+        "a2":  null,
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2648059",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGSBMH",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "30",
+        "se":  "22",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    }
+]

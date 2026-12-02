@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386429",
+        "date":  "2026-01-31T18:30:00+01:00",
+        "code":  "VAGNFTB",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2386431",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANSM",
+        "dom":  "AL AGEN HB",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    },
+    {
+        "id":  "2386432",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGANSN",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "23",
+        "se":  "22",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386433",
+        "date":  "2026-01-31T18:30:00+01:00",
+        "code":  "VAGANSO",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "35",
+        "se":  "15",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2386434",
+        "date":  "2026-01-31T20:00:00+01:00",
+        "code":  "VAGANSP",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "18",
+        "se":  "27",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    }
+]

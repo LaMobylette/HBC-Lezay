@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385793",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMTY",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "127024",
+        "a2":  null,
+        "n1":  "RAYNE PIERRE",
+        "n2":  null
+    },
+    {
+        "id":  "2385794",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMTZ",
+        "dom":  "BIARD HBC",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2385795",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGAMUA",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    },
+    {
+        "id":  "2385796",
+        "date":  "2026-03-14T18:00:00+01:00",
+        "code":  "VAGAMUB",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "24",
+        "se":  "27",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2385797",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMUC",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    }
+]

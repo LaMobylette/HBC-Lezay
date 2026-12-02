@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386381",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGANQO",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386382",
+        "date":  "2025-10-11T18:30:00+02:00",
+        "code":  "VAGANQP",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2386383",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGANQQ",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "25",
+        "se":  "21",
+        "a1":  "1614432",
+        "a2":  null,
+        "n1":  "CASSAN ROBERT CYRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2386384",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGANQR",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "23",
+        "se":  "30",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386386",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGANQT",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "1354972",
+        "a2":  null,
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  null
+    }
+]

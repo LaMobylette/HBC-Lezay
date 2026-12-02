@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720580",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGWNSZ",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "22",
+        "se":  "26",
+        "a1":  "2197422",
+        "a2":  "2530777",
+        "n1":  "LUGAS CLEMENT",
+        "n2":  "SID ELIAS"
+    },
+    {
+        "id":  "2720581",
+        "date":  "2026-11-14T15:30:00+01:00",
+        "code":  "WAGWJFE",
+        "dom":  "AL AGEN HB",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "21",
+        "se":  "39",
+        "a1":  "3421965",
+        "a2":  null,
+        "n1":  "LOURENCO SIMOES LUIS FILIPE",
+        "n2":  null
+    },
+    {
+        "id":  "2720582",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAHAJCU",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "35",
+        "se":  "42",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    }
+]

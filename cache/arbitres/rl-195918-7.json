@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720613",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAGWJGK",
+        "dom":  "SAINTES",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "3266768",
+        "a2":  "3342421",
+        "n1":  "CASTELAIN SAMUEL",
+        "n2":  "CHEBOUB REDA"
+    },
+    {
+        "id":  "2720614",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAHBGQD",
+        "dom":  "TERRITOIRE NIORTAIS (U17 M)",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "29",
+        "se":  "38",
+        "a1":  "2900881",
+        "a2":  "3326375",
+        "n1":  "MAINSON MATIS",
+        "n2":  "BAZOIN JOLAN"
+    },
+    {
+        "id":  "2720615",
+        "date":  "2026-11-21T17:30:00+01:00",
+        "code":  "WAGWJGM",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "42",
+        "se":  "28",
+        "a1":  "2326287",
+        "a2":  "3331410",
+        "n1":  "SEELWEGER NOA",
+        "n2":  "FAURE NOAH"
+    }
+]

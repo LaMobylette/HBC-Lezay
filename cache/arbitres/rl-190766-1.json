@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643598",
+        "date":  "2026-09-12T16:00:00+02:00",
+        "code":  "WAGRUVT",
+        "dom":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "41",
+        "se":  "24",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2643599",
+        "date":  "2026-09-12T18:00:00+02:00",
+        "code":  "WAGRUVU",
+        "dom":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "ext":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "3346809",
+        "a2":  "3050238",
+        "n1":  "TONNELLIER MATHYS",
+        "n2":  "BLAIZEAU LILOU"
+    },
+    {
+        "id":  "2643600",
+        "date":  "2026-09-12T18:30:00+02:00",
+        "code":  "WAGRUVV",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "sd":  "34",
+        "se":  "14",
+        "a1":  "2509427",
+        "a2":  null,
+        "n1":  "VIDAL GABIN",
+        "n2":  null
+    },
+    {
+        "id":  "2643601",
+        "date":  "2026-09-12T14:30:00+02:00",
+        "code":  "WAGRUVW",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "sd":  "28",
+        "se":  "22",
+        "a1":  "151453",
+        "a2":  null,
+        "n1":  "LESPAGNOL MAXIME",
+        "n2":  null
+    }
+]

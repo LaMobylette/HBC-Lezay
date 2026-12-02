@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385523",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAMJO",
+        "dom":  "BIARD HBC",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385524",
+        "date":  "2026-03-07T20:30:00+01:00",
+        "code":  "VAGAMJP",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "28",
+        "se":  "56",
+        "a1":  "404966",
+        "a2":  "1553834",
+        "n1":  "VALLET CORENTIN",
+        "n2":  "VALLET MAXENCE"
+    },
+    {
+        "id":  "2385525",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMJQ",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385526",
+        "date":  "2026-03-07T19:45:00+01:00",
+        "code":  "VAGAMJR",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "40",
+        "se":  "25",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    },
+    {
+        "id":  "2385527",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGAMJS",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "40",
+        "se":  "28",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2385528",
+        "date":  "2026-03-07T20:30:00+01:00",
+        "code":  "VAGAMJT",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "PANA LOISIRS",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

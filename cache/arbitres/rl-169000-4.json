@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385715",
+        "date":  "2025-10-04T20:30:00+02:00",
+        "code":  "VAGAMQY",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385716",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAMQZ",
+        "dom":  "BIARD HBC",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2385717",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMRA",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "22",
+        "se":  "29",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2385719",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAMRC",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  "1648197",
+        "a2":  null,
+        "n1":  "COURILLEAU TANGUY",
+        "n2":  null
+    },
+    {
+        "id":  "2385720",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAMRD",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "29",
+        "se":  "20",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    }
+]

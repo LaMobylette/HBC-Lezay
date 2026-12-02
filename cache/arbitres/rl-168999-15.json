@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386177",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGANIS",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386178",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGANIT",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "618675",
+        "a2":  "305316",
+        "n1":  "COUSIN ROXANE",
+        "n2":  "BOULDOIRES CLEMENT"
+    },
+    {
+        "id":  "2386179",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGANIU",
+        "dom":  "HBC LEZAY",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "26",
+        "se":  "22",
+        "a1":  "261521",
+        "a2":  null,
+        "n1":  "ARQUEY DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2386180",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGANIV",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2386181",
+        "date":  "2026-02-28T20:30:00+01:00",
+        "code":  "VAGANIW",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "29",
+        "se":  "37",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386182",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGANIX",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "302689",
+        "a2":  "302765",
+        "n1":  "ODET MICHAEL",
+        "n2":  "ODET MARION"
+    }
+]

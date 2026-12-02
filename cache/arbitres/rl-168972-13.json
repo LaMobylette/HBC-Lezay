@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387221",
+        "date":  "2026-01-31T20:00:00+01:00",
+        "code":  "VAGAOWW",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2387223",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGAOWY",
+        "dom":  "BIARD HBC 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2387224",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGAOWZ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2387225",
+        "date":  "2026-01-31T20:00:00+01:00",
+        "code":  "VAGAOXA",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "THOUARS UST",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387226",
+        "date":  "2026-01-31T21:00:00+01:00",
+        "code":  "VAGNSXK",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "26",
+        "se":  "33",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    }
+]

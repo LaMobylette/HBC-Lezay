@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388688",
+        "date":  "2026-01-24T15:30:00+01:00",
+        "code":  "VAGARBN",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "25",
+        "se":  "32",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2388689",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGARBO",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2388690",
+        "date":  "2026-01-24T15:00:00+01:00",
+        "code":  "VAGARBP",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "33",
+        "se":  "37",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2388691",
+        "date":  "2026-01-24T17:15:00+01:00",
+        "code":  "VAGARBQ",
+        "dom":  "ST LOUBES HB",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "39",
+        "se":  "21",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388676",
+        "date":  "2025-12-06T16:30:00+01:00",
+        "code":  "VAGARBB",
+        "dom":  "ST LOUBES HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2388677",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGARBC",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "34",
+        "se":  "49",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2388678",
+        "date":  "2025-12-06T17:15:00+01:00",
+        "code":  "VAGARBD",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "25",
+        "se":  "22",
+        "a1":  "218432",
+        "a2":  null,
+        "n1":  "PASQUET BRIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2388679",
+        "date":  "2026-01-10T16:30:00+01:00",
+        "code":  "VAGJKGR",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "28",
+        "se":  "34",
+        "a1":  "2499931",
+        "a2":  "2289519",
+        "n1":  "BOUTTEMANT ETHAN",
+        "n2":  "MARTI-MONTESSINOS HUGO"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595769",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGNYXX",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "2338329",
+        "a2":  "2751323",
+        "n1":  "JEANNE NICOLAS",
+        "n2":  "CLABAU--BONNAT HUGO"
+    },
+    {
+        "id":  "2595770",
+        "date":  "2026-03-21T18:00:00+01:00",
+        "code":  "VAGNXPT",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "13",
+        "se":  "33",
+        "a1":  "2772121",
+        "a2":  "2921484",
+        "n1":  "FRESNEL TYNAEL",
+        "n2":  "FRESNEL DECLAN"
+    },
+    {
+        "id":  "2595771",
+        "date":  "2026-03-21T16:30:00+01:00",
+        "code":  "VAGPGTG",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "1331027",
+        "a2":  null,
+        "n1":  "DOUGAL KYLIAN",
+        "n2":  null
+    }
+]

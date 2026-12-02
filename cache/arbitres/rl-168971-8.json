@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387059",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGKDEK",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "2276839",
+        "a2":  "2091588",
+        "n1":  "RIVIERE ETANE",
+        "n2":  "MARINHO JOAO-BAPTISTE"
+    },
+    {
+        "id":  "2387060",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAOQR",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "217775",
+        "a2":  null,
+        "n1":  "CAMINADE PIERRE",
+        "n2":  null
+    },
+    {
+        "id":  "2387061",
+        "date":  "2025-11-29T17:00:00+01:00",
+        "code":  "VAGAOQS",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "39",
+        "se":  "21",
+        "a1":  "2061268",
+        "a2":  null,
+        "n1":  "CARRILLON HELIO",
+        "n2":  null
+    },
+    {
+        "id":  "2387062",
+        "date":  "2025-11-30T16:00:00+01:00",
+        "code":  "VAGAOQT",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "PE2M HB",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2387064",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAOQV",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    }
+]

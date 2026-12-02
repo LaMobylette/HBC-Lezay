@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385925",
+        "date":  "2026-03-14T15:00:00+01:00",
+        "code":  "VAGAMZA",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "432395",
+        "a2":  null,
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2385926",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMZB",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "26",
+        "se":  "27",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385927",
+        "date":  "2026-03-14T18:00:00+01:00",
+        "code":  "VAGAMZC",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2385928",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMZD",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385929",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGOPOP",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    },
+    {
+        "id":  "2385930",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMZF",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "28",
+        "se":  "42",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    }
+]

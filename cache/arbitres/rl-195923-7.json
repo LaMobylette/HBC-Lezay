@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720437",
+        "date":  "2026-11-21T18:30:00+01:00",
+        "code":  "WAGWIZO",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "129720",
+        "a2":  "1623048",
+        "n1":  "CASTELANELLI JEAN-LUC",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2720438",
+        "date":  "2026-11-21T18:30:00+01:00",
+        "code":  "WAGWIZP",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "PE2M HB",
+        "sd":  "36",
+        "se":  "16",
+        "a1":  "2124504",
+        "a2":  "3273416",
+        "n1":  "KLEINHANS PAULINE",
+        "n2":  "POURTEAU SOLEDAD"
+    },
+    {
+        "id":  "2720439",
+        "date":  "2026-11-21T15:45:00+01:00",
+        "code":  "WAGWIZQ",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "35",
+        "se":  "22",
+        "a1":  "2280268",
+        "a2":  null,
+        "n1":  "LENOIR CORENTIN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579996",
+        "date":  "2026-01-25T15:00:00+01:00",
+        "code":  "VAGMQBT",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "42",
+        "se":  "36",
+        "a1":  "2751997",
+        "a2":  "2151524",
+        "n1":  "BETAT MELISSA",
+        "n2":  "MIEGEBIELLE LAURA"
+    },
+    {
+        "id":  "2579997",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMQBU",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "130203",
+        "a2":  null,
+        "n1":  "FREYNE MICHEL",
+        "n2":  null
+    },
+    {
+        "id":  "2579998",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMQBV",
+        "dom":  "AS URRUNARRAK 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN",
+        "sd":  "37",
+        "se":  "36",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    }
+]

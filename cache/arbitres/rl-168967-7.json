@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386525",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGANWC",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "978547",
+        "a2":  null,
+        "n1":  "FIGUEIREDO GONCALVES EDOUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2386526",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGFPHQ",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "297198",
+        "a2":  null,
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386527",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGJENP",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2386529",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGANWG",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "22",
+        "se":  "23",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    }
+]

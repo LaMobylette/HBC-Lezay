@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643717",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRVAI",
+        "dom":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "3035945",
+        "a2":  null,
+        "n1":  "SOLIGNAC YOURI",
+        "n2":  null
+    },
+    {
+        "id":  "2643718",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGRVAJ",
+        "dom":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "2930296",
+        "a2":  null,
+        "n1":  "HAUW TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2643719",
+        "date":  "2026-09-19T18:30:00+02:00",
+        "code":  "WAGTEOE",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    }
+]

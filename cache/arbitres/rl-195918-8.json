@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720616",
+        "date":  "2026-11-28T17:30:00+01:00",
+        "code":  "WAHALIB",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "44",
+        "se":  "26",
+        "a1":  "2745126",
+        "a2":  "2514076",
+        "n1":  "MARTELETTI GABRIEL",
+        "n2":  "REBAUD LUCAS"
+    },
+    {
+        "id":  "2720617",
+        "date":  "2026-11-28T14:00:00+01:00",
+        "code":  "WAGWJGO",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "44",
+        "se":  "36",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720618",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAHBMYL",
+        "dom":  "SAINTES",
+        "ext":  "TERRITOIRE NIORTAIS (U17 M)",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "3266768",
+        "a2":  "3342421",
+        "n1":  "CASTELAIN SAMUEL",
+        "n2":  "CHEBOUB REDA"
+    }
+]

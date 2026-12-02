@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645889",
+        "date":  "2026-10-31T14:00:00+01:00",
+        "code":  "WAGYDHV",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "2727071",
+        "a2":  "239004",
+        "n1":  "DAUBERT THOMAS",
+        "n2":  "ATINDEHOU JEAN-CLAUDE"
+    },
+    {
+        "id":  "2645890",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRYGU",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "30",
+        "se":  "30",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    },
+    {
+        "id":  "2645891",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGRYGV",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2645892",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRYGW",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "BIARD HBC 2",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "975408",
+        "a2":  "304055",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "ROUDAVITCH REMY"
+    },
+    {
+        "id":  "2645893",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRYGX",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "43",
+        "se":  "34",
+        "a1":  "1553834",
+        "a2":  null,
+        "n1":  "VALLET MAXENCE",
+        "n2":  null
+    },
+    {
+        "id":  "2645894",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGXWCN",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "40",
+        "se":  "37",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466194",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGFGVJ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2546325",
+        "a2":  "2737170",
+        "n1":  "LENFANT SCODELLARO CYPRIEN",
+        "n2":  "BOURSIER ARTHUR"
+    },
+    {
+        "id":  "2466195",
+        "date":  "2025-12-06T19:30:00+01:00",
+        "code":  "VAGFGVK",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "32",
+        "se":  "39",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466196",
+        "date":  "2025-12-06T18:45:00+01:00",
+        "code":  "VAGFGVL",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "35",
+        "se":  "20",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    }
+]

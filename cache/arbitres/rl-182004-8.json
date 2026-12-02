@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580074",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGMQET",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ROCHEFORT 2",
+        "sd":  "47",
+        "se":  "36",
+        "a1":  "2527927",
+        "a2":  "2085410",
+        "n1":  "LAFOSSE NINO",
+        "n2":  "PRECLIN TEOFIL"
+    },
+    {
+        "id":  "2580075",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGMQEU",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "GRANDS LACS HANDBALL  U18",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2580076",
+        "date":  "2026-04-26T15:30:00+02:00",
+        "code":  "VAGMQEV",
+        "dom":  "ROYAN ST-GEORGES",
+        "ext":  "ALJO COGNAC HANDBALL",
+        "sd":  "26",
+        "se":  "18",
+        "a1":  "2538126",
+        "a2":  null,
+        "n1":  "CAILLAUD LOLA",
+        "n2":  null
+    }
+]

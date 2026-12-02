@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385181",
+        "date":  "2025-09-27T17:00:00+02:00",
+        "code":  "VAGALWK",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "251182",
+        "a2":  null,
+        "n1":  "ABOVICI ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385182",
+        "date":  "2025-09-27T20:00:00+02:00",
+        "code":  "VAGALWL",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2385184",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGALWN",
+        "dom":  "HBC LEZAY",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385185",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGALWO",
+        "dom":  "COGNAC ALJO",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "40",
+        "se":  "16",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2385186",
+        "date":  "2025-09-27T18:00:00+02:00",
+        "code":  "VAGALWP",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    }
+]

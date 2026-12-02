@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601600",
+        "date":  "2026-03-07T16:45:00+01:00",
+        "code":  "VAGOSRC",
+        "dom":  "LESCAR HB",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "35",
+        "se":  "21",
+        "a1":  "2539235",
+        "a2":  "2087063",
+        "n1":  "HORGUE-CARRERE MAXIME",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2601601",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGOLRC",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "1389105",
+        "a2":  "1632157",
+        "n1":  "JUMBOU-LABARTHETTE LEO",
+        "n2":  "LAPRUN RUBEN"
+    },
+    {
+        "id":  "2601602",
+        "date":  "2026-03-08T12:00:00+01:00",
+        "code":  "VAGOTUY",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "2275911",
+        "a2":  "2577218",
+        "n1":  "BOIS SIMON",
+        "n2":  "BREGEON GABIN"
+    },
+    {
+        "id":  "2601603",
+        "date":  "2026-03-07T17:30:00+01:00",
+        "code":  "VAGOWPO",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "2930871",
+        "a2":  null,
+        "n1":  "GERMAIN JULES",
+        "n2":  null
+    }
+]

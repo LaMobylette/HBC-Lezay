@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386921",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGCNQI",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    },
+    {
+        "id":  "2386922",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOLJ",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "37",
+        "se":  "25",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386923",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAOLK",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "42",
+        "se":  "42",
+        "a1":  "671061",
+        "a2":  "549157",
+        "n1":  "CAZENAVE CHARLENE",
+        "n2":  "BUENO ELSA"
+    },
+    {
+        "id":  "2386924",
+        "date":  "2025-11-22T18:30:00+01:00",
+        "code":  "VAGCSBP",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "20",
+        "se":  "29",
+        "a1":  "1162315",
+        "a2":  "2266944",
+        "n1":  "SARREAU TOM",
+        "n2":  "KIMMOUN LUCAS"
+    },
+    {
+        "id":  "2386925",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGJOYQ",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    }
+]

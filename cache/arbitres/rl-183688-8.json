@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595775",
+        "date":  "2026-04-25T16:00:00+02:00",
+        "code":  "VAGNXPY",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "29",
+        "se":  "48",
+        "a1":  "2539615",
+        "a2":  "2138716",
+        "n1":  "ABADIE ELIOTT",
+        "n2":  "SIGNARBIEUX BAPTISTE"
+    },
+    {
+        "id":  "2595776",
+        "date":  "2026-04-25T16:00:00+02:00",
+        "code":  "VAGPTUM",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "HBC CHAMPCEVINEL 2",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "2102341",
+        "a2":  null,
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2595777",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGNXQA",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "48",
+        "se":  "29",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    }
+]

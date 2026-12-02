@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385913",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGAMYO",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "AL AGEN HB",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    },
+    {
+        "id":  "2385914",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAMYP",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "549157",
+        "a2":  "671061",
+        "n1":  "BUENO ELSA",
+        "n2":  "CAZENAVE CHARLENE"
+    },
+    {
+        "id":  "2385915",
+        "date":  "2026-03-01T14:30:00+01:00",
+        "code":  "VAGAMYQ",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2385916",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAMYR",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2385917",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAMYS",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  "1389105",
+        "a2":  "1632157",
+        "n1":  "JUMBOU-LABARTHETTE LEO",
+        "n2":  "LAPRUN RUBEN"
+    },
+    {
+        "id":  "2385918",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAMYT",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "134553",
+        "a2":  "671061",
+        "n1":  "DUPEY ELISE",
+        "n2":  "CAZENAVE CHARLENE"
+    }
+]

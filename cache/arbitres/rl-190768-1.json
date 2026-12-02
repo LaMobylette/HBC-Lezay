@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647131",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSACP",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "MIMIZAN HANDBALL CLUB",
+        "sd":  "37",
+        "se":  "21",
+        "a1":  "1672148",
+        "a2":  "1628550",
+        "n1":  "LACABE IDOIA",
+        "n2":  "AROTCARENA NAIA"
+    },
+    {
+        "id":  "2647132",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGSACQ",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2647133",
+        "date":  "2026-09-19T19:30:00+02:00",
+        "code":  "WAGSACR",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "LESCAR HB",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    },
+    {
+        "id":  "2647134",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSACS",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "42",
+        "se":  "24",
+        "a1":  "401852",
+        "a2":  null,
+        "n1":  "BRUNE--BARGUES THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647135",
+        "date":  "2026-09-19T18:30:00+02:00",
+        "code":  "WAGSACT",
+        "dom":  "HANDBALL BRAX 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    }
+]

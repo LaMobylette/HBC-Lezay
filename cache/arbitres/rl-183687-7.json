@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595742",
+        "date":  "2026-03-28T18:00:00+01:00",
+        "code":  "VAGNXOR",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "992659",
+        "a2":  null,
+        "n1":  "ROMEZ-CUILLIEZ THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2595743",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGNXOS",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "44",
+        "se":  "39",
+        "a1":  "1261936",
+        "a2":  null,
+        "n1":  "CHERRIER WILLIAM",
+        "n2":  null
+    },
+    {
+        "id":  "2595744",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGNXOT",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "COGNAC ALJO",
+        "sd":  "33",
+        "se":  "42",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    }
+]

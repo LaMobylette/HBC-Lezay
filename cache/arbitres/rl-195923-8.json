@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720440",
+        "date":  "2026-11-28T18:00:00+01:00",
+        "code":  "WAGWIZR",
+        "dom":  "PE2M HB",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "19",
+        "se":  "36",
+        "a1":  "3327149",
+        "a2":  "2052828",
+        "n1":  "FLAMENT--GORSE MATTHYS",
+        "n2":  "CORFEC LOUIS"
+    },
+    {
+        "id":  "2720441",
+        "date":  "2026-11-28T14:00:00+01:00",
+        "code":  "WAGWIZS",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "18",
+        "se":  "41",
+        "a1":  "1875808",
+        "a2":  "2354312",
+        "n1":  "DUVAL CLEMENT",
+        "n2":  "POTIRON THIBAUT"
+    },
+    {
+        "id":  "2720442",
+        "date":  "2026-11-28T16:30:00+01:00",
+        "code":  "WAGWIZT",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "2082399",
+        "a2":  "3421965",
+        "n1":  "CHAUMONT ENZO",
+        "n2":  "LOURENCO SIMOES LUIS FILIPE"
+    }
+]

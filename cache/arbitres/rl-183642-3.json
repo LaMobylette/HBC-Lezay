@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595637",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGNXKB",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "33",
+        "se":  "39",
+        "a1":  "2522520",
+        "a2":  "2502225",
+        "n1":  "CHALOT GASPARD",
+        "n2":  "GUY VALENTIN"
+    },
+    {
+        "id":  "2595638",
+        "date":  "2026-02-28T15:00:00+01:00",
+        "code":  "VAGNXKC",
+        "dom":  "HB EULALIEN",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2287944",
+        "a2":  "2928967",
+        "n1":  "USCHE ELISE",
+        "n2":  "FORESTIER LEA"
+    },
+    {
+        "id":  "2595639",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGNXKD",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "21",
+        "se":  "32",
+        "a1":  "304563",
+        "a2":  null,
+        "n1":  "CARON JEROME",
+        "n2":  null
+    }
+]

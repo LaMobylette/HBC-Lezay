@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601624",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGOLRZ",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "LESCAR HB",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "2443317",
+        "a2":  null,
+        "n1":  "CASTERA PAUL",
+        "n2":  null
+    },
+    {
+        "id":  "2601625",
+        "date":  "2026-05-08T15:00:00+02:00",
+        "code":  "VAGPPBA",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "37",
+        "se":  "32",
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2601626",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGOLSB",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "3502815",
+        "a2":  "2992852",
+        "n1":  "JASON TOM",
+        "n2":  "CORADAZZI ARTHUR"
+    },
+    {
+        "id":  "2601627",
+        "date":  "2026-05-23T14:00:00+02:00",
+        "code":  "VAGOLSC",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "29",
+        "se":  "35",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

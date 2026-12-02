@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386597",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANYW",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2386598",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGANYX",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "25",
+        "se":  "33",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386599",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGANYY",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2386600",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGANYZ",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "1872707",
+        "a2":  null,
+        "n1":  "DEGUY LOU",
+        "n2":  null
+    },
+    {
+        "id":  "2386602",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGANZB",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    }
+]

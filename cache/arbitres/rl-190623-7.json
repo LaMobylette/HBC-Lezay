@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645637",
+        "date":  "2026-11-14T20:30:00+01:00",
+        "code":  "WAGRXXB",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "sd":  "53",
+        "se":  "26",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645638",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRXXC",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2645639",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRXXD",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "BUROS HB",
+        "sd":  "24",
+        "se":  "39",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645640",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAGRXXE",
+        "dom":  "LORMONT HB HAUTS DE GARONNE 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY-SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2645641",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGYIKE",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645642",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRXXG",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "28",
+        "se":  "38",
+        "a1":  "2091588",
+        "a2":  null,
+        "n1":  "GONCALVES MARINHO JOAO-BAPTISTE",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387167",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGAOUU",
+        "dom":  "BIARD HBC 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    },
+    {
+        "id":  "2387168",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGAOUV",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "37",
+        "se":  "38",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2387169",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAOUW",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2387171",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGAOUY",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387172",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAOUZ",
+        "dom":  "THOUARS UST",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    }
+]

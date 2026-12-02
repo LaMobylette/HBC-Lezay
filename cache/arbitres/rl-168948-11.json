@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385097",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGALTE",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "24",
+        "se":  "37",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385099",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGALTG",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "2068084",
+        "a2":  null,
+        "n1":  "MONLLOR LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385100",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGALTH",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "US TYROSSE",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2385101",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGALTI",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "1306697",
+        "a2":  "2066572",
+        "n1":  "LECOQ SARAH",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2385102",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGALTJ",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

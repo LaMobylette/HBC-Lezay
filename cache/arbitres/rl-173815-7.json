@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453587",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGEMRC",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "32",
+        "se":  "21",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2453588",
+        "date":  "2025-11-15T18:00:00+01:00",
+        "code":  "VAGEMRD",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "43",
+        "se":  "33",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2453589",
+        "date":  "2025-11-15T18:00:00+01:00",
+        "code":  "VAGFGFU",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "2750099",
+        "a2":  null,
+        "n1":  "JANICOT QUENTIN",
+        "n2":  null
+    }
+]

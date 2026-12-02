@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647166",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSADY",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "1827324",
+        "a2":  "3238495",
+        "n1":  "GAUBE ROMAIN",
+        "n2":  "MAIGNAN--FORET KAISU"
+    },
+    {
+        "id":  "2647167",
+        "date":  "2026-11-14T19:30:00+01:00",
+        "code":  "WAGSADZ",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "HANDBALL BRAX 2",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647168",
+        "date":  "2026-11-14T20:00:00+01:00",
+        "code":  "WAGSAEA",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "LESCAR HB",
+        "sd":  "36",
+        "se":  "36",
+        "a1":  "2316523",
+        "a2":  null,
+        "n1":  "GREA JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647169",
+        "date":  "2026-11-14T17:45:00+01:00",
+        "code":  "WAGSAEB",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647170",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSAEC",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "MIMIZAN HANDBALL CLUB",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "2353878",
+        "a2":  null,
+        "n1":  "RODRIGO LOAN",
+        "n2":  null
+    }
+]

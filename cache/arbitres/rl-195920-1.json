@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720359",
+        "date":  "2026-09-27T16:30:00+02:00",
+        "code":  "WAGWIWO",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "16",
+        "se":  "28",
+        "a1":  "2948160",
+        "a2":  null,
+        "n1":  "DUBOIS JULIA",
+        "n2":  null
+    },
+    {
+        "id":  "2720360",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGWIWP",
+        "dom":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "sd":  "51",
+        "se":  "23",
+        "a1":  "2052828",
+        "a2":  "3327149",
+        "n1":  "CORFEC LOUIS",
+        "n2":  "FLAMENT--GORSE MATTHYS"
+    },
+    {
+        "id":  "2720361",
+        "date":  "2026-09-26T15:30:00+02:00",
+        "code":  "WAGWIWQ",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "ext":  "US TYROSSE 2",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "3124588",
+        "a2":  "2165276",
+        "n1":  "SCHMITT RAFAEL",
+        "n2":  "SAUBUSSE MELINE"
+    }
+]

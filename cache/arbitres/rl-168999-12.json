@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386159",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGANIA",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "574902",
+        "a2":  "1143260",
+        "n1":  "DORIDANT LAURA",
+        "n2":  "COBBAUT KIM"
+    },
+    {
+        "id":  "2386160",
+        "date":  "2026-01-24T18:00:00+01:00",
+        "code":  "VAGANIB",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386161",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGANIC",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "23",
+        "se":  "21",
+        "a1":  "297177",
+        "a2":  "138551",
+        "n1":  "RENAUD DAVID",
+        "n2":  "BOY SANDRINE"
+    },
+    {
+        "id":  "2386162",
+        "date":  "2026-01-24T20:45:00+01:00",
+        "code":  "VAGANID",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "123993",
+        "a2":  null,
+        "n1":  "DEMATTE EMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386163",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGANIE",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "41",
+        "se":  "32",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    },
+    {
+        "id":  "2386164",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGANIF",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "HBC LEZAY",
+        "sd":  "45",
+        "se":  "29",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    }
+]

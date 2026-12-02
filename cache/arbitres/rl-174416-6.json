@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466158",
+        "date":  "2025-11-15T16:30:00+01:00",
+        "code":  "VAGFGTU",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "1656077",
+        "a2":  "2122461",
+        "n1":  "LEMBERT LOU-ANNE",
+        "n2":  "PIERRE THIBAULT"
+    },
+    {
+        "id":  "2466159",
+        "date":  "2025-11-16T14:00:00+01:00",
+        "code":  "VAGFGTV",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "49",
+        "se":  "35",
+        "a1":  "3238495",
+        "a2":  "2279329",
+        "n1":  "MAIGNAN--FORET KAISU",
+        "n2":  "PAIGNAC-ZANCAN ANAE"
+    },
+    {
+        "id":  "2466160",
+        "date":  "2025-11-16T16:00:00+01:00",
+        "code":  "VAGJRMN",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "sd":  "33",
+        "se":  "41",
+        "a1":  "2141595",
+        "a2":  null,
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643693",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRUZK",
+        "dom":  "2PAM(U17M ELITE)",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "2992852",
+        "a2":  "3502815",
+        "n1":  "CORADAZZI ARTHUR",
+        "n2":  "JASON TOM"
+    },
+    {
+        "id":  "2643694",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGRUZL",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2643695",
+        "date":  "2026-10-10T15:30:00+02:00",
+        "code":  "WAGRUZM",
+        "dom":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    }
+]

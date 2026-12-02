@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385877",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGAMXE",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "134945",
+        "a2":  "318953",
+        "n1":  "MUZICA MARINE",
+        "n2":  "FOURQUET ELODIE"
+    },
+    {
+        "id":  "2385878",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGAMXF",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "45",
+        "se":  "31",
+        "a1":  "191714",
+        "a2":  null,
+        "n1":  "GALLO VIRGINIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385879",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGAMXG",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "134553",
+        "a2":  null,
+        "n1":  "DUPEY ELISE",
+        "n2":  null
+    },
+    {
+        "id":  "2385880",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGDWGO",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2385881",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAMXI",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385882",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGAMXJ",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    }
+]

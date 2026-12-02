@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579993",
+        "date":  "2026-01-17T18:00:00+01:00",
+        "code":  "VAGNHBI",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "sd":  "28",
+        "se":  "35",
+        "a1":  "2748263",
+        "a2":  null,
+        "n1":  "ASSEEFF ANTONIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579994",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMQBR",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "38",
+        "se":  "35",
+        "a1":  "2719744",
+        "a2":  "2962410",
+        "n1":  "HUTEAU ALEXANDRE",
+        "n2":  "IMBERTIE ENZO"
+    },
+    {
+        "id":  "2579995",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMQBS",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "AS URRUNARRAK 2",
+        "sd":  "46",
+        "se":  "42",
+        "a1":  "2301356",
+        "a2":  null,
+        "n1":  "DESCHEEMAKER NILS",
+        "n2":  null
+    }
+]

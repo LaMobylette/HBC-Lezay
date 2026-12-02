@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386657",
+        "date":  "2025-11-22T21:15:00+01:00",
+        "code":  "VAGAOBE",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386658",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGAOBF",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "19",
+        "se":  "21",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386659",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGCSSH",
+        "dom":  "NIORT HB SOUCHEEN",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "16",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386660",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGAOBH",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "BIARD HBC 2",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "218432",
+        "a2":  "215787",
+        "n1":  "PASQUET BRIAN",
+        "n2":  "LARRIERE EMILIEN"
+    },
+    {
+        "id":  "2386661",
+        "date":  "2025-11-22T18:00:00+01:00",
+        "code":  "VAGAOBI",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    }
+]

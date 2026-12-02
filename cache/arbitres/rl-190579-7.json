@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645255",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRXIC",
+        "dom":  "PALAIS - AMBAZAC (PRN F)",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "19",
+        "se":  "31",
+        "a1":  "218707",
+        "a2":  "218062",
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  "DOMENZI LAURENT"
+    },
+    {
+        "id":  "2645256",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRXID",
+        "dom":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "22",
+        "se":  "34",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MICHEL MAREKS"
+    },
+    {
+        "id":  "2645257",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGXQZG",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "685145",
+        "a2":  "127024",
+        "n1":  "TRIBILLON HUGO",
+        "n2":  "RAYNE PIERRE"
+    },
+    {
+        "id":  "2645258",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRXIF",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2645259",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRXIG",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "739585",
+        "a2":  "297198",
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  "ANTOINE JEAN-FRANCOIS"
+    },
+    {
+        "id":  "2645260",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGRXIH",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "14",
+        "se":  "30",
+        "a1":  "239004",
+        "a2":  "2727071",
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  "DAUBERT THOMAS"
+    }
+]

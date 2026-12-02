@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595640",
+        "date":  "2026-03-07T17:30:00+01:00",
+        "code":  "VAGNXKE",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "HB EULALIEN",
+        "sd":  "47",
+        "se":  "27",
+        "a1":  "2522520",
+        "a2":  "2502225",
+        "n1":  "CHALOT GASPARD",
+        "n2":  "GUY VALENTIN"
+    },
+    {
+        "id":  "2595641",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGNXKF",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "26",
+        "se":  "35",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    },
+    {
+        "id":  "2595642",
+        "date":  "2026-03-07T17:00:00+01:00",
+        "code":  "VAGNXKG",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "37",
+        "se":  "44",
+        "a1":  "3255376",
+        "a2":  "2937268",
+        "n1":  "BEL MALO",
+        "n2":  "DUPUY MATTEO"
+    }
+]

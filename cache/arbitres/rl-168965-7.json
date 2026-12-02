@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386261",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGANLY",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "40",
+        "se":  "25",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386262",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGANLZ",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386263",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGANMA",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "38",
+        "se":  "30",
+        "a1":  "1389105",
+        "a2":  "1632157",
+        "n1":  "JUMBOU-LABARTHETTE LEO",
+        "n2":  "LAPRUN RUBEN"
+    },
+    {
+        "id":  "2386264",
+        "date":  "2025-11-22T19:45:00+01:00",
+        "code":  "VAGANMB",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386265",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGANMC",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "2927985",
+        "a2":  "2757839",
+        "n1":  "LARRODE MARIE",
+        "n2":  "LARRAMENDY EMMA"
+    }
+]

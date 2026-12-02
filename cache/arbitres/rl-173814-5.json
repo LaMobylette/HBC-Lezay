@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453551",
+        "date":  "2025-10-18T16:30:00+02:00",
+        "code":  "VAGEMPS",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2453552",
+        "date":  "2025-10-18T15:00:00+02:00",
+        "code":  "VAGHAHM",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "2062938",
+        "a2":  null,
+        "n1":  "ARDOIN GABIN",
+        "n2":  null
+    },
+    {
+        "id":  "2453553",
+        "date":  "2025-10-19T14:00:00+02:00",
+        "code":  "VAGEMPU",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    }
+]

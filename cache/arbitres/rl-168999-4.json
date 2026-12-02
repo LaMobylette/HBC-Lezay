@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386111",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGANGE",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "1141818",
+        "a2":  "943656",
+        "n1":  "ROCHE SOPHIE",
+        "n2":  "ROUANET MARGAUX"
+    },
+    {
+        "id":  "2386112",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANGF",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386113",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANGG",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "HBC LEZAY",
+        "sd":  "23",
+        "se":  "37",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386114",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGANGH",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2386115",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANGI",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386116",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGANGJ",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    }
+]

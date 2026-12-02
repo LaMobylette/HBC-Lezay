@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466152",
+        "date":  "2025-10-18T16:00:00+02:00",
+        "code":  "VAGFGTO",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466153",
+        "date":  "2025-10-18T16:00:00+02:00",
+        "code":  "VAGFGTP",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "44",
+        "se":  "15",
+        "a1":  "1648197",
+        "a2":  null,
+        "n1":  "COURILLEAU TANGUY",
+        "n2":  null
+    },
+    {
+        "id":  "2466154",
+        "date":  "2025-10-18T18:30:00+02:00",
+        "code":  "VAGFGTQ",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "38",
+        "se":  "25",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    }
+]

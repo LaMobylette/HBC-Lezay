@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579442",
+        "date":  "2026-05-02T15:00:00+02:00",
+        "code":  "VAGMPGF",
+        "dom":  "OLERON U18F",
+        "ext":  "HANDBALL MOTHAIS",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "296958",
+        "a2":  null,
+        "n1":  "SELIN FLORIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2579443",
+        "date":  "2026-05-02T15:00:00+02:00",
+        "code":  "VAGMPGG",
+        "dom":  "RUFFEC",
+        "ext":  "BRUGES 33 HANDBALL 1",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "1602030",
+        "a2":  "2793216",
+        "n1":  "DAHMANI NESSIA",
+        "n2":  "DESVAUX TIFANNY"
+    },
+    {
+        "id":  "2579444",
+        "date":  "2026-05-02T16:30:00+02:00",
+        "code":  "VAGMPGH",
+        "dom":  "AUNIS 2",
+        "ext":  "ACH",
+        "sd":  "21",
+        "se":  "29",
+        "a1":  "2539834",
+        "a2":  null,
+        "n1":  "ARDOUIN CLEMENT",
+        "n2":  null
+    }
+]

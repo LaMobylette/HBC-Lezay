@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386243",
+        "date":  "2025-10-04T18:00:00+02:00",
+        "code":  "VAGANLG",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "16",
+        "se":  "47",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2386244",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANLH",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "36",
+        "se":  "21",
+        "a1":  "134244",
+        "a2":  null,
+        "n1":  "CORRET SOPHIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386245",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANLI",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "20",
+        "se":  "24",
+        "a1":  "380959",
+        "a2":  null,
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  null
+    },
+    {
+        "id":  "2386247",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGANLK",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2386248",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGANLL",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "35",
+        "se":  "16",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    }
+]

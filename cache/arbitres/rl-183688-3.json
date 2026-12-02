@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595760",
+        "date":  "2026-02-28T18:00:00+01:00",
+        "code":  "VAGNXPJ",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "51",
+        "se":  "24",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595761",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGNXPK",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "34",
+        "se":  "38",
+        "a1":  "3420781",
+        "a2":  null,
+        "n1":  "ANTONINI MAXIM",
+        "n2":  null
+    },
+    {
+        "id":  "2595762",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGNXPL",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "218062",
+        "a2":  null,
+        "n1":  "DOMENZI LAURENT",
+        "n2":  null
+    }
+]

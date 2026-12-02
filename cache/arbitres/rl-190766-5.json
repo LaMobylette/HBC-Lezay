@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643614",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGRUWJ",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "3253774",
+        "a2":  "2929550",
+        "n1":  "DUBOUCH LOUIS",
+        "n2":  "VAN CAPPEL TIMEO"
+    },
+    {
+        "id":  "2643615",
+        "date":  "2026-10-10T14:30:00+02:00",
+        "code":  "WAGRUWK",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "2062938",
+        "a2":  null,
+        "n1":  "ARDOIN GABIN",
+        "n2":  null
+    },
+    {
+        "id":  "2643616",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGRUWL",
+        "dom":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "ext":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "2520084",
+        "a2":  "2522520",
+        "n1":  "YVEN AMAURY",
+        "n2":  "CHALOT GASPARD"
+    },
+    {
+        "id":  "2643617",
+        "date":  "2026-10-10T18:00:00+02:00",
+        "code":  "WAGRUWM",
+        "dom":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "ext":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    }
+]

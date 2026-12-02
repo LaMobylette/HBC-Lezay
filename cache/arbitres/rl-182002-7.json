@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580041",
+        "date":  "2026-03-28T16:00:00+01:00",
+        "code":  "VAGMQDM",
+        "dom":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "45",
+        "se":  "27",
+        "a1":  "2303849",
+        "a2":  "2326128",
+        "n1":  "BORDON ANAIS",
+        "n2":  "GUIRI IV SHANYCE"
+    },
+    {
+        "id":  "2580042",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGNHTB",
+        "dom":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "22",
+        "se":  "39",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2580043",
+        "date":  "2026-03-28T18:30:00+01:00",
+        "code":  "VAGMQDO",
+        "dom":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "ext":  "VILLEBOIS HANDBALLL",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "220457",
+        "a2":  null,
+        "n1":  "DELANNE-CUMENAL AMELINE",
+        "n2":  null
+    }
+]

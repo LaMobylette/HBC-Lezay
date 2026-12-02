@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647700",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSAYM",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647701",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSAYN",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "3238495",
+        "a2":  null,
+        "n1":  "MAIGNAN--FORET KAISU",
+        "n2":  null
+    },
+    {
+        "id":  "2647702",
+        "date":  "2026-11-28T20:00:00+01:00",
+        "code":  "WAGSAYO",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2647703",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGSAYP",
+        "dom":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "2087063",
+        "a2":  "2105670",
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  "VERGELY LOUIS"
+    },
+    {
+        "id":  "2647705",
+        "date":  "2026-11-28T20:00:00+01:00",
+        "code":  "WAGSAYR",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "35",
+        "se":  "38",
+        "a1":  "1672148",
+        "a2":  "1628550",
+        "n1":  "LACABE IDOIA",
+        "n2":  "AROTCARENA NAIA"
+    }
+]

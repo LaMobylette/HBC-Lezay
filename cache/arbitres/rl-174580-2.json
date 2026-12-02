@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466206",
+        "date":  "2025-10-05T15:00:00+02:00",
+        "code":  "VAGGDZH",
+        "dom":  "2 PAM",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "24",
+        "se":  "40",
+        "a1":  "2740629",
+        "a2":  "2545265",
+        "n1":  "DOUMEIX ARTHUR",
+        "n2":  "DOYEN TOM"
+    },
+    {
+        "id":  "2466207",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGFGVW",
+        "dom":  "HB EULALIEN",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "2928967",
+        "a2":  "2287944",
+        "n1":  "FORESTIER LEA",
+        "n2":  "USCHE ELISE"
+    },
+    {
+        "id":  "2466208",
+        "date":  "2025-10-04T17:00:00+02:00",
+        "code":  "VAGFGVX",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    }
+]

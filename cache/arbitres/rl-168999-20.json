@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386207",
+        "date":  "2026-04-25T20:45:00+02:00",
+        "code":  "VAGANJW",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "36",
+        "se":  "22",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386208",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGANJX",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "298862",
+        "a2":  "300232",
+        "n1":  "NGOME JEAN",
+        "n2":  "RAFFOUX PHILIPPE"
+    },
+    {
+        "id":  "2386209",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGANJY",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "33",
+        "se":  "37",
+        "a1":  "1148157",
+        "a2":  "1367154",
+        "n1":  "BELLINA ARTHUR",
+        "n2":  "DENOS ELIOTT"
+    },
+    {
+        "id":  "2386210",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGANJZ",
+        "dom":  "HBC LEZAY",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "39",
+        "se":  "34",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386211",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGCSSK",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386212",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGANKB",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    }
+]

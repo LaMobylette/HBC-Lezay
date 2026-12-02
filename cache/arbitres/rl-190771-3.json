@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647538",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGSASG",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "NIORT HB SOUCHEEN 3",
+        "sd":  "25",
+        "se":  "27",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2647539",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSASH",
+        "dom":  "TERRE MARITIME HANDBALL (HNR M)",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "24",
+        "se":  "33",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2647541",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSASJ",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "19",
+        "se":  "31",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647542",
+        "date":  "2026-10-03T20:00:00+02:00",
+        "code":  "WAGSASK",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647543",
+        "date":  "2026-10-03T21:00:00+02:00",
+        "code":  "WAGSASL",
+        "dom":  "AS LA SOUTERRAINE HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "218866",
+        "a2":  null,
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  null
+    }
+]

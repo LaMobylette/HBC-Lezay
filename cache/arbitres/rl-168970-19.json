@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386993",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOOC",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "32",
+        "se":  "35",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386994",
+        "date":  "2026-03-28T20:30:00+01:00",
+        "code":  "VAGAOOD",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "22",
+        "se":  "17",
+        "a1":  "1406026",
+        "a2":  null,
+        "n1":  "BLONDIN--BROCAS LILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386995",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOOE",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "27",
+        "se":  "18",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386996",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOOF",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386998",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAOOH",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "54",
+        "se":  "23",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    }
+]

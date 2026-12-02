@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595580",
+        "date":  "2026-03-07T18:00:00+01:00",
+        "code":  "VAGNXHW",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "2 PAM",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "2753539",
+        "a2":  "2293673",
+        "n1":  "MATEUS RUDY",
+        "n2":  "PENICHOUX SACHA"
+    },
+    {
+        "id":  "2595581",
+        "date":  "2026-03-07T17:00:00+01:00",
+        "code":  "VAGNXHX",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "303020",
+        "a2":  null,
+        "n1":  "DOYEN ANITA",
+        "n2":  null
+    },
+    {
+        "id":  "2595582",
+        "date":  "2026-03-07T18:00:00+01:00",
+        "code":  "VAGNXHY",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "40",
+        "se":  "23",
+        "a1":  "304555",
+        "a2":  null,
+        "n1":  "BOURGET YANNICK",
+        "n2":  null
+    }
+]

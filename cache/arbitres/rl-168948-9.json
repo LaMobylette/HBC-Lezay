@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385085",
+        "date":  "2025-12-06T20:30:00+01:00",
+        "code":  "VAGALSS",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "39",
+        "se":  "41",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2385086",
+        "date":  "2025-12-06T20:30:00+01:00",
+        "code":  "VAGALST",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "US TYROSSE",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2385087",
+        "date":  "2025-12-06T20:30:00+01:00",
+        "code":  "VAGALSU",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    },
+    {
+        "id":  "2385089",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGALSW",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "133044",
+        "a2":  "401852",
+        "n1":  "BOULY ELHORIE",
+        "n2":  "BRUNE--BARGUES THEO"
+    },
+    {
+        "id":  "2385090",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGALSX",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    }
+]

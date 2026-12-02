@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579322",
+        "date":  "2026-05-02T15:00:00+02:00",
+        "code":  "VAGMPBP",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "36",
+        "se":  "27",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    },
+    {
+        "id":  "2579323",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGMPBQ",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "46",
+        "se":  "31",
+        "a1":  "1784744",
+        "a2":  null,
+        "n1":  "CORANI LUCIE",
+        "n2":  null
+    },
+    {
+        "id":  "2579324",
+        "date":  "2026-05-02T18:00:00+02:00",
+        "code":  "VAGMPBR",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "1893137",
+        "a2":  "1870554",
+        "n1":  "NOGUERO IBAN",
+        "n2":  "CAMPS VICTOR"
+    }
+]

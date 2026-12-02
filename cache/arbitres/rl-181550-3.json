@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579304",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMPAX",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "2925670",
+        "a2":  "2299957",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "PUYAUBREAU JADE"
+    },
+    {
+        "id":  "2579305",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMPAY",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "42",
+        "se":  "36",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579306",
+        "date":  "2026-02-01T14:15:00+01:00",
+        "code":  "VAGNIJP",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    }
+]

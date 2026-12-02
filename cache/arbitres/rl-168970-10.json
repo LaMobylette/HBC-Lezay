@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386939",
+        "date":  "2025-12-13T20:00:00+01:00",
+        "code":  "VAGAOMA",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2386940",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAOMB",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "122524",
+        "a2":  null,
+        "n1":  "ABRICHE MORADE",
+        "n2":  null
+    },
+    {
+        "id":  "2386942",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAOMD",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "18",
+        "se":  "32",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386943",
+        "date":  "2025-12-13T19:45:00+01:00",
+        "code":  "VAGAOME",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2386944",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAOMF",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    }
+]

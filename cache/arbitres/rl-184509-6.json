@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601616",
+        "date":  "2026-04-25T16:30:00+02:00",
+        "code":  "VAGOLRR",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "LESCAR HB",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2601617",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGOLRS",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "36",
+        "se":  "23",
+        "a1":  "2055020",
+        "a2":  "1653452",
+        "n1":  "GRGA MATEO",
+        "n2":  "AUTIER RAFAEL"
+    },
+    {
+        "id":  "2601618",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGOMJI",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2601619",
+        "date":  "2026-04-26T11:00:00+02:00",
+        "code":  "VAGOUNG",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "31",
+        "se":  "38",
+        "a1":  "2499931",
+        "a2":  "2289519",
+        "n1":  "BOUTTEMANT ETHAN",
+        "n2":  "MARTI-MONTESSINOS HUGO"
+    }
+]

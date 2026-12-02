@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643279",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRUJI",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2643280",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRUJJ",
+        "dom":  "STADE MONTOIS",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "2068084",
+        "a2":  "2090317",
+        "n1":  "MONLLOR LEO",
+        "n2":  "PONS KYLLIAN"
+    },
+    {
+        "id":  "2643281",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRUJK",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "COTE BASQUE HANDBALL (N3F)",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2643282",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGRUJL",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  null,
+        "a2":  "120653",
+        "n1":  null,
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2643283",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGRUJM",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "MERIGNAC GIRONDE HANDBALL 2",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  null,
+        "a2":  "1377737",
+        "n1":  null,
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2643284",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGRUJN",
+        "dom":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    }
+]

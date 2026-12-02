@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386927",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAOLO",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386928",
+        "date":  "2025-11-29T19:30:00+01:00",
+        "code":  "VAGAOLP",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386929",
+        "date":  "2025-11-29T19:45:00+01:00",
+        "code":  "VAGAOLQ",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386930",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGJLJY",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386932",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAOLT",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    }
+]

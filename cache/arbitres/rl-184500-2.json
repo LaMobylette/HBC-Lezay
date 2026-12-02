@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601568",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGOPEF",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "2499931",
+        "a2":  "2289519",
+        "n1":  "BOUTTEMANT ETHAN",
+        "n2":  "MARTI-MONTESSINOS HUGO"
+    },
+    {
+        "id":  "2601569",
+        "date":  "2026-03-08T14:30:00+01:00",
+        "code":  "VAGOLPW",
+        "dom":  "ASSON SPORTS",
+        "ext":  "ST LOUBES HB",
+        "sd":  "28",
+        "se":  "35",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    },
+    {
+        "id":  "2601570",
+        "date":  "2026-03-07T18:30:00+01:00",
+        "code":  "VAGORNB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "32",
+        "se":  "37",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2601571",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGOLPY",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "37",
+        "se":  "39",
+        "a1":  "2279329",
+        "a2":  "3238495",
+        "n1":  "PAIGNAC-ZANCAN ANAE",
+        "n2":  "MAIGNAN--FORET KAISU"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385775",
+        "date":  "2026-02-07T20:00:00+01:00",
+        "code":  "VAGAMTG",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385776",
+        "date":  "2026-02-07T20:00:00+01:00",
+        "code":  "VAGAMTH",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "299075",
+        "a2":  null,
+        "n1":  "PRAUD WILLY",
+        "n2":  null
+    },
+    {
+        "id":  "2385778",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGAMTJ",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "123993",
+        "a2":  null,
+        "n1":  "DEMATTE EMELINE",
+        "n2":  null
+    },
+    {
+        "id":  "2385779",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGAMTK",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "302041",
+        "a2":  null,
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385780",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAMTL",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    }
+]

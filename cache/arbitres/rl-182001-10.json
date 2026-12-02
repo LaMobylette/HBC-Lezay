@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580020",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGMQCR",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "129558",
+        "a2":  null,
+        "n1":  "LE GUEN VERONIQUE",
+        "n2":  null
+    },
+    {
+        "id":  "2580021",
+        "date":  "2026-05-24T11:15:00+02:00",
+        "code":  "VAGMQCS",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "3244303",
+        "a2":  "2520187",
+        "n1":  "FLAMINI NOE",
+        "n2":  "OSINSKI LOUIS"
+    },
+    {
+        "id":  "2580022",
+        "date":  "2026-05-24T12:00:00+02:00",
+        "code":  "VAGQCOC",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "AS URRUNARRAK 2",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "134244",
+        "a2":  null,
+        "n1":  "CORRET SOPHIE",
+        "n2":  null
+    }
+]

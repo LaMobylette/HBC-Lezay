@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595670",
+        "date":  "2026-03-01T15:30:00+01:00",
+        "code":  "VAGOTPI",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "44",
+        "se":  "27",
+        "a1":  "2050122",
+        "a2":  null,
+        "n1":  "VILLA HUGO",
+        "n2":  null
+    },
+    {
+        "id":  "2595671",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGNXLY",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "126531",
+        "a2":  null,
+        "n1":  "TAZIR ALEXANDRE",
+        "n2":  null
+    },
+    {
+        "id":  "2595672",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGNXLZ",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "2288503",
+        "a2":  "3250568",
+        "n1":  "GUMNY-FRIESS--DONAS ENZO",
+        "n2":  "COUTURAT TIMEO"
+    }
+]

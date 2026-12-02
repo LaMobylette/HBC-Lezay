@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386226",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGANKP",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "25",
+        "se":  "27",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2386227",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGANKQ",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "UNION BEARNAISE HANDBALL (ER F)",
+        "sd":  "14",
+        "se":  "29",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386228",
+        "date":  "2025-09-13T16:00:00+02:00",
+        "code":  "VAGANKR",
+        "dom":  "HBC BELIN-BELIET",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386229",
+        "date":  "2025-09-13T18:30:00+02:00",
+        "code":  "VAGANKS",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "13",
+        "se":  "43",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386230",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGANKT",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "46",
+        "se":  "31",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

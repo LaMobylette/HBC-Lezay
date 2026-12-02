@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720571",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGWJEU",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "AL AGEN HB",
+        "sd":  "PE",
+        "se":  "20",
+        "a1":  "2355811",
+        "a2":  "3364602",
+        "n1":  "BELLAIR LOIS",
+        "n2":  "BOUVILLE--COIFFARD AEDAN"
+    },
+    {
+        "id":  "2720572",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGWJEV",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "22",
+        "se":  "21",
+        "a1":  "3414263",
+        "a2":  null,
+        "n1":  "DUPONT ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2720573",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGWJEW",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "2085410",
+        "a2":  "2527927",
+        "n1":  "PRECLIN TEOFIL",
+        "n2":  "LAFOSSE NINO"
+    }
+]

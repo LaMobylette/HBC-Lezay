@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385236",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGALYN",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "298997",
+        "a2":  null,
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2385237",
+        "date":  "2026-01-24T18:30:00+01:00",
+        "code":  "VAGALYO",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "COGNAC ALJO",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385238",
+        "date":  "2026-01-24T17:30:00+01:00",
+        "code":  "VAGALYP",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "21",
+        "se":  "31",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385239",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGALYQ",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "19",
+        "se":  "37",
+        "a1":  "593602",
+        "a2":  "1812389",
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2385240",
+        "date":  "2026-01-24T20:45:00+01:00",
+        "code":  "VAGNJBS",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "HBC LEZAY",
+        "sd":  "45",
+        "se":  "15",
+        "a1":  "300515",
+        "a2":  "300519",
+        "n1":  "BRAUD ROMAIN",
+        "n2":  "LEMBERT GEOFFROY"
+    }
+]

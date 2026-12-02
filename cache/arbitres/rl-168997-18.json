@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385931",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAMZG",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385932",
+        "date":  "2026-02-21T16:30:00+01:00",
+        "code":  "VAGOHSN",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "36",
+        "se":  "33",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2385933",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAMZI",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "36",
+        "se":  "34",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2385934",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAMZJ",
+        "dom":  "AL AGEN HB",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385935",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGAMZK",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    },
+    {
+        "id":  "2385936",
+        "date":  "2026-03-21T18:30:00+01:00",
+        "code":  "VAGAMZL",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386915",
+        "date":  "2025-11-08T20:30:00+01:00",
+        "code":  "VAGAOLC",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "41",
+        "se":  "49",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    },
+    {
+        "id":  "2386916",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOLD",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "1389754",
+        "a2":  null,
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386917",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGAOLE",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "21",
+        "se":  "36",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386918",
+        "date":  "2025-11-09T15:00:00+01:00",
+        "code":  "VAGAOLF",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "318953",
+        "a2":  "134945",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "MUZICA MARINE"
+    },
+    {
+        "id":  "2386919",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOLG",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "23",
+        "se":  "34",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    }
+]

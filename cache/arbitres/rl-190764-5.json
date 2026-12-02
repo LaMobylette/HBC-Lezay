@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643726",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGRVAR",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "29",
+        "se":  "42",
+        "a1":  "2791870",
+        "a2":  "2791877",
+        "n1":  "COLIN ANTONIN",
+        "n2":  "COLIN CLEMENT"
+    },
+    {
+        "id":  "2643727",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGRVAS",
+        "dom":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2643728",
+        "date":  "2026-10-17T19:00:00+02:00",
+        "code":  "WAGWQFV",
+        "dom":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "ext":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "sd":  "25",
+        "se":  "43",
+        "a1":  "2962410",
+        "a2":  "2719744",
+        "n1":  "IMBERTIE ENZO",
+        "n2":  "HUTEAU ALEXANDRE"
+    }
+]

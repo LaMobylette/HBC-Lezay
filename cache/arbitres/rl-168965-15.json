@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386309",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGANNU",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2386310",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGANNV",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386311",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGANNW",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "2604754",
+        "a2":  null,
+        "n1":  "ABDEL-AAL NAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2386313",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGANNY",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "28",
+        "se":  "43",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386314",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGANNZ",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "21",
+        "se":  "34",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    }
+]

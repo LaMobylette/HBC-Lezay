@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385397",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGAMES",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385398",
+        "date":  "2026-03-14T20:45:00+01:00",
+        "code":  "VAGAMET",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2385399",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMEU",
+        "dom":  "CANEJAN HBC",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "26",
+        "se":  "34",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385400",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGAMEV",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385401",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGGWHZ",
+        "dom":  "HBC OLORON",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "45",
+        "se":  "27",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385402",
+        "date":  "2026-03-14T21:00:00+01:00",
+        "code":  "VAGAMEX",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    }
+]

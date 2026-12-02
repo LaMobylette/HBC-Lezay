@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386783",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGAOGA",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "959241",
+        "a2":  "1167353",
+        "n1":  "JOYEUX CLEMENT",
+        "n2":  "OUDARD CORANTIN"
+    },
+    {
+        "id":  "2386784",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOGB",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2386785",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGAOGC",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "22",
+        "se":  "30",
+        "a1":  "2266944",
+        "a2":  "1162315",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "SARREAU TOM"
+    },
+    {
+        "id":  "2386786",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGAOGD",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386787",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGAOGE",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "16",
+        "se":  "31",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

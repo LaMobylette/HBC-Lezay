@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647160",
+        "date":  "2026-11-07T18:30:00+01:00",
+        "code":  "WAGXZVS",
+        "dom":  "HANDBALL BRAX 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "22",
+        "se":  "25",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647161",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGSADT",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647162",
+        "date":  "2026-11-07T19:30:00+01:00",
+        "code":  "WAGSADU",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    },
+    {
+        "id":  "2647163",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGSADV",
+        "dom":  "LESCAR HB",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "28",
+        "se":  "21",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    },
+    {
+        "id":  "2647164",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGSADW",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "22",
+        "se":  "31",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386063",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGANEI",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "50",
+        "se":  "35",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    },
+    {
+        "id":  "2386064",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGFNLY",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2386065",
+        "date":  "2026-03-21T20:30:00+01:00",
+        "code":  "VAGANEK",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386066",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGPBAS",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386067",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGOEHH",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "121705",
+        "a2":  "1336018",
+        "n1":  "BISCAY JEAN",
+        "n2":  "CORDE LOGAN"
+    },
+    {
+        "id":  "2386068",
+        "date":  "2026-03-21T20:00:00+01:00",
+        "code":  "VAGPFPC",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    }
+]

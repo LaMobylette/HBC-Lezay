@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388668",
+        "date":  "2025-11-22T18:30:00+01:00",
+        "code":  "VAGARAT",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2388669",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGJKOG",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    },
+    {
+        "id":  "2388670",
+        "date":  "2025-11-22T16:00:00+01:00",
+        "code":  "VAGARAV",
+        "dom":  "ST LOUBES HB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2388671",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGARAW",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "2767549",
+        "a2":  "2078232",
+        "n1":  "TALEB ANAS",
+        "n2":  "HAMON THEO"
+    }
+]

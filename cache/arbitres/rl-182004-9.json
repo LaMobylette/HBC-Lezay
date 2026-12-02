@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580077",
+        "date":  "2026-05-02T15:00:00+02:00",
+        "code":  "VAGOFCC",
+        "dom":  "ROYAN ST-GEORGES",
+        "ext":  "GRANDS LACS HANDBALL  U18",
+        "sd":  "25",
+        "se":  "35",
+        "a1":  "374954",
+        "a2":  null,
+        "n1":  "CARRY JOHNNY",
+        "n2":  null
+    },
+    {
+        "id":  "2580078",
+        "date":  "2026-05-02T16:30:00+02:00",
+        "code":  "VAGMQEX",
+        "dom":  "ROCHEFORT 2",
+        "ext":  "ALJO COGNAC HANDBALL",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "992659",
+        "a2":  null,
+        "n1":  "ROMEZ-CUILLIEZ THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2580079",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGMQEY",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "45",
+        "se":  "38",
+        "a1":  "2085410",
+        "a2":  "2527927",
+        "n1":  "PRECLIN TEOFIL",
+        "n2":  "LAFOSSE NINO"
+    }
+]

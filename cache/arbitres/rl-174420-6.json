@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466008",
+        "date":  "2025-11-29T18:30:00+01:00",
+        "code":  "VAGJTPV",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "45",
+        "se":  "27",
+        "a1":  "3249819",
+        "a2":  "2426411",
+        "n1":  "DULUARD MAXENCE",
+        "n2":  "LAMARQUE NATHAN"
+    },
+    {
+        "id":  "2466009",
+        "date":  "2025-11-15T19:00:00+01:00",
+        "code":  "VAGFGOB",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "HBC OLORON",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "1559682",
+        "a2":  null,
+        "n1":  "PLUMAUGAT BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2466010",
+        "date":  "2025-11-15T18:00:00+01:00",
+        "code":  "VAGFGOC",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "42",
+        "se":  "21",
+        "a1":  "2262003",
+        "a2":  "2291122",
+        "n1":  "CLAVERIE CLEMENT",
+        "n2":  "BOUIN MATHIS"
+    }
+]

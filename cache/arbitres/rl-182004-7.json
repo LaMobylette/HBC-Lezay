@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580071",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGMQEQ",
+        "dom":  "ROYAN ST-GEORGES",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "374288",
+        "a2":  null,
+        "n1":  "DE SOUSA STEPHANIE",
+        "n2":  null
+    },
+    {
+        "id":  "2580072",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGMQER",
+        "dom":  "ALJO COGNAC HANDBALL",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "2505343",
+        "a2":  null,
+        "n1":  "BINCHET ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2580073",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGMQES",
+        "dom":  "GRANDS LACS HANDBALL  U18",
+        "ext":  "ROCHEFORT 2",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "126041",
+        "a2":  null,
+        "n1":  "MERCIER SEBASTIEN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387131",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAOTK",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "38",
+        "se":  "23",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2387132",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGAOTL",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "1162315",
+        "a2":  "2266944",
+        "n1":  "SARREAU TOM",
+        "n2":  "KIMMOUN LUCAS"
+    },
+    {
+        "id":  "2387133",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGAOTM",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2387135",
+        "date":  "2026-04-25T19:45:00+02:00",
+        "code":  "VAGAOTO",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "PE2M HB",
+        "sd":  "22",
+        "se":  "22",
+        "a1":  "296987",
+        "a2":  null,
+        "n1":  "PAQUET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2387136",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGAOTP",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "39",
+        "se":  "30",
+        "a1":  "1365834",
+        "a2":  "975408",
+        "n1":  "NAUD TIPHENE",
+        "n2":  "GHERRAS MELISSA"
+    }
+]

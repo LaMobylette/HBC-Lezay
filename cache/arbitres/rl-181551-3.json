@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579334",
+        "date":  "2026-01-31T18:00:00+01:00",
+        "code":  "VAGMPCB",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "41",
+        "se":  "20",
+        "a1":  "1620384",
+        "a2":  null,
+        "n1":  "TOURAUD LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2579335",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMPCC",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "3123346",
+        "a2":  "2576979",
+        "n1":  "DUJARDIN ROMANE",
+        "n2":  "PIQUEREZ LOUISE"
+    },
+    {
+        "id":  "2579336",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMPCD",
+        "dom":  "HAND BALL MOTHAIS",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "37",
+        "se":  "48",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    }
+]

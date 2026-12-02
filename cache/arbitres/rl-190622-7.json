@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644991",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGRWXY",
+        "dom":  "BIARD HBC",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2644992",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRWXZ",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "sd":  "27",
+        "se":  "35",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2644993",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGZNAX",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "39",
+        "se":  "30",
+        "a1":  "246267",
+        "a2":  null,
+        "n1":  "PLOUHINEC KARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2644994",
+        "date":  "2026-11-14T20:30:00+01:00",
+        "code":  "WAGRWYB",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2644995",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGRWYC",
+        "dom":  "HAND BALL MOTHAIS 1",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "28",
+        "se":  "21",
+        "a1":  "305098",
+        "a2":  null,
+        "n1":  "BERNA YVES",
+        "n2":  null
+    },
+    {
+        "id":  "2644996",
+        "date":  "2026-11-14T20:00:00+01:00",
+        "code":  "WAGRWYD",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    }
+]

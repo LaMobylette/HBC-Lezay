@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453581",
+        "date":  "2025-10-18T18:00:00+02:00",
+        "code":  "VAGEMQW",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "23",
+        "se":  "32",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2453582",
+        "date":  "2025-10-18T19:00:00+02:00",
+        "code":  "VAGEMQX",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "2109223",
+        "a2":  "2550302",
+        "n1":  "DUFAURE EVAN",
+        "n2":  "ACEDO--PORTKA ELIOTT"
+    },
+    {
+        "id":  "2453583",
+        "date":  "2025-11-29T17:00:00+01:00",
+        "code":  "VAGGQOY",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "23",
+        "se":  "41",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    }
+]

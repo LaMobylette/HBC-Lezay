@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388664",
+        "date":  "2025-11-15T19:30:00+01:00",
+        "code":  "VAGARAP",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2388665",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGARAQ",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2388666",
+        "date":  "2025-11-15T18:30:00+01:00",
+        "code":  "VAGARAR",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "45",
+        "se":  "24",
+        "a1":  "2130922",
+        "a2":  null,
+        "n1":  "DUPARAY CLAIRE",
+        "n2":  null
+    },
+    {
+        "id":  "2388667",
+        "date":  "2025-11-15T18:15:00+01:00",
+        "code":  "VAGARAS",
+        "dom":  "ST LOUBES HB",
+        "ext":  "LISHAND 87 (U18 F)",
+        "sd":  "40",
+        "se":  "35",
+        "a1":  "123993",
+        "a2":  null,
+        "n1":  "DEMATTE EMELINE",
+        "n2":  null
+    }
+]

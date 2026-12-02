@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385698",
+        "date":  "2025-09-13T18:30:00+02:00",
+        "code":  "VAGAMQH",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "15",
+        "se":  "25",
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    },
+    {
+        "id":  "2385699",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGAMQI",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385700",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGAMQJ",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "25",
+        "se":  "31",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385701",
+        "date":  "2025-09-13T18:00:00+02:00",
+        "code":  "VAGAMQK",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "BIARD HBC",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2385702",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGCGMW",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  null,
+        "a2":  "218866",
+        "n1":  null,
+        "n2":  "MOUDER FRANCOIS"
+    }
+]

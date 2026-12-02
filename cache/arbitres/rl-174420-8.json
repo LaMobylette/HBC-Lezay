@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466014",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGFGOG",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "19",
+        "se":  "22",
+        "a1":  "2050122",
+        "a2":  "1354432",
+        "n1":  "VILLA HUGO",
+        "n2":  "COUCURET VINCENT"
+    },
+    {
+        "id":  "2466015",
+        "date":  "2025-12-06T18:30:00+01:00",
+        "code":  "VAGFGOH",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "HBC OLORON",
+        "sd":  "38",
+        "se":  "34",
+        "a1":  "2274808",
+        "a2":  "3255869",
+        "n1":  "EVANO JULES",
+        "n2":  "LORIEU LOAN"
+    },
+    {
+        "id":  "2466016",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGFGOI",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "35",
+        "se":  "21",
+        "a1":  "133044",
+        "a2":  null,
+        "n1":  "BOULY ELHORIE",
+        "n2":  null
+    }
+]

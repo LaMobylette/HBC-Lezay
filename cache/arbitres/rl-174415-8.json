@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466134",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGFGSW",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "30",
+        "se":  "40",
+        "a1":  "2602280",
+        "a2":  null,
+        "n1":  "DINESH VASANTHALAL MATHUSH",
+        "n2":  null
+    },
+    {
+        "id":  "2466135",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGSX",
+        "dom":  "COGNAC ALJO",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "22",
+        "se":  "28",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    },
+    {
+        "id":  "2466136",
+        "date":  "2025-12-06T17:00:00+01:00",
+        "code":  "VAGFGSY",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "1656077",
+        "a2":  "2122461",
+        "n1":  "LEMBERT LOU-ANNE",
+        "n2":  "PIERRE THIBAULT"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595649",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGNXKN",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "45",
+        "se":  "24",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2595650",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGNXKO",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "43",
+        "se":  "36",
+        "a1":  "2055020",
+        "a2":  "1653452",
+        "n1":  "GRGA MATEO",
+        "n2":  "AUTIER RAFAEL"
+    },
+    {
+        "id":  "2595651",
+        "date":  "2026-03-28T17:30:00+01:00",
+        "code":  "VAGNXKP",
+        "dom":  "HB EULALIEN",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "2051983",
+        "a2":  "1894892",
+        "n1":  "LABARSOUQUE CHLOE",
+        "n2":  "TANDIN LEA"
+    }
+]

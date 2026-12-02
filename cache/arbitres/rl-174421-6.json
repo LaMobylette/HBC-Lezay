@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466038",
+        "date":  "2025-11-16T16:00:00+01:00",
+        "code":  "VAGIKVA",
+        "dom":  "LEOGNAN - TALENCE (U17 F)",
+        "ext":  "PE2M HB",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2466039",
+        "date":  "2025-11-15T18:30:00+01:00",
+        "code":  "VAGFGPF",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "AL AGEN HB",
+        "sd":  "49",
+        "se":  "24",
+        "a1":  "1655818",
+        "a2":  "1623044",
+        "n1":  "JOUNIAUX YOANN",
+        "n2":  "CANCES BRYAN"
+    },
+    {
+        "id":  "2466040",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGFGPG",
+        "dom":  "PERIGUEUX HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "18",
+        "se":  "34",
+        "a1":  "2968239",
+        "a2":  "2541960",
+        "n1":  "MAURAND MARGOT",
+        "n2":  "DURAYSSEIX LOLA"
+    }
+]

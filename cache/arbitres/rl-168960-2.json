@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385307",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGAMBG",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "HBC OLORON",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385308",
+        "date":  "2025-09-20T18:15:00+02:00",
+        "code":  "VAGAMBH",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "127624",
+        "a2":  "121110",
+        "n1":  "FERNANDES CESAR",
+        "n2":  "DAUBA THIERRY"
+    },
+    {
+        "id":  "2385309",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMBI",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "25",
+        "se":  "36",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385310",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMBJ",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "28",
+        "se":  "44",
+        "a1":  "1306697",
+        "a2":  "2066572",
+        "n1":  "LECOQ SARAH",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2385311",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGAMBK",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385312",
+        "date":  "2025-09-20T20:30:00+02:00",
+        "code":  "VAGAMBL",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "CANEJAN HBC",
+        "sd":  "24",
+        "se":  "31",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    }
+]

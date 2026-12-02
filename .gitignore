@@ -1,0 +1,4 @@
+# Les PDF des feuilles de match ne sont pas nécessaires une fois analysés (les .json du cache suffisent)
+cache/*.pdf
+update.log
+.claude/

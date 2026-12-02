@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580062",
+        "date":  "2026-02-28T15:00:00+01:00",
+        "code":  "VAGOFHA",
+        "dom":  "GRANDS LACS HANDBALL  U18",
+        "ext":  "ROYAN ST-GEORGES",
+        "sd":  "32",
+        "se":  "24",
+        "a1":  "740767",
+        "a2":  null,
+        "n1":  "DARDEY DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2580063",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGMQEI",
+        "dom":  "ALJO COGNAC HANDBALL",
+        "ext":  "ROCHEFORT 2",
+        "sd":  "37",
+        "se":  "56",
+        "a1":  "1602030",
+        "a2":  "2793216",
+        "n1":  "DAHMANI NESSIA",
+        "n2":  "DESVAUX TIFANNY"
+    },
+    {
+        "id":  "2580064",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGMQEJ",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "27",
+        "se":  "42",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    }
+]

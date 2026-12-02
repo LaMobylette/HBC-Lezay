@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579463",
+        "date":  "2026-03-21T16:00:00+01:00",
+        "code":  "VAGMWPT",
+        "dom":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "ext":  "VERNEUIL ST GENCE HBC",
+        "sd":  "46",
+        "se":  "27",
+        "a1":  "3255376",
+        "a2":  "2937268",
+        "n1":  "BEL MALO",
+        "n2":  "DUPUY MATTEO"
+    },
+    {
+        "id":  "2579464",
+        "date":  "2026-03-21T17:30:00+01:00",
+        "code":  "VAGMPHB",
+        "dom":  "CIVRAY US HB",
+        "ext":  "ETEC",
+        "sd":  "32",
+        "se":  "42",
+        "a1":  "1871068",
+        "a2":  null,
+        "n1":  "COQUILLEAU CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579465",
+        "date":  "2026-03-21T18:00:00+01:00",
+        "code":  "VAGMPHC",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "33",
+        "se":  "35",
+        "a1":  "3104877",
+        "a2":  null,
+        "n1":  "JOFFRE CAMILLE",
+        "n2":  null
+    }
+]

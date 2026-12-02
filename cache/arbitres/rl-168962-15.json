@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385649",
+        "date":  "2026-02-28T16:30:00+01:00",
+        "code":  "VAGAMOK",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "30",
+        "se":  "34",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2385652",
+        "date":  "2026-02-28T18:15:00+01:00",
+        "code":  "VAGAMON",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385653",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAMOO",
+        "dom":  "CANEJAN HBC",
+        "ext":  "LESCAR HB",
+        "sd":  "41",
+        "se":  "28",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2385654",
+        "date":  "2026-03-01T15:00:00+01:00",
+        "code":  "VAGAMOP",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "sd":  "24",
+        "se":  "37",
+        "a1":  "401852",
+        "a2":  null,
+        "n1":  "BRUNE--BARGUES THEO",
+        "n2":  null
+    }
+]

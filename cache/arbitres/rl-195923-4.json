@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720428",
+        "date":  "2026-12-12T14:30:00+01:00",
+        "code":  "WAGYHPF",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  "2606925",
+        "n1":  null,
+        "n2":  "CAZEAU LEO"
+    },
+    {
+        "id":  "2720429",
+        "date":  "2026-10-17T16:30:00+02:00",
+        "code":  "WAGWIZG",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "3273416",
+        "a2":  "2124504",
+        "n1":  "POURTEAU SOLEDAD",
+        "n2":  "KLEINHANS PAULINE"
+    },
+    {
+        "id":  "2720430",
+        "date":  "2026-12-12T14:00:00+01:00",
+        "code":  "WAGXUQJ",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "PE2M HB",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  "1664133",
+        "n1":  null,
+        "n2":  "TOURNOU TIMEO"
+    }
+]

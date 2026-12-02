@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385139",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGALUU",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "LEGE CAP-FERRET HANDBALL 2",
+        "sd":  "48",
+        "se":  "32",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2385140",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGALUV",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "US TYROSSE",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "2292211",
+        "a2":  "2068084",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "MONLLOR LEO"
+    },
+    {
+        "id":  "2385141",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGALUW",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2385142",
+        "date":  "2026-03-21T20:30:00+01:00",
+        "code":  "VAGALUX",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "26",
+        "se":  "27",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385143",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGALUY",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "sd":  "25",
+        "se":  "38",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    }
+]

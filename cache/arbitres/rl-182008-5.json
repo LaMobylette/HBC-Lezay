@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579400",
+        "date":  "2026-03-08T14:00:00+01:00",
+        "code":  "VAGMPEP",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "26",
+        "se":  "38",
+        "a1":  "2745126",
+        "a2":  "2514076",
+        "n1":  "MARTELETTI GABRIEL",
+        "n2":  "REBAUD LUCAS"
+    },
+    {
+        "id":  "2579401",
+        "date":  "2026-03-07T18:30:00+01:00",
+        "code":  "VAGMPEQ",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "ENT. -18 F OBJAT/MEYSSAC",
+        "sd":  "33",
+        "se":  "23",
+        "a1":  "2287944",
+        "a2":  "2928967",
+        "n1":  "USCHE ELISE",
+        "n2":  "FORESTIER LEA"
+    },
+    {
+        "id":  "2579402",
+        "date":  "2026-03-07T17:45:00+01:00",
+        "code":  "VAGMPER",
+        "dom":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "ext":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "2560625",
+        "a2":  "2602281",
+        "n1":  "GERARDIN MATHYS",
+        "n2":  "LE GALLOUDEC CLEMENT"
+    }
+]

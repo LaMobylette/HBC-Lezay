@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466059",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGFGPZ",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "2059021",
+        "a2":  null,
+        "n1":  "LATRUFFE CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2466060",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGFGQA",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "1855307",
+        "a2":  "2925670",
+        "n1":  "MICQ-JOUANDE AMAIA",
+        "n2":  "MIRANDE-LAMANE ROMANE"
+    },
+    {
+        "id":  "2466061",
+        "date":  "2025-10-11T18:00:00+02:00",
+        "code":  "VAGFGQB",
+        "dom":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    }
+]

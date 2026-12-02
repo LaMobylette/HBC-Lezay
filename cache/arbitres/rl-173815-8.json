@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453590",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGFELU",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "2 PAM TQ ELITE U17 M",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "305098",
+        "a2":  null,
+        "n1":  "BERNA YVES",
+        "n2":  null
+    },
+    {
+        "id":  "2453591",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGEMRG",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "38",
+        "se":  "21",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    },
+    {
+        "id":  "2453592",
+        "date":  "2025-11-22T18:00:00+01:00",
+        "code":  "VAGEMRH",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    }
+]

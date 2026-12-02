@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720586",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGWJFJ",
+        "dom":  "AL AGEN HB",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "42",
+        "se":  "41",
+        "a1":  "130203",
+        "a2":  null,
+        "n1":  "FREYNE MICHEL",
+        "n2":  null
+    },
+    {
+        "id":  "2720587",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAGWJFK",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "24",
+        "se":  "39",
+        "a1":  "2085410",
+        "a2":  "2527927",
+        "n1":  "PRECLIN TEOFIL",
+        "n2":  "LAFOSSE NINO"
+    },
+    {
+        "id":  "2720588",
+        "date":  "2026-11-28T16:00:00+01:00",
+        "code":  "WAGWJFL",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    }
+]

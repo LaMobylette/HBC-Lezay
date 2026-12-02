@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580044",
+        "date":  "2026-04-25T17:30:00+02:00",
+        "code":  "VAGPKFD",
+        "dom":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "ext":  "VILLEBOIS HANDBALLL",
+        "sd":  "34",
+        "se":  "39",
+        "a1":  "2356268",
+        "a2":  null,
+        "n1":  "DEPREZ LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2580045",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGMQDQ",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "sd":  "38",
+        "se":  "46",
+        "a1":  "297292",
+        "a2":  null,
+        "n1":  "MASSONNAUD SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2580046",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGPJDL",
+        "dom":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "220271",
+        "a2":  null,
+        "n1":  "CUISINIER PASCAL",
+        "n2":  null
+    }
+]

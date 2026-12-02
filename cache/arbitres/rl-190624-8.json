@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645775",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGRYCJ",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "ext":  "PANA LOISIRS",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2645776",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRYCK",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "GONCALVES MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2645777",
+        "date":  "2026-11-28T19:45:00+01:00",
+        "code":  "WAGRYCL",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "STADE PESSACAIS UNION CLUB HB 2",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2645778",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGRYCM",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2645779",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRYCN",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "397395",
+        "a2":  null,
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645780",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRYCO",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "35",
+        "se":  "26",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    }
+]

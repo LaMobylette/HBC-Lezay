@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386579",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGANYE",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "36",
+        "se":  "37",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2386581",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANYG",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "25",
+        "se":  "29",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2386582",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANYH",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "38",
+        "se":  "24",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386584",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGANYJ",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    }
+]

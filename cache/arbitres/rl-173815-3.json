@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453575",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGFTQG",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "sd":  "43",
+        "se":  "34",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2453576",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGEMQR",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "24",
+        "se":  "55",
+        "a1":  "2921484",
+        "a2":  "2772121",
+        "n1":  "FRESNEL DECLAN",
+        "n2":  "FRESNEL TYNAEL"
+    },
+    {
+        "id":  "2453577",
+        "date":  "2025-10-04T16:00:00+02:00",
+        "code":  "VAGEMQS",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "1172857",
+        "a2":  "2746372",
+        "n1":  "CARRE ANAELE",
+        "n2":  "GOULARD MAELE"
+    }
+]

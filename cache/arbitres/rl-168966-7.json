@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386393",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGANRA",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "20",
+        "se":  "19",
+        "a1":  "1597670",
+        "a2":  null,
+        "n1":  "LE GUEN ANNAELLE",
+        "n2":  null
+    },
+    {
+        "id":  "2386394",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGANRB",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "CM FLOIRAC CENON HANDBALL 2",
+        "sd":  "14",
+        "se":  "44",
+        "a1":  "2738473",
+        "a2":  null,
+        "n1":  "SARGNON JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2386395",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGANRC",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "35",
+        "se":  "13",
+        "a1":  "1141818",
+        "a2":  "943656",
+        "n1":  "ROCHE SOPHIE",
+        "n2":  "ROUANET MARGAUX"
+    },
+    {
+        "id":  "2386396",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGANRD",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "AL AGEN HB",
+        "sd":  "22",
+        "se":  "30",
+        "a1":  "978547",
+        "a2":  null,
+        "n1":  "FIGUEIREDO GONCALVES EDOUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2386397",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGANRE",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    }
+]

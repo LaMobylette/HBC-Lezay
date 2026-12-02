@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387161",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGAOUO",
+        "dom":  "GRAND POITIERS HANDBALL 86 4",
+        "ext":  "TERRE MARITIME HANDBALL (HNR +16M)",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "302689",
+        "a2":  null,
+        "n1":  "ODET MICHAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2387162",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAOUP",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "239004",
+        "a2":  null,
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  null
+    },
+    {
+        "id":  "2387164",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGAOUR",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2387165",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAOUS",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    },
+    {
+        "id":  "2387166",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAOUT",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "THOUARS UST",
+        "sd":  "28",
+        "se":  "37",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    }
+]

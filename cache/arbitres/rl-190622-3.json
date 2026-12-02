@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644967",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGRWXA",
+        "dom":  "BIARD HBC",
+        "ext":  "HAND BALL MOTHAIS 1",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2644968",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRWXB",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2644969",
+        "date":  "2026-10-03T20:00:00+02:00",
+        "code":  "WAGRWXC",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "300519",
+        "a2":  "300515",
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  "BRAUD ROMAIN"
+    },
+    {
+        "id":  "2644970",
+        "date":  "2026-10-03T18:15:00+02:00",
+        "code":  "WAGRWXD",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "27",
+        "se":  "19",
+        "a1":  "133272",
+        "a2":  "127453",
+        "n1":  "BERT AURELIE",
+        "n2":  "ALTET ANTONY"
+    },
+    {
+        "id":  "2644971",
+        "date":  "2026-10-03T20:30:00+02:00",
+        "code":  "WAGRWXE",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "28",
+        "se":  "16",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2644972",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGRWXF",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "305098",
+        "a2":  null,
+        "n1":  "BERNA YVES",
+        "n2":  null
+    }
+]

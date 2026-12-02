@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385289",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGAMAO",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "COGNAC ALJO",
+        "sd":  "39",
+        "se":  "40",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385290",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMAP",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385292",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMAR",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2385293",
+        "date":  "2026-05-02T20:30:00+02:00",
+        "code":  "VAGAMAS",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "HBC LEZAY",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "2292985",
+        "a2":  null,
+        "n1":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2385294",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAMAT",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "19",
+        "se":  "35",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    }
+]

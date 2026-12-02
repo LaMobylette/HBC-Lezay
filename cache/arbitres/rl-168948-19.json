@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385145",
+        "date":  "2026-03-28T20:30:00+01:00",
+        "code":  "VAGALVA",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "US TYROSSE",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2385146",
+        "date":  "2026-03-28T20:30:00+01:00",
+        "code":  "VAGALVB",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2385147",
+        "date":  "2026-03-28T20:30:00+01:00",
+        "code":  "VAGALVC",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2385148",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGALVD",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "133511",
+        "a2":  null,
+        "n1":  "PERICOU-HABAILLOU FREDERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385150",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGALVF",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    }
+]

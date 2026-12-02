@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385343",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMCQ",
+        "dom":  "CANEJAN HBC",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385344",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMCR",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385345",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAMCS",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "36",
+        "se":  "20",
+        "a1":  "133044",
+        "a2":  "401852",
+        "n1":  "BOULY ELHORIE",
+        "n2":  "BRUNE--BARGUES THEO"
+    },
+    {
+        "id":  "2385346",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAMCT",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2385347",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGAMCU",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "40",
+        "se":  "29",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385348",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMCV",
+        "dom":  "HBC OLORON",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    }
+]

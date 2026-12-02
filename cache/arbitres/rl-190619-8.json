@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647965",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSBIR",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  "297198",
+        "a2":  null,
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647966",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSBIS",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2647967",
+        "date":  "2026-11-28T17:00:00+01:00",
+        "code":  "WAGSBIT",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "14",
+        "se":  "33",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2647968",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSBIU",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2647969",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGSBIV",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "28",
+        "se":  "34",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    }
+]

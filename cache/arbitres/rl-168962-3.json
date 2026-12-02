@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385579",
+        "date":  "2025-09-27T18:15:00+02:00",
+        "code":  "VAGAMLS",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "PE2M HB",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385580",
+        "date":  "2025-09-27T20:15:00+02:00",
+        "code":  "VAGAMLT",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "LESCAR HB",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385581",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGEQGY",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "33",
+        "se":  "19",
+        "a1":  "1389105",
+        "a2":  "1632157",
+        "n1":  "JUMBOU-LABARTHETTE LEO",
+        "n2":  "LAPRUN RUBEN"
+    },
+    {
+        "id":  "2385582",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAMLV",
+        "dom":  "CANEJAN HBC",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "1377737",
+        "a2":  null,
+        "n1":  "MABED MAHFOUD",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595595",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGNXIL",
+        "dom":  "2 PAM",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595596",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGNXIM",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "37",
+        "se":  "27",
+        "a1":  "3692934",
+        "a2":  "2309313",
+        "n1":  "MARCOUX ENZO",
+        "n2":  "COUSIN BENJAMIN"
+    },
+    {
+        "id":  "2595597",
+        "date":  "2026-05-03T14:00:00+02:00",
+        "code":  "VAGNXIN",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "2122461",
+        "a2":  null,
+        "n1":  "PIERRE THIBAULT",
+        "n2":  null
+    }
+]

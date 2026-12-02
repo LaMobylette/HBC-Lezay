@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595721",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGNYTU",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "sd":  "27",
+        "se":  "41",
+        "a1":  "1621329",
+        "a2":  "130101",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "BRANENX MICHEL"
+    },
+    {
+        "id":  "2595722",
+        "date":  "2026-05-23T17:30:00+02:00",
+        "code":  "VAGNXNX",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "2538126",
+        "a2":  null,
+        "n1":  "CAILLAUD LOLA",
+        "n2":  null
+    },
+    {
+        "id":  "2595723",
+        "date":  "2026-05-23T13:30:00+02:00",
+        "code":  "VAGNXNY",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "49",
+        "se":  "33",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    }
+]

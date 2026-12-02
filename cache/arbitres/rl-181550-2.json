@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579301",
+        "date":  "2026-01-25T14:00:00+01:00",
+        "code":  "VAGMPAU",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "24",
+        "se":  "26",
+        "a1":  "2074095",
+        "a2":  "2513948",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "RONSSE LOUIS"
+    },
+    {
+        "id":  "2579302",
+        "date":  "2026-01-24T16:30:00+01:00",
+        "code":  "VAGMPAV",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "2291649",
+        "a2":  null,
+        "n1":  "TRICKER KERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2579303",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMPAW",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "28",
+        "se":  "24",
+        "a1":  "2353878",
+        "a2":  null,
+        "n1":  "RODRIGO LOAN",
+        "n2":  null
+    }
+]

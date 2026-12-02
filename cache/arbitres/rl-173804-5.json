@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453521",
+        "date":  "2025-10-18T17:00:00+02:00",
+        "code":  "VAGEMOO",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "35",
+        "se":  "22",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2453522",
+        "date":  "2025-10-18T17:00:00+02:00",
+        "code":  "VAGEMOP",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "ASSON SPORTS",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "1654040",
+        "a2":  "2087063",
+        "n1":  "GAURRAT BASTIEN",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2453523",
+        "date":  "2025-10-18T18:30:00+02:00",
+        "code":  "VAGEMOQ",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "3238495",
+        "a2":  "2279329",
+        "n1":  "MAIGNAN--FORET KAISU",
+        "n2":  "PAIGNAC-ZANCAN ANAE"
+    }
+]

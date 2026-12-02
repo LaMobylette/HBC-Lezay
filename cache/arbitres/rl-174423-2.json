@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466176",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGFGUR",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "18",
+        "se":  "44",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2466177",
+        "date":  "2025-10-04T18:00:00+02:00",
+        "code":  "VAGFGUS",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "1631170",
+        "a2":  null,
+        "n1":  "MAROLLEAU ISAAC",
+        "n2":  null
+    },
+    {
+        "id":  "2466178",
+        "date":  "2025-10-04T15:00:00+02:00",
+        "code":  "VAGFGUT",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    }
+]

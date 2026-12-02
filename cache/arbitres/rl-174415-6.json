@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466128",
+        "date":  "2025-11-16T16:00:00+01:00",
+        "code":  "VAGFGSQ",
+        "dom":  "COGNAC ALJO",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    },
+    {
+        "id":  "2466129",
+        "date":  "2025-11-15T17:00:00+01:00",
+        "code":  "VAGFGSR",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2466130",
+        "date":  "2025-11-29T14:00:00+01:00",
+        "code":  "VAGJIEZ",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "41",
+        "se":  "34",
+        "a1":  "300612",
+        "a2":  null,
+        "n1":  "BOUHOURS CLEMENT",
+        "n2":  null
+    }
+]

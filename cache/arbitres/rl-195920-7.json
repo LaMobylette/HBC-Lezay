@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720377",
+        "date":  "2026-11-22T15:45:00+01:00",
+        "code":  "WAHBDAX",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "sd":  "38",
+        "se":  "15",
+        "a1":  "1400275",
+        "a2":  null,
+        "n1":  "LESBOYRIES NOAH",
+        "n2":  null
+    },
+    {
+        "id":  "2720378",
+        "date":  "2026-11-22T16:00:00+01:00",
+        "code":  "WAGWIXH",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "sd":  "37",
+        "se":  "32",
+        "a1":  "1867415",
+        "a2":  "1841878",
+        "n1":  "HEGUY REMI",
+        "n2":  "LANGLAIS-LAVEAU GORKA"
+    },
+    {
+        "id":  "2720379",
+        "date":  "2026-11-21T18:00:00+01:00",
+        "code":  "WAGWIXI",
+        "dom":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "ext":  "US TYROSSE 2",
+        "sd":  "41",
+        "se":  "15",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

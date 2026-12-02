@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579415",
+        "date":  "2026-05-23T16:00:00+02:00",
+        "code":  "VAGMPFE",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "45",
+        "se":  "33",
+        "a1":  "2917355",
+        "a2":  "2165276",
+        "n1":  "LAVILLE LUCIE",
+        "n2":  "SAUBUSSE MELINE"
+    },
+    {
+        "id":  "2579416",
+        "date":  "2026-05-23T16:00:00+02:00",
+        "code":  "VAGMPFF",
+        "dom":  "ENT. -18 F OBJAT/MEYSSAC",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "35",
+        "se":  "42",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579417",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGMPFG",
+        "dom":  "-18F ENTENTE COULOUNIEIX CHAMIERS HB 1/AUBEROCHE ISLE MANOIRE HBC 1/JEUNESSE SPORTIVE ASTERIENNE HB1",
+        "ext":  "ENT. -18 F COEUR DE CORREZE (EGLETONS/TULLE)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "747931",
+        "a2":  null,
+        "n1":  "GREBIL ALAIN",
+        "n2":  null
+    }
+]

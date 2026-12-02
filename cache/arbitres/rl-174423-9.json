@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466197",
+        "date":  "2026-01-10T16:00:00+01:00",
+        "code":  "VAGKYMO",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "19",
+        "se":  "33",
+        "a1":  "2950783",
+        "a2":  null,
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  null
+    },
+    {
+        "id":  "2466198",
+        "date":  "2025-12-13T16:00:00+01:00",
+        "code":  "VAGFGVN",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "300612",
+        "a2":  null,
+        "n1":  "BOUHOURS CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2466199",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGFGVO",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    }
+]

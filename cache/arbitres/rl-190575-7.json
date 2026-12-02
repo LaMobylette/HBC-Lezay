@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643297",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRUKA",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "385844",
+        "a2":  "289794",
+        "n1":  "BALLINI DORIAN",
+        "n2":  "RAVAUD KEVIN"
+    },
+    {
+        "id":  "2643298",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGXKZI",
+        "dom":  "MERIGNAC GIRONDE HANDBALL 2",
+        "ext":  "COTE BASQUE HANDBALL (N3F)",
+        "sd":  "22",
+        "se":  "23",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2643299",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRUKC",
+        "dom":  "STADE MONTOIS",
+        "ext":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2643300",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAGRUKD",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    },
+    {
+        "id":  "2643301",
+        "date":  "2026-11-14T18:30:00+01:00",
+        "code":  "WAGRUKE",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "ST LOUBES HB 2",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2643302",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGRUKF",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "34",
+        "se":  "26",
+        "a1":  "401852",
+        "a2":  "281022",
+        "n1":  "BRUNE--BARGUES THEO",
+        "n2":  "PHOMMACHANH DAVID"
+    }
+]

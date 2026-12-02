@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386735",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGAOEE",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "22",
+        "se":  "28",
+        "a1":  "303638",
+        "a2":  "358613",
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  "KELESS MAREKS"
+    },
+    {
+        "id":  "2386736",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGAOEF",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "18",
+        "se":  "26",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386737",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGAOEG",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "36",
+        "se":  "23",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386739",
+        "date":  "2026-04-25T18:45:00+02:00",
+        "code":  "VAGAOEI",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2386740",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGAOEJ",
+        "dom":  "BIARD HBC 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "42",
+        "se":  "19",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    }
+]

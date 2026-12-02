@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579319",
+        "date":  "2026-04-25T16:30:00+02:00",
+        "code":  "VAGMPBM",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2579320",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGPLLO",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "sd":  "26",
+        "se":  "40",
+        "a1":  "2745579",
+        "a2":  "3267847",
+        "n1":  "LAVIALLE TEA",
+        "n2":  "GHORRA MAYA"
+    },
+    {
+        "id":  "2579321",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGMPBO",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "2539235",
+        "a2":  "2087063",
+        "n1":  "HORGUE-CARRERE MAXIME",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    }
+]

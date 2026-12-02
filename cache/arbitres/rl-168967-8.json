@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386531",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGANWI",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2386532",
+        "date":  "2026-02-14T19:00:00+01:00",
+        "code":  "VAGKIBX",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "39",
+        "se":  "24",
+        "a1":  "218868",
+        "a2":  null,
+        "n1":  "LANGENBACH GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2386533",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGANWK",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "22",
+        "se":  "30",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386534",
+        "date":  "2025-11-30T14:00:00+01:00",
+        "code":  "VAGANWL",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "218432",
+        "a2":  "218453",
+        "n1":  "PASQUET BRIAN",
+        "n2":  "FILLOUX CORENTIN"
+    },
+    {
+        "id":  "2386536",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGANWN",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "38",
+        "se":  "25",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    }
+]

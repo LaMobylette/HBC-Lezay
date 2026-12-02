@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385679",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGAMPO",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2385680",
+        "date":  "2026-04-25T21:10:00+02:00",
+        "code":  "VAGAMPP",
+        "dom":  "CANEJAN HBC",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "16",
+        "se":  "19",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2385681",
+        "date":  "2026-04-26T16:15:00+02:00",
+        "code":  "VAGAMPQ",
+        "dom":  "LESCAR HB",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "24",
+        "se":  "23",
+        "a1":  "135134",
+        "a2":  "1106212",
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  "LAMARQUE JEAN-LAURENT"
+    },
+    {
+        "id":  "2385682",
+        "date":  "2026-04-25T20:45:00+02:00",
+        "code":  "VAGAMPR",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "BORDES SPORTS 2",
+        "sd":  "26",
+        "se":  "19",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    }
+]

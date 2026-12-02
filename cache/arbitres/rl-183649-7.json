@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595559",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGOVCV",
+        "dom":  "PE2M HB",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "22",
+        "se":  "53",
+        "a1":  "2745579",
+        "a2":  "3267847",
+        "n1":  "LAVIALLE TEA",
+        "n2":  "GHORRA MAYA"
+    },
+    {
+        "id":  "2595560",
+        "date":  "2026-03-29T14:00:00+02:00",
+        "code":  "VAGNXHC",
+        "dom":  "HBC OLORON",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  null,
+        "a2":  "2367808",
+        "n1":  null,
+        "n2":  "SOUBIE LILLIA"
+    },
+    {
+        "id":  "2595561",
+        "date":  "2026-03-28T18:45:00+01:00",
+        "code":  "VAGOAZJ",
+        "dom":  "AL AGEN HB",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "30",
+        "se":  "17",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    }
+]

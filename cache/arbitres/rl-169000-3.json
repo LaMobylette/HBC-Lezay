@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385709",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAMQS",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2385710",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAMQT",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "2510488",
+        "a2":  null,
+        "n1":  "ZABALETA CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385712",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAMQV",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "737741",
+        "a2":  null,
+        "n1":  "BRUNET ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2385713",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAMQW",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    },
+    {
+        "id":  "2385714",
+        "date":  "2025-09-27T20:00:00+02:00",
+        "code":  "VAGAMQX",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "18",
+        "se":  "21",
+        "a1":  "358613",
+        "a2":  "304019",
+        "n1":  "KELESS MAREKS",
+        "n2":  "CHEDOZEAU THIERRY"
+    }
+]

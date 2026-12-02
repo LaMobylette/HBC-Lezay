@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388624",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGAQZB",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "LESCAR HB",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "2913505",
+        "a2":  null,
+        "n1":  "BENHEBRI KHALIL",
+        "n2":  null
+    },
+    {
+        "id":  "2388625",
+        "date":  "2025-12-14T11:00:00+01:00",
+        "code":  "VAGAQZC",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "26",
+        "se":  "41",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    },
+    {
+        "id":  "2388626",
+        "date":  "2025-12-13T16:30:00+01:00",
+        "code":  "VAGAQZD",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "2087063",
+        "a2":  "1654040",
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  "GAURRAT BASTIEN"
+    },
+    {
+        "id":  "2388627",
+        "date":  "2025-12-14T14:15:00+01:00",
+        "code":  "VAGAQZE",
+        "dom":  "ASSON SPORTS",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "41",
+        "se":  "25",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    }
+]

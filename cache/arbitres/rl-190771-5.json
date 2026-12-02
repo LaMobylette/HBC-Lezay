@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647550",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGXZRP",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "sd":  "41",
+        "se":  "29",
+        "a1":  "3123346",
+        "a2":  "2576979",
+        "n1":  "DUJARDIN ROMANE",
+        "n2":  "PIQUEREZ LOUISE"
+    },
+    {
+        "id":  "2647551",
+        "date":  "2026-11-01T14:00:00+01:00",
+        "code":  "WAGYGFD",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "TERRE MARITIME HANDBALL (HNR M)",
+        "sd":  "32",
+        "se":  "20",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647552",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGSASU",
+        "dom":  "NIORT HB SOUCHEEN 3",
+        "ext":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647553",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGSASV",
+        "dom":  "AS LA SOUTERRAINE HANDBALL",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "35",
+        "se":  "37",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2647555",
+        "date":  "2026-10-31T20:00:00+01:00",
+        "code":  "WAGSASX",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    }
+]

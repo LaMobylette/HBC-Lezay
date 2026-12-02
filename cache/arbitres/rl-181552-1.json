@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579268",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGMOZM",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ASSON SPORTS",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    },
+    {
+        "id":  "2579269",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMOZN",
+        "dom":  "ENTENTE PERIGOURDINE (U17 M)",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "3336969",
+        "a2":  "2353200",
+        "n1":  "LABROT CLARA",
+        "n2":  "GOUDONNET BAPTISTE"
+    },
+    {
+        "id":  "2579270",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGMOZO",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "26",
+        "se":  "18",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    }
+]

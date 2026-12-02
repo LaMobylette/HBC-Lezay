@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720419",
+        "date":  "2026-09-26T16:00:00+02:00",
+        "code":  "WAGWIYW",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    },
+    {
+        "id":  "2720420",
+        "date":  "2026-09-27T14:00:00+02:00",
+        "code":  "WAGWIYX",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "PE2M HB",
+        "sd":  "49",
+        "se":  "12",
+        "a1":  "1652890",
+        "a2":  null,
+        "n1":  "LOPEZ PACO",
+        "n2":  null
+    },
+    {
+        "id":  "2720421",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGWIYY",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "26",
+        "se":  "32",
+        "a1":  "3806623",
+        "a2":  "3170521",
+        "n1":  "GENTHIER BITONE NATHAN",
+        "n2":  "PATRIER REMI"
+    }
+]

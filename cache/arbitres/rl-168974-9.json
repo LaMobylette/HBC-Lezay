@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388672",
+        "date":  "2025-11-30T16:00:00+01:00",
+        "code":  "VAGARAX",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "2074095",
+        "a2":  "2513948",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "RONSSE LOUIS"
+    },
+    {
+        "id":  "2388673",
+        "date":  "2025-11-30T14:00:00+01:00",
+        "code":  "VAGARAY",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "ST LOUBES HB",
+        "sd":  "27",
+        "se":  "36",
+        "a1":  "2577218",
+        "a2":  "2275911",
+        "n1":  "BREGEON GABIN",
+        "n2":  "BOIS SIMON"
+    },
+    {
+        "id":  "2388674",
+        "date":  "2025-11-29T18:00:00+01:00",
+        "code":  "VAGARAZ",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "38",
+        "se":  "31",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    },
+    {
+        "id":  "2388675",
+        "date":  "2025-11-29T16:30:00+01:00",
+        "code":  "VAGARBA",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "24",
+        "se":  "23",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643618",
+        "date":  "2026-11-07T16:30:00+01:00",
+        "code":  "WAGRUWN",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2643619",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAGRUWO",
+        "dom":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "ext":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2643620",
+        "date":  "2026-11-07T16:00:00+01:00",
+        "code":  "WAGUFAE",
+        "dom":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2643621",
+        "date":  "2026-11-07T17:00:00+01:00",
+        "code":  "WAHAFNU",
+        "dom":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "ext":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

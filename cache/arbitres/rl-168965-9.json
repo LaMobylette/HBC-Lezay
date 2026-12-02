@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386273",
+        "date":  "2025-12-06T19:15:00+01:00",
+        "code":  "VAGANMK",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "2757839",
+        "a2":  "2927985",
+        "n1":  "LARRAMENDY EMMA",
+        "n2":  "LARRODE MARIE"
+    },
+    {
+        "id":  "2386274",
+        "date":  "2025-12-06T20:00:00+01:00",
+        "code":  "VAGANML",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "25",
+        "se":  "21",
+        "a1":  "2266944",
+        "a2":  null,
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2386275",
+        "date":  "2025-12-07T16:30:00+01:00",
+        "code":  "VAGANMM",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "35",
+        "se":  "41",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386277",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGANMO",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "40",
+        "se":  "14",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2386278",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGANMP",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "34",
+        "se":  "14",
+        "a1":  "1797164",
+        "a2":  null,
+        "n1":  "LAMOURET THEO",
+        "n2":  null
+    }
+]

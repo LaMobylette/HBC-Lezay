@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595778",
+        "date":  "2026-04-04T16:00:00+02:00",
+        "code":  "VAGPFMG",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "2540652",
+        "a2":  "2516704",
+        "n1":  "SARRAZIN NATHAEL",
+        "n2":  "PETYT LEANDRE"
+    },
+    {
+        "id":  "2595779",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGPPBH",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC 2 (U17 M)",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "41",
+        "se":  "22",
+        "a1":  "297492",
+        "a2":  null,
+        "n1":  "LIVERT CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2595780",
+        "date":  "2026-05-02T16:45:00+02:00",
+        "code":  "VAGNXQD",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "2102341",
+        "a2":  null,
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  null
+    }
+]

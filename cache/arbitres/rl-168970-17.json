@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386981",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGPAWR",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386982",
+        "date":  "2026-04-11T21:00:00+02:00",
+        "code":  "VAGOTPJ",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "1201529",
+        "a2":  null,
+        "n1":  "DUCHENE VALENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386983",
+        "date":  "2026-03-14T20:30:00+01:00",
+        "code":  "VAGAONS",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "42",
+        "se":  "31",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386984",
+        "date":  "2026-03-15T16:00:00+01:00",
+        "code":  "VAGAONT",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386985",
+        "date":  "2026-03-14T20:00:00+01:00",
+        "code":  "VAGOZUY",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "40",
+        "se":  "17",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    }
+]

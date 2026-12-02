@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385325",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGAMBY",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "1596883",
+        "a2":  "1387129",
+        "n1":  "CAZALA-CROUTZET NAHIA",
+        "n2":  "VERGELY CLARA"
+    },
+    {
+        "id":  "2385326",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAMBZ",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "28",
+        "se":  "42",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385327",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGAMCA",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "1306697",
+        "a2":  "2066572",
+        "n1":  "LECOQ SARAH",
+        "n2":  "SIMIER MANON"
+    },
+    {
+        "id":  "2385328",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMCB",
+        "dom":  "CANEJAN HBC",
+        "ext":  "HBC OLORON",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385329",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAMCC",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385330",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGAMCD",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    }
+]

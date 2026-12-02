@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647424",
+        "date":  "2026-11-07T20:00:00+01:00",
+        "code":  "WAGSANW",
+        "dom":  "ASPOM BEGLES HB 3",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "45",
+        "se":  "31",
+        "a1":  "1653452",
+        "a2":  null,
+        "n1":  "AUTIER RAFAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647425",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSANX",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "40",
+        "se":  "38",
+        "a1":  "318953",
+        "a2":  null,
+        "n1":  "FOURQUET ELODIE",
+        "n2":  null
+    },
+    {
+        "id":  "2647426",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSANY",
+        "dom":  "PE2M HB",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "sd":  "43",
+        "se":  "37",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647427",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSANZ",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647428",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGSAOA",
+        "dom":  "VILLEBOIS",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "33",
+        "se":  "23",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388648",
+        "date":  "2025-09-27T15:00:00+02:00",
+        "code":  "VAGAQZZ",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "ST LOUBES HB",
+        "sd":  "33",
+        "se":  "44",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2388649",
+        "date":  "2025-09-27T18:00:00+02:00",
+        "code":  "VAGARAA",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "41",
+        "se":  "38",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    },
+    {
+        "id":  "2388650",
+        "date":  "2025-09-27T15:00:00+02:00",
+        "code":  "VAGARAB",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "23",
+        "se":  "28",
+        "a1":  "3357919",
+        "a2":  "2350111",
+        "n1":  "GAUTIER ORIANE",
+        "n2":  "DUBOIS LOU"
+    },
+    {
+        "id":  "2388651",
+        "date":  "2025-09-27T18:30:00+02:00",
+        "code":  "VAGARAC",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "28",
+        "se":  "37",
+        "a1":  "2062938",
+        "a2":  "2930871",
+        "n1":  "ARDOIN GABIN",
+        "n2":  "GERMAIN JULES"
+    }
+]

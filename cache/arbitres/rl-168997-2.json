@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385835",
+        "date":  "2025-09-21T14:00:00+02:00",
+        "code":  "VAGAMVO",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "25",
+        "se":  "34",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2385836",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAMVP",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "25",
+        "se":  "28",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385837",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAMVQ",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "AL AGEN HB",
+        "sd":  "30",
+        "se":  "38",
+        "a1":  "663415",
+        "a2":  "130100",
+        "n1":  "MORVAN THIERRY",
+        "n2":  "BERTRAND SYLVAIN"
+    },
+    {
+        "id":  "2385838",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMVR",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2385839",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMVS",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2385840",
+        "date":  "2025-09-21T14:00:00+02:00",
+        "code":  "VAGAMVT",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "549157",
+        "a2":  "671061",
+        "n1":  "BUENO ELSA",
+        "n2":  "CAZENAVE CHARLENE"
+    }
+]

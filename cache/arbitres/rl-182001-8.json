@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580014",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGMQCL",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "AS URRUNARRAK 2",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "1621329",
+        "a2":  "1659016",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "MESSELOT DORIAN"
+    },
+    {
+        "id":  "2580015",
+        "date":  "2026-04-25T18:30:00+02:00",
+        "code":  "VAGMQCM",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN",
+        "sd":  "48",
+        "se":  "37",
+        "a1":  "2918041",
+        "a2":  "2510189",
+        "n1":  "ARRIBOT--GUTIERREZ NOAH",
+        "n2":  "CAZENAVE ADRIEN"
+    },
+    {
+        "id":  "2580016",
+        "date":  "2026-04-25T17:00:00+02:00",
+        "code":  "VAGMQCN",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

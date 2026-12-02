@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579277",
+        "date":  "2026-02-28T16:00:00+01:00",
+        "code":  "VAGMOZV",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    },
+    {
+        "id":  "2579278",
+        "date":  "2026-04-18T16:30:00+02:00",
+        "code":  "VAGOHDX",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "1653452",
+        "a2":  "2055020",
+        "n1":  "AUTIER RAFAEL",
+        "n2":  "GRGA MATEO"
+    },
+    {
+        "id":  "2579279",
+        "date":  "2026-02-28T17:00:00+01:00",
+        "code":  "VAGMOZX",
+        "dom":  "ASSON SPORTS",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    }
+]

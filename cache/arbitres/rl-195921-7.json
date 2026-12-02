@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720407",
+        "date":  "2026-11-21T16:00:00+01:00",
+        "code":  "WAGWIYK",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "46",
+        "se":  "25",
+        "a1":  "1172857",
+        "a2":  "2746372",
+        "n1":  "CARRE ANAELE",
+        "n2":  "GOULARD MAELE"
+    },
+    {
+        "id":  "2720408",
+        "date":  "2026-11-21T17:45:00+01:00",
+        "code":  "WAHAFNT",
+        "dom":  "LEOGNAN - TALENCE (U17F)",
+        "ext":  "AL AGEN HB",
+        "sd":  "30",
+        "se":  "45",
+        "a1":  "3354340",
+        "a2":  "3365292",
+        "n1":  "TZVETKOVITCH LUKA",
+        "n2":  "CHASSAGNE MARIUS"
+    },
+    {
+        "id":  "2720409",
+        "date":  "2026-11-21T16:30:00+01:00",
+        "code":  "WAHBDAY",
+        "dom":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "ext":  "ST LOUBES HB",
+        "sd":  "28",
+        "se":  "22",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

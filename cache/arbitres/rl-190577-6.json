@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643423",
+        "date":  "2026-11-07T19:00:00+01:00",
+        "code":  "WAGRUOW",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "BIARD HBC",
+        "sd":  "27",
+        "se":  "36",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2643424",
+        "date":  "2026-11-07T21:00:00+01:00",
+        "code":  "WAGRUOX",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "COGNAC ALJO",
+        "sd":  "32",
+        "se":  "38",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2643425",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGRUOY",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "ENTENTE TERRITOIRE PRAHECQ (N3F)",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "1338473",
+        "a2":  "2292985",
+        "n1":  "FERRANDON MATHIS",
+        "n2":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO"
+    },
+    {
+        "id":  "2643426",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRUOZ",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "2792063",
+        "a2":  "1903774",
+        "n1":  "MUHLEMATTER MATTHIEU",
+        "n2":  "ARTAUD ALEXANDRE"
+    },
+    {
+        "id":  "2643427",
+        "date":  "2026-11-07T18:30:00+01:00",
+        "code":  "WAGRUPA",
+        "dom":  "ENTENTE PHENIX BERGERACOIS - LA FORCE (N3F)",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2643428",
+        "date":  "2026-11-07T20:30:00+01:00",
+        "code":  "WAGRUPB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    }
+]

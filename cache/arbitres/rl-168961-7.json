@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385469",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGAMHM",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385470",
+        "date":  "2026-02-15T16:00:00+01:00",
+        "code":  "VAGHPEX",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385471",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGAMHO",
+        "dom":  "BIARD HBC",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "300515",
+        "a2":  "300519",
+        "n1":  "BRAUD ROMAIN",
+        "n2":  "LEMBERT GEOFFROY"
+    },
+    {
+        "id":  "2385472",
+        "date":  "2025-11-22T20:30:00+01:00",
+        "code":  "VAGGDZI",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "PANA LOISIRS",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "825637",
+        "a2":  "737741",
+        "n1":  "BARBEAU AXEL",
+        "n2":  "BRUNET ARTHUR"
+    },
+    {
+        "id":  "2385473",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGAMHQ",
+        "dom":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385474",
+        "date":  "2025-11-23T16:00:00+01:00",
+        "code":  "VAGAMHR",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "31",
+        "se":  "39",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    }
+]

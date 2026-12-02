@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579340",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGMPCH",
+        "dom":  "2 PAM TQ ELITE U17 M",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "2772121",
+        "a2":  null,
+        "n1":  "FRESNEL TYNAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2579341",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGMPCI",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17 M)",
+        "sd":  "35",
+        "se":  "41",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    },
+    {
+        "id":  "2579342",
+        "date":  "2026-03-14T15:45:00+01:00",
+        "code":  "VAGOWAG",
+        "dom":  "ENTENTE ISLE / ABC HAND 87 TQ ELITE U17 M",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "2141595",
+        "a2":  "2133057",
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  "OXOBY JULES"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386105",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANFY",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "2107974",
+        "a2":  "1019221",
+        "n1":  "GOURIER ELSA",
+        "n2":  "BABINOT LOUANE"
+    },
+    {
+        "id":  "2386106",
+        "date":  "2025-11-01T19:00:00+01:00",
+        "code":  "VAGHBMV",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "40",
+        "se":  "34",
+        "a1":  "663415",
+        "a2":  "130100",
+        "n1":  "MORVAN THIERRY",
+        "n2":  "BERTRAND SYLVAIN"
+    },
+    {
+        "id":  "2386107",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGANGA",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "358613",
+        "a2":  "304019",
+        "n1":  "KELESS MAREKS",
+        "n2":  "CHEDOZEAU THIERRY"
+    },
+    {
+        "id":  "2386108",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANGB",
+        "dom":  "HBC LEZAY",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "300232",
+        "a2":  "298862",
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  "NGOME JEAN"
+    },
+    {
+        "id":  "2386109",
+        "date":  "2025-09-28T15:00:00+02:00",
+        "code":  "VAGCSSL",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "39",
+        "se":  "32",
+        "a1":  "379934",
+        "a2":  null,
+        "n1":  "MARCINIAK ANTOINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386110",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANGD",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    }
+]

@@ -1,0 +1,28 @@
+﻿[
+    {
+        "id":  "2580089",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMQFI",
+        "dom":  "CONV. -18 M 2 PA (PANA)",
+        "ext":  "RT ENT. CHAURAY LC",
+        "sd":  "38",
+        "se":  "32",
+        "a1":  "2483192",
+        "a2":  null,
+        "n1":  "BOUCHON ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2580090",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMQFJ",
+        "dom":  "THOUARS",
+        "ext":  "MIGNALOUX BEAUVOIR 1",
+        "sd":  "35",
+        "se":  "38",
+        "a1":  "2152307",
+        "a2":  "2352022",
+        "n1":  "TEXIER PAVEL",
+        "n2":  "HAYE JULES"
+    }
+]

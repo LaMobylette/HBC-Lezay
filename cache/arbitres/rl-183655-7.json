@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595712",
+        "date":  "2026-03-29T16:00:00+02:00",
+        "code":  "VAGNXNN",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "32",
+        "se":  "33",
+        "a1":  "2502225",
+        "a2":  "2522520",
+        "n1":  "GUY VALENTIN",
+        "n2":  "CHALOT GASPARD"
+    },
+    {
+        "id":  "2595713",
+        "date":  "2026-03-28T14:00:00+01:00",
+        "code":  "VAGNXNO",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2595714",
+        "date":  "2026-04-04T18:30:00+02:00",
+        "code":  "VAGOHHW",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "39",
+        "se":  "36",
+        "a1":  "130100",
+        "a2":  "740511",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "AMELAINE FABRICE"
+    }
+]

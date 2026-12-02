@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453536",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGEMPD",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "29",
+        "se":  "37",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2453537",
+        "date":  "2025-12-13T18:30:00+01:00",
+        "code":  "VAGEMPE",
+        "dom":  "ASSON SPORTS",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2453538",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGEMPF",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    }
+]

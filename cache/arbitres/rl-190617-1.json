@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647659",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSAWX",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "1595286",
+        "a2":  null,
+        "n1":  "DATIN THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647660",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGSAWY",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "20",
+        "se":  "25",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    },
+    {
+        "id":  "2647661",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSAWZ",
+        "dom":  "PE2M HB",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "33",
+        "se":  "17",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2647662",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSAXA",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2647663",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGSAXB",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "18",
+        "se":  "25",
+        "a1":  "1389105",
+        "a2":  null,
+        "n1":  "JUMBOU--LABARTHETTE LEO",
+        "n2":  null
+    }
+]

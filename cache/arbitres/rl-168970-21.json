@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387005",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGAOOO",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387006",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGPVZI",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "26",
+        "se":  "20",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2387008",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGAOOR",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "671061",
+        "a2":  null,
+        "n1":  "CAZENAVE CHARLENE",
+        "n2":  null
+    },
+    {
+        "id":  "2387009",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAOOS",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "56",
+        "se":  "35",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387010",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGAOOT",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

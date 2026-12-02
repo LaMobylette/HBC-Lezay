@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386490",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGANUT",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "45",
+        "se":  "30",
+        "a1":  "2278823",
+        "a2":  null,
+        "n1":  "GAILLARD CHLOE",
+        "n2":  null
+    },
+    {
+        "id":  "2386491",
+        "date":  "2025-09-14T14:00:00+02:00",
+        "code":  "VAGANUU",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "29",
+        "se":  "15",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386493",
+        "date":  "2025-09-13T20:30:00+02:00",
+        "code":  "VAGANUW",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "31",
+        "se":  "20",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386494",
+        "date":  "2025-09-13T17:30:00+02:00",
+        "code":  "VAGANUX",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    }
+]

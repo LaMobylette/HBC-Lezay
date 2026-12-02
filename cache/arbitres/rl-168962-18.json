@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385667",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGAMPC",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "220120",
+        "a2":  "581167",
+        "n1":  "VIGNAUD ARTHUR",
+        "n2":  "MILLET PIERRICK"
+    },
+    {
+        "id":  "2385668",
+        "date":  "2026-03-21T18:00:00+01:00",
+        "code":  "VAGAMPD",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "CANEJAN HBC",
+        "sd":  "26",
+        "se":  "19",
+        "a1":  "318953",
+        "a2":  "134945",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "MUZICA MARINE"
+    },
+    {
+        "id":  "2385669",
+        "date":  "2026-03-21T21:30:00+01:00",
+        "code":  "VAGAMPE",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "ext":  "PE2M HB",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "432395",
+        "a2":  null,
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2385670",
+        "date":  "2026-03-21T18:30:00+01:00",
+        "code":  "VAGAMPF",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "28",
+        "se":  "19",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    }
+]

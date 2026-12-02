@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648090",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGSBNM",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "32",
+        "se":  "19",
+        "a1":  "1401945",
+        "a2":  null,
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  null
+    },
+    {
+        "id":  "2648091",
+        "date":  "2026-11-14T20:45:00+01:00",
+        "code":  "WAGSBNN",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "28",
+        "se":  "22",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2648092",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAHAPAP",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "23",
+        "se":  "35",
+        "a1":  "1365434",
+        "a2":  null,
+        "n1":  "DERES TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2648093",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSBNP",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2648094",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAHATTL",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "20",
+        "se":  "24",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    }
+]

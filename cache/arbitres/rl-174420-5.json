@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466005",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGFGNX",
+        "dom":  "HBC OLORON",
+        "ext":  "MIOS BASSIN ARCACHON (U17F)",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "2262003",
+        "a2":  "2291122",
+        "n1":  "CLAVERIE CLEMENT",
+        "n2":  "BOUIN MATHIS"
+    },
+    {
+        "id":  "2466006",
+        "date":  "2025-11-08T16:15:00+01:00",
+        "code":  "VAGFGNY",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2466007",
+        "date":  "2025-11-08T16:30:00+01:00",
+        "code":  "VAGFGNZ",
+        "dom":  "COTE BASQUE HANDBALL (U17 F)",
+        "ext":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "sd":  "32",
+        "se":  "20",
+        "a1":  "1628550",
+        "a2":  "1672148",
+        "n1":  "AROTCARENA NAIA",
+        "n2":  "LACABE IDOIA"
+    }
+]

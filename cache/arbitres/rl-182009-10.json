@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579445",
+        "date":  "2026-05-24T14:00:00+02:00",
+        "code":  "VAGQCCG",
+        "dom":  "BRUGES 33 HANDBALL 1",
+        "ext":  "OLERON U18F",
+        "sd":  "41",
+        "se":  "30",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2579446",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGMPGJ",
+        "dom":  "HANDBALL MOTHAIS",
+        "ext":  "AUNIS 2",
+        "sd":  "21",
+        "se":  "21",
+        "a1":  "2098353",
+        "a2":  null,
+        "n1":  "BRARD CHRISTOPHE",
+        "n2":  null
+    },
+    {
+        "id":  "2579447",
+        "date":  "2026-05-23T15:00:00+02:00",
+        "code":  "VAGMPGK",
+        "dom":  "ACH",
+        "ext":  "RUFFEC",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "1331027",
+        "a2":  null,
+        "n1":  "DOUGAL KYLIAN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388616",
+        "date":  "2025-11-29T18:00:00+01:00",
+        "code":  "VAGAQYT",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "22",
+        "se":  "29",
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    },
+    {
+        "id":  "2388617",
+        "date":  "2025-11-29T18:45:00+01:00",
+        "code":  "VAGAQYU",
+        "dom":  "ASSON SPORTS",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "34",
+        "se":  "21",
+        "a1":  "2925670",
+        "a2":  "1855307",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "MICQ-JOUANDE AMAIA"
+    },
+    {
+        "id":  "2388618",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAQYV",
+        "dom":  "LESCAR HB",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2388619",
+        "date":  "2025-11-29T17:30:00+01:00",
+        "code":  "VAGAQYW",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "27",
+        "se":  "48",
+        "a1":  "1866073",
+        "a2":  "2105670",
+        "n1":  "GOUBY LOUIS",
+        "n2":  "VERGELY LOUIS"
+    }
+]

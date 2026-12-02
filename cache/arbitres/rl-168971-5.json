@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387041",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGGNXC",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "PE2M HB",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "358613",
+        "a2":  "304019",
+        "n1":  "KELESS MAREKS",
+        "n2":  "CHEDOZEAU THIERRY"
+    },
+    {
+        "id":  "2387042",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGGPEJ",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387043",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGAOQA",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "39",
+        "se":  "20",
+        "a1":  "1143260",
+        "a2":  null,
+        "n1":  "COBBAUT KIM",
+        "n2":  null
+    },
+    {
+        "id":  "2387044",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOQB",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "128068",
+        "a2":  null,
+        "n1":  "CHINZI AURELIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387046",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOQD",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "39",
+        "se":  "31",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    }
+]

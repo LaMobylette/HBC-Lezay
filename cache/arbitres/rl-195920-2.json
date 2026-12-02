@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720362",
+        "date":  "2026-10-03T17:15:00+02:00",
+        "code":  "WAGWPOW",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "13",
+        "se":  "42",
+        "a1":  "2337550",
+        "a2":  "3413935",
+        "n1":  "DEROO GAUTHIER",
+        "n2":  "DUPUY JULES"
+    },
+    {
+        "id":  "2720363",
+        "date":  "2026-10-03T16:30:00+02:00",
+        "code":  "WAGWIWS",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "ext":  "SAINT PEE UNION CLUB",
+        "sd":  "27",
+        "se":  "41",
+        "a1":  "1827324",
+        "a2":  "3238495",
+        "n1":  "GAUBE ROMAIN",
+        "n2":  "MAIGNAN--FORET KAISU"
+    },
+    {
+        "id":  "2720364",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGWIWT",
+        "dom":  "US TYROSSE 2",
+        "ext":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "sd":  "28",
+        "se":  "51",
+        "a1":  "2996289",
+        "a2":  "2317290",
+        "n1":  "ISO AURELIEN",
+        "n2":  "PORET MAXENCE"
+    }
+]

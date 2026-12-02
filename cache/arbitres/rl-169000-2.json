@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385703",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAMQM",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2385705",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMQO",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "22",
+        "se":  "23",
+        "a1":  "2107974",
+        "a2":  "1019221",
+        "n1":  "GOURIER ELSA",
+        "n2":  "BABINOT LOUANE"
+    },
+    {
+        "id":  "2385706",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMQP",
+        "dom":  "BIARD HBC",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2385707",
+        "date":  "2025-09-20T21:00:00+02:00",
+        "code":  "VAGAMQQ",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  "217755",
+        "a2":  null,
+        "n1":  "CHATAURET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385708",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAMQR",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "18",
+        "se":  "30",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    }
+]

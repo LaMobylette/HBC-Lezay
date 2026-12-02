@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466209",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGFGVY",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "HB EULALIEN",
+        "sd":  "28",
+        "se":  "40",
+        "a1":  "3146668",
+        "a2":  null,
+        "n1":  "MERILHOU--LE HENAND MALO",
+        "n2":  null
+    },
+    {
+        "id":  "2466210",
+        "date":  "2025-11-30T14:00:00+01:00",
+        "code":  "VAGIHPF",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "2 PAM",
+        "sd":  "40",
+        "se":  "21",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2466211",
+        "date":  "2025-10-11T16:00:00+02:00",
+        "code":  "VAGFGWA",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "2102341",
+        "a2":  "2602280",
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  "DINESH VASANTHALAL MATHUSH"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466125",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGFGSN",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "2950783",
+        "a2":  "2103201",
+        "n1":  "AUDIDIER MATHIS",
+        "n2":  "DEPARIS HUGO"
+    },
+    {
+        "id":  "2466126",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGFGSO",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "24",
+        "se":  "41",
+        "a1":  "2141595",
+        "a2":  null,
+        "n1":  "CHAUDEL LUCAS",
+        "n2":  null
+    },
+    {
+        "id":  "2466127",
+        "date":  "2025-11-08T15:00:00+01:00",
+        "code":  "VAGJIUL",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "COGNAC ALJO",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    }
+]

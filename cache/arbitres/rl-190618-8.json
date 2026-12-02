@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647832",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAHAPAQ",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "30",
+        "se":  "31",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2647833",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSBDP",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647834",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAHBMLD",
+        "dom":  "AL AGEN HB",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    },
+    {
+        "id":  "2647835",
+        "date":  "2026-11-29T15:30:00+01:00",
+        "code":  "WAGSBDR",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "45",
+        "se":  "34",
+        "a1":  "2074095",
+        "a2":  null,
+        "n1":  "CORFEC ARYEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647837",
+        "date":  "2026-11-28T20:30:00+01:00",
+        "code":  "WAGSBDT",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "21",
+        "se":  "22",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    }
+]

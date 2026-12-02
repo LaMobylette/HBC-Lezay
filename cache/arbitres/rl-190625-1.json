@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645865",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGRYFV",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    },
+    {
+        "id":  "2645866",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRYFW",
+        "dom":  "BIARD HBC 2",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "39",
+        "se":  "32",
+        "a1":  "300232",
+        "a2":  "298862",
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  "NGOME JEAN"
+    },
+    {
+        "id":  "2645867",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGRYFX",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "32",
+        "se":  "26",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2645868",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRYFY",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "975408",
+        "a2":  "304055",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "ROUDAVITCH REMY"
+    },
+    {
+        "id":  "2645869",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRYFZ",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    },
+    {
+        "id":  "2645870",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRYGA",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "593602",
+        "a2":  null,
+        "n1":  "DESAPHY CLEMENT",
+        "n2":  null
+    }
+]

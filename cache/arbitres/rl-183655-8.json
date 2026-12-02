@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595715",
+        "date":  "2026-04-25T16:30:00+02:00",
+        "code":  "VAGPNXV",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "2773949",
+        "a2":  null,
+        "n1":  "NAYRAC ELSA",
+        "n2":  null
+    },
+    {
+        "id":  "2595716",
+        "date":  "2026-04-25T14:45:00+02:00",
+        "code":  "VAGNXNR",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2595717",
+        "date":  "2026-04-26T16:00:00+02:00",
+        "code":  "VAGPMPB",
+        "dom":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "ext":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "sd":  "39",
+        "se":  "40",
+        "a1":  "2522520",
+        "a2":  "2502225",
+        "n1":  "CHALOT GASPARD",
+        "n2":  "GUY VALENTIN"
+    }
+]

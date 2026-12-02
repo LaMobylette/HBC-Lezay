@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595688",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGPOZI",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "ZIBERO SPORTS TARDETS",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "2534823",
+        "a2":  "3418997",
+        "n1":  "SOARES RODRIGUES MARTIN",
+        "n2":  "ZARIOUH RAYAN"
+    },
+    {
+        "id":  "2595689",
+        "date":  "2026-05-02T16:30:00+02:00",
+        "code":  "VAGPPUM",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "1415618",
+        "a2":  "2357965",
+        "n1":  "SIEGEL--GODEL TOM",
+        "n2":  "VEGA-PETIT PALOMA"
+    },
+    {
+        "id":  "2595690",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGNXMR",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "2929140",
+        "a2":  "3018268",
+        "n1":  "BADARD NOAH",
+        "n2":  "JEAN TRISTAN"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466041",
+        "date":  "2025-11-22T17:00:00+01:00",
+        "code":  "VAGFGPH",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "2503869",
+        "a2":  "2130922",
+        "n1":  "BOMPASTOR LOUISE",
+        "n2":  "DUPARAY CLAIRE"
+    },
+    {
+        "id":  "2466042",
+        "date":  "2025-11-22T14:30:00+01:00",
+        "code":  "VAGFGPI",
+        "dom":  "PE2M HB",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "14",
+        "se":  "40",
+        "a1":  "2285748",
+        "a2":  "2123774",
+        "n1":  "PIERRE ALYSON",
+        "n2":  "ZAIA CELIA"
+    },
+    {
+        "id":  "2466043",
+        "date":  "2026-01-10T17:00:00+01:00",
+        "code":  "VAGKIHC",
+        "dom":  "AL AGEN HB",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "3328419",
+        "a2":  "2316350",
+        "n1":  "AMIOT MAEL",
+        "n2":  "ERROUFY YANIS"
+    }
+]

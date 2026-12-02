@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386675",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGAOBW",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386676",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGAOBX",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "35",
+        "se":  "19",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386678",
+        "date":  "2025-12-13T18:45:00+01:00",
+        "code":  "VAGAOBZ",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386679",
+        "date":  "2025-12-13T20:45:00+01:00",
+        "code":  "VAGAOCA",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "2737170",
+        "a2":  "2546325",
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  "LENFANT SCODELLARO CYPRIEN"
+    },
+    {
+        "id":  "2386680",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAOCB",
+        "dom":  "BIARD HBC 2",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "3116183",
+        "a2":  "1365434",
+        "n1":  "GUYODO EVAN",
+        "n2":  "DERES TOM"
+    }
+]

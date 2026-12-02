@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2385619",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGKQKO",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "40",
+        "se":  "33",
+        "a1":  "663415",
+        "a2":  null,
+        "n1":  "MORVAN THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2385621",
+        "date":  "2025-12-14T14:00:00+01:00",
+        "code":  "VAGAMNI",
+        "dom":  "CANEJAN HBC",
+        "ext":  "BORDES SPORTS 2",
+        "sd":  "29",
+        "se":  "33",
+        "a1":  "1400275",
+        "a2":  null,
+        "n1":  "LESBOYRIES NOAH",
+        "n2":  null
+    },
+    {
+        "id":  "2385624",
+        "date":  "2025-12-13T20:00:00+01:00",
+        "code":  "VAGAMNL",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "PE2M HB",
+        "sd":  "36",
+        "se":  "21",
+        "a1":  "401852",
+        "a2":  null,
+        "n1":  "BRUNE--BARGUES THEO",
+        "n2":  null
+    }
+]

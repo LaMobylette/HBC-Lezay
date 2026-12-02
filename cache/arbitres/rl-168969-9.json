@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386801",
+        "date":  "2025-12-06T19:00:00+01:00",
+        "code":  "VAGAOGS",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    },
+    {
+        "id":  "2386802",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGAOGT",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2386803",
+        "date":  "2025-12-06T20:30:00+01:00",
+        "code":  "VAGAOGU",
+        "dom":  "CANEJAN HBC 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "21",
+        "se":  "34",
+        "a1":  "943656",
+        "a2":  "1141818",
+        "n1":  "ROUANET MARGAUX",
+        "n2":  "ROCHE SOPHIE"
+    },
+    {
+        "id":  "2386805",
+        "date":  "2025-12-06T19:30:00+01:00",
+        "code":  "VAGAOGW",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "37",
+        "se":  "22",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2386806",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGAOGX",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2168618",
+        "a2":  "2497597",
+        "n1":  "VANHOVE LUCAS",
+        "n2":  "ESPITALIER FLORIAN"
+    }
+]

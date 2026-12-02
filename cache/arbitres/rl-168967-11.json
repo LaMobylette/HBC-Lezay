@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386549",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGANXA",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386551",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGANXC",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "1148157",
+        "a2":  null,
+        "n1":  "BELLINA ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2386552",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGANXD",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "21",
+        "se":  "22",
+        "a1":  "978547",
+        "a2":  null,
+        "n1":  "FIGUEIREDO GONCALVES EDOUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2386554",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGANXF",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    }
+]

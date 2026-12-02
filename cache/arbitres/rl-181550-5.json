@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579310",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGMPBD",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "3123359",
+        "a2":  "2589714",
+        "n1":  "DUJARDIN CELIA",
+        "n2":  "RUAUD--GOMES LILY"
+    },
+    {
+        "id":  "2579311",
+        "date":  "2026-03-14T16:30:00+01:00",
+        "code":  "VAGMPBE",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "23",
+        "se":  "29",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    },
+    {
+        "id":  "2579312",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGMPBF",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    }
+]

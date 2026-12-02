@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579364",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMPDF",
+        "dom":  "GRANDS LACS HANDBALL U18F",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "169994",
+        "a2":  null,
+        "n1":  "CAILLAUD CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2579365",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMPDG",
+        "dom":  "ENTENTE LEE OUSSE",
+        "ext":  "S.A SAINT SEVERIN HANDBALL",
+        "sd":  "28",
+        "se":  "14",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2579366",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGMPDH",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "1559682",
+        "a2":  null,
+        "n1":  "PLUMAUGAT BASTIEN",
+        "n2":  null
+    }
+]

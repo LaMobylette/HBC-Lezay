@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387084",
+        "date":  "2026-01-25T14:00:00+01:00",
+        "code":  "VAGAORP",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2387085",
+        "date":  "2026-01-24T20:30:00+01:00",
+        "code":  "VAGAORQ",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "2091588",
+        "a2":  "2276839",
+        "n1":  "MARINHO JOAO-BAPTISTE",
+        "n2":  "RIVIERE ETANE"
+    },
+    {
+        "id":  "2387086",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAORR",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "2322842",
+        "a2":  null,
+        "n1":  "DROUARD SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2387087",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGLRHA",
+        "dom":  "PE2M HB",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    },
+    {
+        "id":  "2387088",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAORT",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "1872707",
+        "a2":  null,
+        "n1":  "DEGUY LOU",
+        "n2":  null
+    }
+]

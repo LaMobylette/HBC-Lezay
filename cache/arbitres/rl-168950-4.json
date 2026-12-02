@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385187",
+        "date":  "2025-10-04T20:00:00+02:00",
+        "code":  "VAGALWQ",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "40",
+        "se":  "17",
+        "a1":  "358613",
+        "a2":  "304019",
+        "n1":  "KELESS MAREKS",
+        "n2":  "CHEDOZEAU THIERRY"
+    },
+    {
+        "id":  "2385188",
+        "date":  "2025-10-04T19:00:00+02:00",
+        "code":  "VAGALWR",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "20",
+        "se":  "32",
+        "a1":  "1354972",
+        "a2":  "2278823",
+        "n1":  "PETIT VAN-TORNHOUT FANNY",
+        "n2":  "GAILLARD CHLOE"
+    },
+    {
+        "id":  "2385189",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGALWS",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "HBC LEZAY",
+        "sd":  "39",
+        "se":  "25",
+        "a1":  "130258",
+        "a2":  "130261",
+        "n1":  "FREYNE ANAIS",
+        "n2":  "FREYNE AUDREY"
+    },
+    {
+        "id":  "2385191",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGALWU",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "23",
+        "se":  "27",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    },
+    {
+        "id":  "2385192",
+        "date":  "2025-10-04T18:00:00+02:00",
+        "code":  "VAGFLSZ",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "COGNAC ALJO",
+        "sd":  "21",
+        "se":  "31",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    }
+]

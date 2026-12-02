@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644823",
+        "date":  "2026-09-20T15:00:00+02:00",
+        "code":  "WAGRWRM",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "35",
+        "se":  "22",
+        "a1":  "2261994",
+        "a2":  "220120",
+        "n1":  "CLAVERIE PAUL-ALEXANDRE",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2644824",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRWRN",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2644825",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGRWRO",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2644826",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRWRP",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "HBC OLORON",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2644827",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRWRQ",
+        "dom":  "CANEJAN HBC",
+        "ext":  "STADE MONTOIS",
+        "sd":  "26",
+        "se":  "21",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2644828",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGRWRR",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    }
+]

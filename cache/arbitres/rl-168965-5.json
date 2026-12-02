@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386249",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGANLM",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "33",
+        "se":  "19",
+        "a1":  "1389754",
+        "a2":  null,
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386250",
+        "date":  "2026-01-11T14:00:00+01:00",
+        "code":  "VAGGYUR",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "1637633",
+        "a2":  "2744959",
+        "n1":  "AROTCARENA MAIKA",
+        "n2":  "GOMEZ AXEL"
+    },
+    {
+        "id":  "2386251",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGANLO",
+        "dom":  "UNION BEARNAISE HANDBALL (ER F)",
+        "ext":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "sd":  "35",
+        "se":  "31",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386252",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGANLP",
+        "dom":  "LANDES COTE SUD HANDBALL (ER F)",
+        "ext":  "HBC SAINT PAULOIS",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "1201529",
+        "a2":  null,
+        "n1":  "DUCHENE VALENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386254",
+        "date":  "2025-10-11T19:30:00+02:00",
+        "code":  "VAGANLR",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "27",
+        "se":  "40",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    }
+]

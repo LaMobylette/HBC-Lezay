@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643732",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAGRVAX",
+        "dom":  "ASSON SPORTS",
+        "ext":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2643733",
+        "date":  "2026-11-15T15:00:00+01:00",
+        "code":  "WAGYDPI",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2643734",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGTEOF",
+        "dom":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "27",
+        "se":  "39",
+        "a1":  "2350111",
+        "a2":  null,
+        "n1":  "DUBOIS LOU",
+        "n2":  null
+    }
+]

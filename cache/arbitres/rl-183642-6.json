@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595646",
+        "date":  "2026-03-21T16:00:00+01:00",
+        "code":  "VAGNXKK",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "34",
+        "se":  "30",
+        "a1":  "2753539",
+        "a2":  "2293673",
+        "n1":  "MATEUS RUDY",
+        "n2":  "PENICHOUX SACHA"
+    },
+    {
+        "id":  "2595647",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGNXKL",
+        "dom":  "ANGOULEME CHARENTE HANDBALL",
+        "ext":  "HB EULALIEN",
+        "sd":  "44",
+        "se":  "42",
+        "a1":  "587408",
+        "a2":  null,
+        "n1":  "DESSALES ANNE",
+        "n2":  null
+    },
+    {
+        "id":  "2595648",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGOSOT",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "TERRE MARITIME HANDBALL (U17 F)",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "3350627",
+        "a2":  "2520084",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "YVEN AMAURY"
+    }
+]

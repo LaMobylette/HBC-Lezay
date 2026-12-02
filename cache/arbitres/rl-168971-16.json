@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387107",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAOSM",
+        "dom":  "PE2M HB",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "42",
+        "se":  "34",
+        "a1":  "574902",
+        "a2":  "1143260",
+        "n1":  "DORIDANT LAURA",
+        "n2":  "COBBAUT KIM"
+    },
+    {
+        "id":  "2387108",
+        "date":  "2026-03-08T14:00:00+01:00",
+        "code":  "VAGAOSN",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "37",
+        "se":  "42",
+        "a1":  "635298",
+        "a2":  "978547",
+        "n1":  "BANCAL JULIEN",
+        "n2":  "FIGUEIREDO GONCALVES EDOUARDO"
+    },
+    {
+        "id":  "2387109",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAOSO",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "2737170",
+        "a2":  "2546325",
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  "LENFANT SCODELLARO CYPRIEN"
+    },
+    {
+        "id":  "2387110",
+        "date":  "2026-04-18T20:30:00+02:00",
+        "code":  "VAGPRRN",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "38",
+        "se":  "34",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387112",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAOSR",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "33",
+        "se":  "41",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    }
+]

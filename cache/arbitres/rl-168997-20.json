@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385943",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAMZS",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "40",
+        "se":  "37",
+        "a1":  "130957",
+        "a2":  null,
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385944",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGPLID",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "23",
+        "se":  "30",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    },
+    {
+        "id":  "2385945",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGAMZU",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385946",
+        "date":  "2026-04-26T16:30:00+02:00",
+        "code":  "VAGAMZV",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2385947",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGAMZW",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "1903591",
+        "a2":  "146782",
+        "n1":  "SGATNI SOUFIENNE",
+        "n2":  "MARTIN JEAN-CLAUDE"
+    },
+    {
+        "id":  "2385948",
+        "date":  "2026-04-25T18:00:00+02:00",
+        "code":  "VAGAMZX",
+        "dom":  "AL AGEN HB",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    }
+]

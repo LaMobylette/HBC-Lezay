@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580059",
+        "date":  "2026-01-31T17:00:00+01:00",
+        "code":  "VAGMQEE",
+        "dom":  "ROCHEFORT 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "36",
+        "se":  "40",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2580060",
+        "date":  "2026-01-31T19:00:00+01:00",
+        "code":  "VAGMQEF",
+        "dom":  "GRANDS LACS HANDBALL  U18",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "383762",
+        "a2":  null,
+        "n1":  "FIGUREAU SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2580061",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGMQEG",
+        "dom":  "ALJO COGNAC HANDBALL",
+        "ext":  "ROYAN ST-GEORGES",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "1602030",
+        "a2":  "2793216",
+        "n1":  "DAHMANI NESSIA",
+        "n2":  "DESVAUX TIFANNY"
+    }
+]

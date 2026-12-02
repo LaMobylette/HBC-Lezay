@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386027",
+        "date":  "2026-01-25T15:00:00+01:00",
+        "code":  "VAGANCY",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "36",
+        "se":  "31",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2386028",
+        "date":  "2026-01-24T19:15:00+01:00",
+        "code":  "VAGANCZ",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386029",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGANDA",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "24",
+        "se":  "38",
+        "a1":  "364104",
+        "a2":  "1556153",
+        "n1":  "HIRT GREGORY",
+        "n2":  "ALVES VICTOR"
+    },
+    {
+        "id":  "2386030",
+        "date":  "2026-01-24T20:30:00+01:00",
+        "code":  "VAGANDB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "36",
+        "se":  "18",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2386031",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGANDC",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  "298862",
+        "a2":  "300232",
+        "n1":  "NGOME JEAN",
+        "n2":  "RAFFOUX PHILIPPE"
+    },
+    {
+        "id":  "2386032",
+        "date":  "2026-01-24T19:30:00+01:00",
+        "code":  "VAGANDD",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "42",
+        "se":  "35",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    }
+]

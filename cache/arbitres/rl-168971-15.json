@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387101",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAOSG",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "29",
+        "se":  "39",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2387102",
+        "date":  "2026-03-01T17:00:00+01:00",
+        "code":  "VAGAOSH",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "PE2M HB",
+        "sd":  "40",
+        "se":  "29",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2387103",
+        "date":  "2026-04-12T14:00:00+02:00",
+        "code":  "VAGPAAX",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "34",
+        "se":  "19",
+        "a1":  "218432",
+        "a2":  null,
+        "n1":  "PASQUET BRIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2387105",
+        "date":  "2026-02-28T19:15:00+01:00",
+        "code":  "VAGOFGU",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2387106",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAOSL",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "32",
+        "se":  "38",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595601",
+        "date":  "2026-02-22T14:00:00+01:00",
+        "code":  "VAGOPOO",
+        "dom":  "LEGE-CAP FERRET / SAINT-MEDARD / LACANAU 2 (U17 R)",
+        "ext":  "COTE BASQUE HANDBALL (U17 F)",
+        "sd":  "23",
+        "se":  "36",
+        "a1":  "1837591",
+        "a2":  "1621329",
+        "n1":  "JAMAA YANIS",
+        "n2":  "VINCENT ALBERIC"
+    },
+    {
+        "id":  "2595602",
+        "date":  "2026-02-01T15:00:00+01:00",
+        "code":  "VAGNXIS",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2323368",
+        "a2":  "2291649",
+        "n1":  "FONSEGRIVE MARTIN NOEMIE",
+        "n2":  "TRICKER KERRY"
+    },
+    {
+        "id":  "2595603",
+        "date":  "2026-02-01T16:00:00+01:00",
+        "code":  "VAGOATE",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (R U17 F)",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

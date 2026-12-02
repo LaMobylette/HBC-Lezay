@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580026",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMQCX",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "sd":  "25",
+        "se":  "41",
+        "a1":  "119277",
+        "a2":  null,
+        "n1":  "BOURDET TAIJI",
+        "n2":  null
+    },
+    {
+        "id":  "2580027",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGPBQJ",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "sd":  "55",
+        "se":  "26",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    },
+    {
+        "id":  "2580028",
+        "date":  "2026-01-24T17:00:00+01:00",
+        "code":  "VAGMQCZ",
+        "dom":  "VILLEBOIS HANDBALLL",
+        "ext":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

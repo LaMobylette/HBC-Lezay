@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720574",
+        "date":  "2026-10-18T14:00:00+02:00",
+        "code":  "WAGWJEX",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    },
+    {
+        "id":  "2720575",
+        "date":  "2026-10-17T18:30:00+02:00",
+        "code":  "WAGWJEY",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "2323280",
+        "a2":  "2383982",
+        "n1":  "MARCHAND LUCAS",
+        "n2":  "POLY TIMEO"
+    },
+    {
+        "id":  "2720576",
+        "date":  "2026-10-17T15:00:00+02:00",
+        "code":  "WAGWJEZ",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "AL AGEN HB",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "2197422",
+        "a2":  "2530777",
+        "n1":  "LUGAS CLEMENT",
+        "n2":  "SID ELIAS"
+    }
+]

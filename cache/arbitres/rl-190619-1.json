@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647922",
+        "date":  "2026-09-19T20:00:00+02:00",
+        "code":  "WAGSBHA",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "23",
+        "se":  "33",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2647923",
+        "date":  "2026-09-19T18:45:00+02:00",
+        "code":  "WAGSBHB",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "2322842",
+        "a2":  null,
+        "n1":  "DROUARD SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647924",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGSBHC",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "13",
+        "se":  "53",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647925",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSBHD",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "20",
+        "se":  "26",
+        "a1":  "298915",
+        "a2":  null,
+        "n1":  "DURAND GAETAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647927",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGSBHF",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "1815615",
+        "a2":  null,
+        "n1":  "VILLARS LUCAS",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386081",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGANFA",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386082",
+        "date":  "2026-05-02T18:30:00+02:00",
+        "code":  "VAGANFB",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386083",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANFC",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386084",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGANFD",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2386085",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGANFE",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386086",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGPPAV",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    }
+]

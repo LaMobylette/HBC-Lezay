@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385409",
+        "date":  "2026-03-28T20:30:00+01:00",
+        "code":  "VAGAMFE",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "CANEJAN HBC",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2385410",
+        "date":  "2026-03-28T20:30:00+01:00",
+        "code":  "VAGAMFF",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "31",
+        "se":  "38",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    },
+    {
+        "id":  "2385411",
+        "date":  "2026-03-29T15:00:00+02:00",
+        "code":  "VAGAMFG",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385412",
+        "date":  "2026-03-28T20:00:00+01:00",
+        "code":  "VAGAMFH",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "38",
+        "se":  "39",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385413",
+        "date":  "2026-03-28T21:00:00+01:00",
+        "code":  "VAGAMFI",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "34",
+        "se":  "38",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385414",
+        "date":  "2026-03-28T18:15:00+01:00",
+        "code":  "VAGAMFJ",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "HBC OLORON",
+        "sd":  "38",
+        "se":  "27",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    }
+]

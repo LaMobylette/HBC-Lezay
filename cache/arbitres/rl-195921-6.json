@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720404",
+        "date":  "2026-11-15T14:00:00+01:00",
+        "code":  "WAHAEZV",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "LEOGNAN - TALENCE (U17F)",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2919449",
+        "a2":  null,
+        "n1":  "SAINT-CHAMAND AGATHE",
+        "n2":  null
+    },
+    {
+        "id":  "2720405",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGWIYI",
+        "dom":  "AL AGEN HB",
+        "ext":  "ST LOUBES HB",
+        "sd":  "37",
+        "se":  "38",
+        "a1":  "1602666",
+        "a2":  "1623048",
+        "n1":  "SACCHIERO MATHIEU",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2720406",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGZQRY",
+        "dom":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "39",
+        "se":  "36",
+        "a1":  "2112650",
+        "a2":  "3509631",
+        "n1":  "FILLOUX HUGO",
+        "n2":  "PHILIPPON KIREG"
+    }
+]

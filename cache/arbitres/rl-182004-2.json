@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580056",
+        "date":  "2026-01-24T17:30:00+01:00",
+        "code":  "VAGMQEB",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ROYAN ST-GEORGES",
+        "sd":  "37",
+        "se":  "39",
+        "a1":  "2962410",
+        "a2":  "2719744",
+        "n1":  "IMBERTIE ENZO",
+        "n2":  "HUTEAU ALEXANDRE"
+    },
+    {
+        "id":  "2580057",
+        "date":  "2026-01-24T17:30:00+01:00",
+        "code":  "VAGMQEC",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ALJO COGNAC HANDBALL",
+        "sd":  "43",
+        "se":  "31",
+        "a1":  null,
+        "a2":  "2739871",
+        "n1":  null,
+        "n2":  "BARDOLLE NATHAN"
+    },
+    {
+        "id":  "2580058",
+        "date":  "2026-01-24T16:00:00+01:00",
+        "code":  "VAGMQED",
+        "dom":  "ROCHEFORT 2",
+        "ext":  "GRANDS LACS HANDBALL  U18",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "3050238",
+        "a2":  "1850403",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "BAUDRY CLEMENT"
+    }
+]

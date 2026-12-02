@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720541",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGXVAT",
+        "dom":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "ext":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "sd":  "44",
+        "se":  "26",
+        "a1":  "2059021",
+        "a2":  "178180",
+        "n1":  "LATRUFFE CHRISTOPHE",
+        "n2":  "DIALLO CADY-DIATOU"
+    },
+    {
+        "id":  "2720542",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGWJDR",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "36",
+        "se":  "36",
+        "a1":  "1136880",
+        "a2":  null,
+        "n1":  "CAZAUX BERTRAND",
+        "n2":  null
+    },
+    {
+        "id":  "2720543",
+        "date":  "2026-10-10T16:00:00+02:00",
+        "code":  "WAGWJDS",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "37",
+        "se":  "41",
+        "a1":  "1892142",
+        "a2":  "2812022",
+        "n1":  "GUGLIELMINO HUGO",
+        "n2":  "BOUCHET--GUIDICELLI CELIAN"
+    }
+]

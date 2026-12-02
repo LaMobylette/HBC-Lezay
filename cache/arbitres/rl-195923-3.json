@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720425",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGWIZC",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "PE2M HB",
+        "sd":  "36",
+        "se":  "23",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720426",
+        "date":  "2026-10-10T15:00:00+02:00",
+        "code":  "WAGWIZD",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "42",
+        "se":  "18",
+        "a1":  "3015331",
+        "a2":  "3136443",
+        "n1":  "NEAU AIMANE",
+        "n2":  "PARISSE--CLOUP ARTHUR"
+    },
+    {
+        "id":  "2720427",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGWIZE",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "3342421",
+        "a2":  "3266768",
+        "n1":  "CHEBOUB REDA",
+        "n2":  "CASTELAIN SAMUEL"
+    }
+]

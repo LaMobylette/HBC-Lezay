@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466065",
+        "date":  "2025-11-08T15:00:00+01:00",
+        "code":  "VAGFGQF",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "987836",
+        "a2":  null,
+        "n1":  "SIMONI MATHIS",
+        "n2":  null
+    },
+    {
+        "id":  "2466066",
+        "date":  "2025-11-08T18:45:00+01:00",
+        "code":  "VAGFGQG",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "1595286",
+        "a2":  null,
+        "n1":  "DATIN THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2466067",
+        "date":  "2025-11-08T15:00:00+01:00",
+        "code":  "VAGFGQH",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "2750666",
+        "a2":  "395797",
+        "n1":  "PETIT NEO",
+        "n2":  "GAUZERE LUCAS"
+    }
+]

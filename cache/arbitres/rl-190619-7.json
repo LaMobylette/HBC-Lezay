@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647958",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSBIK",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "30",
+        "se":  "32",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2647960",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGSBIM",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "35",
+        "se":  "20",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2647961",
+        "date":  "2026-11-14T17:00:00+01:00",
+        "code":  "WAGSBIN",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "21",
+        "se":  "31",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2647962",
+        "date":  "2026-11-14T18:00:00+01:00",
+        "code":  "WAHAXBL",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "39",
+        "se":  "14",
+        "a1":  "1158427",
+        "a2":  null,
+        "n1":  "RAUD ELLIOT",
+        "n2":  null
+    },
+    {
+        "id":  "2647963",
+        "date":  "2026-11-14T18:50:00+01:00",
+        "code":  "WAGYGKZ",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "sd":  "31",
+        "se":  "27",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    }
+]

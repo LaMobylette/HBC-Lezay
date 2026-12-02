@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385355",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAMDC",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385356",
+        "date":  "2025-12-13T19:15:00+01:00",
+        "code":  "VAGAMDD",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "120653",
+        "a2":  null,
+        "n1":  "GAUTHIER BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2385357",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAMDE",
+        "dom":  "CANEJAN HBC",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    },
+    {
+        "id":  "2385358",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGAMDF",
+        "dom":  "HBC OLORON",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "33",
+        "se":  "34",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385359",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMDG",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2385360",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGAMDH",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    }
+]

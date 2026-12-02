@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645745",
+        "date":  "2026-10-03T20:00:00+02:00",
+        "code":  "WAGRYBF",
+        "dom":  "PANA LOISIRS",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2645746",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGRYBG",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "sd":  "32",
+        "se":  "35",
+        "a1":  "2276839",
+        "a2":  "2091588",
+        "n1":  "RIVIERE ETANE",
+        "n2":  "GONCALVES MARINHO JOAO-BAPTISTE"
+    },
+    {
+        "id":  "2645747",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRYBH",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "39",
+        "se":  "26",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2645748",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRYBI",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "2513948",
+        "a2":  "2074095",
+        "n1":  "RONSSE LOUIS",
+        "n2":  "CORFEC ARYEL"
+    },
+    {
+        "id":  "2645749",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRYBJ",
+        "dom":  "STADE PESSACAIS UNION CLUB HB 2",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "28",
+        "se":  "41",
+        "a1":  "1185728",
+        "a2":  "129612",
+        "n1":  "DELOURTET ALYCE",
+        "n2":  "ACURCIO BENOIT"
+    },
+    {
+        "id":  "2645750",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGRYBK",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

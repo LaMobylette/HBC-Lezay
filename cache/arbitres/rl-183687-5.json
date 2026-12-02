@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595736",
+        "date":  "2026-03-15T15:00:00+01:00",
+        "code":  "VAGNXOL",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "42",
+        "se":  "30",
+        "a1":  "2320899",
+        "a2":  "2320889",
+        "n1":  "RIEU AMAURY",
+        "n2":  "RIEU DIEGO"
+    },
+    {
+        "id":  "2595737",
+        "date":  "2026-03-14T18:00:00+01:00",
+        "code":  "VAGNXOM",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "41",
+        "se":  "35",
+        "a1":  "130203",
+        "a2":  null,
+        "n1":  "FREYNE MICHEL",
+        "n2":  null
+    },
+    {
+        "id":  "2595738",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGNXON",
+        "dom":  "COGNAC ALJO",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "38",
+        "se":  "41",
+        "a1":  "1602030",
+        "a2":  "2793216",
+        "n1":  "DAHMANI NESSIA",
+        "n2":  "DESVAUX TIFANNY"
+    }
+]

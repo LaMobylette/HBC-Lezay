@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386645",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOAS",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "45",
+        "se":  "29",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2386646",
+        "date":  "2025-10-11T20:45:00+02:00",
+        "code":  "VAGAOAT",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "BIARD HBC 2",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2386647",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGAOAU",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "1812389",
+        "a2":  null,
+        "n1":  "THORETON DYLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386648",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGAOAV",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "10",
+        "se":  "12",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2386650",
+        "date":  "2025-10-11T17:00:00+02:00",
+        "code":  "VAGAOAX",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "16",
+        "se":  "24",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    }
+]

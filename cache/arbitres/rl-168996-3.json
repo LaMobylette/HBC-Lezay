@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386633",
+        "date":  "2025-09-27T21:15:00+02:00",
+        "code":  "VAGAOAG",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "38",
+        "se":  "34",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386634",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGAOAH",
+        "dom":  "BIARD HBC 2",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "27",
+        "se":  "23",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2386636",
+        "date":  "2025-09-27T20:45:00+02:00",
+        "code":  "VAGAOAJ",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "1648197",
+        "a2":  null,
+        "n1":  "COURILLEAU TANGUY",
+        "n2":  null
+    },
+    {
+        "id":  "2386637",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAOAK",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "27",
+        "se":  "20",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386638",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAOAL",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "22",
+        "se":  "16",
+        "a1":  "138551",
+        "a2":  "297177",
+        "n1":  "BOY SANDRINE",
+        "n2":  "RENAUD DAVID"
+    }
+]

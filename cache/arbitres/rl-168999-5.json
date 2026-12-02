@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386117",
+        "date":  "2025-10-11T21:00:00+02:00",
+        "code":  "VAGANGK",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "18",
+        "se":  "22",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2386118",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGANGL",
+        "dom":  "HBC LEZAY",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "608753",
+        "a2":  null,
+        "n1":  "BRUNET MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2386119",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGANGM",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "239004",
+        "a2":  null,
+        "n1":  "ATINDEHOU JEAN-CLAUDE",
+        "n2":  null
+    },
+    {
+        "id":  "2386120",
+        "date":  "2025-10-11T20:30:00+02:00",
+        "code":  "VAGANGN",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386121",
+        "date":  "2025-10-11T20:00:00+02:00",
+        "code":  "VAGANGO",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2386122",
+        "date":  "2025-10-12T16:00:00+02:00",
+        "code":  "VAGANGP",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "1017477",
+        "a2":  null,
+        "n1":  "BARIL ENZO",
+        "n2":  null
+    }
+]

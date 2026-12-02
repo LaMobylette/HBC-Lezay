@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645243",
+        "date":  "2026-11-01T16:00:00+01:00",
+        "code":  "WAGRXHQ",
+        "dom":  "PALAIS - AMBAZAC (PRN F)",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "215787",
+        "a2":  "218432",
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  "PASQUET BRIAN"
+    },
+    {
+        "id":  "2645244",
+        "date":  "2026-10-31T18:00:00+01:00",
+        "code":  "WAGRXHR",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "34",
+        "se":  "20",
+        "a1":  "1556153",
+        "a2":  "364104",
+        "n1":  "ALVES VICTOR",
+        "n2":  "HIRT GREGORY"
+    },
+    {
+        "id":  "2645245",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRXHS",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "300776",
+        "a2":  "302001",
+        "n1":  "BIN BENOIT",
+        "n2":  "CHANTECAILLE ROMAIN"
+    },
+    {
+        "id":  "2645246",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGRXHT",
+        "dom":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "19",
+        "se":  "34",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2645247",
+        "date":  "2026-11-01T16:00:00+01:00",
+        "code":  "WAGRXHU",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "132766",
+        "a2":  null,
+        "n1":  "LONG FLAVIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2645248",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRXHV",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "170971",
+        "a2":  "296987",
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  "PAQUET ERIC"
+    }
+]

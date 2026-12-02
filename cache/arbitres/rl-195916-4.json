@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720544",
+        "date":  "2026-10-17T14:00:00+02:00",
+        "code":  "WAGYCVX",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "sd":  "46",
+        "se":  "38",
+        "a1":  "3239450",
+        "a2":  "2521607",
+        "n1":  "LUCAS BAPTISTE",
+        "n2":  "MARTINA RAPHAEL"
+    },
+    {
+        "id":  "2720545",
+        "date":  "2026-10-18T14:00:00+02:00",
+        "code":  "WAGXRBM",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "sd":  "41",
+        "se":  "39",
+        "a1":  "2527927",
+        "a2":  "2085410",
+        "n1":  "LAFOSSE NINO",
+        "n2":  "PRECLIN TEOFIL"
+    },
+    {
+        "id":  "2720546",
+        "date":  "2026-10-17T18:30:00+02:00",
+        "code":  "WAGWJDV",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "sd":  "24",
+        "se":  "33",
+        "a1":  "2825415",
+        "a2":  "3422166",
+        "n1":  "GLORON-AVOGE ANDRES",
+        "n2":  "PUBERT CLEMENT"
+    }
+]

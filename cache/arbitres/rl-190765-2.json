@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643546",
+        "date":  "2026-09-19T16:30:00+02:00",
+        "code":  "WAGRUTT",
+        "dom":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "39",
+        "se":  "28",
+        "a1":  "3365515",
+        "a2":  "3089340",
+        "n1":  "BATON TIMEO",
+        "n2":  "JOLIVET KHOU SASHA"
+    },
+    {
+        "id":  "2643547",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRUTU",
+        "dom":  "US TYROSSE",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "2177809",
+        "a2":  "2935164",
+        "n1":  "DINARD--HEBERT NOAH",
+        "n2":  "GARBAN LOUIS"
+    },
+    {
+        "id":  "2643548",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGRUTV",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "37",
+        "se":  "22",
+        "a1":  "3124588",
+        "a2":  null,
+        "n1":  "SCHMITT RAFAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2643549",
+        "date":  "2026-09-19T17:00:00+02:00",
+        "code":  "WAGRUTW",
+        "dom":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "30",
+        "se":  "19",
+        "a1":  "2920281",
+        "a2":  "3385351",
+        "n1":  "DEROUIN THOMAS",
+        "n2":  "RAYBAUD JULES"
+    }
+]

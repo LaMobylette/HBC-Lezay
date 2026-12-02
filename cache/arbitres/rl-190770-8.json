@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647436",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAHAPAR",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    },
+    {
+        "id":  "2647437",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGSAOJ",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2647438",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGSAOK",
+        "dom":  "ASPOM BEGLES HB 3",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647439",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGSAOL",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "49",
+        "se":  "39",
+        "a1":  "1336018",
+        "a2":  null,
+        "n1":  "CORDE LOGAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647441",
+        "date":  "2026-11-29T16:00:00+01:00",
+        "code":  "WAGSAON",
+        "dom":  "VILLEBOIS",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "22",
+        "se":  "31",
+        "a1":  "300612",
+        "a2":  "767885",
+        "n1":  "BOUHOURS CLEMENT",
+        "n2":  "DAZET PIERRE"
+    }
+]

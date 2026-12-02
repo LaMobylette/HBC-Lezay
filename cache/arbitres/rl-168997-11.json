@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385889",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGAMXQ",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2385890",
+        "date":  "2026-01-17T17:00:00+01:00",
+        "code":  "VAGLVRX",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "1400518",
+        "a2":  "397395",
+        "n1":  "MAZIEUX MATIS",
+        "n2":  "MAZIEUX KEVIN"
+    },
+    {
+        "id":  "2385891",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGAMXS",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "27",
+        "se":  "38",
+        "a1":  "2353878",
+        "a2":  "1400275",
+        "n1":  "RODRIGO LOAN",
+        "n2":  "LESBOYRIES NOAH"
+    },
+    {
+        "id":  "2385892",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAMXT",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "21",
+        "se":  "19",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2385893",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGAMXU",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "39",
+        "se":  "29",
+        "a1":  "318953",
+        "a2":  null,
+        "n1":  "FOURQUET ELODIE",
+        "n2":  null
+    },
+    {
+        "id":  "2385894",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMXV",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    }
+]

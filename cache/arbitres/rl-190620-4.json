@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648072",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGYADS",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "300612",
+        "a2":  null,
+        "n1":  "BOUHOURS CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2648073",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSBMV",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "35",
+        "se":  "20",
+        "a1":  "2292985",
+        "a2":  null,
+        "n1":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2648074",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSBMW",
+        "dom":  "BIARD HBC 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "23",
+        "se":  "21",
+        "a1":  "957771",
+        "a2":  null,
+        "n1":  "CHITESCU LOU",
+        "n2":  null
+    },
+    {
+        "id":  "2648076",
+        "date":  "2026-10-10T18:45:00+02:00",
+        "code":  "WAGSBMY",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "17",
+        "se":  "20",
+        "a1":  "218453",
+        "a2":  null,
+        "n1":  "FILLOUX CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2648077",
+        "date":  "2026-10-10T18:30:00+02:00",
+        "code":  "WAGSBMZ",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "23",
+        "se":  "17",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645625",
+        "date":  "2026-10-31T20:00:00+01:00",
+        "code":  "WAGRXWP",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "42",
+        "se":  "22",
+        "a1":  "1434876",
+        "a2":  "1150860",
+        "n1":  "MONREPOS ALICIA",
+        "n2":  "GALAND ELSA"
+    },
+    {
+        "id":  "2645626",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGYAKN",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645627",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRXWR",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "671061",
+        "a2":  "549157",
+        "n1":  "CAZENAVE CHARLENE",
+        "n2":  "BUENO ELSA"
+    },
+    {
+        "id":  "2645628",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRXWS",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "34",
+        "se":  "34",
+        "a1":  "2925670",
+        "a2":  "977832",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "VANDENBON CHLOE"
+    },
+    {
+        "id":  "2645629",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGRXWT",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "BUROS HB",
+        "sd":  "43",
+        "se":  "28",
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2645630",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGRXWU",
+        "dom":  "LORMONT HB HAUTS DE GARONNE 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595586",
+        "date":  "2026-03-21T15:00:00+01:00",
+        "code":  "VAGNXIC",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "624800",
+        "a2":  null,
+        "n1":  "BERNIER DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2595587",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGOYWU",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "2 PAM",
+        "sd":  "51",
+        "se":  "30",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2595588",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGNXIE",
+        "dom":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "ext":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "sd":  "39",
+        "se":  "25",
+        "a1":  "2509499",
+        "a2":  "2509427",
+        "n1":  "DALHEN KENZO",
+        "n2":  "VIDAL GABIN"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385859",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMWM",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "1141818",
+        "a2":  "943656",
+        "n1":  "ROCHE SOPHIE",
+        "n2":  "ROUANET MARGAUX"
+    },
+    {
+        "id":  "2385860",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGAMWN",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "28",
+        "se":  "26",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2385861",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMWO",
+        "dom":  "AL AGEN HB",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385862",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAMWP",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "34",
+        "se":  "23",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2385863",
+        "date":  "2025-11-08T19:30:00+01:00",
+        "code":  "VAGIAYR",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "1903591",
+        "a2":  "146782",
+        "n1":  "SGATNI SOUFIENNE",
+        "n2":  "MARTIN JEAN-CLAUDE"
+    },
+    {
+        "id":  "2385864",
+        "date":  "2025-11-08T20:30:00+01:00",
+        "code":  "VAGAMWR",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "35",
+        "se":  "32",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    }
+]

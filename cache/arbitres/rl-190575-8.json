@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643303",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAHALTK",
+        "dom":  "MERIGNAC GIRONDE HANDBALL 2",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "26",
+        "se":  "38",
+        "a1":  null,
+        "a2":  "1403053",
+        "n1":  null,
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2643304",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRUKH",
+        "dom":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2643305",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGRUKI",
+        "dom":  "COTE BASQUE HANDBALL (N3F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "33",
+        "se":  "36",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2643306",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGRUKJ",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "STADE MONTOIS",
+        "sd":  "38",
+        "se":  "25",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    },
+    {
+        "id":  "2643307",
+        "date":  "2026-11-28T21:00:00+01:00",
+        "code":  "WAGRUKK",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "29",
+        "se":  "34",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2643308",
+        "date":  "2026-11-28T19:00:00+01:00",
+        "code":  "WAGRUKL",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "32",
+        "se":  "29",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    }
+]

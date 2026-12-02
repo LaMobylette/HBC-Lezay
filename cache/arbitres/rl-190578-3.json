@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645099",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRXCC",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "671061",
+        "a2":  "549157",
+        "n1":  "CAZENAVE CHARLENE",
+        "n2":  "BUENO ELSA"
+    },
+    {
+        "id":  "2645100",
+        "date":  "2026-10-03T18:00:00+02:00",
+        "code":  "WAGRXCD",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "US TYROSSE",
+        "sd":  "31",
+        "se":  "17",
+        "a1":  "397395",
+        "a2":  null,
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645101",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGRXCE",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "16",
+        "se":  "21",
+        "a1":  "1181512",
+        "a2":  "1181505",
+        "n1":  "CEDET NICOLAS",
+        "n2":  "CEDET VINCENT"
+    },
+    {
+        "id":  "2645102",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGRXCF",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "319414",
+        "a2":  "1106212",
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  "LAMARQUE JEAN-LAURENT"
+    },
+    {
+        "id":  "2645103",
+        "date":  "2026-10-03T18:30:00+02:00",
+        "code":  "WAGRXCG",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "1200110",
+        "a2":  null,
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  null
+    },
+    {
+        "id":  "2645104",
+        "date":  "2026-10-04T16:00:00+02:00",
+        "code":  "WAGRXCH",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "LESCAR HB",
+        "sd":  "29",
+        "se":  "24",
+        "a1":  "130957",
+        "a2":  null,
+        "n1":  "CASTAGNET SYLVAIN",
+        "n2":  null
+    }
+]

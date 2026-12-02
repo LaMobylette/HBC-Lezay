@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579466",
+        "date":  "2026-03-28T13:30:00+01:00",
+        "code":  "VAGMPHD",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "VERNEUIL ST GENCE HBC",
+        "sd":  "46",
+        "se":  "18",
+        "a1":  "3326375",
+        "a2":  "2900881",
+        "n1":  "BAZOIN JOLAN",
+        "n2":  "MAINSON MATIS"
+    },
+    {
+        "id":  "2579467",
+        "date":  "2026-03-28T17:30:00+01:00",
+        "code":  "VAGMPHE",
+        "dom":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "ext":  "CIVRAY US HB",
+        "sd":  "37",
+        "se":  "26",
+        "a1":  "2760083",
+        "a2":  "3019962",
+        "n1":  "ANDURAND ELIAS",
+        "n2":  "TERRIS--ROUGIER LEO"
+    },
+    {
+        "id":  "2579468",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGMPHF",
+        "dom":  "ETEC",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "297492",
+        "a2":  null,
+        "n1":  "LIVERT CHRISTOPHE",
+        "n2":  null
+    }
+]

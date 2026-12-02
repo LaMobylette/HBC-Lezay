@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720556",
+        "date":  "2026-11-28T18:30:00+01:00",
+        "code":  "WAGXUTJ",
+        "dom":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "ext":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "sd":  "16",
+        "se":  "24",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2720557",
+        "date":  "2026-11-28T17:15:00+01:00",
+        "code":  "WAGWJEG",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "2323280",
+        "a2":  "2383982",
+        "n1":  "MARCHAND LUCAS",
+        "n2":  "POLY TIMEO"
+    },
+    {
+        "id":  "2720558",
+        "date":  "2026-11-29T14:00:00+01:00",
+        "code":  "WAGWJEH",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "46",
+        "se":  "39",
+        "a1":  "2994625",
+        "a2":  "2825516",
+        "n1":  "MICQ-JOUANDE BAPTISTE",
+        "n2":  "CAUHAPE ROBIN"
+    }
+]

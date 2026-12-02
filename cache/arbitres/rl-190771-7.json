@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647562",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSATE",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "sd":  "33",
+        "se":  "33",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647563",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSATF",
+        "dom":  "AS LA SOUTERRAINE HANDBALL",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "1167353",
+        "a2":  null,
+        "n1":  "OUDARD CORANTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647564",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSATG",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647565",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSATH",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "TERRE MARITIME HANDBALL (HNR M)",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "745690",
+        "a2":  null,
+        "n1":  "RADUREAU THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647566",
+        "date":  "2026-11-14T20:30:00+01:00",
+        "code":  "WAGSATI",
+        "dom":  "NIORT HB SOUCHEEN 3",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "2103201",
+        "a2":  "2950783",
+        "n1":  "DEPARIS HUGO",
+        "n2":  "AUDIDIER MATHIS"
+    }
+]

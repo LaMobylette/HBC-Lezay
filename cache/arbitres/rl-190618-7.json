@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647826",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGYGLA",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647827",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSBDJ",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "AL AGEN HB",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    },
+    {
+        "id":  "2647828",
+        "date":  "2026-11-14T21:00:00+01:00",
+        "code":  "WAGSBDK",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2647829",
+        "date":  "2026-11-14T19:00:00+01:00",
+        "code":  "WAGSBDL",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "20",
+        "se":  "25",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647830",
+        "date":  "2026-11-14T20:30:00+01:00",
+        "code":  "WAGSBDM",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "25",
+        "se":  "38",
+        "a1":  "137162",
+        "a2":  "129534",
+        "n1":  "MULLER GERALDINE",
+        "n2":  "HUGUET VINCENT"
+    }
+]

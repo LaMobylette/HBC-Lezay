@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648060",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGSBMI",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "BIARD HBC 2",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2648062",
+        "date":  "2026-09-26T18:45:00+02:00",
+        "code":  "WAGSBMK",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "33",
+        "se":  "29",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2648063",
+        "date":  "2026-10-25T16:00:00+01:00",
+        "code":  "WAGVZIE",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "37",
+        "se":  "20",
+        "a1":  "767885",
+        "a2":  "300612",
+        "n1":  "DAZET PIERRE",
+        "n2":  "BOUHOURS CLEMENT"
+    },
+    {
+        "id":  "2648064",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGSBMM",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2648065",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSBMN",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "15",
+        "se":  "32",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    }
+]

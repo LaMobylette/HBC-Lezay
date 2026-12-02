@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386387",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGANQU",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "1143260",
+        "a2":  null,
+        "n1":  "COBBAUT KIM",
+        "n2":  null
+    },
+    {
+        "id":  "2386388",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANQV",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "22",
+        "se":  "21",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386389",
+        "date":  "2026-01-10T19:00:00+01:00",
+        "code":  "VAGKLIS",
+        "dom":  "AL AGEN HB",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "46",
+        "se":  "21",
+        "a1":  "1614432",
+        "a2":  null,
+        "n1":  "CASSAN ROBERT CYRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2386390",
+        "date":  "2025-11-08T20:00:00+01:00",
+        "code":  "VAGANQX",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "17",
+        "se":  "28",
+        "a1":  "2278823",
+        "a2":  null,
+        "n1":  "GAILLARD CHLOE",
+        "n2":  null
+    },
+    {
+        "id":  "2386391",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANQY",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "40",
+        "se":  "27",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    }
+]

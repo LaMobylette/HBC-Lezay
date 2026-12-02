@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2385655",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAMOQ",
+        "dom":  "PE2M HB",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385656",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAMOR",
+        "dom":  "US MIOS BIGANOS 2",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "31",
+        "se":  "22",
+        "a1":  "432395",
+        "a2":  "128449",
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  "DUBOSCQ JULES"
+    },
+    {
+        "id":  "2385659",
+        "date":  "2026-03-07T19:30:00+01:00",
+        "code":  "VAGAMOU",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN +16F)",
+        "ext":  "BORDES SPORTS 2",
+        "sd":  "20",
+        "se":  "PE",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2385660",
+        "date":  "2026-03-08T14:30:00+01:00",
+        "code":  "VAGOPEH",
+        "dom":  "LESCAR HB",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "318953",
+        "a2":  "134945",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "MUZICA MARINE"
+    }
+]

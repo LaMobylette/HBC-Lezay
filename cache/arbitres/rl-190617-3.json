@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647670",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSAXI",
+        "dom":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "129534",
+        "a2":  null,
+        "n1":  "HUGUET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647671",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSAXJ",
+        "dom":  "PE2M HB",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "24",
+        "se":  "19",
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2647673",
+        "date":  "2026-10-03T20:30:00+02:00",
+        "code":  "WAGSAXL",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "sd":  "29",
+        "se":  "39",
+        "a1":  "1632157",
+        "a2":  null,
+        "n1":  "LAPRUN RUBEN",
+        "n2":  null
+    },
+    {
+        "id":  "2647674",
+        "date":  "2026-10-03T19:00:00+02:00",
+        "code":  "WAGSAXM",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "23",
+        "se":  "33",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2647675",
+        "date":  "2026-10-04T15:00:00+02:00",
+        "code":  "WAGSAXN",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "32",
+        "se":  "21",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720398",
+        "date":  "2026-10-17T16:30:00+02:00",
+        "code":  "WAGWIYB",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "ST LOUBES HB",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2760083",
+        "a2":  null,
+        "n1":  "ANDURAND ELIAS",
+        "n2":  null
+    },
+    {
+        "id":  "2720399",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGWIYC",
+        "dom":  "LEOGNAN - TALENCE (U17F)",
+        "ext":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "sd":  "29",
+        "se":  "40",
+        "a1":  "3331410",
+        "a2":  "2326287",
+        "n1":  "FAURE NOAH",
+        "n2":  "SEELWEGER NOA"
+    },
+    {
+        "id":  "2720400",
+        "date":  "2026-10-17T17:00:00+02:00",
+        "code":  "WAGWIYD",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "AL AGEN HB",
+        "sd":  "37",
+        "se":  "45",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    }
+]

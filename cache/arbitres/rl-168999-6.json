@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386123",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANGQ",
+        "dom":  "HBC LEZAY",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "35",
+        "se":  "27",
+        "a1":  "302765",
+        "a2":  "302689",
+        "n1":  "ODET MARION",
+        "n2":  "ODET MICHAEL"
+    },
+    {
+        "id":  "2386124",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGANGR",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "45",
+        "se":  "32",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386125",
+        "date":  "2025-11-09T16:00:00+01:00",
+        "code":  "VAGDHND",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "42",
+        "se":  "33",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386126",
+        "date":  "2025-11-08T20:45:00+01:00",
+        "code":  "VAGANGT",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386127",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGANGU",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "30",
+        "se":  "41",
+        "a1":  "302041",
+        "a2":  null,
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386128",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGANGV",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "22",
+        "se":  "26",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    }
+]

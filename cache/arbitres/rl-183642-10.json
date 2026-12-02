@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595658",
+        "date":  "2026-05-23T14:00:00+02:00",
+        "code":  "VAGPVBJ",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "HB EULALIEN",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "745690",
+        "a2":  null,
+        "n1":  "RADUREAU THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2595659",
+        "date":  "2026-05-24T16:00:00+02:00",
+        "code":  "VAGNXKX",
+        "dom":  "TERRE MARITIME HANDBALL (U17 F)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "46",
+        "se":  "24",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2595660",
+        "date":  "2026-05-23T16:30:00+02:00",
+        "code":  "VAGOFUI",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "32",
+        "se":  "34",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    }
+]

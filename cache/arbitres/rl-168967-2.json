@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386495",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANUY",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "19",
+        "se":  "33",
+        "a1":  "978547",
+        "a2":  null,
+        "n1":  "FIGUEIREDO GONCALVES EDOUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2386498",
+        "date":  "2025-10-25T19:00:00+02:00",
+        "code":  "VAGEIZV",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2386499",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGANVC",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2386500",
+        "date":  "2025-09-21T14:30:00+02:00",
+        "code":  "VAGANVD",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    }
+]

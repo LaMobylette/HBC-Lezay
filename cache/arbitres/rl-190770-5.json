@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647418",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGSANQ",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "35",
+        "se":  "34",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647419",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGSANR",
+        "dom":  "ASPOM BEGLES HB 3",
+        "ext":  "PE2M HB",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647420",
+        "date":  "2026-10-31T19:30:00+01:00",
+        "code":  "WAGSANS",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2647421",
+        "date":  "2026-10-31T21:00:00+01:00",
+        "code":  "WAGXVBA",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "ext":  "VILLEBOIS",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY-SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2647423",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGZNFS",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "HBC IZONNAIS",
+        "sd":  "31",
+        "se":  "27",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    }
+]

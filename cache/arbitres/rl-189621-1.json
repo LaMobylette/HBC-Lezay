@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2618475",
+        "date":  "2026-06-13T17:00:00+02:00",
+        "code":  "VAGQJLJ",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2618476",
+        "date":  "2026-06-13T15:00:00+02:00",
+        "code":  "VAGQJLK",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 2",
+        "ext":  "US COUHE HB",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2618477",
+        "date":  "2026-06-13T17:00:00+02:00",
+        "code":  "VAGQJLL",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2618478",
+        "date":  "2026-06-13T15:00:00+02:00",
+        "code":  "VAGQJLM",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "US COUHE HB",
+        "sd":  "24",
+        "se":  "31",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

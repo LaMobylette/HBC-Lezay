@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647940",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSBHS",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "17",
+        "se":  "18",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647941",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSBHT",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "23",
+        "se":  "32",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    },
+    {
+        "id":  "2647942",
+        "date":  "2026-10-10T18:45:00+02:00",
+        "code":  "WAGSBHU",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "21",
+        "se":  "33",
+        "a1":  "1172857",
+        "a2":  null,
+        "n1":  "CARRE ANAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2647943",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSBHV",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647945",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGTHEI",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "17",
+        "se":  "31",
+        "a1":  "300515",
+        "a2":  null,
+        "n1":  "BRAUD ROMAIN",
+        "n2":  null
+    }
+]

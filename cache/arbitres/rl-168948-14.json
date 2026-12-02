@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385115",
+        "date":  "2026-02-08T14:30:00+01:00",
+        "code":  "VAGNNZP",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "LEGE CAP-FERRET HANDBALL 2",
+        "sd":  "43",
+        "se":  "18",
+        "a1":  "339753",
+        "a2":  "1387129",
+        "n1":  "VERGELY JEREMY",
+        "n2":  "VERGELY CLARA"
+    },
+    {
+        "id":  "2385116",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGALTX",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2385118",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGALTZ",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2292211",
+        "a2":  "397395",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "MAZIEUX KEVIN"
+    },
+    {
+        "id":  "2385119",
+        "date":  "2026-02-08T16:00:00+01:00",
+        "code":  "VAGALUA",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "35",
+        "se":  "24",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2385120",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGALUB",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "US TYROSSE",
+        "sd":  "37",
+        "se":  "24",
+        "a1":  "2353878",
+        "a2":  "1400275",
+        "n1":  "RODRIGO LOAN",
+        "n2":  "LESBOYRIES NOAH"
+    }
+]

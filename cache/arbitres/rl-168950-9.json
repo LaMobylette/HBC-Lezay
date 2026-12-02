@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385217",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGALXU",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "1400275",
+        "a2":  "2353878",
+        "n1":  "LESBOYRIES NOAH",
+        "n2":  "RODRIGO LOAN"
+    },
+    {
+        "id":  "2385218",
+        "date":  "2025-12-06T21:00:00+01:00",
+        "code":  "VAGALXV",
+        "dom":  "COGNAC ALJO",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "32",
+        "se":  "19",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385219",
+        "date":  "2025-12-06T18:00:00+01:00",
+        "code":  "VAGALXW",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "42",
+        "se":  "15",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    },
+    {
+        "id":  "2385221",
+        "date":  "2025-12-07T16:00:00+01:00",
+        "code":  "VAGALXY",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "24",
+        "se":  "43",
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    },
+    {
+        "id":  "2385222",
+        "date":  "2025-12-06T19:15:00+01:00",
+        "code":  "VAGALXZ",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "14",
+        "se":  "23",
+        "a1":  "121110",
+        "a2":  null,
+        "n1":  "DAUBA THIERRY",
+        "n2":  null
+    }
+]

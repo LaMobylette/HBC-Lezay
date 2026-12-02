@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385871",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGIANX",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "1401070",
+        "a2":  "122524",
+        "n1":  "WATSON ANDREW",
+        "n2":  "ABRICHE MORADE"
+    },
+    {
+        "id":  "2385872",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGAMWZ",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385873",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAMXA",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "128569",
+        "a2":  null,
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385874",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAMXB",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385875",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGAMXC",
+        "dom":  "AL AGEN HB",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    },
+    {
+        "id":  "2385876",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGAMXD",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    }
+]

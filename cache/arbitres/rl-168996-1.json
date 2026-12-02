@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386622",
+        "date":  "2025-09-13T18:45:00+02:00",
+        "code":  "VAGANZV",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "2737170",
+        "a2":  "2546325",
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  "LENFANT SCODELLARO CYPRIEN"
+    },
+    {
+        "id":  "2386623",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGANZW",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  "170971",
+        "a2":  null,
+        "n1":  "AUBERT-LASSARADE CHRISTIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386624",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGANZX",
+        "dom":  "BIARD HBC 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "17",
+        "se":  "30",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2386625",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGANZY",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "22",
+        "se":  "20",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386626",
+        "date":  "2025-09-13T18:30:00+02:00",
+        "code":  "VAGANZZ",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "20",
+        "se":  "22",
+        "a1":  "300682",
+        "a2":  null,
+        "n1":  "GOURSEAU CHRISTELLE",
+        "n2":  null
+    }
+]

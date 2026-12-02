@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643660",
+        "date":  "2026-10-03T16:30:00+02:00",
+        "code":  "WAGRUYD",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  null,
+        "a2":  "3124588",
+        "n1":  null,
+        "n2":  "SCHMITT RAFAEL"
+    },
+    {
+        "id":  "2643661",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGRUYE",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "24",
+        "se":  "35",
+        "a1":  "3365515",
+        "a2":  "3089340",
+        "n1":  "BATON TIMEO",
+        "n2":  "JOLIVET KHOU SASHA"
+    },
+    {
+        "id":  "2643662",
+        "date":  "2026-10-03T16:30:00+02:00",
+        "code":  "WAGRUYF",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "sd":  "33",
+        "se":  "38",
+        "a1":  "3106261",
+        "a2":  "2955277",
+        "n1":  "BURREN--DAMOUR THEODORE",
+        "n2":  "CARO NATHAN"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387047",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGAOQE",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "35",
+        "se":  "22",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2387048",
+        "date":  "2025-11-08T20:00:00+01:00",
+        "code":  "VAGAOQF",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "PE2M HB",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "217755",
+        "a2":  null,
+        "n1":  "CHATAURET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2387049",
+        "date":  "2025-11-08T19:00:00+01:00",
+        "code":  "VAGAOQG",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "46",
+        "se":  "31",
+        "a1":  "218866",
+        "a2":  "218868",
+        "n1":  "MOUDER FRANCOIS",
+        "n2":  "LANGENBACH GREGORY"
+    },
+    {
+        "id":  "2387050",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOQH",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2387051",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGAOQI",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "23",
+        "se":  "29",
+        "a1":  "2957219",
+        "a2":  "2547965",
+        "n1":  "DEGAND GABRIEL",
+        "n2":  "BARUTHEL EVAN"
+    }
+]

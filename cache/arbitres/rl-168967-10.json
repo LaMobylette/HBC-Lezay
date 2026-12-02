@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386543",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGANWU",
+        "dom":  "GRAND POITIERS HANDBALL 86 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "43",
+        "se":  "18",
+        "a1":  "304055",
+        "a2":  null,
+        "n1":  "ROUDAVITCH REMY",
+        "n2":  null
+    },
+    {
+        "id":  "2386544",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGANWV",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386546",
+        "date":  "2025-12-13T19:00:00+01:00",
+        "code":  "VAGANWX",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "46",
+        "se":  "28",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386547",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGANWY",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "24",
+        "se":  "34",
+        "a1":  "2746372",
+        "a2":  "1172857",
+        "n1":  "GOULARD MAELE",
+        "n2":  "CARRE ANAELE"
+    }
+]

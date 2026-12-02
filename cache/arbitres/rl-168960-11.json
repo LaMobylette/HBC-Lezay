@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385361",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMDI",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "29",
+        "se":  "20",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2385362",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMDJ",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385363",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMDK",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "HBC OLORON",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2385364",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMDL",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "CANEJAN HBC",
+        "sd":  "26",
+        "se":  "25",
+        "a1":  "284471",
+        "a2":  "1221081",
+        "n1":  "BASTIEN NILS",
+        "n2":  "COUTURIER CEDRIC"
+    },
+    {
+        "id":  "2385365",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGAMDM",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "23",
+        "se":  "36",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2385366",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGAMDN",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385367",
+        "date":  "2026-01-24T20:15:00+01:00",
+        "code":  "VAGAMDO",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "23",
+        "se":  "23",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2385368",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMDP",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "HBC OLORON",
+        "sd":  "37",
+        "se":  "28",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385369",
+        "date":  "2026-01-24T21:00:00+01:00",
+        "code":  "VAGAMDQ",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN +16M)",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "32",
+        "se":  "27",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385370",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMDR",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "23",
+        "se":  "36",
+        "a1":  "1176361",
+        "a2":  "1350682",
+        "n1":  "DERUY ALEXIS",
+        "n2":  "VEYSSET JULIEN"
+    },
+    {
+        "id":  "2385371",
+        "date":  "2026-01-24T18:15:00+01:00",
+        "code":  "VAGAMDS",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "CANEJAN HBC",
+        "sd":  "38",
+        "se":  "35",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2385372",
+        "date":  "2026-01-24T20:30:00+01:00",
+        "code":  "VAGAMDT",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "24",
+        "se":  "24",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    }
+]

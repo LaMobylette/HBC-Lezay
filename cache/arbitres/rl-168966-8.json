@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386399",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGANRG",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386400",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGANRH",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "18",
+        "se":  "33",
+        "a1":  "1185728",
+        "a2":  null,
+        "n1":  "DELOURTET ALYCE",
+        "n2":  null
+    },
+    {
+        "id":  "2386401",
+        "date":  "2025-11-29T20:00:00+01:00",
+        "code":  "VAGANRI",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "37",
+        "se":  "17",
+        "a1":  "1343861",
+        "a2":  null,
+        "n1":  "LENOIR DIMITRI",
+        "n2":  null
+    },
+    {
+        "id":  "2386402",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGJMYO",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "22",
+        "se":  "34",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386404",
+        "date":  "2025-11-29T21:00:00+01:00",
+        "code":  "VAGANRL",
+        "dom":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "35",
+        "se":  "30",
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    }
+]

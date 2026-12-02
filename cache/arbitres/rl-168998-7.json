@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385997",
+        "date":  "2025-11-23T14:00:00+01:00",
+        "code":  "VAGANBU",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "2957219",
+        "a2":  "2547965",
+        "n1":  "DEGAND GABRIEL",
+        "n2":  "BARUTHEL EVAN"
+    },
+    {
+        "id":  "2385998",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGFNLX",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "45",
+        "se":  "32",
+        "a1":  "296987",
+        "a2":  "170971",
+        "n1":  "PAQUET ERIC",
+        "n2":  "AUBERT-LASSARADE CHRISTIAN"
+    },
+    {
+        "id":  "2385999",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGANBW",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "21",
+        "se":  "28",
+        "a1":  null,
+        "a2":  "766723",
+        "n1":  null,
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2386000",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGANBX",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "43",
+        "se":  "36",
+        "a1":  "1336018",
+        "a2":  null,
+        "n1":  "CORDE LOGAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386001",
+        "date":  "2025-11-22T19:00:00+01:00",
+        "code":  "VAGANBY",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "31",
+        "se":  "31",
+        "a1":  "304019",
+        "a2":  "358613",
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  "KELESS MAREKS"
+    },
+    {
+        "id":  "2386002",
+        "date":  "2025-11-22T21:00:00+01:00",
+        "code":  "VAGANBZ",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "39",
+        "se":  "35",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    }
+]

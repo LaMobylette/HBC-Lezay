@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385157",
+        "date":  "2026-05-02T20:30:00+02:00",
+        "code":  "VAGALVM",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "36",
+        "se":  "34",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2385158",
+        "date":  "2026-05-02T20:00:00+02:00",
+        "code":  "VAGPNAL",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385160",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGPOJQ",
+        "dom":  "COTE BASQUE HANDBALL  (N3F)",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB (N3F)",
+        "sd":  "24",
+        "se":  "28",
+        "a1":  "1189746",
+        "a2":  "1199092",
+        "n1":  "BARRI CLAUDE",
+        "n2":  "DE JESUS KEVIN"
+    },
+    {
+        "id":  "2385161",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGALVQ",
+        "dom":  "UNION BEARNAISE HANDBALL (N3 F)",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "36",
+        "se":  "23",
+        "a1":  "133511",
+        "a2":  null,
+        "n1":  "PERICOU-HABAILLOU FREDERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385162",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGALVR",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    }
+]

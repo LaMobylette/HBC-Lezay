@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453512",
+        "date":  "2025-09-27T18:00:00+02:00",
+        "code":  "VAGEMOF",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "ASSON SPORTS",
+        "sd":  "30",
+        "se":  "44",
+        "a1":  "1338473",
+        "a2":  null,
+        "n1":  "FERRANDON MATHIS",
+        "n2":  null
+    },
+    {
+        "id":  "2453513",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGEMOG",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "BORDEAUX HANDBALL  (U17 M)",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "2292211",
+        "a2":  "1333839",
+        "n1":  "KILIC MAYLIS",
+        "n2":  "SPELLAT CLARA"
+    },
+    {
+        "id":  "2453514",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGEMOH",
+        "dom":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "35",
+        "se":  "39",
+        "a1":  null,
+        "a2":  "1784744",
+        "n1":  null,
+        "n2":  "CORANI LUCIE"
+    }
+]

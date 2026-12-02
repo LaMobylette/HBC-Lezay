@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385907",
+        "date":  "2026-02-07T17:00:00+01:00",
+        "code":  "VAGAMYI",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "28",
+        "se":  "15",
+        "a1":  "1181505",
+        "a2":  null,
+        "n1":  "CEDET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385908",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGAMYJ",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "AL AGEN HB",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2385909",
+        "date":  "2026-02-07T19:00:00+01:00",
+        "code":  "VAGAMYK",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "134945",
+        "a2":  null,
+        "n1":  "MUZICA MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2385910",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGAMYL",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "34",
+        "se":  "21",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    },
+    {
+        "id":  "2385911",
+        "date":  "2026-02-08T14:00:00+01:00",
+        "code":  "VAGNPVN",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "549157",
+        "a2":  "671061",
+        "n1":  "BUENO ELSA",
+        "n2":  "CAZENAVE CHARLENE"
+    },
+    {
+        "id":  "2385912",
+        "date":  "2026-02-08T16:00:00+01:00",
+        "code":  "VAGAMYN",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "318953",
+        "a2":  "191714",
+        "n1":  "FOURQUET ELODIE",
+        "n2":  "GALLO VIRGINIE"
+    }
+]

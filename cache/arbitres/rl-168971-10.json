@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387071",
+        "date":  "2026-01-10T20:00:00+01:00",
+        "code":  "VAGKTXF",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "UNION RUELLE MORNAC HANDBALL 2",
+        "sd":  "39",
+        "se":  "26",
+        "a1":  "1148157",
+        "a2":  "1367154",
+        "n1":  "BELLINA ARTHUR",
+        "n2":  "DENOS ELIOTT"
+    },
+    {
+        "id":  "2387072",
+        "date":  "2025-12-14T14:00:00+01:00",
+        "code":  "VAGAORD",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "39",
+        "se":  "33",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2387074",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAORF",
+        "dom":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "sd":  "27",
+        "se":  "24",
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2387075",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGAORG",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "217754",
+        "a2":  null,
+        "n1":  "DERONCE JOHNNY",
+        "n2":  null
+    },
+    {
+        "id":  "2387076",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAORH",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "PE2M HB",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "1914363",
+        "a2":  "2322842",
+        "n1":  "MONTHARU FLORENT",
+        "n2":  "DROUARD SAMUEL"
+    }
+]

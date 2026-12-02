@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385229",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGMWRG",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "31",
+        "se":  "38",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2385231",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGALYI",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "PERIGUEUX HANDBALL (N3F)",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    },
+    {
+        "id":  "2385232",
+        "date":  "2026-01-17T20:30:00+01:00",
+        "code":  "VAGALYJ",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "GRAND POITIERS HANDBALL 86",
+        "sd":  "24",
+        "se":  "35",
+        "a1":  "2292985",
+        "a2":  "1338473",
+        "n1":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO",
+        "n2":  "FERRANDON MATHIS"
+    },
+    {
+        "id":  "2385233",
+        "date":  "2026-01-17T21:00:00+01:00",
+        "code":  "VAGALYK",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "ext":  "LIMOGES HAND 87",
+        "sd":  "29",
+        "se":  "39",
+        "a1":  "2061268",
+        "a2":  "2053952",
+        "n1":  "CARRILLON HELIO",
+        "n2":  "RAGON MAXENCE"
+    },
+    {
+        "id":  "2385234",
+        "date":  "2026-01-17T19:00:00+01:00",
+        "code":  "VAGALYL",
+        "dom":  "PALAIS - PAM (N3F)",
+        "ext":  "HBC LEZAY",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "3123346",
+        "a2":  "2576979",
+        "n1":  "DUJARDIN ROMANE",
+        "n2":  "PIQUEREZ LOUISE"
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2601564",
+        "date":  "2026-02-28T16:30:00+01:00",
+        "code":  "VAGOLPR",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "28",
+        "se":  "39",
+        "a1":  "2945245",
+        "a2":  "2542786",
+        "n1":  "BELKACI LUCIEN",
+        "n2":  "GUIRAO NOLAN"
+    },
+    {
+        "id":  "2601565",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGOLPS",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ASSON SPORTS",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2074095",
+        "a2":  "2513948",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "RONSSE LOUIS"
+    },
+    {
+        "id":  "2601566",
+        "date":  "2026-02-28T18:00:00+01:00",
+        "code":  "VAGOLPT",
+        "dom":  "LISHAND 87 (U18 F)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "38",
+        "se":  "28",
+        "a1":  "1552574",
+        "a2":  null,
+        "n1":  "GIOUX ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2601567",
+        "date":  "2026-02-28T15:00:00+01:00",
+        "code":  "VAGOSAE",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "ST LOUBES HB",
+        "sd":  "27",
+        "se":  "41",
+        "a1":  "2543527",
+        "a2":  "2919010",
+        "n1":  "ESPITALIER GAETAN",
+        "n2":  "ABOLIVIER SOLAL"
+    }
+]

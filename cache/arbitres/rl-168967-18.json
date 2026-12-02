@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386591",
+        "date":  "2026-03-21T21:00:00+01:00",
+        "code":  "VAGANYQ",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "26",
+        "se":  "30",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2386592",
+        "date":  "2026-03-21T20:30:00+01:00",
+        "code":  "VAGFPHR",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "28",
+        "se":  "18",
+        "a1":  "297198",
+        "a2":  null,
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386593",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGANYS",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "297177",
+        "a2":  null,
+        "n1":  "RENAUD DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2386595",
+        "date":  "2026-04-19T16:00:00+02:00",
+        "code":  "VAGOJPJ",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "27",
+        "se":  "18",
+        "a1":  "975408",
+        "a2":  "1365834",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "NAUD TIPHENE"
+    }
+]

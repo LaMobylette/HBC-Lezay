@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386519",
+        "date":  "2025-11-08T17:00:00+01:00",
+        "code":  "VAGINBH",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "300232",
+        "a2":  null,
+        "n1":  "RAFFOUX PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386520",
+        "date":  "2025-11-08T21:00:00+01:00",
+        "code":  "VAGANVX",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "21",
+        "se":  "30",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386522",
+        "date":  "2025-11-09T14:00:00+01:00",
+        "code":  "VAGANVZ",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "27",
+        "se":  "19",
+        "a1":  "305316",
+        "a2":  "618675",
+        "n1":  "BOULDOIRES CLEMENT",
+        "n2":  "COUSIN ROXANE"
+    },
+    {
+        "id":  "2386523",
+        "date":  "2025-11-08T18:30:00+01:00",
+        "code":  "VAGANWA",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "37",
+        "se":  "32",
+        "a1":  "364104",
+        "a2":  null,
+        "n1":  "HIRT GREGORY",
+        "n2":  null
+    }
+]

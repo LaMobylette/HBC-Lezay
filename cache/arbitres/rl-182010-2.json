@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579451",
+        "date":  "2026-01-24T18:45:00+01:00",
+        "code":  "VAGMPGO",
+        "dom":  "VERNEUIL ST GENCE HBC",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "35",
+        "se":  "48",
+        "a1":  "2560625",
+        "a2":  "2602281",
+        "n1":  "GERARDIN MATHYS",
+        "n2":  "LE GALLOUDEC CLEMENT"
+    },
+    {
+        "id":  "2579452",
+        "date":  "2026-01-24T17:30:00+01:00",
+        "code":  "VAGMPGP",
+        "dom":  "CIVRAY US HB",
+        "ext":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "2554702",
+        "a2":  null,
+        "n1":  "CHAUMONT CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2579453",
+        "date":  "2026-01-25T15:30:00+01:00",
+        "code":  "VAGMPGQ",
+        "dom":  "HB VIVONNE / ITEUIL",
+        "ext":  "ETEC",
+        "sd":  "20",
+        "se":  "33",
+        "a1":  "2354659",
+        "a2":  null,
+        "n1":  "POUZET MARCEAU",
+        "n2":  null
+    }
+]

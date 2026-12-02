@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386705",
+        "date":  "2026-02-28T21:15:00+01:00",
+        "code":  "VAGAODA",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "BIARD HBC 2",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "2520196",
+        "a2":  null,
+        "n1":  "KERZAZI NOHAM",
+        "n2":  null
+    },
+    {
+        "id":  "2386706",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGAODB",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 4",
+        "ext":  "NIORT HB SOUCHEEN",
+        "sd":  "35",
+        "se":  "29",
+        "a1":  "1401945",
+        "a2":  null,
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  null
+    },
+    {
+        "id":  "2386707",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGAODC",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  "17",
+        "se":  "13",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    },
+    {
+        "id":  "2386709",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAODE",
+        "dom":  "HANDBALL DU PAYS D\u0027AIGRE",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "18",
+        "se":  "23",
+        "a1":  "2746372",
+        "a2":  "1172857",
+        "n1":  "GOULARD MAELE",
+        "n2":  "CARRE ANAELE"
+    },
+    {
+        "id":  "2386710",
+        "date":  "2026-02-28T19:00:00+01:00",
+        "code":  "VAGAODF",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    }
+]

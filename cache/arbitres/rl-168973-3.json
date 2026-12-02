@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388592",
+        "date":  "2025-09-27T17:00:00+02:00",
+        "code":  "VAGAQXV",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "2055020",
+        "a2":  "1653452",
+        "n1":  "GRGA MATEO",
+        "n2":  "AUTIER RAFAEL"
+    },
+    {
+        "id":  "2388593",
+        "date":  "2025-09-27T16:30:00+02:00",
+        "code":  "VAGFXCO",
+        "dom":  "LESCAR HB",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "23",
+        "se":  "18",
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2388594",
+        "date":  "2025-09-27T18:45:00+02:00",
+        "code":  "VAGAQXX",
+        "dom":  "ASSON SPORTS",
+        "ext":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "2734649",
+        "a2":  "2539235",
+        "n1":  "CAMPION ISMAEL",
+        "n2":  "HORGUE-CARRERE MAXIME"
+    },
+    {
+        "id":  "2388595",
+        "date":  "2025-09-27T16:30:00+02:00",
+        "code":  "VAGAQXY",
+        "dom":  "STADE HENDAYAIS HB",
+        "ext":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "sd":  "26",
+        "se":  "39",
+        "a1":  "1654040",
+        "a2":  "2087063",
+        "n1":  "GAURRAT BASTIEN",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    }
+]

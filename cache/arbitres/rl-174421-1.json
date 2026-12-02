@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466023",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGFGOP",
+        "dom":  "PE2M HB",
+        "ext":  "LEOGNAN - TALENCE (U17 F)",
+        "sd":  "38",
+        "se":  "23",
+        "a1":  "2944147",
+        "a2":  "2934058",
+        "n1":  "HENNEBELLE NOA",
+        "n2":  "TCHA ARTHUR"
+    },
+    {
+        "id":  "2466024",
+        "date":  "2025-09-27T15:00:00+02:00",
+        "code":  "VAGFGOQ",
+        "dom":  "AL AGEN HB",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "20",
+        "se":  "47",
+        "a1":  "3421965",
+        "a2":  null,
+        "n1":  "LOURENCO SIMOES LUIS FILIPE",
+        "n2":  null
+    },
+    {
+        "id":  "2466025",
+        "date":  "2025-09-27T16:00:00+02:00",
+        "code":  "VAGFGOR",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "21",
+        "se":  "36",
+        "a1":  "2503869",
+        "a2":  "2130922",
+        "n1":  "BOMPASTOR LOUISE",
+        "n2":  "DUPARAY CLAIRE"
+    }
+]

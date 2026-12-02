@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2387125",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAOTE",
+        "dom":  "UNION RUELLE MORNAC HANDBALL 2",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "1556153",
+        "a2":  "559304",
+        "n1":  "ALVES VICTOR",
+        "n2":  "ADAM AUDREY"
+    },
+    {
+        "id":  "2387126",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGOJTO",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "31",
+        "se":  "25",
+        "a1":  "297177",
+        "a2":  null,
+        "n1":  "RENAUD DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2387127",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAOTG",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "28",
+        "se":  "39",
+        "a1":  "2322842",
+        "a2":  null,
+        "n1":  "DROUARD SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2387128",
+        "date":  "2026-03-28T19:00:00+01:00",
+        "code":  "VAGAOTH",
+        "dom":  "PE2M HB",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "43",
+        "se":  "35",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2387130",
+        "date":  "2026-03-29T17:00:00+02:00",
+        "code":  "VAGONWM",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "ENTENTE LA FORCE HB / BERGERAC PERIGORD POURPRE HB (HNR +16M)",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "1167353",
+        "a2":  "959241",
+        "n1":  "OUDARD CORANTIN",
+        "n2":  "JOYEUX CLEMENT"
+    }
+]

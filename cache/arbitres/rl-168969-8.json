@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386795",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGAOGM",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "128068",
+        "a2":  "1040549",
+        "n1":  "CHINZI AURELIEN",
+        "n2":  "FERREIRA ANGEL"
+    },
+    {
+        "id":  "2386796",
+        "date":  "2025-11-29T20:30:00+01:00",
+        "code":  "VAGAOGN",
+        "dom":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "ext":  "CANEJAN HBC 2",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "2168618",
+        "a2":  "2497597",
+        "n1":  "VANHOVE LUCAS",
+        "n2":  "ESPITALIER FLORIAN"
+    },
+    {
+        "id":  "2386797",
+        "date":  "2025-11-29T19:00:00+01:00",
+        "code":  "VAGJLQM",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "31",
+        "se":  "20",
+        "a1":  "2738473",
+        "a2":  null,
+        "n1":  "SARGNON JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2386798",
+        "date":  "2025-11-30T14:30:00+01:00",
+        "code":  "VAGAOGP",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "21",
+        "se":  "27",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2386800",
+        "date":  "2025-11-29T18:00:00+01:00",
+        "code":  "VAGAOGR",
+        "dom":  "HBC SAINT PAULOIS",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "1622701",
+        "a2":  null,
+        "n1":  "FAURET AMANDINE",
+        "n2":  null
+    }
+]

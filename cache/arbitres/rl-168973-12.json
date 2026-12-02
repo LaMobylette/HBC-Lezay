@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388628",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGAQZF",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "sd":  "46",
+        "se":  "25",
+        "a1":  "2443317",
+        "a2":  "3035945",
+        "n1":  "CASTERA PAUL",
+        "n2":  "SOLIGNAC YOURI"
+    },
+    {
+        "id":  "2388629",
+        "date":  "2026-01-18T16:00:00+01:00",
+        "code":  "VAGAQZG",
+        "dom":  "LESCAR HB",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "43",
+        "se":  "27",
+        "a1":  "1866073",
+        "a2":  "2105670",
+        "n1":  "GOUBY LOUIS",
+        "n2":  "VERGELY LOUIS"
+    },
+    {
+        "id":  "2388630",
+        "date":  "2026-01-10T16:00:00+01:00",
+        "code":  "VAGKUHA",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "28",
+        "se":  "44",
+        "a1":  "2490067",
+        "a2":  "1784744",
+        "n1":  "BEGUE LIVIA",
+        "n2":  "CORANI LUCIE"
+    },
+    {
+        "id":  "2388631",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGAQZI",
+        "dom":  "CM FLOIRAC CENON HANDBALL",
+        "ext":  "ASSON SPORTS",
+        "sd":  "27",
+        "se":  "29",
+        "a1":  "2074095",
+        "a2":  "2513948",
+        "n1":  "CORFEC ARYEL",
+        "n2":  "RONSSE LOUIS"
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595691",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGNXMS",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "35",
+        "se":  "33",
+        "a1":  "2288503",
+        "a2":  "3250568",
+        "n1":  "GUMNY-FRIESS--DONAS ENZO",
+        "n2":  "COUTURAT TIMEO"
+    },
+    {
+        "id":  "2595692",
+        "date":  "2026-05-09T17:00:00+02:00",
+        "code":  "VAGOSAH",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "2948160",
+        "a2":  null,
+        "n1":  "DUBOIS JULIA",
+        "n2":  null
+    },
+    {
+        "id":  "2595693",
+        "date":  "2026-05-10T14:00:00+02:00",
+        "code":  "VAGPQTI",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "3106261",
+        "a2":  "2955277",
+        "n1":  "BURREN--DAMOUR THEODORE",
+        "n2":  "CARO NATHAN"
+    }
+]

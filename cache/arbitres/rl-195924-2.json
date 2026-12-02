@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720452",
+        "date":  "2026-10-03T15:00:00+02:00",
+        "code":  "WAGWJAD",
+        "dom":  "RUFFEC",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "34",
+        "se":  "50",
+        "a1":  "2376341",
+        "a2":  "2318402",
+        "n1":  "PRONCHERY COME",
+        "n2":  "GAUTHIER MAXENCE"
+    },
+    {
+        "id":  "2720453",
+        "date":  "2026-10-04T14:00:00+02:00",
+        "code":  "WAGWJAE",
+        "dom":  "ENT. CHAURAY LA CRECHE",
+        "ext":  "COGNAC ALJO 17F",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "1848572",
+        "a2":  null,
+        "n1":  "LOUIS SIXTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2720454",
+        "date":  "2026-10-03T17:00:00+02:00",
+        "code":  "WAGWPVJ",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "FILIERE 87 / LH87 (U17F R)",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    }
+]

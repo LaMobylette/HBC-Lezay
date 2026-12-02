@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2388588",
+        "date":  "2025-09-20T19:00:00+02:00",
+        "code":  "VAGAQXR",
+        "dom":  "LANDES COTE SUD HANDBALL (U18 F)",
+        "ext":  "CM FLOIRAC CENON HANDBALL",
+        "sd":  "26",
+        "se":  "26",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2388589",
+        "date":  "2025-09-20T17:00:00+02:00",
+        "code":  "VAGAQXS",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "ASSON SPORTS",
+        "sd":  "29",
+        "se":  "25",
+        "a1":  "2925670",
+        "a2":  "2299957",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "PUYAUBREAU JADE"
+    },
+    {
+        "id":  "2388590",
+        "date":  "2025-09-20T17:00:00+02:00",
+        "code":  "VAGAQXT",
+        "dom":  "MARSAN HANDBALL TQ U17 FRANCE",
+        "ext":  "LESCAR HB",
+        "sd":  "37",
+        "se":  "19",
+        "a1":  "1654040",
+        "a2":  "2087063",
+        "n1":  "GAURRAT BASTIEN",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2388591",
+        "date":  "2025-09-21T16:00:00+02:00",
+        "code":  "VAGAQXU",
+        "dom":  "SUKIL HAND / IRISARTARRAK HB TQ ELITE U18 F",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "44",
+        "se":  "15",
+        "a1":  "1866073",
+        "a2":  "2105670",
+        "n1":  "GOUBY LOUIS",
+        "n2":  "VERGELY LOUIS"
+    }
+]

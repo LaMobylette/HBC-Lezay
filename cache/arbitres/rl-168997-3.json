@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385841",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAMVU",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2385842",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAMVV",
+        "dom":  "AL AGEN HB",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "28",
+        "se":  "37",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385843",
+        "date":  "2025-09-27T19:30:00+02:00",
+        "code":  "VAGAMVW",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "1903591",
+        "a2":  "146782",
+        "n1":  "SGATNI SOUFIENNE",
+        "n2":  "MARTIN JEAN-CLAUDE"
+    },
+    {
+        "id":  "2385844",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGAMVX",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "21",
+        "se":  "23",
+        "a1":  "134945",
+        "a2":  null,
+        "n1":  "MUZICA MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2385845",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGAMVY",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "26",
+        "se":  "32",
+        "a1":  "1596883",
+        "a2":  "1387129",
+        "n1":  "CAZALA-CROUTZET NAHIA",
+        "n2":  "VERGELY CLARA"
+    },
+    {
+        "id":  "2385846",
+        "date":  "2025-09-28T14:00:00+02:00",
+        "code":  "VAGAMVZ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "39",
+        "se":  "30",
+        "a1":  "1336018",
+        "a2":  "121705",
+        "n1":  "CORDE LOGAN",
+        "n2":  "BISCAY JEAN"
+    }
+]

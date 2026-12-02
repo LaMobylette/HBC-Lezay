@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720461",
+        "date":  "2026-11-07T15:00:00+01:00",
+        "code":  "WAGWJAM",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "COGNAC ALJO 17F",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720462",
+        "date":  "2026-11-08T16:00:00+01:00",
+        "code":  "WAGWJAN",
+        "dom":  "ENT. CHAURAY LA CRECHE",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "1365434",
+        "a2":  null,
+        "n1":  "DERES TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2720463",
+        "date":  "2026-11-07T18:00:00+01:00",
+        "code":  "WAGWJAO",
+        "dom":  "FILIERE 87 / LH87 (U17F R)",
+        "ext":  "RUFFEC",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "2133057",
+        "a2":  null,
+        "n1":  "OXOBY JULES",
+        "n2":  null
+    }
+]

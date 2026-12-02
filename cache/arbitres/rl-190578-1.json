@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645087",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRXBQ",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "24",
+        "se":  "25",
+        "a1":  "380959",
+        "a2":  "122344",
+        "n1":  "TALAALOUT MOHAMED",
+        "n2":  "LERES-GENE ROLAND"
+    },
+    {
+        "id":  "2645088",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRXBR",
+        "dom":  "US TYROSSE",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "27",
+        "se":  "37",
+        "a1":  "671061",
+        "a2":  "549157",
+        "n1":  "CAZENAVE CHARLENE",
+        "n2":  "BUENO ELSA"
+    },
+    {
+        "id":  "2645089",
+        "date":  "2026-09-19T20:30:00+02:00",
+        "code":  "WAGRXBS",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "PE",
+        "se":  "20",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2645090",
+        "date":  "2026-09-20T16:00:00+02:00",
+        "code":  "WAGTFVR",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "LESCAR HB",
+        "sd":  "26",
+        "se":  "39",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2645091",
+        "date":  "2026-09-19T18:00:00+02:00",
+        "code":  "WAGRXBU",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "21",
+        "se":  "30",
+        "a1":  "2510488",
+        "a2":  null,
+        "n1":  "ZABALETA CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645092",
+        "date":  "2026-09-19T21:00:00+02:00",
+        "code":  "WAGRXBV",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "41",
+        "se":  "22",
+        "a1":  "223404",
+        "a2":  "128569",
+        "n1":  "BOUCHON GREGORY",
+        "n2":  "GUENANTEN FLORENT"
+    }
+]

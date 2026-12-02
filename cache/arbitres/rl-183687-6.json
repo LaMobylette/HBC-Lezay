@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595739",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGNXOO",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "39",
+        "se":  "27",
+        "a1":  "1890104",
+        "a2":  "2367808",
+        "n1":  "PRAT MANON",
+        "n2":  "SOUBIE LILLIA"
+    },
+    {
+        "id":  "2595740",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGNXOP",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "27",
+        "se":  "39",
+        "a1":  "1830791",
+        "a2":  "129575",
+        "n1":  "FILIPPI VIRGILE",
+        "n2":  "CLESI BENOIT"
+    },
+    {
+        "id":  "2595741",
+        "date":  "2026-03-22T16:00:00+01:00",
+        "code":  "VAGNXOQ",
+        "dom":  "COGNAC ALJO",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "42",
+        "se":  "32",
+        "a1":  "1627399",
+        "a2":  null,
+        "n1":  "BLAZY TOM",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595598",
+        "date":  "2026-05-23T15:00:00+02:00",
+        "code":  "VAGNXIO",
+        "dom":  "FILIERE 79 - HBC PRAHECQ 2 (U17 F)",
+        "ext":  "2 PAM",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2595599",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGNXIP",
+        "dom":  "ENTENTE ISLE  - ABC HAND 87 (U17 F)",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "219418",
+        "a2":  null,
+        "n1":  "STAUB NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2595600",
+        "date":  "2026-05-23T19:00:00+02:00",
+        "code":  "VAGNXIQ",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "ST YRIEIX / GOND PONTOUVRE HB (U17 F)",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

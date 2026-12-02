@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2453518",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGEMOL",
+        "dom":  "ASSON SPORTS",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "1654040",
+        "a2":  "2087063",
+        "n1":  "GAURRAT BASTIEN",
+        "n2":  "KNOCKAERT--MARCHINA ROMAIN"
+    },
+    {
+        "id":  "2453519",
+        "date":  "2025-10-12T14:00:00+02:00",
+        "code":  "VAGGDDG",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "28",
+        "se":  "30",
+        "a1":  "2053959",
+        "a2":  "2520788",
+        "n1":  "GAUZERE BAPTISTE",
+        "n2":  "NAMANE MENELLE"
+    },
+    {
+        "id":  "2453520",
+        "date":  "2025-10-11T19:00:00+02:00",
+        "code":  "VAGEMON",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  "30",
+        "se":  "29",
+        "a1":  "284471",
+        "a2":  null,
+        "n1":  "BASTIEN NILS",
+        "n2":  null
+    }
+]

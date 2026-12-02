@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2386171",
+        "date":  "2026-02-07T20:00:00+01:00",
+        "code":  "VAGANIM",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "32",
+        "se":  "19",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386172",
+        "date":  "2026-02-08T15:00:00+01:00",
+        "code":  "VAGANIN",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE 2",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2386173",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGANIO",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "562982",
+        "a2":  null,
+        "n1":  "COMBES PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386174",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGANIP",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "HBC LEZAY",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386175",
+        "date":  "2026-02-07T21:00:00+01:00",
+        "code":  "VAGCSSM",
+        "dom":  "NIORT HB SOUCHEEN 2",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "42",
+        "se":  "34",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2386176",
+        "date":  "2026-02-07T18:30:00+01:00",
+        "code":  "VAGANIR",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "33",
+        "se":  "21",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    }
+]

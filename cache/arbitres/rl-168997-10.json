@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385883",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMXK",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "36",
+        "se":  "28",
+        "a1":  "549157",
+        "a2":  "134553",
+        "n1":  "BUENO ELSA",
+        "n2":  "DUPEY ELISE"
+    },
+    {
+        "id":  "2385884",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMXL",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "39",
+        "se":  "42",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2385885",
+        "date":  "2025-12-13T21:00:00+01:00",
+        "code":  "VAGAMXM",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "38",
+        "se":  "24",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2385886",
+        "date":  "2025-12-14T16:00:00+01:00",
+        "code":  "VAGAMXN",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385887",
+        "date":  "2025-12-14T14:30:00+01:00",
+        "code":  "VAGAMXO",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "29",
+        "se":  "19",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2385888",
+        "date":  "2025-12-13T20:30:00+01:00",
+        "code":  "VAGAMXP",
+        "dom":  "AL AGEN HB",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "27",
+        "se":  "37",
+        "a1":  "146782",
+        "a2":  "1903591",
+        "n1":  "MARTIN JEAN-CLAUDE",
+        "n2":  "SGATNI SOUFIENNE"
+    }
+]

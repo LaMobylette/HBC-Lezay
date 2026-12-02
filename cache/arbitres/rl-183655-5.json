@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595706",
+        "date":  "2026-03-15T14:00:00+01:00",
+        "code":  "VAGOWTS",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "34",
+        "se":  "40",
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2595707",
+        "date":  "2026-03-14T19:00:00+01:00",
+        "code":  "VAGNXNI",
+        "dom":  "US SAINTES HANDBALL",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "41",
+        "se":  "32",
+        "a1":  "2320793",
+        "a2":  null,
+        "n1":  "BERRE GABRIEL",
+        "n2":  null
+    },
+    {
+        "id":  "2595708",
+        "date":  "2026-03-14T17:00:00+01:00",
+        "code":  "VAGNXNJ",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "3421445",
+        "a2":  null,
+        "n1":  "BERGE ENZO",
+        "n2":  null
+    }
+]

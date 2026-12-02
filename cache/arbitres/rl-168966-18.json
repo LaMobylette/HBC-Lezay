@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386459",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGANTO",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "23",
+        "se":  "22",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2386460",
+        "date":  "2026-03-21T20:30:00+01:00",
+        "code":  "VAGPAGQ",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "46",
+        "se":  "19",
+        "a1":  "2534686",
+        "a2":  "1652890",
+        "n1":  "BAILLET MAXIME",
+        "n2":  "LOPEZ PACO"
+    },
+    {
+        "id":  "2386461",
+        "date":  "2026-03-21T19:30:00+01:00",
+        "code":  "VAGANTQ",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "21",
+        "se":  "51",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2386462",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGANTR",
+        "dom":  "AL AGEN HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2386463",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGOZUZ",
+        "dom":  "SARLAT - LE BUGUE (ER F)",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "28",
+        "se":  "25",
+        "a1":  "739585",
+        "a2":  null,
+        "n1":  "DAROUECHI TOIRICAT",
+        "n2":  null
+    }
+]

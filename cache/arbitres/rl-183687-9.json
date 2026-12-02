@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595748",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGNXOX",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "3235648",
+        "a2":  "2741041",
+        "n1":  "ACHHAB YASSINE",
+        "n2":  "SCHMITZ REMI"
+    },
+    {
+        "id":  "2595749",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGNXOY",
+        "dom":  "COGNAC ALJO",
+        "ext":  "LANDES COTE SUD HANDBALL (U17 M)",
+        "sd":  "32",
+        "se":  "32",
+        "a1":  "3265439",
+        "a2":  null,
+        "n1":  "CHALAIS QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2595750",
+        "date":  "2026-05-02T17:00:00+02:00",
+        "code":  "VAGNXOZ",
+        "dom":  "HAND VILLENEUVOIS",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (U17 M)",
+        "sd":  "33",
+        "se":  "44",
+        "a1":  "1621329",
+        "a2":  "442028",
+        "n1":  "VINCENT ALBERIC",
+        "n2":  "SIEURAC ADRIEN"
+    }
+]

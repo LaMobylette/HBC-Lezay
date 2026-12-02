@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579283",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGMPAB",
+        "dom":  "ASSON SPORTS",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "3035945",
+        "a2":  null,
+        "n1":  "SOLIGNAC YOURI",
+        "n2":  null
+    },
+    {
+        "id":  "2579284",
+        "date":  "2026-03-21T17:00:00+01:00",
+        "code":  "VAGMPAC",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "ENTENTE PERIGOURDINE (U17 M)",
+        "sd":  "27",
+        "se":  "30",
+        "a1":  "3502815",
+        "a2":  "2992852",
+        "n1":  "JASON TOM",
+        "n2":  "CORADAZZI ARTHUR"
+    },
+    {
+        "id":  "2579285",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGPAJM",
+        "dom":  "ENTENTE VIENNE CLAIN (U17 M)",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  "23",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

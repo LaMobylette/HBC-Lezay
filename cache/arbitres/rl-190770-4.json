@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647412",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSANK",
+        "dom":  "PE2M HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "36",
+        "se":  "30",
+        "a1":  "130100",
+        "a2":  "663415",
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  "MORVAN THIERRY"
+    },
+    {
+        "id":  "2647413",
+        "date":  "2026-10-10T21:15:00+02:00",
+        "code":  "WAGSANL",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "39",
+        "se":  "34",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2647414",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSANM",
+        "dom":  "VILLEBOIS",
+        "ext":  "ASPOM BEGLES HB 3",
+        "sd":  "23",
+        "se":  "40",
+        "a1":  "300776",
+        "a2":  null,
+        "n1":  "BIN BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647416",
+        "date":  "2026-10-10T19:30:00+02:00",
+        "code":  "WAGSANO",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "sd":  "45",
+        "se":  "29",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647417",
+        "date":  "2026-10-10T20:45:00+02:00",
+        "code":  "WAGXWGY",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "ATLANTIQUE SEUDRE HANDBALL",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386369",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGANQC",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "29",
+        "se":  "16",
+        "a1":  "1141818",
+        "a2":  "943656",
+        "n1":  "ROCHE SOPHIE",
+        "n2":  "ROUANET MARGAUX"
+    },
+    {
+        "id":  "2386370",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGANQD",
+        "dom":  "AL AGEN HB",
+        "ext":  "ENTENTE BERGERAC - LA FORCE (ERF)",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "121705",
+        "a2":  null,
+        "n1":  "BISCAY JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2386372",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGANQF",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "SARLAT - LE BUGUE (ER F)",
+        "sd":  "31",
+        "se":  "19",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386373",
+        "date":  "2025-09-27T18:30:00+02:00",
+        "code":  "VAGANQG",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "27",
+        "se":  "25",
+        "a1":  "217748",
+        "a2":  null,
+        "n1":  "CAMINADE PATRICE",
+        "n2":  null
+    },
+    {
+        "id":  "2386374",
+        "date":  "2025-09-27T20:30:00+02:00",
+        "code":  "VAGANQH",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "23",
+        "se":  "24",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

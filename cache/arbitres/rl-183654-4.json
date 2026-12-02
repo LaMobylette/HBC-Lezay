@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595673",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGNXMA",
+        "dom":  "ZIBERO SPORTS TARDETS",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "1672148",
+        "a2":  null,
+        "n1":  "LACABE IDOIA",
+        "n2":  null
+    },
+    {
+        "id":  "2595674",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGNXMB",
+        "dom":  "MARSAN HANDBALL TQ ELITE U17 M",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "1261936",
+        "a2":  null,
+        "n1":  "CHERRIER WILLIAM",
+        "n2":  null
+    },
+    {
+        "id":  "2595675",
+        "date":  "2026-03-08T16:00:00+01:00",
+        "code":  "VAGNXMC",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "41",
+        "se":  "27",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    }
+]

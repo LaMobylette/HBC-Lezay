@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643657",
+        "date":  "2026-09-19T16:00:00+02:00",
+        "code":  "WAGRUYA",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "sd":  "29",
+        "se":  "32",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2643658",
+        "date":  "2026-09-19T19:00:00+02:00",
+        "code":  "WAGRUYB",
+        "dom":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "31",
+        "se":  "37",
+        "a1":  "1918678",
+        "a2":  "1918672",
+        "n1":  "HENNEQUIN AUXANE",
+        "n2":  "NICAUD LORA"
+    },
+    {
+        "id":  "2643659",
+        "date":  "2026-09-19T18:30:00+02:00",
+        "code":  "WAGRUYC",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "27",
+        "se":  "26",
+        "a1":  "3350627",
+        "a2":  "2502225",
+        "n1":  "FONDACCI HUGO",
+        "n2":  "GUY VALENTIN"
+    }
+]

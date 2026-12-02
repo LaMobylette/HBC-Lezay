@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385895",
+        "date":  "2026-01-24T19:30:00+01:00",
+        "code":  "VAGAMXW",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "36",
+        "se":  "19",
+        "a1":  "129877",
+        "a2":  null,
+        "n1":  "BUSQUET THEO",
+        "n2":  null
+    },
+    {
+        "id":  "2385896",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMXX",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "32",
+        "se":  "35",
+        "a1":  "1360971",
+        "a2":  null,
+        "n1":  "FLEURY CLOTHILDE",
+        "n2":  null
+    },
+    {
+        "id":  "2385897",
+        "date":  "2026-02-22T16:00:00+01:00",
+        "code":  "VAGOFGZ",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "20",
+        "se":  "33",
+        "a1":  "1201529",
+        "a2":  null,
+        "n1":  "DUCHENE VALENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2385898",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGAMXZ",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "AL AGEN HB",
+        "sd":  "38",
+        "se":  "28",
+        "a1":  "223404",
+        "a2":  null,
+        "n1":  "BOUCHON GREGORY",
+        "n2":  null
+    },
+    {
+        "id":  "2385899",
+        "date":  "2026-01-24T19:00:00+01:00",
+        "code":  "VAGAMYA",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "42",
+        "se":  "26",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2385900",
+        "date":  "2026-01-25T16:00:00+01:00",
+        "code":  "VAGAMYB",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "36",
+        "se":  "19",
+        "a1":  "1389105",
+        "a2":  "1632157",
+        "n1":  "JUMBOU-LABARTHETTE LEO",
+        "n2":  "LAPRUN RUBEN"
+    }
+]

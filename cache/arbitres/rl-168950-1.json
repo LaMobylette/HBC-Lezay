@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2385170",
+        "date":  "2025-09-13T19:00:00+02:00",
+        "code":  "VAGALVZ",
+        "dom":  "PERIGUEUX HANDBALL (N3F)",
+        "ext":  "PRAHECQ HBC",
+        "sd":  "29",
+        "se":  "22",
+        "a1":  "1221081",
+        "a2":  null,
+        "n1":  "COUTURIER CEDRIC",
+        "n2":  null
+    },
+    {
+        "id":  "2385171",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGALWA",
+        "dom":  "COGNAC ALJO",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE",
+        "sd":  "32",
+        "se":  "20",
+        "a1":  "1648197",
+        "a2":  "302001",
+        "n1":  "COURILLEAU TANGUY",
+        "n2":  "CHANTECAILLE ROMAIN"
+    },
+    {
+        "id":  "2385172",
+        "date":  "2025-09-13T20:00:00+02:00",
+        "code":  "VAGALWB",
+        "dom":  "LIMOGES HAND 87",
+        "ext":  "ANGOULEME CHARENTE HANDBALL 2",
+        "sd":  "37",
+        "se":  "20",
+        "a1":  "3123346",
+        "a2":  "2576979",
+        "n1":  "DUJARDIN ROMANE",
+        "n2":  "PIQUEREZ LOUISE"
+    },
+    {
+        "id":  "2385173",
+        "date":  "2025-09-13T16:00:00+02:00",
+        "code":  "VAGCJWX",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "PALAIS - PAM (N3F)",
+        "sd":  "39",
+        "se":  "20",
+        "a1":  "2727071",
+        "a2":  null,
+        "n1":  "DAUBERT THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2385174",
+        "date":  "2025-09-13T21:00:00+02:00",
+        "code":  "VAGALWD",
+        "dom":  "HBC LEZAY",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "22",
+        "se":  "20",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    }
+]

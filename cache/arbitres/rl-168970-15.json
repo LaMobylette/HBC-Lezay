@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386969",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGAONE",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "574902",
+        "a2":  "1143260",
+        "n1":  "DORIDANT LAURA",
+        "n2":  "COBBAUT KIM"
+    },
+    {
+        "id":  "2386970",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAONF",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "41",
+        "se":  "31",
+        "a1":  "122524",
+        "a2":  "1401070",
+        "n1":  "ABRICHE MORADE",
+        "n2":  "WATSON ANDREW"
+    },
+    {
+        "id":  "2386971",
+        "date":  "2026-02-28T20:30:00+01:00",
+        "code":  "VAGAONG",
+        "dom":  "SC MONSEGUR HB",
+        "ext":  "STADE MONTOIS 2",
+        "sd":  "39",
+        "se":  "33",
+        "a1":  "663415",
+        "a2":  "130100",
+        "n1":  "MORVAN THIERRY",
+        "n2":  "BERTRAND SYLVAIN"
+    },
+    {
+        "id":  "2386973",
+        "date":  "2026-02-28T21:00:00+01:00",
+        "code":  "VAGAONI",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "sd":  "25",
+        "se":  "24",
+        "a1":  "318953",
+        "a2":  null,
+        "n1":  "FOURQUET ELODIE",
+        "n2":  null
+    },
+    {
+        "id":  "2386974",
+        "date":  "2026-02-28T20:00:00+01:00",
+        "code":  "VAGOVZZ",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "2497597",
+        "a2":  null,
+        "n1":  "ESPITALIER FLORIAN",
+        "n2":  null
+    }
+]

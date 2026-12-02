@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720643",
+        "date":  "2026-11-21T17:00:00+01:00",
+        "code":  "WAHAFNZ",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "28",
+        "se":  "40",
+        "a1":  "2520057",
+        "a2":  null,
+        "n1":  "ROCHE SIDONIE",
+        "n2":  null
+    },
+    {
+        "id":  "2720644",
+        "date":  "2026-11-21T19:15:00+01:00",
+        "code":  "WAGWJHP",
+        "dom":  "VERNEUIL SAINT G. HBC",
+        "ext":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "sd":  "41",
+        "se":  "40",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2720645",
+        "date":  "2026-11-22T14:00:00+01:00",
+        "code":  "WAGWJHQ",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "ext":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "sd":  "44",
+        "se":  "36",
+        "a1":  "2575769",
+        "a2":  null,
+        "n1":  "NEEL AMBROISE",
+        "n2":  null
+    }
+]

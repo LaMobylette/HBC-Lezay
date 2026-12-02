@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579475",
+        "date":  "2026-05-22T20:00:00+02:00",
+        "code":  "VAGPXNM",
+        "dom":  "ENT. -18 F LIS\u0027HAND (LH/HAND SUD)",
+        "ext":  "ETEC",
+        "sd":  "PE",
+        "se":  "20",
+        "a1":  "219418",
+        "a2":  null,
+        "n1":  "STAUB NILS",
+        "n2":  null
+    },
+    {
+        "id":  "2579476",
+        "date":  "2026-05-23T14:00:00+02:00",
+        "code":  "VAGMPHN",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "CIVRAY US HB",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579477",
+        "date":  "2026-05-23T17:00:00+02:00",
+        "code":  "VAGMPHO",
+        "dom":  "VERNEUIL ST GENCE HBC",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "39",
+        "se":  "50",
+        "a1":  "2937260",
+        "a2":  "2325728",
+        "n1":  "BARITAUD EVANN",
+        "n2":  "PROCH THEO"
+    }
+]

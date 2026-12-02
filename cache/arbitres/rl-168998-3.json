@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385973",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANAW",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 3",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "217755",
+        "a2":  "766723",
+        "n1":  "CHATAURET ERIC",
+        "n2":  "PETIT YANN"
+    },
+    {
+        "id":  "2385974",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANAX",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2385975",
+        "date":  "2025-09-27T19:00:00+02:00",
+        "code":  "VAGANAY",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "38",
+        "se":  "28",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2385976",
+        "date":  "2025-09-27T21:00:00+02:00",
+        "code":  "VAGANAZ",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "2278823",
+        "a2":  "1354972",
+        "n1":  "GAILLARD CHLOE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2385977",
+        "date":  "2025-09-27T18:30:00+02:00",
+        "code":  "VAGANBA",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "33",
+        "se":  "30",
+        "a1":  "132866",
+        "a2":  null,
+        "n1":  "LONG CASSANDRE",
+        "n2":  null
+    },
+    {
+        "id":  "2385978",
+        "date":  "2025-09-28T16:00:00+02:00",
+        "code":  "VAGGQPE",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    }
+]

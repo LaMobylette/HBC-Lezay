@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580068",
+        "date":  "2026-03-21T19:00:00+01:00",
+        "code":  "VAGMQEN",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ALJO COGNAC HANDBALL",
+        "sd":  "40",
+        "se":  "32",
+        "a1":  "2575363",
+        "a2":  "2719950",
+        "n1":  "RECAPPE THOMAS",
+        "n2":  "GASTEL NATHAN"
+    },
+    {
+        "id":  "2580069",
+        "date":  "2026-03-21T17:30:00+01:00",
+        "code":  "VAGMSSE",
+        "dom":  "GRANDS LACS HANDBALL  U18",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "30",
+        "se":  "36",
+        "a1":  "566748",
+        "a2":  null,
+        "n1":  "POIGNART DAMIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2580070",
+        "date":  "2026-03-22T14:00:00+01:00",
+        "code":  "VAGMQEP",
+        "dom":  "ROCHEFORT 2",
+        "ext":  "ROYAN ST-GEORGES",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "2538126",
+        "a2":  null,
+        "n1":  "CAILLAUD LOLA",
+        "n2":  null
+    }
+]

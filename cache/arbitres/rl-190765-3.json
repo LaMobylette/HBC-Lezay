@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643550",
+        "date":  "2026-09-26T17:00:00+02:00",
+        "code":  "WAGRUTX",
+        "dom":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "ext":  "US TYROSSE",
+        "sd":  "59",
+        "se":  "26",
+        "a1":  "2919010",
+        "a2":  "2543527",
+        "n1":  "ABOLIVIER SOLAL",
+        "n2":  "ESPITALIER GAETAN"
+    },
+    {
+        "id":  "2643551",
+        "date":  "2026-09-26T18:30:00+02:00",
+        "code":  "WAGRUTY",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "27",
+        "se":  "32",
+        "a1":  "2920281",
+        "a2":  "3385351",
+        "n1":  "DEROUIN THOMAS",
+        "n2":  "RAYBAUD JULES"
+    },
+    {
+        "id":  "2643552",
+        "date":  "2026-09-26T15:30:00+02:00",
+        "code":  "WAGRUTZ",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "ext":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "sd":  "24",
+        "se":  "27",
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    },
+    {
+        "id":  "2643553",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRUUA",
+        "dom":  "ASSON SPORTS",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "2962410",
+        "a2":  "2719744",
+        "n1":  "IMBERTIE ENZO",
+        "n2":  "HUTEAU ALEXANDRE"
+    }
+]

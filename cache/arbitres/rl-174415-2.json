@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466116",
+        "date":  "2025-10-05T16:00:00+02:00",
+        "code":  "VAGFGSE",
+        "dom":  "COGNAC ALJO",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "19",
+        "se":  "34",
+        "a1":  "429544",
+        "a2":  null,
+        "n1":  "IDJIHADI SALINI",
+        "n2":  null
+    },
+    {
+        "id":  "2466117",
+        "date":  "2025-10-04T18:30:00+02:00",
+        "code":  "VAGFGSF",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "27",
+        "se":  "39",
+        "a1":  null,
+        "a2":  "2746372",
+        "n1":  null,
+        "n2":  "GOULARD MAELE"
+    },
+    {
+        "id":  "2466118",
+        "date":  "2025-10-05T14:00:00+02:00",
+        "code":  "VAGFGSG",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "HB VIVONNE / ITEUIL 2",
+        "sd":  "42",
+        "se":  "36",
+        "a1":  "3310184",
+        "a2":  "2081352",
+        "n1":  "FERMAT--MARCHAND JULES",
+        "n2":  "CHARPENTIER ALEX"
+    }
+]

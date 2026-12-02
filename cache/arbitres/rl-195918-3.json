@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720601",
+        "date":  "2026-10-10T17:00:00+02:00",
+        "code":  "WAGWJFY",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "31",
+        "se":  "34",
+        "a1":  "3151485",
+        "a2":  null,
+        "n1":  "MONTIFRET QUENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720602",
+        "date":  "2026-10-11T14:00:00+02:00",
+        "code":  "WAGWJFZ",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "34",
+        "se":  "35",
+        "a1":  "3418997",
+        "a2":  "3354340",
+        "n1":  "ZARIOUH RAYAN",
+        "n2":  "TZVETKOVITCH LUKA"
+    },
+    {
+        "id":  "2720603",
+        "date":  "2026-10-11T16:00:00+02:00",
+        "code":  "WAGWJGA",
+        "dom":  "TERRITOIRE NIORTAIS (U17 M)",
+        "ext":  "SAINTES",
+        "sd":  "31",
+        "se":  "36",
+        "a1":  "2104664",
+        "a2":  "2477043",
+        "n1":  "GIRAULT DANAEL",
+        "n2":  "LAURENT CLEMENT"
+    }
+]

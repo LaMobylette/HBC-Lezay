@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720464",
+        "date":  "2026-11-14T15:00:00+01:00",
+        "code":  "WAGWJAP",
+        "dom":  "RUFFEC",
+        "ext":  "COGNAC ALJO 17F",
+        "sd":  "37",
+        "se":  "40",
+        "a1":  "3692934",
+        "a2":  null,
+        "n1":  "MARCOUX ENZO",
+        "n2":  null
+    },
+    {
+        "id":  "2720465",
+        "date":  "2026-11-15T16:00:00+01:00",
+        "code":  "WAGYDDB",
+        "dom":  "ENT. CHAURAY LA CRECHE",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "40",
+        "se":  "28",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720466",
+        "date":  "2026-11-14T14:00:00+01:00",
+        "code":  "WAHAVDZ",
+        "dom":  "FILIERE 87 / LH87 (U17F R)",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "32",
+        "se":  "41",
+        "a1":  "2133057",
+        "a2":  null,
+        "n1":  "OXOBY JULES",
+        "n2":  null
+    }
+]

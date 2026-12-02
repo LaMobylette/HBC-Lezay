@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2386603",
+        "date":  "2026-04-26T14:00:00+02:00",
+        "code":  "VAGANZC",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "217754",
+        "a2":  "217748",
+        "n1":  "DERONCE JOHNNY",
+        "n2":  "CAMINADE PATRICE"
+    },
+    {
+        "id":  "2386604",
+        "date":  "2026-04-25T20:30:00+02:00",
+        "code":  "VAGANZD",
+        "dom":  "HANDBALL COUZEIX / COUR DU TEMPLE",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "21",
+        "se":  "21",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2386605",
+        "date":  "2026-04-25T21:00:00+02:00",
+        "code":  "VAGANZE",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "HB VIVONNE / ITEUIL",
+        "sd":  "47",
+        "se":  "15",
+        "a1":  "2746372",
+        "a2":  null,
+        "n1":  "GOULARD MAELE",
+        "n2":  null
+    },
+    {
+        "id":  "2386607",
+        "date":  "2026-04-25T19:00:00+02:00",
+        "code":  "VAGANZG",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "CA RIBERACOIS HB",
+        "sd":  "46",
+        "se":  "34",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    }
+]

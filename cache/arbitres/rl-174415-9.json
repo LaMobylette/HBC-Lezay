@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466137",
+        "date":  "2025-12-13T17:00:00+01:00",
+        "code":  "VAGFGSZ",
+        "dom":  "HB VIVONNE / ITEUIL 2",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "624800",
+        "a2":  null,
+        "n1":  "BERNIER DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2466138",
+        "date":  "2025-12-13T15:00:00+01:00",
+        "code":  "VAGFGTA",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "sd":  "28",
+        "se":  "28",
+        "a1":  "911499",
+        "a2":  null,
+        "n1":  "GRANDEAU MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2466139",
+        "date":  "2025-12-21T14:00:00+01:00",
+        "code":  "VAGKVRR",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "COGNAC ALJO",
+        "sd":  "41",
+        "se":  "35",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    }
+]

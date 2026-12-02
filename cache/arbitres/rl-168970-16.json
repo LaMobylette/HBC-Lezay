@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2386975",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAONK",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "42",
+        "se":  "36",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2386976",
+        "date":  "2026-03-07T18:30:00+01:00",
+        "code":  "VAGAONL",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "SC MONSEGUR HB",
+        "sd":  "32",
+        "se":  "28",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386977",
+        "date":  "2026-03-07T19:00:00+01:00",
+        "code":  "VAGAONM",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "19",
+        "se":  "34",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2386978",
+        "date":  "2026-03-07T21:00:00+01:00",
+        "code":  "VAGAONN",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  "25",
+        "se":  "40",
+        "a1":  "146630",
+        "a2":  null,
+        "n1":  "LE NOHAIC PHILIPPE",
+        "n2":  null
+    },
+    {
+        "id":  "2386980",
+        "date":  "2026-03-07T20:30:00+01:00",
+        "code":  "VAGAONP",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB 2",
+        "ext":  "HBC CASTELJALOUX",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    }
+]

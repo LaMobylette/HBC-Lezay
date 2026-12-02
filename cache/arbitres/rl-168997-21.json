@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385949",
+        "date":  "2026-05-02T18:00:00+02:00",
+        "code":  "VAGAMZY",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "26",
+        "se":  "34",
+        "a1":  "121705",
+        "a2":  "1336018",
+        "n1":  "BISCAY JEAN",
+        "n2":  "CORDE LOGAN"
+    },
+    {
+        "id":  "2385950",
+        "date":  "2026-05-02T21:00:00+02:00",
+        "code":  "VAGAMZZ",
+        "dom":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "37",
+        "se":  "35",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2385951",
+        "date":  "2026-05-03T16:00:00+02:00",
+        "code":  "VAGANAA",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "2266944",
+        "a2":  "319414",
+        "n1":  "KIMMOUN LUCAS",
+        "n2":  "JUANAVERRIA ANTHONY"
+    },
+    {
+        "id":  "2385952",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANAB",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "30",
+        "se":  "26",
+        "a1":  "1150860",
+        "a2":  "1434876",
+        "n1":  "GALAND ELSA",
+        "n2":  "MONREPOS ALICIA"
+    },
+    {
+        "id":  "2385953",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANAC",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  "30",
+        "se":  "19",
+        "a1":  "131158",
+        "a2":  "133761",
+        "n1":  "BORELLA XAVIER",
+        "n2":  "SANCHEZ FERNANDO"
+    },
+    {
+        "id":  "2385954",
+        "date":  "2026-05-02T19:00:00+02:00",
+        "code":  "VAGANAD",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "AL AGEN HB",
+        "sd":  "47",
+        "se":  "24",
+        "a1":  "1200110",
+        "a2":  "1218615",
+        "n1":  "EL BADAOUI ILIAS",
+        "n2":  "EL BADAOUI FOUAD"
+    }
+]

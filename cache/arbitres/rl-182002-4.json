@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580032",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGMQDD",
+        "dom":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "ext":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "sd":  "37",
+        "se":  "30",
+        "a1":  "2602280",
+        "a2":  null,
+        "n1":  "DINESH VASANTHALAL MATHUSH",
+        "n2":  null
+    },
+    {
+        "id":  "2580033",
+        "date":  "2026-02-28T16:15:00+01:00",
+        "code":  "VAGMQDE",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "VILLEBOIS HANDBALLL",
+        "sd":  "41",
+        "se":  "23",
+        "a1":  "2276839",
+        "a2":  "2091588",
+        "n1":  "RIVIERE ETANE",
+        "n2":  "MARINHO JOAO-BAPTISTE"
+    },
+    {
+        "id":  "2580034",
+        "date":  "2026-04-18T19:00:00+02:00",
+        "code":  "VAGPIKX",
+        "dom":  "HANDBALL FOYEN-VELINOIS",
+        "ext":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "sd":  "38",
+        "se":  "38",
+        "a1":  "119277",
+        "a2":  null,
+        "n1":  "BOURDET TAIJI",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2466104",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGRS",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "HAND VILLENEUVOIS",
+        "sd":  "55",
+        "se":  "30",
+        "a1":  "2480341",
+        "a2":  "2104223",
+        "n1":  "CRIBIER MAXINE",
+        "n2":  "CRIBIER NATHAN"
+    },
+    {
+        "id":  "2466105",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGRT",
+        "dom":  "HBC CHAMPCEVINEL 2",
+        "ext":  "AGJA BORDEAUX CAUDERAN",
+        "sd":  "22",
+        "se":  "27",
+        "a1":  "2078232",
+        "a2":  "2767549",
+        "n1":  "HAMON THEO",
+        "n2":  "TALEB ANAS"
+    },
+    {
+        "id":  "2466106",
+        "date":  "2025-12-07T14:00:00+01:00",
+        "code":  "VAGFGRU",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "CORREZE HANDBALL (U17 M)",
+        "sd":  "43",
+        "se":  "27",
+        "a1":  "1870554",
+        "a2":  "1893137",
+        "n1":  "CAMPS VICTOR",
+        "n2":  "NOGUERO IBAN"
+    }
+]

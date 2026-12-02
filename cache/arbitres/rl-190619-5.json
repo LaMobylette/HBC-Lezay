@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647946",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGSBHY",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "25",
+        "se":  "39",
+        "a1":  "2358285",
+        "a2":  null,
+        "n1":  "SILLON PRUNE",
+        "n2":  null
+    },
+    {
+        "id":  "2647947",
+        "date":  "2026-11-01T16:00:00+01:00",
+        "code":  "WAGYABK",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "34",
+        "se":  "19",
+        "a1":  "978547",
+        "a2":  "635298",
+        "n1":  "FIGUEIREDO GONCALVES EDOUARDO",
+        "n2":  "BANCAL JULIEN"
+    },
+    {
+        "id":  "2647948",
+        "date":  "2026-10-31T20:30:00+01:00",
+        "code":  "WAGSBIA",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "42",
+        "se":  "25",
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647950",
+        "date":  "2027-02-20T19:00:00+01:00",
+        "code":  "WAGXTHO",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2647951",
+        "date":  "2026-10-31T17:00:00+01:00",
+        "code":  "WAGSBID",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "22",
+        "se":  "41",
+        "a1":  "1620384",
+        "a2":  null,
+        "n1":  "TOURAUD LUCAS",
+        "n2":  null
+    }
+]

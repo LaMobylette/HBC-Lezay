@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647268",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGSAHW",
+        "dom":  "ARCACHON LA TESTE HBC 2",
+        "ext":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "sd":  "38",
+        "se":  "31",
+        "a1":  "1389754",
+        "a2":  "130595",
+        "n1":  "DAOUD M\u0027COLO BASTOINE",
+        "n2":  "L\u0027HOTE DORIAN"
+    },
+    {
+        "id":  "2647270",
+        "date":  "2026-09-26T20:00:00+02:00",
+        "code":  "WAGXKVR",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "US LALINDE HANDBALL",
+        "sd":  "20",
+        "se":  "34",
+        "a1":  "129534",
+        "a2":  null,
+        "n1":  "HUGUET VINCENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647271",
+        "date":  "2026-09-26T21:00:00+02:00",
+        "code":  "WAGSAHZ",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "sd":  "38",
+        "se":  "30",
+        "a1":  "137162",
+        "a2":  null,
+        "n1":  "MULLER GERALDINE",
+        "n2":  null
+    },
+    {
+        "id":  "2647272",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSAIA",
+        "dom":  "AVENIR PAILLETON",
+        "ext":  "AL AGEN HB",
+        "sd":  "36",
+        "se":  "34",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2647273",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGSAIB",
+        "dom":  "VILLENAVE HBC 2",
+        "ext":  "HBC BELIN-BELIET",
+        "sd":  "19",
+        "se":  "41",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    }
+]

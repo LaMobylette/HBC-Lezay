@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643399",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRUNY",
+        "dom":  "BIARD HBC",
+        "ext":  "ENTENTE PHENIX BERGERACOIS - LA FORCE (N3F)",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2643400",
+        "date":  "2026-09-26T20:00:00+02:00",
+        "code":  "WAGRUNZ",
+        "dom":  "ANGOULEME CHARENTE HANDBALL 2",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "39",
+        "se":  "28",
+        "a1":  "2550302",
+        "a2":  "2109223",
+        "n1":  "ACEDO--PORTKA ELIOTT",
+        "n2":  "DUFAURE EVAN"
+    },
+    {
+        "id":  "2643401",
+        "date":  "2026-09-27T16:00:00+02:00",
+        "code":  "WAGRUOA",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 2",
+        "sd":  "27",
+        "se":  "39",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2643402",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRUOB",
+        "dom":  "COGNAC ALJO",
+        "ext":  "PERIGUEUX HANDBALL",
+        "sd":  "41",
+        "se":  "20",
+        "a1":  "1585499",
+        "a2":  "724505",
+        "n1":  "MICHON ARTHUR",
+        "n2":  "MORTELECQ ALDERIC"
+    },
+    {
+        "id":  "2643403",
+        "date":  "2026-09-26T20:30:00+02:00",
+        "code":  "WAGRUOC",
+        "dom":  "GRAND POITIERS HANDBALL 86",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "51",
+        "se":  "29",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2643404",
+        "date":  "2026-09-26T19:00:00+02:00",
+        "code":  "WAGRUOD",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "ENTENTE TERRITOIRE PRAHECQ (N3F)",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "2081352",
+        "a2":  "3310184",
+        "n1":  "CHARPENTIER ALEX",
+        "n2":  "FERMAT--MARCHAND JULES"
+    }
+]

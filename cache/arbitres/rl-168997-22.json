@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385955",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGANAE",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "39",
+        "se":  "36",
+        "a1":  "432395",
+        "a2":  "128449",
+        "n1":  "TOUSSAY THOMAS",
+        "n2":  "DUBOSCQ JULES"
+    },
+    {
+        "id":  "2385956",
+        "date":  "2026-05-23T21:00:00+02:00",
+        "code":  "VAGANAF",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "47",
+        "se":  "31",
+        "a1":  "132420",
+        "a2":  null,
+        "n1":  "SALLABERRY ALEXIS",
+        "n2":  null
+    },
+    {
+        "id":  "2385957",
+        "date":  "2026-05-24T15:00:00+02:00",
+        "code":  "VAGPVBI",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "BUROS / PAU NOUSTY SPORTS (ER +16M)",
+        "sd":  "37",
+        "se":  "29",
+        "a1":  "2175584",
+        "a2":  null,
+        "n1":  "BORDES AYMERICK",
+        "n2":  null
+    },
+    {
+        "id":  "2385958",
+        "date":  "2026-05-09T18:00:00+02:00",
+        "code":  "VAGPTOX",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL 2",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "34",
+        "se":  "28",
+        "a1":  "1336018",
+        "a2":  "121705",
+        "n1":  "CORDE LOGAN",
+        "n2":  "BISCAY JEAN"
+    },
+    {
+        "id":  "2385959",
+        "date":  "2026-05-23T18:30:00+02:00",
+        "code":  "VAGANAI",
+        "dom":  "AL AGEN HB",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "24",
+        "se":  "43",
+        "a1":  "2090317",
+        "a2":  null,
+        "n1":  "PONS KYLLIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2385960",
+        "date":  "2026-05-23T20:30:00+02:00",
+        "code":  "VAGQDGJ",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "27",
+        "se":  "28",
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    }
+]

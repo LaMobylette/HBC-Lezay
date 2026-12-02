@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647814",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGSBCW",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    },
+    {
+        "id":  "2647815",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGSBCX",
+        "dom":  "AL AGEN HB",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647816",
+        "date":  "2026-10-31T18:30:00+01:00",
+        "code":  "WAGSBCY",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "ES BLANQUEFORTAISE HBC 2",
+        "sd":  "29",
+        "se":  "17",
+        "a1":  "127024",
+        "a2":  "685145",
+        "n1":  "RAYNE PIERRE",
+        "n2":  "TRIBILLON HUGO"
+    },
+    {
+        "id":  "2647817",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGXVAZ",
+        "dom":  "CO COULOUNIEIX CHAMIERS HB",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2647819",
+        "date":  "2026-10-31T19:00:00+01:00",
+        "code":  "WAGYHPE",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "23",
+        "se":  "29",
+        "a1":  "1040549",
+        "a2":  null,
+        "n1":  "FERREIRA ANGEL",
+        "n2":  null
+    }
+]

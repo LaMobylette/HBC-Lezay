@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2579316",
+        "date":  "2026-03-28T17:00:00+01:00",
+        "code":  "VAGMPBJ",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2579317",
+        "date":  "2026-03-28T18:15:00+01:00",
+        "code":  "VAGMPBK",
+        "dom":  "BORDEAUX HANDBALL  (U17 M)",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "33",
+        "se":  "42",
+        "a1":  "2102341",
+        "a2":  null,
+        "n1":  "GOURSAUD THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2579318",
+        "date":  "2026-03-28T15:00:00+01:00",
+        "code":  "VAGMPBL",
+        "dom":  "PERIGORD SUD OUEST HANDBALL (U17 M)",
+        "ext":  "KOSTALDEA / AS URRUNARRAK TQ ELITE U17 M",
+        "sd":  "38",
+        "se":  "32",
+        "a1":  "1653452",
+        "a2":  null,
+        "n1":  "AUTIER RAFAEL",
+        "n2":  null
+    }
+]

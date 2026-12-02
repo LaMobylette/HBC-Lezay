@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2595700",
+        "date":  "2026-03-01T14:00:00+01:00",
+        "code":  "VAGOUVP",
+        "dom":  "GOND PONTOUVRE / ST YRIEIX TQ ELITE U17 M",
+        "ext":  "US SAINTES HANDBALL",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "297431",
+        "a2":  null,
+        "n1":  "JEROME DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2595701",
+        "date":  "2026-02-28T18:30:00+01:00",
+        "code":  "VAGNXNC",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "33",
+        "se":  "27",
+        "a1":  "740511",
+        "a2":  "3421965",
+        "n1":  "AMELAINE FABRICE",
+        "n2":  "LOURENCO SIMOES LUIS FILIPE"
+    },
+    {
+        "id":  "2595702",
+        "date":  "2026-03-01T16:00:00+01:00",
+        "code":  "VAGNXND",
+        "dom":  "ENTENTE NIORT AGGLO 2 (U17 M)",
+        "ext":  "TERRE MARITIME HB   TQ ELITE U17 M",
+        "sd":  "40",
+        "se":  "24",
+        "a1":  "2430282",
+        "a2":  "2430290",
+        "n1":  "HERBRETEAU ARTHUR",
+        "n2":  "VIAL NOA"
+    }
+]

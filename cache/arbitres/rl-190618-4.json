@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647808",
+        "date":  "2026-10-10T21:00:00+02:00",
+        "code":  "WAGSBCQ",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "38",
+        "se":  "31",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2647809",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSBCR",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "HBC LIBOURNE",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "1148157",
+        "a2":  null,
+        "n1":  "BELLINA ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647810",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGSBCS",
+        "dom":  "HBC MARMANDAIS 2",
+        "ext":  "AL AGEN HB",
+        "sd":  "22",
+        "se":  "33",
+        "a1":  "1653452",
+        "a2":  null,
+        "n1":  "AUTIER RAFAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647812",
+        "date":  "2026-10-10T20:30:00+02:00",
+        "code":  "WAGSBCU",
+        "dom":  "LEOGNAN HANDBALL",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "36",
+        "se":  "18",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647813",
+        "date":  "2026-10-10T19:00:00+02:00",
+        "code":  "WAGSBCV",
+        "dom":  "MONTPON-MENESTEROL HANDBALL",
+        "ext":  "HBC CREONNAIS",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "131158",
+        "a2":  null,
+        "n1":  "BORELLA XAVIER",
+        "n2":  null
+    }
+]

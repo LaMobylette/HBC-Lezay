@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2580023",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGMQCU",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "ext":  "HANDBALL FOYEN-VELINOIS",
+        "sd":  "39",
+        "se":  "24",
+        "a1":  "3249819",
+        "a2":  "2426411",
+        "n1":  "DULUARD MAXENCE",
+        "n2":  "LAMARQUE NATHAN"
+    },
+    {
+        "id":  "2580024",
+        "date":  "2026-01-17T18:30:00+01:00",
+        "code":  "VAGNEZY",
+        "dom":  "-18M ENTENTE JEUNESSE SPORTIVE ASTERIENNE HANDBALL 1/HAND MUSSIDANAIS 1",
+        "ext":  "-18M ENTENTE PERIGORD SUD OUEST HANDBALL",
+        "sd":  "22",
+        "se":  "6",
+        "a1":  "3038511",
+        "a2":  "3253774",
+        "n1":  "DE SOUSA MANON",
+        "n2":  "DUBOUCH LOUIS"
+    },
+    {
+        "id":  "2580025",
+        "date":  "2026-01-18T14:00:00+01:00",
+        "code":  "VAGMQCW",
+        "dom":  "ENT. -18 M CORREZE HB (OBJAT/TULLE)",
+        "ext":  "VILLEBOIS HANDBALLL",
+        "sd":  "40",
+        "se":  "23",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2385451",
+        "date":  "2025-10-04T20:30:00+02:00",
+        "code":  "VAGAMGU",
+        "dom":  "US SAINTES HANDBALL 2",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "36",
+        "se":  "41",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2385452",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMGV",
+        "dom":  "BIARD HBC",
+        "ext":  "MONTPON - MUSSIDAN (PRN +16M)",
+        "sd":  "26",
+        "se":  "24",
+        "a1":  "298921",
+        "a2":  "298954",
+        "n1":  "DENIER REGIS",
+        "n2":  "MILLON CHRISTOPHE"
+    },
+    {
+        "id":  "2385453",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMGW",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  "38",
+        "se":  "32",
+        "a1":  "261521",
+        "a2":  "120653",
+        "n1":  "ARQUEY DAVID",
+        "n2":  "GAUTHIER BENOIT"
+    },
+    {
+        "id":  "2385454",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMGX",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "HBC CHAMPCEVINEL",
+        "sd":  "33",
+        "se":  "26",
+        "a1":  "305098",
+        "a2":  "302041",
+        "n1":  "BERNA YVES",
+        "n2":  "ARCHIMBAULT AURELIE"
+    },
+    {
+        "id":  "2385455",
+        "date":  "2025-10-04T20:30:00+02:00",
+        "code":  "VAGAMGY",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "27",
+        "se":  "31",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2385456",
+        "date":  "2025-10-04T21:00:00+02:00",
+        "code":  "VAGAMGZ",
+        "dom":  "JEUNESSE ATHLETIQUE ISLE HANDBALL",
+        "ext":  "PANA LOISIRS",
+        "sd":  "44",
+        "se":  "20",
+        "a1":  null,
+        "a2":  "1553834",
+        "n1":  null,
+        "n2":  "VALLET MAXENCE"
+    }
+]
