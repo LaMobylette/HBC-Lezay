@@ -53,11 +53,11 @@
                     "lat":  "46.32288",
                     "lng":  "-0.45554"
                 },
-    "1821049":  {
-                    "salle":  "STEHELIN",
-                    "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
-                    "lat":  "44.8564",
-                    "lng":  "-0.62381"
+    "1819197":  {
+                    "salle":  "SALLE 2 LA CHENAIE",
+                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
+                    "lat":  "46.72188",
+                    "lng":  "-0.58976"
                 },
     "1821058":  {
                     "salle":  "SALLE 2 LA CHENAIE",
@@ -76,12 +76,6 @@
                     "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
                     "lat":  "46.35948",
                     "lng":  "-0.30237"
-                },
-    "1819197":  {
-                    "salle":  "SALLE 2 LA CHENAIE",
-                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
-                    "lat":  "46.72188",
-                    "lng":  "-0.58976"
                 },
     "1819193":  {
                     "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
@@ -113,17 +107,23 @@
                     "lat":  "46.77841",
                     "lng":  "-0.56855"
                 },
-    "1821047":  {
-                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
-                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
-                    "lat":  "46.68151",
-                    "lng":  "0.37482"
-                },
     "1819187":  {
                     "salle":  "SALLE OMNISPORTS DE PRAHECQ",
                     "adresse":  "RUE DES ECOLES, 79230 PRAHECQ",
                     "lat":  "46.26149",
                     "lng":  "-0.34289"
+                },
+    "1821049":  {
+                    "salle":  "STEHELIN",
+                    "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
+                    "lat":  "44.8564",
+                    "lng":  "-0.62381"
+                },
+    "1821047":  {
+                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
+                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
+                    "lat":  "46.68151",
+                    "lng":  "0.37482"
                 },
     "1821052":  {
                     "salle":  "GYMNASE DU COI",
