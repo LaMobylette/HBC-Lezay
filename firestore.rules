@@ -1,0 +1,29 @@
+rules_version = '2';
+// Règles de sécurité Firestore de l'onglet Présentiel.
+// À coller dans la console Firebase : Firestore Database > Règles, puis Publier.
+// Remplace TON-EMAIL@exemple.fr par l'e-mail du compte coach (plusieurs : ['a@x.fr', 'b@y.fr']).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function estCoach() {
+      return request.auth != null && request.auth.token.email in ['TON-EMAIL@exemple.fr'];
+    }
+    // Événements (entraînements, matchs ajoutés, événements) : tout le monde lit, seul le coach écrit
+    match /events/{id} {
+      allow read: if true;
+      allow write: if estCoach();
+    }
+    // Joueurs ajoutés ou masqués par le coach
+    match /joueurs/{id} {
+      allow read: if true;
+      allow write: if estCoach();
+    }
+    // Réponses des joueurs : un document par séance, contenant seulement la liste des réponses
+    match /reponses/{id} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['r'])
+                            && request.resource.data.r is map
+                            && request.resource.data.r.size() <= 150;
+      allow delete: if estCoach();
+    }
+  }
+}

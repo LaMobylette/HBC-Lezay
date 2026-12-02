@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['site/index.html', 'Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', '.github/workflows/**']
+    paths: ['site/*.html', 'site/*.js', 'site/*.css','Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', '.github/workflows/**']
 
 permissions:
   contents: write
