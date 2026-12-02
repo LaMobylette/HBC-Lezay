@@ -5,23 +5,23 @@
                     "lat":  "46.26256",
                     "lng":  "-0.01275"
                 },
+    "1821056":  {
+                    "salle":  "daugere 1",
+                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
+                    "lat":  "44.88716",
+                    "lng":  "-0.59137"
+                },
     "1821051":  {
                     "salle":  "SALLE OMNISPORTS DE PRAHECQ",
                     "adresse":  "RUE DES ECOLES, 79230 PRAHECQ",
                     "lat":  "46.26149",
                     "lng":  "-0.34289"
                 },
-    "1821052":  {
-                    "salle":  "GYMNASE DU COI",
-                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
-                    "lat":  "45.94787",
-                    "lng":  "-0.52592"
-                },
-    "1821050":  {
-                    "salle":  "SALLE OMNISPORTS DE NIORT",
-                    "adresse":  "RUE BARRA, 79000 NIORT",
-                    "lat":  "46.32288",
-                    "lng":  "-0.45554"
+    "1821055":  {
+                    "salle":  "HALLE DES SPORTS",
+                    "adresse":  "ROUTE DE POITIERS, 86440 MIGNE AUXANCES",
+                    "lat":  "46.62066",
+                    "lng":  "0.31097"
                 },
     "1821049":  {
                     "salle":  "STEHELIN",
@@ -29,11 +29,11 @@
                     "lat":  "44.8564",
                     "lng":  "-0.62381"
                 },
-    "1821047":  {
-                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
-                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
-                    "lat":  "46.68151",
-                    "lng":  "0.37482"
+    "1821050":  {
+                    "salle":  "SALLE OMNISPORTS DE NIORT",
+                    "adresse":  "RUE BARRA, 79000 NIORT",
+                    "lat":  "46.32288",
+                    "lng":  "-0.45554"
                 },
     "1821048":  {
                     "salle":  "PIERRE DE COUBERTIN",
@@ -47,23 +47,23 @@
                     "lat":  "45.93938",
                     "lng":  "-0.96595"
                 },
+    "1821047":  {
+                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
+                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
+                    "lat":  "46.68151",
+                    "lng":  "0.37482"
+                },
+    "1821052":  {
+                    "salle":  "GYMNASE DU COI",
+                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
+                    "lat":  "45.94787",
+                    "lng":  "-0.52592"
+                },
     "1821057":  {
                     "salle":  "GYMNASE DE BIARD",
                     "adresse":  "ROUTE DE BELLEVUE, 86580 BIARD",
                     "lat":  "46.57635",
                     "lng":  "0.30405"
-                },
-    "1821056":  {
-                    "salle":  "daugere 1",
-                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
-                    "lat":  "44.88716",
-                    "lng":  "-0.59137"
-                },
-    "1821055":  {
-                    "salle":  "HALLE DES SPORTS",
-                    "adresse":  "ROUTE DE POITIERS, 86440 MIGNE AUXANCES",
-                    "lat":  "46.62066",
-                    "lng":  "0.31097"
                 },
     "1821058":  {
                     "salle":  "SALLE 2 LA CHENAIE",
