@@ -1,7 +1,10 @@
 ﻿# Mise à jour des données de l'appli HBC Lezay
-# Usage : powershell -ExecutionPolicy Bypass -File Update.ps1 [-Equipe 1|2]
+# Usage : powershell -ExecutionPolicy Bypass -File Update.ps1 [-Equipe 1|2|3|4]
 #   Équipe 1 : Excellence Régionale Masculine - Poule C  -> site\data.json
 #   Équipe 2 : Pré-Région Masculine Deux-Sèvres          -> site\data-2.json
+#   Équipe 3 : -15 Garçons RT Lezay / Brioux (79)        -> site\data-3.json
+#   Équipe 4 : -13 Garçons RT Lezay / Brioux (79)        -> site\data-4.json
+# poule='auto' : le script prend la poule la plus récente où joue Lezay (les jeunes changent de poule à chaque phase)
 param([string]$Equipe = '1')
 $ErrorActionPreference = 'Stop'
 $Root = $PSScriptRoot
@@ -18,6 +21,7 @@ $ref79 = @(
   @('22','departemental','pre-region-masculine-32344'),@('22','departemental','pre-region-feminine-32345'),@('22','departemental','excellence-masculine-32375'),
   @('22','departemental','u18-masculins-32376'),@('22','departemental','u18-feminines-32377')
 )
+$refJeunes = $ref79 + @(@('22','departemental','u15-masculins-32378'),@('22','departemental','u15-feminines-32380'),@('22','departemental','u13-masculins-32381'))
 $EQUIPES = @{
   '1' = @{ type='regional'; comp='excellence-regionale-masculine-32443'; poule='190625'; out='data.json'
            label='Excellence Régionale Masculine — Poule C'; court='Excellence Régionale · Poule C'; playlist='PLUig_EmWIVCM'
@@ -27,9 +31,36 @@ $EQUIPES = @{
            label='Pré-Région Masculine — Deux-Sèvres'; court='Pré-Région · Deux-Sèvres'; playlist=''
            refComps=($ref79 + $refRegion); refLabel='Pré-Région'; refCompLabel='toute la Pré-Région Masculine des Deux-Sèvres'
            refScope='compétitions départementales des Deux-Sèvres et régionales de la Ligue Nouvelle-Aquitaine' }
+  '3' = @{ type='departemental'; comp='u15-masculins-32378'; poule='auto'; out='data-3.json'
+           label='-15 Garçons — RT Lezay / Brioux (Deux-Sèvres)'; court='-15 Garçons · Deux-Sèvres'; playlist=''
+           refComps=$refJeunes; refLabel='-15 Garçons'; refCompLabel='tous les -15 garçons des Deux-Sèvres'
+           refScope='compétitions départementales des Deux-Sèvres' }
+  '4' = @{ type='departemental'; comp='u13-masculins-32381'; poule='auto'; out='data-4.json'
+           label='-13 Garçons — RT Lezay / Brioux (Deux-Sèvres)'; court='-13 Garçons · Deux-Sèvres'; playlist=''
+           refComps=$refJeunes; refLabel='-13 Garçons'; refCompLabel='tous les -13 garçons des Deux-Sèvres'
+           refScope='compétitions départementales des Deux-Sèvres' }
 }
-$CFG = $EQUIPES[$Equipe]; if(-not $CFG){ throw "Equipe inconnue : $Equipe (1 ou 2)" }
+$CFG = $EQUIPES[$Equipe]; if(-not $CFG){ throw "Equipe inconnue : $Equipe (1 a 4)" }
 $script:FfhbComp = @{ saison='22'; type=$CFG.type; comp=$CFG.comp; poule=$CFG.poule }
+if($CFG.poule -eq 'auto'){
+  # Poule la plus récente (date de début) dans laquelle figure une équipe de Lezay
+  $script:FfhbComp.poule = ''
+  $sel = @(Get-FfhbBlock 'competitions---poule-selector') | Where-Object { $_.poules } | Select-Object -First 1
+  $cands = foreach($p in $sel.poules){
+    $js = @(($p.journees | ConvertFrom-Json) | ForEach-Object { $_ })   # PowerShell 5.1 : déroule le tableau JSON
+    [pscustomobject]@{ id="$($p.ext_pouleId)"; libelle=$p.libelle; debut=(@($js | ForEach-Object { "$($_.date_debut)" } | Sort-Object) | Select-Object -First 1) }
+  }
+  $found = $null
+  foreach($c in ($cands | Sort-Object debut -Descending)){
+    $script:FfhbComp.poule = $c.id
+    $cl = (Get-FfhbBlock 'competitions---mini-classement-or-ads').classements
+    if(@($cl | Where-Object { $_.equipe_libelle -like '*LEZAY*' }).Count){ $found = $c; break }
+    Start-Sleep -Milliseconds 300
+  }
+  if(-not $found){ throw "Aucune poule avec une equipe de Lezay dans $($CFG.comp)" }
+  $CFG.poule = $found.id; $script:FfhbComp.poule = $found.id
+  Write-Host "  poule trouvee : $($found.libelle) ($($found.id)), debut $($found.debut)"
+}
 $compUrl = "https://www.ffhandball.fr/competitions/saison-2026-2027-22/$($CFG.type)/$($CFG.comp)/poule-$($CFG.poule)"
 Write-Host "Equipe $Equipe : $($CFG.label)"
 $cache = Join-Path $Root 'cache'; New-Item -ItemType Directory -Force $cache | Out-Null

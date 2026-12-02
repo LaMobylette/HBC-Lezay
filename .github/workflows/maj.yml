@@ -36,11 +36,12 @@ jobs:
       - name: Fuseau horaire de Paris
         run: tzutil /s "Romance Standard Time"
 
-      - name: Mise à jour des données (Update.ps1, équipes 1 et 2)
+      - name: Mise à jour des données (Update.ps1, équipes 1, 2, -15 et -13)
         shell: powershell
         run: |
+          $equipes = '1', '2', '3', '4'
           $fails = @()
-          foreach ($eq in '1', '2') {
+          foreach ($eq in $equipes) {
             $ok = $false
             for ($try = 1; $try -le 2 -and -not $ok; $try++) {
               $out = powershell -NoProfile -ExecutionPolicy Bypass -File .\Update.ps1 -Equipe $eq | Out-String
@@ -48,11 +49,12 @@ jobs:
               $ok = ($LASTEXITCODE -eq 0) -and ($out -match '(?m)^OK : ')
               if (-not $ok -and $try -eq 1) { Write-Host "Equipe $eq : echec, nouvel essai dans 5 minutes..."; Start-Sleep -Seconds 300 }
             }
-            if (-not $ok) { $fails += $eq; $f = if ($eq -eq '1') { 'data.json' } else { 'data-2.json' }; cmd /c "git checkout -- site/$f 2>nul" }
+            if (-not $ok) { $fails += $eq; $f = if ($eq -eq '1') { 'data.json' } else { "data-$eq.json" }; cmd /c "git checkout -- site/$f 2>nul" }
           }
-          # Une équipe en échec ne bloque pas l'autre ; le passage est en échec seulement si les deux ont échoué
-          if ($fails.Count -eq 2) { throw "Update.ps1 a echoue pour les deux equipes (site FFHandball indisponible ?)" }
+          # Une équipe en échec ne bloque pas les autres ; le passage est en échec seulement si toutes ont échoué
+          if ($fails.Count -eq $equipes.Count) { throw "Update.ps1 a echoue pour toutes les equipes (site FFHandball indisponible ?)" }
           if ($fails.Count) { Write-Host "::warning::Equipe(s) en echec : $($fails -join ', ')" }
+          exit 0
 
       - name: Y a-t-il du nouveau ?
         id: diff
@@ -60,7 +62,7 @@ jobs:
         run: |
           # Comparaison sur le fond (sans la date "maj" ni l'ordre des clés) : sinon chaque passage créerait une modification
           $same = $true
-          foreach ($f in 'data.json', 'data-2.json') {
+          foreach ($f in 'data.json', 'data-2.json', 'data-3.json', 'data-4.json') {
             cmd /c "git show HEAD:site/$f > ""%RUNNER_TEMP%\old-$f"" 2>nul"
             $res = powershell -NoProfile -ExecutionPolicy Bypass -File .\Compare-Data.ps1 "$env:RUNNER_TEMP\old-$f" "site\$f"
             Write-Host "$f : $res"

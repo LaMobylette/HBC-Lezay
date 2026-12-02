@@ -1,9 +1,11 @@
-// Onglet Présentiel commun aux deux équipes : entraînements récurrents, matchs (championnat des équipes 1 et 2
-// importés automatiquement) et événements uniques, avec les réponses des joueurs en temps réel.
-// Chaque événement vise l'équipe 1, l'équipe 2 ou les deux ('tous') ; chaque joueur appartient à une ou deux équipes.
+// Onglet Présentiel : entraînements récurrents, matchs (championnat importé automatiquement) et événements uniques,
+// avec les réponses des joueurs en temps réel.
+// Trois présentiels séparés, selon l'équipe choisie sur l'accueil (EQ, global de index.html) :
+//   - seniors : commun aux équipes 1 et 2 (un événement vise l'équipe 1, l'équipe 2 ou les deux) ;
+//   - -15 garçons (équipe 3) et -13 garçons (équipe 4) : chacun le sien.
 // Données partagées dans Firebase (Firestore + connexion coach). Sans configuration : mode démo stocké sur l'appareil.
-// Utilise les fonctions globales de index.html : D, $, esc, cap, team, shortName, playerName, slug, squad, venue, travel, hhmm, kpi.
-// Les données des deux équipes sont chargées ici (data.json, data-2.json) ; withData() prête temporairement l'une
+// Utilise les fonctions globales de index.html : D, EQ, $, esc, cap, team, shortName, playerName, slug, squad, venue, travel, hhmm, kpi.
+// Les données des équipes sont chargées ici (data.json, data-2.json…) ; withData() prête temporairement l'une
 // d'elles aux fonctions globales qui lisent D.
 import { firebaseConfig } from './firebase-config.js';
 
@@ -16,11 +18,25 @@ const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '�
 
 const st = { events: {}, joueurs: {}, reps: {}, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
 let api = null, filtre = 'tous', feq = 'auto', passes = false, horizon = 60, formType = 'entrainement', lastHash = '';
-const EQS = { '1': 'data.json', '2': 'data-2.json' };
+const EQS = { '1': 'data.json', '2': 'data-2.json', '3': 'data-3.json', '4': 'data-4.json' };
+// Public d'un événement : une équipe ('1'..'4'), les seniors ('seniors' = équipes 1 et 2) ou tout le club ('club').
+// Les événements créés avant l'arrivée des jeunes ('tous' ou rien) visent les seniors.
+const AUD = { seniors: ['1', '2'], club: Object.keys(EQS) };
+const audOf = a => (EQS[a] || AUD[a] ? a : 'seniors');
+const audTeams = a => AUD[audOf(a)] || [a];
+const EQNOM = { '1': ['Éq. 1', 'Équipe 1'], '2': ['Éq. 2', 'Équipe 2'], '3': ['-15', '-15 garçons'], '4': ['-13', '-13 garçons'],
+  seniors: ['Seniors', 'Seniors (équipes 1 et 2)'], club: ['Club', 'Tout le club'] };
+// Présentiel en cours : celui du groupe de l'équipe choisie sur l'accueil
+const GROUPES = { seniors: { eqs: ['1', '2'], nom: 'Seniors · équipes 1 et 2', choix: ['seniors', '1', '2'] },
+  '3': { eqs: ['3'], nom: '-15 garçons · RT Lezay / Brioux', choix: ['3'] },
+  '4': { eqs: ['4'], nom: '-13 garçons · RT Lezay / Brioux', choix: ['4'] } };
+const grpKey = () => { const e = typeof EQ !== 'undefined' ? EQ : '1'; return e === '3' || e === '4' ? e : 'seniors'; };
+const grp = () => GROUPES[grpKey()];
+const inGrp = a => audTeams(a).some(q => grp().eqs.includes(q));   // un événement / un joueur appartient au présentiel en cours
 const DATA = {};                      // données FFHandball de chaque équipe
-let RC = null, LM = null;             // caches : effectif, matchs FFHandball
-const eqLab = q => (q === 'tous' ? 'Club' : 'Éq. ' + q);
-const eqLong = q => (q === 'tous' ? 'Les deux équipes' : 'Équipe ' + q);
+let RC = null, LM = {}, lastGrp = null; // caches : effectif, matchs FFHandball (par groupe)
+const eqLab = q => EQNOM[audOf(q)][0];
+const eqLong = q => EQNOM[audOf(q)][1];
 function withData(q, fn) {
   const prev = D; D = DATA[q];
   try { return fn(); } finally { D = prev; }
@@ -31,7 +47,9 @@ const ls = {
   get: (k, d = null) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
-const moi = () => ls.get('hbc-moi');
+// « Qui es-tu ? » est retenu par présentiel (un joueur peut être senior sur un téléphone, -15 sur un autre)
+const moiKey = () => (grpKey() === 'seniors' ? 'hbc-moi' : 'hbc-moi-' + grpKey());
+const moi = () => ls.get(moiKey());
 const estJoueur = () => { const m = moi(); return !!m && m !== '-'; };
 const isReady = () => st.ready.e && st.ready.j && st.ready.r;
 const isCoach = () => !!st.user;
@@ -97,12 +115,13 @@ function initDemo() {
   };
 }
 
-/* ---------- Effectif : joueurs des feuilles de match des deux équipes + ajouts du coach ---------- */
-// Chaque joueur : { id, nom, num, eqs: ['1'] | ['2'] | ['1','2'], fdm, masque }
+/* ---------- Effectif du présentiel en cours : feuilles de match de ses équipes + ajouts du coach ---------- */
+// Chaque joueur : { id, nom, num, eqs: ['1'] | ['2'] | ['1','2'] | ['3'] | ['4'], fdm, masque }
 function rosterAll() {
-  if (RC && RC.j === st.joueurs) return RC.v;
+  const g = grpKey();
+  if (RC && RC.j === st.joueurs && RC.g === g) return RC.v;
   const base = {};
-  Object.keys(EQS).forEach(q => {
+  grp().eqs.forEach(q => {
     if (!DATA[q]) return;
     let list = []; try { list = withData(q, () => squad().list); } catch (e) {}
     list.forEach(p => {
@@ -112,15 +131,18 @@ function rosterAll() {
     });
   });
   Object.entries(st.joueurs).forEach(([id, j]) => {
+    // Joueur ajouté par le coach : équipe choisie à l'ajout (anciens ajouts sans équipe : équipe 1)
+    const add = j.equipe ? audTeams(j.equipe) : (base[id] ? [] : ['1']);
+    const mine = add.filter(q => grp().eqs.includes(q));
+    if (!base[id] && !mine.length) return;               // joueur d'un autre présentiel
     const b = base[id] || (base[id] = { id, eqs: [] });
     if (j.nom) b.nom = j.nom; if (j.num) b.num = j.num; b.masque = !!j.masque;
-    const add = j.equipe === 'tous' ? ['1', '2'] : j.equipe ? [j.equipe] : (b.fdm ? [] : ['1']);
-    add.forEach(q => { if (!b.eqs.includes(q)) b.eqs.push(q); });
+    mine.forEach(q => { if (!b.eqs.includes(q)) b.eqs.push(q); });
     if (!b.nom) b.nom = id;
   });
   Object.values(base).forEach(b => b.eqs.sort());
   const v = Object.values(base).sort((a, b) => String(a.nom).localeCompare(String(b.nom), 'fr'));
-  RC = { j: st.joueurs, v };
+  RC = { j: st.joueurs, g, v };
   return v;
 }
 const roster = () => rosterAll().filter(j => !j.masque);
@@ -128,16 +150,18 @@ const nomDe = id => { const j = rosterAll().find(x => x.id === id); return j ? p
 const moiJ = () => (estJoueur() ? rosterAll().find(x => x.id === moi()) : null);
 const eqTags = j => j.eqs.map(q => `<span class="peq">${eqLab(q)}</span>`).join('');
 // Joueurs convoqués pour une séance : ceux de l'équipe visée (ou des deux)
-const concerned = o => roster().filter(j => o.equipe === 'tous' || j.eqs.includes(o.equipe));
-const meConcerned = o => { const j = moiJ(); return !!j && (o.equipe === 'tous' || j.eqs.includes(o.equipe)); };
+const inAud = (j, o) => audTeams(o.equipe).some(q => j.eqs.includes(q));
+const concerned = o => roster().filter(j => inAud(j, o));
+const meConcerned = o => { const j = moiJ(); return !!j && inAud(j, o); };
 
 /* ---------- Occurrences : séances des séries, événements uniques, matchs FFHandball ---------- */
 function lezayMatches() {
-  if (LM) return LM;
+  const g = grpKey();
+  if (LM[g]) return LM[g];
   if (!dataOk()) return [];
   const out = [];
-  Object.keys(EQS).forEach(q => { if (DATA[q]) withData(q, () => out.push(...teamMatches(q))); });
-  return (LM = out);
+  grp().eqs.forEach(q => { if (DATA[q]) withData(q, () => out.push(...teamMatches(q))); });
+  return (LM[g] = out);
 }
 function teamMatches(q) {
   const me = D.equipeFavorite;
@@ -155,7 +179,8 @@ function teamMatches(q) {
 function occurrences(from, to) {
   const out = [];
   for (const e of Object.values(st.events)) {
-    const mk = (d, ex = {}) => ({ id: e.recur ? `${e.id}_${d}` : e.id, ev: e, type: TYPES[e.type] ? e.type : 'evenement', equipe: ['1', '2'].includes(e.equipe) ? e.equipe : 'tous', date: d,
+    if (!inGrp(e.equipe)) continue;                      // événement d'un autre présentiel
+    const mk = (d, ex = {}) => ({ id: e.recur ? `${e.id}_${d}` : e.id, ev: e, type: TYPES[e.type] ? e.type : 'evenement', equipe: audOf(e.equipe), date: d,
       heure: ex.heure ?? e.heure, titre: e.titre, lieu: ex.lieu ?? e.lieu, adresse: ex.adresse ?? e.adresse, rdv: ex.rdv ?? e.rdv, note: ex.note ?? e.note,
       annule: !!ex.annule, serie: !!e.recur, modifie: ['heure', 'lieu', 'rdv', 'note'].some(k => ex[k] != null) });
     if (e.recur) {
@@ -169,7 +194,7 @@ function occurrences(from, to) {
 function occById(id) {
   if (id.startsWith('ffhb-')) return lezayMatches().find(m => m.id === id) || null;
   const k = id.lastIndexOf('_'), eid = k > 0 ? id.slice(0, k) : id, d = k > 0 ? id.slice(k + 1) : null;
-  const e = st.events[eid]; if (!e) return null;
+  const e = st.events[eid]; if (!e || !inGrp(e.equipe)) return null;
   const day = d || e.date; if (!day) return null;
   return occurrences(day, day).find(o => o.id === id) || null;
 }
@@ -190,7 +215,7 @@ function card(o, past) {
   return `<div class="pv t-${o.type} ${o.annule ? 'off' : ''}">
     <a class="pvh" href="#presence-${esc(o.id)}">
       <span class="pvd"><i>${JOURS[d.getUTCDay()]}</i><b>${d.getUTCDate()}</b><small>${d.toLocaleDateString('fr-FR', { month: 'short', timeZone: 'UTC' })}</small></span>
-      <span class="pvi"><span class="pvt"><span class="pvb">${TYPES[o.type].lab}</span><span class="peq">${eqLab(o.equipe)}</span>${o.heure ? fmtH(o.heure) : 'horaire à venir'}${o.serie ? ' · 🔁' : ''}${o.modifie ? ' · modifié' : ''}</span>
+      <span class="pvi"><span class="pvt"><span class="pvb">${TYPES[o.type].lab}</span>${grp().eqs.length > 1 ? `<span class="peq">${eqLab(o.equipe)}</span>` : ''}${o.heure ? fmtH(o.heure) : 'horaire à venir'}${o.serie ? ' · 🔁' : ''}${o.modifie ? ' · modifié' : ''}</span>
         <b class="pvn">${esc(o.titre || TYPES[o.type].lab)}</b>${o.lieu ? `<span class="note">${esc(o.lieu)}</span>` : ''}</span>
       <span class="pvc">${o.annule ? '<span class="pvx">Annulé</span>' : `<b>${c.p}</b><small>présent${c.p > 1 ? 's' : ''}</small>`}</span></a>
     ${o.annule ? '' : `<div class="pvf"><span class="pvk">✅ ${c.p} · ❔ ${c.i} · ❌ ${c.a} · <span class="note">${c.n} sans réponse</span></span>
@@ -209,10 +234,12 @@ function viewSetup() {
 }
 function viewList() {
   const t = today(), coach = isCoach();
-  setHead('Présentiel', passes ? 'Événements passés' : 'Entraînements, matchs et événements', false);
-  // Filtre d'équipe : par défaut, un joueur voit ce qui le concerne ; sinon tout le club
-  const fe = feq === 'auto' ? (moiJ() ? 'moi' : 'tout') : feq;
-  const okEq = o => fe === 'tout' || (fe === 'moi' ? meConcerned(o) : (o.equipe === fe || o.equipe === 'tous'));
+  setHead('Présentiel', grp().nom + (passes ? ' · passés' : ''), false);
+  if (lastGrp !== grpKey()) { lastGrp = grpKey(); feq = 'auto'; }
+  const multi = grp().eqs.length > 1;                    // filtres d'équipe seulement chez les seniors
+  // Filtre d'équipe : par défaut, un joueur voit ce qui le concerne ; sinon tout le présentiel
+  const fe = !multi ? 'tout' : feq === 'auto' ? (moiJ() ? 'moi' : 'tout') : feq;
+  const okEq = o => fe === 'tout' || (fe === 'moi' ? meConcerned(o) : audTeams(o.equipe).includes(fe));
   const occ = (passes ? occurrences(addDays(t, -365), addDays(t, -1)).reverse() : occurrences(t, addDays(t, horizon))).filter(o => (filtre === 'tous' || o.type === filtre) && okEq(o));
   const months = []; occ.forEach(o => { const k = o.date.slice(0, 7); let g = months.find(x => x.k === k); if (!g) months.push(g = { k, l: [] }); g.l.push(o); });
   const chip = (k, l) => `<button type="button" class="pchip ${filtre === k ? 'on' : ''}" data-filtre="${k}">${l}</button>`;
@@ -220,7 +247,7 @@ function viewList() {
   $('#app').innerHTML = `
   <section class="pbar">
     <a class="pme" href="#presence-moi"><span class="pmei">👤</span><span>${estJoueur() ? `Je suis <b>${esc(nomDe(moi()))}</b> ${moiJ() ? eqTags(moiJ()) : ''}` : moi() === '-' ? 'Je consulte sans répondre' : '<b>Qui es-tu ?</b> Choisis ton nom pour répondre'}</span><span class="pmeg">Changer ›</span></a>
-    <div class="pchips">${moiJ() ? echip('moi', 'Pour moi') : ''}${echip('tout', 'Tout le club')}${echip('1', 'Équipe 1')}${echip('2', 'Équipe 2')}</div>
+    ${multi ? `<div class="pchips">${moiJ() ? echip('moi', 'Pour moi') : ''}${echip('tout', 'Seniors')}${grp().eqs.map(q => echip(q, EQNOM[q][1])).join('')}</div>` : ''}
     <div class="pchips">${chip('tous', 'Tout')}${chip('entrainement', 'Entraînements')}${chip('match', 'Matchs')}${chip('evenement', 'Événements')}</div>
     <div class="pseg"><button type="button" class="${passes ? '' : 'on'}" data-passes="0">À venir</button><button type="button" class="${passes ? 'on' : ''}" data-passes="1">Passés</button></div>
   </section>
@@ -244,7 +271,7 @@ function viewDetail(id) {
   const q = o.adresse || o.lieu, maps = q ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}` : '';
   const row = (lb, vl) => vl ? `<div class="row"><span class="lb">${lb}</span><span class="vl">${vl}</span></div>` : '';
   const grp = (k, lab) => `<div class="pg s-${k}"><div class="pgh">${lab} <b>${groups[k].length}</b></div>${groups[k].length ? groups[k].map(({ j, v, renfort }) => `<div class="prow2">
-      <span class="prn">${j.num ? `<i>${esc(j.num)}</i>` : ''}<span>${esc(playerName(j.nom))}${j.id === moi() ? ' <b class="pyou">moi</b>' : ''}${o.equipe === 'tous' || renfort ? ' ' + eqTags(j) : ''}${renfort ? ' <span class="note">renfort</span>' : ''}${v && v.c ? `<span class="note"> — ${esc(v.c)}</span>` : ''}</span></span>
+      <span class="prn">${j.num ? `<i>${esc(j.num)}</i>` : ''}<span>${esc(playerName(j.nom))}${j.id === moi() ? ' <b class="pyou">moi</b>' : ''}${audTeams(o.equipe).length > 1 || renfort ? ' ' + eqTags(j) : ''}${renfort ? ' <span class="note">renfort</span>' : ''}${v && v.c ? `<span class="note"> — ${esc(v.c)}</span>` : ''}</span></span>
       ${coach && !o.annule ? respBtns(o.id, v && v.s, 'xs', j.id) : ''}</div>`).join('') : '<p class="note" style="margin:4px 0 0">Personne</p>'}</div>`;
   const e = o.ev, d = o.serie ? o.date : null;
   const actions = coach && e ? `<section><h2>Coach</h2><div class="card pacts">
@@ -268,14 +295,14 @@ function viewDetail(id) {
     <div class="actions">${maps ? `<a class="btn" href="${maps}" target="_blank" rel="noopener">Itinéraire</a>` : ''}${o.ffhb ? `<a class="btn ghost" href="${esc(o.ffhb.url)}" target="_blank" rel="noopener">Détail FFHandball</a>` : ''}</div>
   </section>
   ${o.annule ? '' : `<section><h2>Ma réponse</h2><div class="card">${estJoueur()
-    ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · tu n'es pas dans l'${eqLong(o.equipe).toLowerCase()} : tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, mine && mine.s, 'lg')}
+    ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, mine && mine.s, 'lg')}
        <div class="pcomr"><input id="pcom" maxlength="120" placeholder="Commentaire : blessé, en retard…" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ghost" data-act="com" data-occ="${esc(o.id)}">OK</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
   <section><h2>Réponses</h2><div class="card plists">${grp('p', '✅ Présents')}${grp('i', '❔ Incertains')}${grp('a', '❌ Absents')}${grp('n', '⏳ Sans réponse')}</div></section>
   ${actions}`;
 }
 function viewMoi() {
-  setHead('Qui es-tu ?', 'Choisis ton nom une seule fois', true);
+  setHead('Qui es-tu ?', grp().nom, true);
   const R = roster();
   $('#app').innerHTML = `<section>
     <input id="psearch" class="pinput" placeholder="Rechercher un nom…" autocomplete="off">
@@ -303,7 +330,7 @@ function viewJoueurs() {
   const R = rosterAll();
   $('#app').innerHTML = `<section><form class="card pform" id="pjform">
       <div class="p2"><label style="flex:2">Nom<input class="pinput" name="nom" placeholder="NOM Prénom" required></label><label style="flex:1">N°<input class="pinput" name="num" inputmode="numeric" maxlength="3"></label></div>
-      <label>Équipe<select class="pinput" name="equipe"><option value="1">Équipe 1</option><option value="2">Équipe 2</option><option value="tous">Les deux équipes</option></select></label>
+      ${grp().eqs.length > 1 ? `<label>Équipe<select class="pinput" name="equipe">${['1', '2', 'seniors'].map(q => `<option value="${q}">${EQNOM[q][1]}</option>`).join('')}</select></label>` : `<input type="hidden" name="equipe" value="${grpKey()}">`}
       <button class="btn court wide" type="submit">Ajouter le joueur</button></form></section>
     <section><h2>Effectif (${R.filter(j => !j.masque).length})</h2><div class="card plist2">${R.map(j => `<div class="pmrow ${j.masque ? 'masked' : ''}"><span class="sqn">${esc(j.num ?? '–')}</span>
       <span>${esc(playerName(j.nom))} ${eqTags(j)}<span class="note"> · ${j.fdm ? 'feuilles de match' : 'ajouté'}${j.masque ? ' · masqué' : ''}</span></span>
@@ -320,7 +347,9 @@ function viewForm(eid) {
   const v = k => esc((e && e[k]) || '');
   $('#app').innerHTML = `<section><form class="card pform" id="pform" data-eid="${esc(eid || '')}" data-type="${type}">
     ${e ? '' : `<div class="pseg wide">${Object.keys(TYPES).map(k => `<button type="button" class="${k === type ? 'on' : ''}" data-ftype="${k}">${TYPES[k].lab}</button>`).join('')}</div>`}
-    <label>Pour<select class="pinput" name="equipe">${['tous', '1', '2'].map(q => `<option value="${q}" ${((e && e.equipe) || (type === 'match' ? '1' : 'tous')) === q ? 'selected' : ''}>${eqLong(q)}</option>`).join('')}</select></label>
+    ${grp().choix.length > 1
+      ? `<label>Pour<select class="pinput" name="equipe">${grp().choix.map(q => `<option value="${q}" ${(e ? audOf(e.equipe) : (type === 'match' ? '1' : 'seniors')) === q ? 'selected' : ''}>${eqLong(q)}</option>`).join('')}</select></label>`
+      : `<input type="hidden" name="equipe" value="${grp().choix[0]}"><p class="note" style="margin:0">Pour : <b>${esc(eqLong(grp().choix[0]))}</b></p>`}
     <label>${type === 'match' ? 'Match' : 'Titre'}<input class="pinput" name="titre" value="${e ? v('titre') : defTitre}" placeholder="${type === 'match' ? 'ex. Amical vs Niort' : type === 'evenement' ? 'ex. Soirée du club' : 'Entraînement'}" required></label>
     <label class="pchk"><input type="checkbox" name="recur" ${rec ? 'checked' : ''}> Se répète chaque semaine</label>
     <div class="pf-one" ${rec ? 'hidden' : ''}><label>Date<input class="pinput" type="date" name="date" value="${(e && e.date) || today()}"></label></div>
@@ -349,11 +378,11 @@ function viewExc(occId) {
     <a class="btn ghost wide" href="#presence-${esc(occId)}">Annuler</a></form></section>`;
 }
 function viewStats() {
-  setHead('Présence', 'Statistiques de la saison', true);
+  setHead('Présence', grp().nom, true);
   const t = today(), occ = occurrences(addDays(t, -400), addDays(t, -1)).filter(o => !o.annule);
   const E = occ.filter(o => o.type === 'entrainement'), M = occ.filter(o => o.type === 'match');
   // Pour chaque joueur, seules comptent les séances de son équipe (ou des deux) ; un renfort présent compte en plus
-  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = (st.reps[o.id] || {})[j.id], c = o.equipe === 'tous' || j.eqs.includes(o.equipe); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
+  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = (st.reps[o.id] || {})[j.id], c = inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
   const rows = roster().map(j => ({ j, e: f(E, j), m: f(M, j) })).sort((a, b) => b.e.p - a.e.p || b.m.p - a.m.p || String(a.j.nom).localeCompare(String(b.j.nom), 'fr'));
   const moyE = E.length ? E.reduce((s, o) => s + counts(o).p, 0) / E.length : 0;
   const cell = x => x.t ? `<span class="pst"><b>${x.p}</b>/${x.t}<i style="--w:${(x.p / x.t * 100).toFixed(0)}%"></i></span>` : '<span class="note">–</span>';
@@ -409,7 +438,7 @@ document.addEventListener('click', async ev => {
       const c = !ds.pid && box ? box.value.trim() : (cur && cur.c) || '';
       return void await api.setResp(occ, pid, { s: ds.resp, c, t: Date.now() });
     }
-    if (ds.moi) { ls.set('hbc-moi', ds.moi); location.hash = 'presentiel'; return; }
+    if (ds.moi) { ls.set(moiKey(), ds.moi); location.hash = 'presentiel'; return; }
     if (ds.filtre) { filtre = ds.filtre; return viewList(); }
     if (ds.feq) { feq = ds.feq; return viewList(); }
     if (ds.passes != null) { passes = ds.passes === '1'; return viewList(); }
@@ -471,7 +500,7 @@ document.addEventListener('submit', async ev => {
       f.remove(); location.hash = 'presence-' + o.id; return;
     }
     const eid = f.dataset.eid || null, old = eid ? st.events[eid] : null, type = f.dataset.type;
-    const data = { type, equipe: g('equipe') || 'tous', titre: g('titre') || TYPES[type].lab, heure: g('heure'), rdv: g('rdv'), lieu: g('lieu'), adresse: g('adresse'), note: g('note'), maj: Date.now() };
+    const data = { type, equipe: audOf(g('equipe')), titre: g('titre') || TYPES[type].lab, heure: g('heure'), rdv: g('rdv'), lieu: g('lieu'), adresse: g('adresse'), note: g('note'), maj: Date.now() };
     if (F.get('recur')) {
       const jours = F.getAll('jours').map(Number), debut = g('debut'), fin = g('fin');
       if (!jours.length) { toast('Choisis au moins un jour de la semaine.'); return; }
@@ -494,7 +523,7 @@ window.PRES = { route: render };
   // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
   await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
     .then(r => (r.ok ? r.json() : null)).then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })));
-  RC = null; LM = null;
+  RC = null; LM = {};
   try {
     if (firebaseConfig) api = await initFirebase();
     else if (ls.get('hbc-pres-demo-on')) api = initDemo();

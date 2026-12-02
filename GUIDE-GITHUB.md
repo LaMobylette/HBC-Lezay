@@ -1,6 +1,6 @@
 # Mettre l'appli HBC Lezay en ligne sur GitHub Pages
 
-Une fois en place, GitHub fait tout seul tourner `Update.ps1` pour les deux équipes (équipe 1 → `site/data.json`, équipe 2 → `site/data-2.json`) :
+Une fois en place, GitHub fait tout seul tourner `Update.ps1` pour les quatre équipes (équipe 1 → `site/data.json`, équipe 2 → `site/data-2.json`, -15 → `site/data-3.json`, -13 → `site/data-4.json`) :
 
 - toutes les 20 minutes du samedi 18h au dimanche 23h40,
 - tous les jours vers 16h,
@@ -63,6 +63,6 @@ L'appli s'ouvre alors comme une vraie appli.
 - **Ne lance plus `Update.ps1` sur ton PC** sans avoir fait un Pull juste avant : sinon tes données locales et celles de GitHub divergent.
 - **Intersaison** : si le dépôt ne reçoit aucune modification pendant 60 jours, GitHub met en pause les passages programmés. Pour les relancer à la rentrée : Actions > Mise à jour appli > **Enable workflow**.
 - **Nouvelle saison** : les identifiants de compétition et de poule des deux équipes sont dans la table `$EQUIPES`, en tête de `Update.ps1`. Il faudra les mettre à jour, ainsi que le numéro de saison (`saison-2026-2027-22`).
-- **Équipe 2 seule** : `powershell -ExecutionPolicy Bypass -File Update.ps1 -Equipe 2`.
+- **Une seule équipe** : `powershell -ExecutionPolicy Bypass -File Update.ps1 -Equipe 2` (1, 2, 3 = -15, 4 = -13). Pour les jeunes, la poule de la phase en cours est trouvée automatiquement.
 - **Public** : le code et `data.json` sont visibles par tous. Ce sont des données déjà publiques sur le site FFHandball, plus les évaluations d'arbitres.
 - **Les PDF** des feuilles de match ne sont pas envoyés sur GitHub (fichier `.gitignore`). Les fichiers `.json` du dossier `cache` suffisent pour ne pas tout retélécharger.
