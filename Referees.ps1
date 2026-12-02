@@ -58,7 +58,10 @@ Write-Host "  arbitres : $($refMatches.Count) rencontres régionales indexées"
 
 # 2. Comptage des sanctions sur une feuille de match (mis en cache)
 $countsFile = Join-Path $refCache 'sanctions.json'
-$counts=@{}; if(Test-Path $countsFile){ (Get-Content $countsFile -Raw -Encoding utf8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $counts[$_.Name]=$_.Value } }
+$counts=@{}; if(Test-Path $countsFile){
+  # Cache illisible (ex. marques de conflit Git) : on repart de zéro, les feuilles sont recomptées
+  try { (Get-Content $countsFile -Raw -Encoding utf8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $counts[$_.Name]=$_.Value } }
+  catch { Write-Warning "  sanctions.json illisible, reconstruit"; $counts=@{} } }
 function Get-Sanctions([string]$code){
   if($counts.ContainsKey($code)){ return $counts[$code] }
   $pdf = Join-Path $cache "$code.pdf"

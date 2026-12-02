@@ -23,15 +23,18 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-=======
     "WAGRXXK":  {
                     "avert":  3,
                     "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
->>>>>>> Stashed changes
+    "WAGRYBQ":  {
+                    "avert":  2,
+                    "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAHAQYZ":  {
                     "avert":  4,
                     "deuxMin":  4,
@@ -62,15 +65,21 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYFV":  {
-                    "avert":  2,
-                    "deuxMin":  8,
+    "WAGTSAP":  {
+                    "avert":  3,
+                    "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGVWGP":  {
+    "WAGRYAZ":  {
+                    "avert":  3,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGRYFV":  {
                     "avert":  2,
-                    "deuxMin":  6,
+                    "deuxMin":  8,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -80,15 +89,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-    "WAHALTL":  {
-                    "avert":  3,
-                    "deuxMin":  6,
-=======
     "WAGTSAW":  {
                     "avert":  3,
                     "deuxMin":  1,
->>>>>>> Stashed changes
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -110,12 +113,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGUJHS":  {
-                    "avert":  2,
-                    "deuxMin":  9,
-                    "bleu":  1,
-                    "rouge":  1
-                },
     "WAGRYCM":  {
                     "avert":  4,
                     "deuxMin":  3,
@@ -129,15 +126,6 @@
                     "rouge":  0
                 },
     "WAGRXXH":  {
-<<<<<<< Updated upstream
-=======
-                    "avert":  2,
-                    "deuxMin":  8,
-                    "bleu":  0,
-                    "rouge":  1
-                },
-    "WAGRYBE":  {
->>>>>>> Stashed changes
                     "avert":  2,
                     "deuxMin":  8,
                     "bleu":  0,
@@ -191,9 +179,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYGC":  {
+    "WAGRYAT":  {
                     "avert":  4,
-                    "deuxMin":  5,
+                    "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -205,6 +193,12 @@
                 },
     "WAGSBMR":  {
                     "avert":  2,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGTRZM":  {
+                    "avert":  1,
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
@@ -227,11 +221,6 @@
                     "bleu":  0,
                     "rouge":  2
                 },
-<<<<<<< Updated upstream
-    "WAGRXWE":  {
-                    "avert":  1,
-                    "deuxMin":  8,
-=======
     "WAGTRZL":  {
                     "avert":  2,
                     "deuxMin":  2,
@@ -241,7 +230,6 @@
     "WAGTRZV":  {
                     "avert":  3,
                     "deuxMin":  6,
->>>>>>> Stashed changes
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -253,12 +241,6 @@
                 },
     "WAGTSAN":  {
                     "avert":  3,
-                    "deuxMin":  7,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGRYAT":  {
-                    "avert":  4,
                     "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
@@ -284,12 +266,6 @@
     "WAGTRZN":  {
                     "avert":  0,
                     "deuxMin":  0,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGTFVT":  {
-                    "avert":  5,
-                    "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -359,7 +335,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
     "WAGRYHL":  {
                     "avert":  3,
                     "deuxMin":  7,
@@ -369,17 +344,12 @@
     "WAGWMNZ":  {
                     "avert":  2,
                     "deuxMin":  5,
-=======
-    "WAGWMNZ":  {
-                    "avert":  2,
-                    "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
     "WAGTSAB":  {
                     "avert":  3,
                     "deuxMin":  9,
->>>>>>> Stashed changes
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -395,15 +365,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-    "WAGRYCH":  {
-                    "avert":  3,
-                    "deuxMin":  11,
-=======
     "WAGTSAV":  {
                     "avert":  3,
                     "deuxMin":  5,
->>>>>>> Stashed changes
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -509,8 +473,8 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBQ":  {
-                    "avert":  2,
+    "WAGRXXI":  {
+                    "avert":  0,
                     "deuxMin":  8,
                     "bleu":  0,
                     "rouge":  0
@@ -551,12 +515,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYGU":  {
-                    "avert":  3,
-                    "deuxMin":  3,
-                    "bleu":  0,
-                    "rouge":  2
-                },
     "WAGTWKC":  {
                     "avert":  2,
                     "deuxMin":  13,
@@ -581,20 +539,11 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAHBKMF":  {
-                    "avert":  1,
-                    "deuxMin":  7,
-<<<<<<< Updated upstream
-=======
-                    "bleu":  0,
-                    "rouge":  2
-                },
-    "WAGYIKG":  {
+    "WAGRYHG":  {
                     "avert":  4,
-                    "deuxMin":  7,
->>>>>>> Stashed changes
+                    "deuxMin":  10,
                     "bleu":  0,
-                    "rouge":  2
+                    "rouge":  0
                 },
     "WAGRYBB":  {
                     "avert":  4,
@@ -644,11 +593,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-    "WAGRXXI":  {
-                    "avert":  0,
-                    "deuxMin":  8,
-=======
     "WAGTRZZ":  {
                     "avert":  1,
                     "deuxMin":  4,
@@ -658,7 +602,6 @@
     "WAGYCWP":  {
                     "avert":  2,
                     "deuxMin":  7,
->>>>>>> Stashed changes
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -704,15 +647,9 @@
                     "bleu":  0,
                     "rouge":  1
                 },
-<<<<<<< Updated upstream
     "WAGYIKG":  {
                     "avert":  4,
                     "deuxMin":  7,
-=======
-    "WAGTRZM":  {
-                    "avert":  1,
-                    "deuxMin":  4,
->>>>>>> Stashed changes
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -734,14 +671,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-=======
-    "WAGRYCI":  {
-                    "avert":  2,
-                    "deuxMin":  10,
-                    "bleu":  0,
-                    "rouge":  0
-                },
     "WAGTSBC":  {
                     "avert":  1,
                     "deuxMin":  17,
@@ -754,7 +683,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
->>>>>>> Stashed changes
     "WAGRYBU":  {
                     "avert":  4,
                     "deuxMin":  12,
@@ -803,21 +731,17 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYAZ":  {
+    "WAGRYGU":  {
                     "avert":  3,
-                    "deuxMin":  1,
+                    "deuxMin":  3,
                     "bleu":  0,
-                    "rouge":  0
+                    "rouge":  2
                 },
-<<<<<<< Updated upstream
-    "WAGRYGJ":  {
-=======
-    "WAHALTJ":  {
->>>>>>> Stashed changes
-                    "avert":  1,
-                    "deuxMin":  6,
-                    "bleu":  0,
-                    "rouge":  0
+    "WAGUJHS":  {
+                    "avert":  2,
+                    "deuxMin":  9,
+                    "bleu":  1,
+                    "rouge":  1
                 },
     "WAGTSAI":  {
                     "avert":  2,
@@ -855,9 +779,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYAU":  {
+    "WAGRYCH":  {
                     "avert":  3,
-                    "deuxMin":  4,
+                    "deuxMin":  11,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -879,8 +803,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-=======
+    "WAGRYBI":  {
+                    "avert":  0,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYBG":  {
                     "avert":  4,
                     "deuxMin":  9,
@@ -893,16 +821,15 @@
                     "bleu":  0,
                     "rouge":  0
                 },
->>>>>>> Stashed changes
     "WAGRYBT":  {
                     "avert":  2,
                     "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSAP":  {
-                    "avert":  3,
-                    "deuxMin":  2,
+    "WAHALTJ":  {
+                    "avert":  1,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -936,6 +863,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGRYAU":  {
+                    "avert":  3,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGYDHV":  {
                     "avert":  4,
                     "deuxMin":  8,
@@ -954,9 +887,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBI":  {
-                    "avert":  0,
-                    "deuxMin":  4,
+    "WAGTFVT":  {
+                    "avert":  5,
+                    "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -984,11 +917,11 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBX":  {
-                    "avert":  2,
-                    "deuxMin":  4,
+    "WAHBKMF":  {
+                    "avert":  1,
+                    "deuxMin":  7,
                     "bleu":  0,
-                    "rouge":  0
+                    "rouge":  2
                 },
     "WAGRYGR":  {
                     "avert":  0,
@@ -1002,9 +935,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBQ":  {
+    "WAGRYBC":  {
                     "avert":  2,
-                    "deuxMin":  8,
+                    "deuxMin":  10,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1020,21 +953,15 @@
                     "bleu":  0,
                     "rouge":  2
                 },
-    "WAGRXXE":  {
-                    "avert":  3,
-                    "deuxMin":  4,
-                    "bleu":  0,
-                    "rouge":  0
-                },
     "WAGRXWK":  {
                     "avert":  2,
                     "deuxMin":  12,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYHG":  {
-                    "avert":  4,
-                    "deuxMin":  10,
+    "WAGVWGP":  {
+                    "avert":  2,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1056,8 +983,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-=======
     "WAGTSBA":  {
                     "avert":  1,
                     "deuxMin":  4,
@@ -1070,7 +995,6 @@
                     "bleu":  0,
                     "rouge":  2
                 },
->>>>>>> Stashed changes
     "WAGRYAX":  {
                     "avert":  5,
                     "deuxMin":  7,
@@ -1089,17 +1013,13 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-    "WAGRYBE":  {
-=======
     "WAGTSAH":  {
                     "avert":  2,
                     "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYCA":  {
->>>>>>> Stashed changes
+    "WAGRYBE":  {
                     "avert":  2,
                     "deuxMin":  7,
                     "bleu":  0,
@@ -1177,11 +1097,11 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGUJHS":  {
-                    "avert":  2,
-                    "deuxMin":  9,
-                    "bleu":  1,
-                    "rouge":  1
+    "WAHALTL":  {
+                    "avert":  3,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
                 },
     "WAGRYFW":  {
                     "avert":  2,
@@ -1231,17 +1151,13 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-<<<<<<< Updated upstream
-    "WAGRXXE":  {
-=======
     "WAGTRZX":  {
                     "avert":  3,
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYHL":  {
->>>>>>> Stashed changes
+    "WAGRXXE":  {
                     "avert":  3,
                     "deuxMin":  4,
                     "bleu":  0,
@@ -1253,15 +1169,15 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRXWH":  {
+    "WAGRXWE":  {
+                    "avert":  1,
+                    "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGRYBX":  {
                     "avert":  2,
                     "deuxMin":  4,
-                    "bleu":  0,
-                    "rouge":  2
-                },
-    "WAGRYBC":  {
-                    "avert":  2,
-                    "deuxMin":  10,
                     "bleu":  0,
                     "rouge":  0
                 },

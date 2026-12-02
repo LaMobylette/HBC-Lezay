@@ -352,7 +352,10 @@ foreach($rid in $nextIds){
 
 # Salle habituelle de chaque équipe (lue sur son dernier match à domicile joué), mise en cache
 $sallesFile=Join-Path $cache 'salles.json'
-$salles=@{}; if(Test-Path $sallesFile){ (Get-Content $sallesFile -Raw -Encoding utf8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $salles[$_.Name]=$_.Value } }
+$salles=@{}; if(Test-Path $sallesFile){
+  # Cache illisible (ex. marques de conflit Git) : on repart de zéro, les salles sont relues sur le site
+  try { (Get-Content $sallesFile -Raw -Encoding utf8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $salles[$_.Name]=$_.Value } }
+  catch { Write-Warning "  salles.json illisible, reconstruit" ; $salles=@{} } }
 foreach($tid in @($teams.Keys)){
   if($salles.ContainsKey($tid)){ continue }
   $hm=$allMatches | Where-Object { $_.dom -eq $tid -and $_.sd -ne $null } | Sort-Object { $_.j } | Select-Object -Last 1

@@ -17,13 +17,6 @@
                     "lat":  "46.26149",
                     "lng":  "-0.34289"
                 },
-<<<<<<< Updated upstream
-    "1821047":  {
-                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
-                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
-                    "lat":  "46.68151",
-                    "lng":  "0.37482"
-=======
     "1821055":  {
                     "salle":  "HALLE DES SPORTS",
                     "adresse":  "ROUTE DE POITIERS, 86440 MIGNE AUXANCES",
@@ -35,7 +28,6 @@
                     "adresse":  "ROUTE DE BELLEVUE, 86580 BIARD",
                     "lat":  "46.57635",
                     "lng":  "0.30405"
->>>>>>> Stashed changes
                 },
     "1821054":  {
                     "salle":  "GYMNASE DENFERT ROCHEREAU",
@@ -61,21 +53,11 @@
                     "lat":  "46.32288",
                     "lng":  "-0.45554"
                 },
-<<<<<<< Updated upstream
-    "1821048":  {
-                    "salle":  "PIERRE DE COUBERTIN",
-                    "adresse":  "RUE ALFRED DE MUSSET, 33400 TALENCE",
-                    "lat":  "44.78831",
-                    "lng":  "-0.58921"
-                },
-    "1821058":  {
-=======
-    "1819197":  {
->>>>>>> Stashed changes
-                    "salle":  "SALLE 2 LA CHENAIE",
-                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
-                    "lat":  "46.72188",
-                    "lng":  "-0.58976"
+    "1821049":  {
+                    "salle":  "STEHELIN",
+                    "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
+                    "lat":  "44.8564",
+                    "lng":  "-0.62381"
                 },
     "1821058":  {
                     "salle":  "SALLE 2 LA CHENAIE",
@@ -94,6 +76,12 @@
                     "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
                     "lat":  "46.35948",
                     "lng":  "-0.30237"
+                },
+    "1819197":  {
+                    "salle":  "SALLE 2 LA CHENAIE",
+                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
+                    "lat":  "46.72188",
+                    "lng":  "-0.58976"
                 },
     "1819193":  {
                     "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
@@ -125,48 +113,34 @@
                     "lat":  "46.77841",
                     "lng":  "-0.56855"
                 },
+    "1821047":  {
+                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
+                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
+                    "lat":  "46.68151",
+                    "lng":  "0.37482"
+                },
     "1819187":  {
                     "salle":  "SALLE OMNISPORTS DE PRAHECQ",
                     "adresse":  "RUE DES ECOLES, 79230 PRAHECQ",
                     "lat":  "46.26149",
                     "lng":  "-0.34289"
                 },
-    "1821049":  {
-                    "salle":  "STEHELIN",
-                    "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
-                    "lat":  "44.8564",
-                    "lng":  "-0.62381"
-                },
-    "1821057":  {
-                    "salle":  "GYMNASE DE BIARD",
-                    "adresse":  "ROUTE DE BELLEVUE, 86580 BIARD",
-                    "lat":  "46.57635",
-                    "lng":  "0.30405"
-                },
-    "1821056":  {
-                    "salle":  "daugere 1",
-                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
-                    "lat":  "44.88716",
-                    "lng":  "-0.59137"
-                },
-    "1821056":  {
-                    "salle":  "daugere 1",
-                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
-                    "lat":  "44.88716",
-                    "lng":  "-0.59137"
-                },
-<<<<<<< Updated upstream
     "1821052":  {
                     "salle":  "GYMNASE DU COI",
                     "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
                     "lat":  "45.94787",
                     "lng":  "-0.52592"
-=======
+                },
+    "1821056":  {
+                    "salle":  "daugere 1",
+                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
+                    "lat":  "44.88716",
+                    "lng":  "-0.59137"
+                },
     "1819191":  {
                     "salle":  "salle omnisports l\u0027agrion",
                     "adresse":  "route des courteilles, 79170 BRIOUX SUR BOUTONNE",
                     "lat":  "46.14577",
                     "lng":  "-0.23276"
->>>>>>> Stashed changes
                 }
 }
