@@ -349,6 +349,12 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .calg>div{background:var(--surface);border-radius:12px;padding:8px 10px}
 .calg b{display:block;font-family:var(--f-display);font-weight:800;font-size:20px}
 .calg span{font-size:11px;color:var(--muted);font-weight:700;line-height:1.25;display:block}
+.calp{margin-top:10px;background:var(--surface);border-radius:12px;padding:10px}
+.cph{font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px}
+.cpbars{display:flex;gap:3px;height:70px;align-items:flex-end}
+.cpb{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.cpb i{display:block;width:100%;background:var(--win);border-radius:4px 4px 2px 2px}
+.cpb span{font-size:8.5px;font-weight:800;color:var(--muted);margin-top:3px;white-space:nowrap}
 .rrow .s.prono{background:transparent;border:2px dashed var(--line);color:var(--muted)}
 .fut3{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;margin-top:8px;font-size:11.5px;color:var(--muted);font-weight:700}
 .fut3>span{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
@@ -1058,24 +1064,54 @@ function predictBefore(P,before,m){
   return probsFrom(T.mu+H+T.att[m.dom]+T.dfn[m.ext]+cl, T.mu-H+T.att[m.ext]+T.dfn[m.dom]-cl, P.sigma);
 }
 const DEFAULT_P={decay:0.85,lam:3,hs:1,sigma:6.5,wcl:0.3};
+// Apprentissage recalculé après chaque journée (à chaque nouvelle donnée) :
+// - les erreurs des journées récentes pèsent plus (0,85 par journée d'ancienneté) : les réglages suivent la saison ;
+// - recherche en deux temps : grille large, puis affinage réglage par réglage autour du meilleur.
+const CAL_REC=0.85;
+const CAL_FIN={decay:[0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95,1],lam:[0.5,1,1.5,2,3,4,5,6,8],hs:[0,0.25,0.5,0.75,1,1.25,1.5,1.75,2],
+  sigma:[4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,10],wcl:[0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8]};
 let CAL=null;
-function scoreParams(P){
-  const played=D.matchs.filter(m=>m.sd!=null), js=[...new Set(played.map(m=>m.j))].filter(j=>j>1);
-  let ll=0,ok=0,n=0;
-  js.forEach(j=>{const before=played.filter(m=>m.j<j), T=fitTeams(before,P.decay,P.lam), C=ppmOf(before), H=T.H*P.hs;
-    played.filter(m=>m.j===j).forEach(m=>{const cl=P.wcl*C.slope*(C.ppm[m.dom]-C.ppm[m.ext])/2;
+// Contexte commun : matchs joués par journée, et forces des équipes avant chaque journée (mises en cache,
+// elles ne dépendent que de la journée, de decay et de lam)
+function calCtx(){
+  const played=D.matchs.filter(m=>m.sd!=null), js=[...new Set(played.map(m=>m.j))].filter(j=>j>1).sort((a,b)=>a-b);
+  const fits={}, ppms={}, byJ={};
+  js.forEach(j=>{ppms[j]=ppmOf(played.filter(m=>m.j<j)); byJ[j]=played.filter(m=>m.j===j)});
+  const fit=(j,decay,lam)=>{const k=j+'|'+decay+'|'+lam; return fits[k]||(fits[k]=fitTeams(played.filter(m=>m.j<j),decay,lam))};
+  return {js,lastJ:js.length?js[js.length-1]:0,fit,ppms,byJ};
+}
+function scoreParams(P,ctx){
+  ctx=ctx||calCtx();
+  let ll=0,wsum=0,ok=0,n=0; const perJ=[];
+  ctx.js.forEach(j=>{const T=ctx.fit(j,P.decay,P.lam), C=ctx.ppms[j], H=T.H*P.hs, w=Math.pow(CAL_REC,ctx.lastJ-j); let okj=0,nj=0;
+    ctx.byJ[j].forEach(m=>{const cl=P.wcl*C.slope*(C.ppm[m.dom]-C.ppm[m.ext])/2;
       const p=probsFrom(T.mu+H+T.att[m.dom]+T.dfn[m.ext]+cl,T.mu-H+T.att[m.ext]+T.dfn[m.dom]-cl,P.sigma), o=outOf(m);
-      ll+=-Math.log(Math.max(1e-4,p[o])); if(favOf(p)===o) ok++; n++;})});
-  return {ll:n?ll/n:9,ok,n};
+      ll+=w*-Math.log(Math.max(1e-4,p[o])); wsum+=w; if(favOf(p)===o){ok++;okj++} n++; nj++;});
+    perJ.push({j,ok:okj,n:nj});});
+  return {ll:wsum?ll/wsum:9,ok,n,perJ};
+}
+// Prudence : s'éloigner des réglages par défaut coûte d'autant plus cher qu'il y a peu de matchs rejoués.
+// En début de saison le modèle reste proche des réglages par défaut, puis il s'ajuste à mesure que les journées s'accumulent.
+let CAL_PRIOR=10;
+function calPenalty(P,n){
+  if(!n) return 0;
+  const d=((P.decay-0.85)/0.15)**2+((Math.log(P.lam)-Math.log(3))/0.7)**2+((P.hs-1)/0.5)**2+((P.sigma-6.5)/1.5)**2+((P.wcl-0.3)/0.3)**2;
+  return CAL_PRIOR*d/n/5;
 }
 function calibrate(){
   if(CAL) return CAL;
-  const base=scoreParams(DEFAULT_P); let best={P:DEFAULT_P,s:base};
-  for(const decay of [0.7,0.8,0.9,1]) for(const lam of [1,3,6]) for(const hs of [0.5,1,1.5]) for(const sigma of [5,6.5,8]) for(const wcl of [0,0.3,0.6]){
-    const P={decay,lam,hs,sigma,wcl}, s=scoreParams(P);
-    if(s.ll<best.s.ll-1e-9) best={P,s};
+  const ctx=calCtx(), base=scoreParams(DEFAULT_P,ctx), cost=(P,s)=>s.ll+calPenalty(P,s.n);
+  let best={P:DEFAULT_P,s:base,c:cost(DEFAULT_P,base)}, nb=1;
+  const tryP=P=>{nb++; const s=scoreParams(P,ctx), c=cost(P,s); if(c<best.c-1e-9) best={P,s,c}};
+  // 1. Grille large
+  for(const decay of [0.7,0.8,0.9,1]) for(const lam of [1,3,6]) for(const hs of [0.5,1,1.5]) for(const sigma of [5,6.5,8]) for(const wcl of [0,0.3,0.6]) tryP({decay,lam,hs,sigma,wcl});
+  // 2. Affinage : chaque réglage à tour de rôle, sur une échelle plus fine, tant que ça s'améliore
+  for(let pass=0;pass<4;pass++){
+    const before=best.c;
+    for(const k of Object.keys(CAL_FIN)) for(const v of CAL_FIN[k]) if(v!==best.P[k]) tryP({...best.P,[k]:v});
+    if(best.c>=before-1e-9) break;
   }
-  return CAL={P:best.P,score:best.s,base};
+  return CAL={P:best.P,score:best.s,base,nb,lastJ:ctx.lastJ};
 }
 
 // Résumé lisible de l'apprentissage, affiché dans Prédictions et Résultats
@@ -1086,12 +1122,19 @@ function calBox(compact){
   const forme=P.decay>=0.999?'tous les matchs comptent autant':P.decay>=0.85?'la forme récente compte un peu plus':'la forme récente compte beaucoup';
   const terr=P.hs<0.75?'avantage du terrain réduit':P.hs>1.25?'avantage du terrain renforcé':'avantage du terrain tel que mesuré';
   const marge=P.sigma<=5?'pronostics plus tranchés':P.sigma>=8?'pronostics plus prudents':'prudence moyenne';
-  const clas=P.wcl===0?'classement non utilisé':P.wcl>=0.6?'classement compté à 60 %':'classement compté à 30 %';
+  const clas=P.wcl===0?'classement non utilisé':`classement compté à ${Math.round(P.wcl*100)} %`;
+  // Progression : réussite journée par journée (avec les réglages actuels), et début de saison comparé aux dernières journées
+  const pj=s.perJ||[], pctJ=x=>x.n?Math.round(100*x.ok/x.n):0, sum=a=>a.reduce((t,x)=>({ok:t.ok+x.ok,n:t.n+x.n}),{ok:0,n:0});
+  const k=Math.min(3,Math.floor(pj.length/2)), deb=sum(pj.slice(0,k)), fin=sum(pj.slice(-k));
+  const prog=pj.length?`<div class="calp"><div class="cph">Réussite journée par journée</div>
+      <div class="cpbars">${pj.map(x=>`<div class="cpb" title="J${x.j} : ${x.ok}/${x.n}"><i style="height:${Math.max(4,pctJ(x))}%;${pctJ(x)>=50?'':'background:var(--draw)'}"></i><span>J${x.j}</span></div>`).join('')}</div>
+      ${k?`<p class="note" style="margin:6px 0 0">${k} premières journées : <b>${pctJ(deb)} %</b> · ${k} dernières : <b>${pctJ(fin)} %</b>${pctJ(fin)>pctJ(deb)?' : le modèle progresse avec la saison.':pctJ(fin)<pctJ(deb)?' : les dernières journées ont été plus surprenantes.':'.'}</p>`:''}</div>`:'';
   if(compact) return `<p class="note" style="margin:0 0 10px">🧠 Modèle réglé sur ses erreurs passées (${s.n} matchs rejoués) : ${ps>pb?`${pb} % → <b>${ps} %</b> de pronostics justes`:ps===pb?`même réussite (<b>${ps} %</b>), mais niveaux de confiance mieux réglés (${gain>0?'−'+gain:'0'} % d'erreur)`:`<b>${ps} %</b> de pronostics justes, confiance mieux réglée (${gain>0?'−'+gain:'0'} % d'erreur)`}.</p>`;
   return `<div class="calbox"><div class="ch">🧠 Le modèle apprend de ses erreurs</div>
-    <p class="read" style="margin:6px 0 0">Il rejoue chaque journée passée comme s'il ne connaissait pas le résultat, compare ses pronostics à la réalité, et teste 324 réglages différents. Il garde celui qui se trompe le moins, en pénalisant surtout les erreurs faites avec trop d'assurance.</p>
+    <p class="read" style="margin:6px 0 0">Après chaque journée, il rejoue toute la saison comme s'il ne connaissait pas les résultats, compare ses pronostics à la réalité et teste ${C.nb||324} réglages : une grille large, puis un affinage autour du meilleur. Il garde celui qui se trompe le moins, en pénalisant surtout les erreurs faites avec trop d'assurance. Les journées récentes pèsent plus que le début de saison : les réglages suivent la forme du moment. Il reste prudent : avec peu de journées jouées, il ne s'écarte des réglages de départ que si les résultats le justifient nettement, puis s'ajuste davantage à mesure que la saison avance.</p>
     <div class="calg"><div><b>${pb} %</b><span>pronostics justes avant réglage</span></div><div><b>${ps} %</b><span>après réglage (${s.ok}/${s.n})</span></div><div><b>${gain>0?'−'+gain:'0'} %</b><span>d'erreur de confiance</span></div></div>
-    <p class="note" style="margin:8px 0 0">Réglages retenus : ${forme} · ${terr} · ${marge} · ${clas}. Ils sont recalculés à chaque mise à jour, avec les nouveaux résultats. Le réglage est appris sur les mêmes matchs que ceux qu'il note : sur ${s.n} matchs, le chiffre « après » est un peu optimiste.</p></div>`;
+    ${prog}
+    <p class="note" style="margin:8px 0 0">Réglages retenus${C.lastJ?` après la J${C.lastJ}`:''} : ${forme} · ${terr} · ${marge} · ${clas}. Ils sont recalculés à chaque nouvelle journée. Le réglage est appris sur les mêmes matchs que ceux qu'il note : sur ${s.n} matchs, le chiffre « après » est un peu optimiste.</p></div>`;
 }
 
 /* Pronostic « d'avant-match » d'une journée déjà jouée : modèle recalculé uniquement avec les
