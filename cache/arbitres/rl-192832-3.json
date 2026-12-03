@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711529",
+        "date":  "2026-10-03T14:00:00+02:00",
+        "code":  "WAGVVCY",
+        "dom":  "PRAHECQ HBC 1",
+        "ext":  "NIORT HANDBALL SOUCHEEN 2",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711530",
+        "date":  "2026-10-03T17:30:00+02:00",
+        "code":  "WAGVVCZ",
+        "dom":  "HANDBALL SUD DEUX-SÈVRES",
+        "ext":  "SAM HANDBALL MONCOUTANT 1",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711531",
+        "date":  "2026-10-03T15:15:00+02:00",
+        "code":  "WAGXHKE",
+        "dom":  "THOUARS UST HB 1",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "20",
+        "se":  "43",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

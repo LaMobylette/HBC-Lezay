@@ -1,0 +1,28 @@
+﻿[
+    {
+        "id":  "2676460",
+        "date":  "2026-10-11T15:30:00+02:00",
+        "code":  "WAGTSVR",
+        "dom":  "BRESSUIRE HBC1",
+        "ext":  "COURLAY 1",
+        "sd":  "45",
+        "se":  "17",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676461",
+        "date":  "2026-10-10T10:30:00+02:00",
+        "code":  "WAGTSVS",
+        "dom":  "MAULEON 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "15",
+        "se":  "33",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

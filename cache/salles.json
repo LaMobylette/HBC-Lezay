@@ -1,15 +1,45 @@
 ﻿{
-    "1821048":  {
-                    "salle":  "PIERRE DE COUBERTIN",
-                    "adresse":  "RUE ALFRED DE MUSSET, 33400 TALENCE",
-                    "lat":  "44.78831",
-                    "lng":  "-0.58921"
+    "1819195":  {
+                    "salle":  "SALLE INTERCOMMUNALE",
+                    "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
+                    "lat":  "46.35948",
+                    "lng":  "-0.30237"
                 },
-    "1819188":  {
-                    "salle":  "SALLE BELLEFONTAINE",
-                    "adresse":  "X, 79200 PARTHENAY",
-                    "lat":  "46.64338",
-                    "lng":  "-0.25321"
+    "1846307":  {
+                    "salle":  "SALLE INTERCOMMUNALE",
+                    "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
+                    "lat":  "46.35948",
+                    "lng":  "-0.30237"
+                },
+    "1821056":  {
+                    "salle":  "daugere 1",
+                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
+                    "lat":  "44.88716",
+                    "lng":  "-0.59137"
+                },
+    "1819187":  {
+                    "salle":  "SALLE OMNISPORTS DE PRAHECQ",
+                    "adresse":  "RUE DES ECOLES, 79230 PRAHECQ",
+                    "lat":  "46.26149",
+                    "lng":  "-0.34289"
+                },
+    "1819990":  {
+                    "salle":  "SALLE ALAIN METAYER",
+                    "adresse":  "15 RUE DE MALABRY, 79300 BRESSUIRE",
+                    "lat":  "46.84215",
+                    "lng":  "-0.48716"
+                },
+    "1819196":  {
+                    "salle":  "SALLE OMNISPORTS CHRISTOPHE JAUNET",
+                    "adresse":  "130 ROUTE DE NIORT, 79270 ST SYMPHORIEN",
+                    "lat":  "46.26782",
+                    "lng":  "-0.48487"
+                },
+    "1819186":  {
+                    "salle":  "GYMNASE DE LEZAY",
+                    "adresse":  "ROUTE DE MELLE, 79120 LEZAY",
+                    "lat":  "46.26256",
+                    "lng":  "-0.01275"
                 },
     "1821051":  {
                     "salle":  "SALLE OMNISPORTS DE PRAHECQ",
@@ -17,17 +47,59 @@
                     "lat":  "46.26149",
                     "lng":  "-0.34289"
                 },
+    "1819197":  {
+                    "salle":  "SALLE 2 LA CHENAIE",
+                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
+                    "lat":  "46.72188",
+                    "lng":  "-0.58976"
+                },
+    "1819994":  {
+                    "salle":  "SALLE OMNISPORT",
+                    "adresse":  "LES CHAMPS DU PARC, 79800 LA MOTHE ST HERAY",
+                    "lat":  "46.36062",
+                    "lng":  "-0.113"
+                },
+    "1846309":  {
+                    "salle":  "salle omnisports l\u0027agrion",
+                    "adresse":  "route des courteilles, 79170 BRIOUX SUR BOUTONNE",
+                    "lat":  "46.14577",
+                    "lng":  "-0.23276"
+                },
+    "1819991":  {
+                    "salle":  "SALLE INTERCOMMUNALE",
+                    "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
+                    "lat":  "46.35948",
+                    "lng":  "-0.30237"
+                },
+    "1821047":  {
+                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
+                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
+                    "lat":  "46.68151",
+                    "lng":  "0.37482"
+                },
+    "1821058":  {
+                    "salle":  "SALLE 2 LA CHENAIE",
+                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
+                    "lat":  "46.72188",
+                    "lng":  "-0.58976"
+                },
     "1821055":  {
                     "salle":  "HALLE DES SPORTS",
                     "adresse":  "ROUTE DE POITIERS, 86440 MIGNE AUXANCES",
                     "lat":  "46.62066",
                     "lng":  "0.31097"
                 },
-    "1821057":  {
-                    "salle":  "GYMNASE DE BIARD",
-                    "adresse":  "ROUTE DE BELLEVUE, 86580 BIARD",
-                    "lat":  "46.57635",
-                    "lng":  "0.30405"
+    "1819992":  {
+                    "salle":  "SALLE JAUNE",
+                    "adresse":  "PARC DE LA BOISSIERE, 79370 CELLES SUR BELLE",
+                    "lat":  "46.25709",
+                    "lng":  "-0.21626"
+                },
+    "1819190":  {
+                    "salle":  "SALLE ALAIN METAYER",
+                    "adresse":  "15 RUE DE MALABRY, 79300 BRESSUIRE",
+                    "lat":  "46.84215",
+                    "lng":  "-0.48716"
                 },
     "1821054":  {
                     "salle":  "GYMNASE DENFERT ROCHEREAU",
@@ -35,11 +107,101 @@
                     "lat":  "45.93938",
                     "lng":  "-0.96595"
                 },
-    "1819196":  {
+    "1846311":  {
+                    "salle":  "CENTRE SPORTIF CAVAILLES",
+                    "adresse":  "RUE JEAN CAVAILLES, 79400 ST MAIXENT L ECOLE",
+                    "lat":  "46.41374",
+                    "lng":  "-0.21971"
+                },
+    "1819989":  {
+                    "salle":  "SALLE BELLEFONTAINE",
+                    "adresse":  "X, 79200 PARTHENAY",
+                    "lat":  "46.64338",
+                    "lng":  "-0.25321"
+                },
+    "1819194":  {
+                    "salle":  "GYMNASE DU CHATEAU",
+                    "adresse":  "3 RUE DES MARTYRES, 79100 THOUARS",
+                    "lat":  "46.96935",
+                    "lng":  "-0.2172"
+                },
+    "1819188":  {
+                    "salle":  "SALLE BELLEFONTAINE",
+                    "adresse":  "X, 79200 PARTHENAY",
+                    "lat":  "46.64338",
+                    "lng":  "-0.25321"
+                },
+    "1846306":  {
                     "salle":  "SALLE OMNISPORTS CHRISTOPHE JAUNET",
                     "adresse":  "130 ROUTE DE NIORT, 79270 ST SYMPHORIEN",
                     "lat":  "46.26782",
                     "lng":  "-0.48487"
+                },
+    "1821053":  {
+                    "salle":  "GYMNASE DE LEZAY",
+                    "adresse":  "ROUTE DE MELLE, 79120 LEZAY",
+                    "lat":  "46.26256",
+                    "lng":  "-0.01275"
+                },
+    "1819191":  {
+                    "salle":  "salle omnisports l\u0027agrion",
+                    "adresse":  "route des courteilles, 79170 BRIOUX SUR BOUTONNE",
+                    "lat":  "46.14577",
+                    "lng":  "-0.23276"
+                },
+    "1821048":  {
+                    "salle":  "PIERRE DE COUBERTIN",
+                    "adresse":  "RUE ALFRED DE MUSSET, 33400 TALENCE",
+                    "lat":  "44.78831",
+                    "lng":  "-0.58921"
+                },
+    "1819193":  {
+                    "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
+                    "adresse":  "CHEMIN DU PRE DE L\u0027ETEUF, 79220 CHAMPDENIERS ST DENIS",
+                    "lat":  "46.4877",
+                    "lng":  "-0.40738"
+                },
+    "1821052":  {
+                    "salle":  "GYMNASE DU COI",
+                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
+                    "lat":  "45.94787",
+                    "lng":  "-0.52592"
+                },
+    "1819192":  {
+                    "salle":  "COMPLEXE ROBERT BOBIN",
+                    "adresse":  "PLACE DU MIDI, 79440 COURLAY",
+                    "lat":  "46.77841",
+                    "lng":  "-0.56855"
+                },
+    "1821049":  {
+                    "salle":  "STEHELIN",
+                    "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
+                    "lat":  "44.8564",
+                    "lng":  "-0.62381"
+                },
+    "1846310":  {
+                    "salle":  "SALLE BELLEFONTAINE",
+                    "adresse":  "X, 79200 PARTHENAY",
+                    "lat":  "46.64338",
+                    "lng":  "-0.25321"
+                },
+    "1819993":  {
+                    "salle":  "GYMNASE DE LEZAY",
+                    "adresse":  "ROUTE DE MELLE, 79120 LEZAY",
+                    "lat":  "46.26256",
+                    "lng":  "-0.01275"
+                },
+    "1846308":  {
+                    "salle":  "SALLE JAUNE",
+                    "adresse":  "PARC DE LA BOISSIERE, 79370 CELLES SUR BELLE",
+                    "lat":  "46.25709",
+                    "lng":  "-0.21626"
+                },
+    "1821057":  {
+                    "salle":  "GYMNASE DE BIARD",
+                    "adresse":  "ROUTE DE BELLEVUE, 86580 BIARD",
+                    "lat":  "46.57635",
+                    "lng":  "0.30405"
                 },
     "1819189":  {
                     "salle":  "SALLE OMNISPORT",
@@ -52,95 +214,5 @@
                     "adresse":  "RUE BARRA, 79000 NIORT",
                     "lat":  "46.32288",
                     "lng":  "-0.45554"
-                },
-    "1819197":  {
-                    "salle":  "SALLE 2 LA CHENAIE",
-                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
-                    "lat":  "46.72188",
-                    "lng":  "-0.58976"
-                },
-    "1821058":  {
-                    "salle":  "SALLE 2 LA CHENAIE",
-                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
-                    "lat":  "46.72188",
-                    "lng":  "-0.58976"
-                },
-    "1819190":  {
-                    "salle":  "SALLE ALAIN METAYER",
-                    "adresse":  "15 RUE DE MALABRY, 79300 BRESSUIRE",
-                    "lat":  "46.84215",
-                    "lng":  "-0.48716"
-                },
-    "1819195":  {
-                    "salle":  "SALLE INTERCOMMUNALE",
-                    "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
-                    "lat":  "46.35948",
-                    "lng":  "-0.30237"
-                },
-    "1819193":  {
-                    "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
-                    "adresse":  "CHEMIN DU PRE DE L\u0027ETEUF, 79220 CHAMPDENIERS ST DENIS",
-                    "lat":  "46.4877",
-                    "lng":  "-0.40738"
-                },
-    "1819186":  {
-                    "salle":  "GYMNASE DE LEZAY",
-                    "adresse":  "ROUTE DE MELLE, 79120 LEZAY",
-                    "lat":  "46.26256",
-                    "lng":  "-0.01275"
-                },
-    "1821053":  {
-                    "salle":  "GYMNASE DE LEZAY",
-                    "adresse":  "ROUTE DE MELLE, 79120 LEZAY",
-                    "lat":  "46.26256",
-                    "lng":  "-0.01275"
-                },
-    "1819194":  {
-                    "salle":  "GYMNASE DU CHATEAU",
-                    "adresse":  "3 RUE DES MARTYRES, 79100 THOUARS",
-                    "lat":  "46.96935",
-                    "lng":  "-0.2172"
-                },
-    "1819192":  {
-                    "salle":  "COMPLEXE ROBERT BOBIN",
-                    "adresse":  "PLACE DU MIDI, 79440 COURLAY",
-                    "lat":  "46.77841",
-                    "lng":  "-0.56855"
-                },
-    "1819187":  {
-                    "salle":  "SALLE OMNISPORTS DE PRAHECQ",
-                    "adresse":  "RUE DES ECOLES, 79230 PRAHECQ",
-                    "lat":  "46.26149",
-                    "lng":  "-0.34289"
-                },
-    "1821049":  {
-                    "salle":  "STEHELIN",
-                    "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
-                    "lat":  "44.8564",
-                    "lng":  "-0.62381"
-                },
-    "1821047":  {
-                    "salle":  "GYMNASE MUNICIPAL DU BOURG",
-                    "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
-                    "lat":  "46.68151",
-                    "lng":  "0.37482"
-                },
-    "1821052":  {
-                    "salle":  "GYMNASE DU COI",
-                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
-                    "lat":  "45.94787",
-                    "lng":  "-0.52592"
-                },
-    "1821056":  {
-                    "salle":  "daugere 1",
-                    "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
-                    "lat":  "44.88716",
-                    "lng":  "-0.59137"
-                },
-    "1819191":  {
-                    "salle":  "salle omnisports l\u0027agrion",
-                    "adresse":  "route des courteilles, 79170 BRIOUX SUR BOUTONNE",
-                    "lat":  "46.14577",
-                    "lng":  "-0.23276"
                 }
 }
