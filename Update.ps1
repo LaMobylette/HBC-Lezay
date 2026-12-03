@@ -236,7 +236,9 @@ foreach($tid in @($teams.Keys)){
   foreach($m in ($allMatches | Where-Object { ($_.dom -eq $tid -or $_.ext -eq $tid) -and $_.code -and $parsed.ContainsKey($_.code) })){
     $P=$parsed[$m.code]; $me= if($m.dom -eq $tid){'h'}else{'a'}; $op= if($me -eq 'h'){'a'}else{'h'}
     $nbFdm++
-    $ev=@($P.ev)
+    # Actions à la même seconde (ex. fin de match à 50:00 ou 60:00) : on les remet dans l'ordre du score,
+    # sinon l'équipe du buteur, déduite de l'évolution du score, peut être inversée
+    $ev=@($P.ev | Sort-Object @{e={[int]$_.t}}, @{e={[int]$_.h+[int]$_.a}})
     # Résultat et domicile/extérieur
     $fs= if($me -eq 'h'){$m.sd}else{$m.se}; $fc= if($me -eq 'h'){$m.se}else{$m.sd}
     $res= if($fs -gt $fc){'v'}elseif($fs -lt $fc){'d'}else{'n'}

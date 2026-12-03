@@ -415,7 +415,14 @@ function render() {
   if ((m = h.match(/^#presence-(.+)$/))) return viewDetail(decodeURIComponent(m[1]));
 }
 // Données reçues : on redessine, sauf pendant une saisie (pour ne pas effacer ce qui est tapé)
+let lastUser = null;
 function changed() {
+  // Connexion / déconnexion du coach : le reste de l'appli se redessine (pronostics des jeunes réservés au coach)
+  const u = st.user ? String(st.user.email) : '';
+  if (u !== lastUser) {
+    lastUser = u;
+    try { if (typeof setTab === 'function') setTab(); if (!inPres() && typeof route === 'function') route(); } catch (e) {}
+  }
   if (!inPres()) return;
   const a = document.activeElement;
   if (a && a.closest && a.closest('#app') && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
@@ -518,7 +525,7 @@ document.addEventListener('submit', async ev => {
 });
 
 /* ---------- Démarrage ---------- */
-window.PRES = { route: render };
+window.PRES = { route: render, isCoach: () => isCoach() };
 (async () => {
   // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
   await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })

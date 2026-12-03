@@ -656,7 +656,7 @@ function forme(f){
 function planning(me){
   const rest=D.matchs.filter(m=>m.sd==null&&(m.dom===me.id||m.ext===me.id)).sort((a,b)=>a.j-b.j);
   if(!rest.length) return '<div class="card"><p class="empty">Plus aucun match à jouer cette saison.</p></div>';
-  const P=buildPred();
+  const P=buildPred(), cp=canPred();
   const row=(m,i)=>{const p=P.match(m),home=m.dom===me.id,w=home?p.h:p.a,l=home?p.a:p.h,adv=team(home?m.ext:m.dom);
     return `<a class="plan" href="${i===0?'#preparation':'#adversaire-'+adv.id}">
       <span class="pj">J${m.j}</span>${logo(adv,'sm')}
@@ -664,11 +664,11 @@ function planning(me){
         <span class="pd">${shortDate(m)} · ${home?'domicile':'extérieur'}</span>
         ${(()=>{const T=travel(m);if(!T)return '';return T.home?`<span class="pd"><b class="dep">RDV ${hhmm(T.arr)}</b> au gymnase</span>`:T.dep?`<span class="pd"><b class="dep">Départ ${hhmm(T.dep)}</b> de Lezay · ${T.km} km, ${dur(T.mins)}</span>`:''})()}
         ${(()=>{const V=venue(m),A=V.arbitres||[];return `${V.salle?`<span class="pv">${esc(cap(V.salle))}${villeOf(V.adresse)?' · '+esc(villeOf(V.adresse)):''}${V.confirmed?'':' <span class="note">(habituelle)</span>'}</span>`:''}${A.length?`<span class="pd">Arbitres : ${refNames(m).map(x=>{const r=refOf(x.id);return esc(playerName(x.nom))+(r&&r.n?' '+refCat(r.indice,r.n).emo:'')}).join(', ')}</span>`:''}`})()}
-        <span class="pmini"><i style="flex:${Math.max(w,.001)};background:var(--win)"></i><i style="flex:${Math.max(p.n,.001)};background:var(--draw)"></i><i style="flex:${Math.max(l,.001)};background:var(--loss)"></i></span>
-        <span class="pd">V ${pc(w)} · N ${pc(p.n)} · D ${pc(l)}</span></span>
-      <span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span></a>`};
+        ${cp?`<span class="pmini"><i style="flex:${Math.max(w,.001)};background:var(--win)"></i><i style="flex:${Math.max(p.n,.001)};background:var(--draw)"></i><i style="flex:${Math.max(l,.001)};background:var(--loss)"></i></span>
+        <span class="pd">V ${pc(w)} · N ${pc(p.n)} · D ${pc(l)}</span>`:''}</span>
+      ${cp?`<span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span>`:'<span></span>'}</a>`};
   return `<div class="card planning">${rest.map(row).join('')}
-    <p class="note" style="margin:10px 0 0">Pourcentage : chances de victoire de Lezay (V victoire, N nul, D défaite). Touchez un match pour le préparer.</p></div>`;
+    <p class="note" style="margin:10px 0 0">${cp?'Pourcentage : chances de victoire de Lezay (V victoire, N nul, D défaite). ':''}Touchez un match pour le préparer.</p></div>`;
 }
 function viewPlanning(){
   const me=team(D.equipeFavorite);
@@ -693,12 +693,12 @@ function viewResults(){
   const render=()=>{
     const ms=D.matchs.filter(m=>m.j===selJ).sort((a,b)=>(a.date?new Date(a.date):0)-(b.date?new Date(b.date):0));
     const J=(D.journees||[]).find(x=>x.j===selJ);
-    const done=ms.some(m=>m.sd!=null);
+    const done=ms.some(m=>m.sd!=null), cp=canPred();
     document.getElementById('jres').innerHTML=`
       <div class="jhead"><b>Journée ${selJ}</b><span class="note">${J?weekend(selJ).replace('week-end du ','Week-end du '):''}</span></div>
-      ${done&&selJ>1?(()=>{const pl=ms.filter(m=>m.sd!=null),ok=pl.filter(m=>favOf(backPred(selJ).match(m))===outOf(m)).length,S=seasonAccuracy();
+      ${done&&selJ>1&&cp?(()=>{const pl=ms.filter(m=>m.sd!=null),ok=pl.filter(m=>favOf(backPred(selJ).match(m))===outOf(m)).length,S=seasonAccuracy();
         return `<div class="accu"><div><b>${ok}/${pl.length}</b><span>pronostics justes sur la journée</span></div><div><b>${S.n?Math.round(100*S.ok/S.n):0} %</b><span>de réussite sur la saison (${S.ok}/${S.n})</span></div></div>${calBox(true)}`})():''}
-      ${!done?`<p class="note" style="margin:0 0 10px">🔮 Pronostics du modèle, réglé sur ses erreurs passées. Le score en pointillés est le score le plus probable.</p>`:''}
+      ${!done&&cp?`<p class="note" style="margin:0 0 10px">🔮 Pronostics du modèle, réglé sur ses erreurs passées. Le score en pointillés est le score le plus probable.</p>`:''}
       <div class="card rlistj">${ms.map(m=>{const sc=m.sd!=null;const w=sc&&m.sd>m.se?'d':sc&&m.se>m.sd?'e':'';
         const p=sc?backPred(selJ).match(m):buildPred().match(m), f=favOf(p), first=sc&&selJ===1;
         const hit=sc&&!first?(f===outOf(m)):null;
@@ -706,15 +706,15 @@ function viewResults(){
         const vd=sc?videoOf(m):null;
         return `<a class="rmx ${vd?'hv':''}" href="${esc(sc?(m.pdf||m.url):m.url)}" target="_blank" rel="noopener">
           <span class="rrow"><span class="l ${m.dom===me?'me':''} ${w==='d'?'win':''}">${esc(teamName(m.domNom))}</span>
-          <span class="s ${sc?'':'prono'}">${sc?`${m.sd} - ${m.se}`:`${p.sh} - ${p.sa}`}</span>
+          <span class="s ${sc?'':'prono'}">${sc?`${m.sd} - ${m.se}`:cp?`${p.sh} - ${p.sa}`:'–'}</span>
           <span class="r ${m.ext===me?'me':''} ${w==='e'?'win':''}">${esc(teamName(m.extNom))}</span></span>
-          ${sc?`<span class="ppx"><span class="pbx"><i style="flex:${Math.max(p.h,.001)}" class="ph"></i><i style="flex:${Math.max(p.n,.001)}" class="pn"></i><i style="flex:${Math.max(p.a,.001)}" class="pa"></i></span>
+          ${!cp?(sc?'':`<span class="futd">${m.date?shortDate(m):weekend(m.j)+' · horaire à venir'}</span>`):sc?`<span class="ppx"><span class="pbx"><i style="flex:${Math.max(p.h,.001)}" class="ph"></i><i style="flex:${Math.max(p.n,.001)}" class="pn"></i><i style="flex:${Math.max(p.a,.001)}" class="pa"></i></span>
             <span class="ptx">Pronostic : <b>${esc(lab)}</b> ${pc(f==='h'?p.h:f==='a'?p.a:p.n)} · ${p.sh}-${p.sa}</span>
             ${hit===true?'<span class="hit ok">✓ Juste</span>':hit===false?'<span class="hit ko">✗ Raté</span>':first?'<span class="hit nd">1re journée</span>':''}</span>`
           :`<span class="fut3"><span class="${f==='h'?'fav':''}"><b>${pc(p.h)}</b>${esc(shortName(m.domNom))}</span><span class="${f==='n'?'fav':''}"><b>${pc(p.n)}</b>Nul</span><span class="${f==='a'?'fav':''}"><b>${pc(p.a)}</b>${esc(shortName(m.extNom))}</span></span>
             <span class="pbx wide"><i style="flex:${Math.max(p.h,.001)}" class="ph"></i><i style="flex:${Math.max(p.n,.001)}" class="pn"></i><i style="flex:${Math.max(p.a,.001)}" class="pa"></i></span>
             <span class="futd">${m.date?shortDate(m):weekend(m.j)+' · horaire à venir'}</span>`}</a>${vd?`<a class="vbtn" href="${ytUrl(vd)}" target="_blank" rel="noopener"><i>▶</i>Voir la vidéo du match</a>`:''}`}).join('')}</div>
-      <p class="note" style="margin-top:6px">${done?`Pronostic calculé comme avant le match, uniquement avec les journées précédentes (le modèle ne connaît pas le résultat). ${selJ===1?'Pour la 1re journée, aucun match n\'avait été joué : le pronostic ne repose que sur l\'avantage du terrain et n\'est pas compté. ':''}Barre : chances de victoire à domicile (gauche), nul (gris), victoire à l'extérieur (droite). Touchez un match pour ouvrir sa feuille.`:'En gras : l\'issue la plus probable. Les pronostics des journées lointaines peuvent bouger d\'ici là (forme, absences, résultats). Touchez un match pour voir sa page sur le site FFHandball.'}</p>`;
+      <p class="note" style="margin-top:6px">${!cp?(done?'Touchez un match pour ouvrir sa feuille.':'Touchez un match pour voir sa page sur le site FFHandball.'):done?`Pronostic calculé comme avant le match, uniquement avec les journées précédentes (le modèle ne connaît pas le résultat). ${selJ===1?'Pour la 1re journée, aucun match n\'avait été joué : le pronostic ne repose que sur l\'avantage du terrain et n\'est pas compté. ':''}Barre : chances de victoire à domicile (gauche), nul (gris), victoire à l'extérieur (droite). Touchez un match pour ouvrir sa feuille.`:'En gras : l\'issue la plus probable. Les pronostics des journées lointaines peuvent bouger d\'ici là (forme, absences, résultats). Touchez un match pour voir sa page sur le site FFHandball.'}</p>`;
     document.querySelectorAll('.jchip').forEach(b=>{const on=+b.dataset.j===selJ;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   };
   $('#app').innerHTML=`<section><div class="jbar" id="jbar">${chips}</div></section><section id="jres"></section>`;
@@ -749,7 +749,7 @@ function viewHome(){
   $('#app').innerHTML=`
   ${eqSwitch()}
   <section><h2>Prochaine journée</h2>${matchCard(me.prochain,me.id,'Prochain match')}
-    ${me.prochain?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>
+    ${me.prochain?`${canPred()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
   <section>${planCard(me)}</section>
   <section><h2>Classement</h2><div class="card standings">
@@ -757,7 +757,7 @@ function viewHome(){
     ${(()=>{const T=tableMoves();return D.equipes.slice().sort((a,b)=>a.place-b.place).map(t=>`<a class="st ${t.id===me.id?'me':''}" href="#equipe-${t.id}">
       <span class="sp">${t.place}${mvTag(T.prev?T.prev[t.id]-T.cur[t.id]:null)}</span><span class="sn">${logo(t,'xs')}<span>${esc(shortName(t.nom))}</span></span><span>${t.j}</span><span>${t.g}-${t.n}-${t.p}</span><span class="${t.diff>0?'pos':t.diff<0?'neg':''}">${sign(t.diff)}</span><span class="spts">${t.pts}</span></a>`).join('')})()}
     <p class="note" style="margin:8px 0 0">Classement officiel FFHandball (victoire 3, nul 2, défaite 1). Flèches : places gagnées <b style="color:var(--win)">▲</b> ou perdues <b style="color:var(--loss)">▼</b> depuis la journée précédente${(()=>{const T=tableMoves();return T.lastJ?` (après la J${T.lastJ-1})`:''})()}, <b style="color:var(--muted)">=</b> si l'équipe n'a pas bougé. Touchez une équipe pour voir sa fiche.</p></div></section>
-  ${predTable(me)}
+  ${canPred()?predTable(me):''}
   <section><h2>La poule</h2>
     <div class="grid">${D.equipes.map(t=>`<button class="team ${t.id===me.id?'fav':''}" data-id="${t.id}" aria-label="${esc(teamName(t.nom))}, ${t.place}e">
       <span class="pl num">${t.place}</span>${logo(t)}<span class="tn">${esc(teamName(t.nom))}</span><span class="pts num">${t.pts} pts</span></button>`).join('')}</div>
@@ -1459,7 +1459,7 @@ function viewDuel(advId,asTab){
     <div class="when">${next?`J${next.j} · ${fmtDate(next.date,next.j)} · ${home?'à domicile':'en déplacement'}`:'Plus de confrontation prévue cette saison'}</div>
   </section>
   ${next?`<section><h2>Le rendez-vous</h2><div class="card">${practical(next)}</div></section>`:''}
-  ${next?`<section><h2>Pronostic</h2><div class="card">${probBar(next,me.id)}</div></section>
+  ${next&&canPred()?`<section><h2>Pronostic</h2><div class="card">${probBar(next,me.id)}</div></section>
   <section><h2>Pourquoi ce pronostic ?</h2>${whyPred(next,me.id)}</section>`:''}
   <section><h2>Points clés</h2>${keyPoints(adv,next)}</section>
   <section><h2>Match aller</h2>${played.length?played.map((m,i)=>matchCard(m,me.id,i===0?'Match aller':'Match retour')).join('<div style="height:12px"></div>'):`<div class="card"><p class="empty">${next?`Pas encore de confrontation cette saison : le match de la J${next.j} est le match aller.`:'Aucune confrontation.'}</p></div>`}</section>
@@ -1491,10 +1491,15 @@ function viewVideos(){
 
 // Onglets propres à une équipe : l'onglet Vidéos n'existe que pour les équipes qui ont une playlist (équipe 1)
 const hasVideos=()=>!!EQUIPES[EQ].videos;
+// Pronostics des jeunes (-15, -13) : visibles seulement par le coach connecté (Présentiel > Espace coach).
+// C'est un masquage d'affichage : les données des matchs restent publiques sur le site FFHandball.
+const coachOK=()=>!!(window.PRES&&PRES.isCoach&&PRES.isCoach());
+const canPred=()=>!['3','4'].includes(EQ)||coachOK();
 // Sélecteur d'équipe de l'accueil (4 équipes : grille 2 x 2)
 const eqSwitch=()=>`<section class="eqsw" role="group" aria-label="Choix de l'équipe">${Object.keys(EQUIPES).map(k=>`<button type="button" class="${k===EQ?'on':''}" data-eq="${k}" aria-pressed="${k===EQ}"><b>${EQUIPES[k].nom}</b><span>${EQUIPES[k].comp}</span></button>`).join('')}</section>`;
 function setTab(){
   const vt=document.querySelector('.tabbar [data-tab="videos"]'); if(vt) vt.hidden=!hasVideos();
+  const pt=document.querySelector('.tabbar [data-tab="predictions"]'); if(pt) pt.hidden=!canPred();
   const h=location.hash, cur=h==='#predictions'?'predictions':h==='#videos'?'videos':(h==='#mon-equipe'||/^#joueur-/.test(h))?'mon-equipe':h==='#resultats'?'resultats':/^#(presentiel|presence-)/.test(h)?'presentiel':(h==='#preparation'||/^#(adversaire|arbitres)-/.test(h))?'preparation':'accueil';
   document.querySelectorAll('.tabbar a').forEach(a=>{const on=a.dataset.tab===cur;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
 }
@@ -1506,7 +1511,7 @@ function route(){
   if(m) return viewDuel(m[1]);
   setTab();
   if(/^#(presentiel|presence-)/.test(location.hash)) return window.PRES?PRES.route():($('#app').innerHTML='<p class="empty">Chargement du présentiel…</p>');
-  if(location.hash==='#predictions'){ viewPred(); $('#back').hidden=true; return; }
+  if(location.hash==='#predictions'){ if(!canPred()){ location.hash='accueil'; return; } viewPred(); $('#back').hidden=true; return; }
   if(location.hash==='#videos'){ if(!hasVideos()){ location.hash='accueil'; return; } return viewVideos(); }
   if(location.hash==='#mon-equipe') return viewSquad();
   if(location.hash==='#planning') return viewPlanning();
