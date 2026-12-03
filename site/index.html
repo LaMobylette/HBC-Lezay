@@ -642,7 +642,7 @@ function matchCard(m,tid,label){
     <div class="meta"><span><b>${label}</b> · J${m.j}</span><span>${played&&R?`<span class="res ${R}">${R==='V'?'VICTOIRE':R==='D'?'DÉFAITE':'NUL'}</span>`:lieu}</span></div>
     <div class="board">
       <div class="side ${m.dom===tid?'me':''}">${logo(h)}<span class="nm">${esc(teamName(m.domNom))}</span></div>
-      ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`mi-temps ${m.sdMT??'-'}–${m.seMT??'-'}`}</div></div>`:`<div class="score vs">VS</div>`}
+      ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`${tiers()?'1er tiers-temps':'mi-temps'} ${m.sdMT??'-'}–${m.seMT??'-'}`}</div></div>`:`<div class="score vs">VS</div>`}
       <div class="side ${m.ext===tid?'me':''}">${logo(a)}<span class="nm">${esc(teamName(m.extNom))}</span></div>
     </div>
     <div class="where">${fmtDate(m.date,m.j)}</div>
@@ -772,20 +772,34 @@ function viewHome(){
   document.querySelectorAll('.team').forEach(b=>b.onclick=()=>{location.hash='equipe-'+b.dataset.id});
 }
 
+/* Format des matchs de l'équipe affichée : 2x30 (seniors), 2x25 (-15), 3x15 (-13) */
+const FM=()=>D.format||{periodes:2,min:30,tranche:10};
+const tiers=()=>FM().periodes===3;
+const perName=i=>tiers()?`${i+1}${i?'e':'er'} tiers-temps`:`${i+1}${i?'e':'re'} mi-temps`;
+const perIn=i=>(tiers()?'au ':'en ')+perName(i);
+const perArr=P=>P.per||[{bp:P.mt.bp1,bc:P.mt.bc1},{bp:P.mt.bp2,bc:P.mt.bc2}];
+const finMin=()=>FM().periodes*FM().min-10;
+const fmtLabel=()=>`${FM().periodes} × ${FM().min} min`;
+const pauseLbl=()=>tiers()?'après le 1er tiers-temps':'à la pause';
+const trMin=i=>{const k=FM().tranche;return [i*k,i*k+k]};
+const trLbl=i=>{const [a,b]=trMin(i);return `${a}e-${b}e min`};
 function trancheChart(tr,n){
-  const W=320,H=176,pad=22,bw=34,mid=82;
+  const W=320,H=176,pad=14,mid=82,N=tr.length||1;
+  const step=(W-pad*2)/N,bw=Math.min(34,step-6),fs=N>6?9:11;
   const vals=tr.map(t=>n?(t.bp-t.bc)/n:0);
   const mx=Math.max(1,...vals.map(Math.abs));
   const sc=56/mx;
-  const step=(W-pad*2)/6;
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Écart moyen de buts par tranche de 10 minutes">`;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Écart moyen de buts par tranche de ${FM().tranche} minutes">`;
   s+=`<line x1="${pad}" x2="${W-pad}" y1="${mid}" y2="${mid}" stroke="var(--line)" stroke-width="1.5"/>`;
-  s+=`<line x1="${W/2}" x2="${W/2}" y1="14" y2="${H-18}" stroke="var(--muted)" stroke-dasharray="3 3" opacity=".5"/>`;
+  const per=FM().min/FM().tranche;   // tranches par période
+  for(let p=1;p<FM().periodes;p++){const x=pad+step*per*p;
+    s+=`<line x1="${x}" x2="${x}" y1="14" y2="${H-18}" stroke="var(--muted)" stroke-dasharray="3 3" opacity=".5"/>`;}
   vals.forEach((v,i)=>{
     const x=pad+step*i+(step-bw)/2,h=Math.max(2,Math.abs(v)*sc),y=v>=0?mid-h:mid;
+    const [a,b]=trMin(i);
     s+=`<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="4" fill="${v>=0?'var(--win)':'var(--loss)'}"/>`;
-    s+=`<text x="${x+bw/2}" y="${v>=0?y-5:y+h+12}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--fg)" font-family="Nunito,sans-serif">${sign(r1(v))}</text>`;
-    s+=`<text x="${x+bw/2}" y="${H-4}" text-anchor="middle" font-size="10" fill="var(--muted)" font-family="Nunito,sans-serif">${i*10}-${i*10+10}'</text>`;
+    s+=`<text x="${x+bw/2}" y="${v>=0?y-5:y+h+12}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="var(--fg)" font-family="Nunito,sans-serif">${sign(r1(v))}</text>`;
+    s+=`<text x="${x+bw/2}" y="${H-4}" text-anchor="middle" font-size="${N>6?8.5:10}" fill="var(--muted)" font-family="Nunito,sans-serif">${N>6?`${b}'`:`${a}-${b}'`}</text>`;
   });
   return s+'</svg>';
 }
@@ -832,13 +846,12 @@ function moreScouting(t){
       <div class="d" style="margin-top:6px">Marque le premier but dans <b>${pct(P.premierBut,n)}%</b> des matchs.</div></div>
   </div>
 
-  <div class="sub-h">Mi-temps et fins de match</div>
+  <div class="sub-h">${tiers()?'Tiers-temps':'Mi-temps'} et fins de match <span class="note">(${fmtLabel()})</span></div>
   <div class="sc">
-    ${kpi('1re mi-temps',`${per(P.mt.bp1,n)}<small> – ${per(P.mt.bc1,n)}</small>`,`score moyen · écart ${sign(per(P.mt.bp1-P.mt.bc1,n))}`,'',P.mt.bp1>P.mt.bc1?'pos':P.mt.bp1<P.mt.bc1?'neg':'')}
-    ${kpi('2e mi-temps',`${per(P.mt.bp2,n)}<small> – ${per(P.mt.bc2,n)}</small>`,`score moyen · écart ${sign(per(P.mt.bp2-P.mt.bc2,n))}`,'',P.mt.bp2>P.mt.bc2?'pos':P.mt.bp2<P.mt.bc2?'neg':'')}
+    ${perArr(P).map((q,i)=>kpi(perName(i).replace(/^./,c=>c.toUpperCase()),`${per(q.bp,n)}<small> – ${per(q.bc,n)}</small>`,`score moyen · écart ${sign(per(q.bp-q.bc,n))}`,'',q.bp>q.bc?'pos':q.bp<q.bc?'neg':'')).join('')}
     <div class="kpi wide"><div class="k">Résultat final selon la situation</div>
       <div class="vnd" style="margin-top:6px"><div class="h l">Situation</div><div class="h">V</div><div class="h">N</div><div class="h">D</div>
-        ${vndRow('Devant à la pause',P.pause.devant)}${vndRow('Égalité à la pause',P.pause.egalite)}${vndRow('Derrière à la pause',P.pause.derriere)}${vndRow('Match serré à la 50e (≤ 3 buts)',P.finSerree,true)}</div></div>
+        ${vndRow('Devant '+pauseLbl(),P.pause.devant)}${vndRow('Égalité '+pauseLbl(),P.pause.egalite)}${vndRow('Derrière '+pauseLbl(),P.pause.derriere)}${vndRow(`Match serré à la ${finMin()}e (≤ 3 buts)`,P.finSerree,true)}</div></div>
   </div>
 
   <div class="sub-h">Attaque</div>
@@ -881,8 +894,9 @@ function viewTeam(id){
   const S=t.scouting,n=t.nbFdm||0;
   const vals=S.tranches.map((x,i)=>({i,v:n?(x.bp-x.bc)/n:0}));
   const best=[...vals].sort((a,b)=>b.v-a.v)[0], worst=[...vals].sort((a,b)=>a.v-b.v)[0];
-  const h1=vals.slice(0,3).reduce((a,b)=>a+b.v,0), h2=vals.slice(3).reduce((a,b)=>a+b.v,0);
-  const tr=i=>`${i*10}e-${i*10+10}e min`;
+  const pq=perArr(S.plus||{mt:{bp1:0,bc1:0,bp2:0,bc2:0}}).map((q,i)=>({i,v:n?(q.bp-q.bc)/n:0}));
+  const pBest=[...pq].sort((a,b)=>b.v-a.v)[0], pWorst=[...pq].sort((a,b)=>a.v-b.v)[0];
+  const tr=trLbl;
   $('#app').innerHTML=`
   <section class="hero">${logo(t,'lg')}
     <div style="min-width:0"><div class="lbl">${isMe?'Notre équipe':'Adversaire'}</div>
@@ -906,9 +920,9 @@ function viewTeam(id){
       ${kpiWindow(S.superiorite,'Après un 2 min gagné','2 min')}
       <div class="kpi wide"><div class="k">Temps forts et temps faibles</div>
         <div class="chart">${trancheChart(S.tranches,n)}</div>
-        <div class="read">Écart moyen de buts par tranche de 10 minutes.<br>
+        <div class="read">Écart moyen de buts par tranche de ${FM().tranche} minutes (matchs en ${fmtLabel()}).<br>
           Temps fort : <b>${tr(best.i)}</b> (${sign(r1(best.v))}/match). Temps faible : <b>${tr(worst.i)}</b> (${sign(r1(worst.v))}/match).<br>
-          ${Math.abs(h1-h2)<0.5?'Équipe régulière sur les deux mi-temps.':h1>h2?`Meilleure en 1re mi-temps (${sign(r1(h1))} contre ${sign(r1(h2))}).`:`Meilleure en 2e mi-temps (${sign(r1(h2))} contre ${sign(r1(h1))}).`}</div></div>
+          ${pBest.v-pWorst.v<0.5?`Équipe régulière sur ${tiers()?'les trois tiers-temps':'les deux mi-temps'}.`:`Meilleure ${perIn(pBest.i)} (${sign(r1(pBest.v))}), moins bonne ${perIn(pWorst.i)} (${sign(r1(pWorst.v))}).`}</div></div>
       ${tmKpi(S.tmPerso,'Après leur temps mort')}
       ${tmKpi(S.tmAdverse,'Après un temps mort adverse')}
     </div>
@@ -1386,7 +1400,7 @@ function viewPlayer(s){
     ${kpi('Buts',p.buts,`${fr1(p.buts/p.mj)} par match · ${rk}e buteur de l'équipe`)}
     ${kpi('Efficacité au tir',eff!=null?`${eff}<small>%</small>`:'–',`${p.buts} buts sur ${p.buts+p.tirs} tirs`)}
     ${kpi('Buts sur 7m',p.b7,p.buts?`${Math.round(100*p.b7/p.buts)} % de ses buts`:'')}
-    ${kpi('Par mi-temps',`${p.mt1}<small> – ${p.buts-p.mt1}</small>`,'buts en 1re – 2e mi-temps')}
+    ${tiers()?kpi('Par période',`${p.mt1}<small> – ${p.buts-p.mt1}</small>`,'buts au 1er tiers-temps – aux 2 suivants'):kpi('Par mi-temps',`${p.mt1}<small> – ${p.buts-p.mt1}</small>`,'buts en 1re – 2e mi-temps')}
     ${kpi('Fin de match',p.fin,'buts dans les 10 dernières minutes')}
     ${kpi('Après temps mort',p.apresTM,'buts dans les 5 min après un TM de Lezay')}
     ${kpi('Meilleur match',best?best.b:'–',best?`buts en J${best.j} ${best.dom?'contre':'à'} ${esc(advName(best.adv))}`:'')}
@@ -1411,7 +1425,7 @@ function watchList(t){
   const block=(title,desc,k,extra=()=>'')=>{const arr=top(k,3);return `<div class="kpi"><div class="k">${title}</div><div class="d">${desc}</div>${arr.length?`<ol>${arr.map(p=>`<li><span>${esc(playerName(p.nom))}${extra(p)}</span><b>${p[k]}</b></li>`).join('')}</ol>`:'<p class="empty" style="margin:8px 0 0">Aucun</p>'}</div>`};
   return `<div class="watch">
     ${block('Tireurs de 7m','buts marqués sur 7m','b7')}
-    ${block('Fin de match','buts dans les 10 dernières minutes','fin')}
+    ${block('Fin de match',`buts dans les 10 dernières minutes (après la ${finMin()}e)`,'fin')}
     ${block('Après leur temps mort','buts dans les 5 min qui suivent','apresTM')}
     ${block('Souvent exclus','2 min pris (avertissements)','deuxMin',p=>` <span class="note">(${p.avert} av.)</span>`)}
   </div>`;
@@ -1443,8 +1457,7 @@ function metrics(){
     ['Efficacité au tir',e=>pct(X(e).buts,X(e).buts+X(e).tirs),v=>v+'%',true],
     ['Arrêts gardiens',e=>pct(X(e).arrets,X(e).arrets+X(e).butsAdv),v=>v+'%',true],
     ['Temps passé devant',e=>pct(X(e).tMene,X(e).tMene+X(e).tEgal+X(e).tMeneAdv),v=>v+'%',true],
-    ['Écart en 1re mi-temps',e=>(X(e).mt.bp1-X(e).mt.bc1)/n(e),v=>sign(r1(v)),true],
-    ['Écart en 2e mi-temps',e=>(X(e).mt.bp2-X(e).mt.bc2)/n(e),v=>sign(r1(v)),true],
+    ...Array.from({length:FM().periodes},(_,i)=>[`Écart ${perIn(i)}`,e=>{const q=perArr(X(e))[i]||{bp:0,bc:0};return (q.bp-q.bc)/n(e)},v=>sign(r1(v)),true]),
     ['Bilan sur un 2 min pris',e=>S(e).inferiorite.nb?(S(e).inferiorite.bp-S(e).inferiorite.bc)/S(e).inferiorite.nb:0,v=>sign(r1(v)),true],
     ['Bilan sur un 2 min gagné',e=>S(e).superiorite.nb?(S(e).superiorite.bp-S(e).superiorite.bc)/S(e).superiorite.nb:0,v=>sign(r1(v)),true],
     ['2 min pris / match',e=>X(e).deuxMin/n(e),v=>r1(v),false],
@@ -1467,11 +1480,10 @@ function keyPoints(adv,match){
   const P=adv.scouting.plus,S=adv.scouting,n=adv.nbFdm||1,out=[];
   const all=D.equipes.filter(e=>e.nbFdm);
   const avg=f=>all.reduce((s,e)=>s+f(e),0)/all.length;
-  const h1=(P.mt.bp1-P.mt.bc1)/n,h2=(P.mt.bp2-P.mt.bc2)/n;
-  if(h2-h1>=1) out.push(`Bien meilleure en <b>2e mi-temps</b> : écart moyen de ${sign(r1(h2))} contre ${sign(r1(h1))} en 1re. Il faudra tenir jusqu'au bout.`);
-  else if(h1-h2>=1) out.push(`Bien meilleure en <b>1re mi-temps</b> : écart moyen de ${sign(r1(h1))} contre ${sign(r1(h2))} en 2e. Ne pas rater l'entame.`);
+  const pq=perArr(P).map((q,i)=>({i,v:(q.bp-q.bc)/n})),pb=[...pq].sort((a,b)=>b.v-a.v)[0],pw=[...pq].sort((a,b)=>a.v-b.v)[0];
+  if(pb.v-pw.v>=1) out.push(`Bien meilleure <b>${perIn(pb.i)}</b> : écart moyen de ${sign(r1(pb.v))} contre ${sign(r1(pw.v))} ${perIn(pw.i)}. ${pb.i===pq.length-1?'Il faudra tenir jusqu\'au bout.':pb.i===0?'Ne pas rater l\'entame.':'Rester concentré au milieu du match.'}`);
   const tv=S.tranches.map((x,i)=>({i,v:(x.bp-x.bc)/n}));const best=[...tv].sort((a,b)=>b.v-a.v)[0],worst=[...tv].sort((a,b)=>a.v-b.v)[0];
-  out.push(`Leur temps fort : <b>${best.i*10}e-${best.i*10+10}e min</b> (${sign(r1(best.v))}). Leur temps faible : <b>${worst.i*10}e-${worst.i*10+10}e min</b> (${sign(r1(worst.v))}).`);
+  out.push(`Leur temps fort : <b>${trLbl(best.i)}</b> (${sign(r1(best.v))}). Leur temps faible : <b>${trLbl(worst.i)}</b> (${sign(r1(worst.v))}).`);
   const J=[...(adv.joueurs||[])].sort((a,b)=>b.buts-a.buts);
   if(J.length&&P.partTop1>=24) out.push(`Très dépendants de <b>${esc(playerName(J[0].nom))}</b> : ${P.partTop1}% de leurs buts (${r1(J[0].buts/(J[0].mj||1))} par match).`);
   else if(J.length) out.push(`Attaque partagée : <b>${P.buteursParMatch} buteurs différents</b> par match, le meilleur (${esc(playerName(J[0].nom))}) ne pèse que ${P.partTop1}% des buts.`);

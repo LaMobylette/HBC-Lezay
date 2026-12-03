@@ -5,6 +5,12 @@
                     "bleu":  1,
                     "rouge":  0
                 },
+    "WAGVVDC":  {
+                    "avert":  2,
+                    "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYBL":  {
                     "avert":  2,
                     "deuxMin":  10,
@@ -14,6 +20,12 @@
     "WAGRXWB":  {
                     "avert":  3,
                     "deuxMin":  11,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDJ":  {
+                    "avert":  2,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -29,9 +41,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBQ":  {
-                    "avert":  2,
-                    "deuxMin":  8,
+    "WAGVVCU":  {
+                    "avert":  1,
+                    "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -52,6 +64,12 @@
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
+                },
+    "WAGTRZR":  {
+                    "avert":  3,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  1
                 },
     "WAGTSAS":  {
                     "avert":  3,
@@ -89,15 +107,21 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVCZ":  {
+                    "avert":  0,
+                    "deuxMin":  5,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGTSWK":  {
                     "avert":  0,
                     "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSAP":  {
-                    "avert":  3,
-                    "deuxMin":  2,
+    "WAGVVCL":  {
+                    "avert":  1,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -110,6 +134,18 @@
     "WAGRYFV":  {
                     "avert":  2,
                     "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDG":  {
+                    "avert":  1,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGXHJZ":  {
+                    "avert":  2,
+                    "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -137,15 +173,39 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVCX":  {
+                    "avert":  2,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGTRZW":  {
                     "avert":  1,
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGUJHS":  {
+                    "avert":  2,
+                    "deuxMin":  9,
+                    "bleu":  1,
+                    "rouge":  1
+                },
+    "WAGVVCA":  {
+                    "avert":  1,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYCM":  {
                     "avert":  4,
                     "deuxMin":  3,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGTSAX":  {
+                    "avert":  2,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -161,14 +221,8 @@
                     "bleu":  0,
                     "rouge":  1
                 },
-    "WAGRYCA":  {
-                    "avert":  2,
-                    "deuxMin":  8,
-                    "bleu":  0,
-                    "rouge":  1
-                },
-    "WAGYWET":  {
-                    "avert":  1,
+    "WAGRYBG":  {
+                    "avert":  4,
                     "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
@@ -179,27 +233,39 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGRXWG":  {
+                    "avert":  1,
+                    "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYFX":  {
                     "avert":  2,
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  1
                 },
-    "WAGTSWB":  {
-                    "avert":  0,
-                    "deuxMin":  4,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGYWFN":  {
+    "WAGYWET":  {
                     "avert":  1,
                     "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSVN":  {
+    "WAGTSBC":  {
                     "avert":  1,
-                    "deuxMin":  5,
+                    "deuxMin":  17,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBS":  {
+                    "avert":  0,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGTSVR":  {
+                    "avert":  1,
+                    "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -233,9 +299,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGYWFW":  {
-                    "avert":  1,
-                    "deuxMin":  6,
+    "WAGVVBV":  {
+                    "avert":  0,
+                    "deuxMin":  1,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -263,9 +329,27 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGYWFG":  {
+                    "avert":  1,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGYWGB":  {
                     "avert":  0,
                     "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGRYGD":  {
+                    "avert":  3,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVCH":  {
+                    "avert":  3,
+                    "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -311,6 +395,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGXHKF":  {
+                    "avert":  1,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYGG":  {
                     "avert":  1,
                     "deuxMin":  9,
@@ -329,9 +419,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAHAFXQ":  {
-                    "avert":  0,
-                    "deuxMin":  2,
+    "WAGYWEQ":  {
+                    "avert":  1,
+                    "deuxMin":  3,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -347,6 +437,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGZQRF":  {
+                    "avert":  2,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYGK":  {
                     "avert":  3,
                     "deuxMin":  6,
@@ -356,6 +452,12 @@
     "WAGTRZN":  {
                     "avert":  0,
                     "deuxMin":  0,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBQ":  {
+                    "avert":  1,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -377,6 +479,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVBT":  {
+                    "avert":  2,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYBS":  {
                     "avert":  0,
                     "deuxMin":  5,
@@ -392,6 +500,12 @@
     "WAGRYGH":  {
                     "avert":  3,
                     "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBX":  {
+                    "avert":  2,
+                    "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -425,15 +539,27 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGYWFX":  {
-                    "avert":  1,
-                    "deuxMin":  0,
+    "WAGVVCY":  {
+                    "avert":  2,
+                    "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
     "WAGRYHA":  {
                     "avert":  3,
                     "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBU":  {
+                    "avert":  1,
+                    "deuxMin":  10,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVCB":  {
+                    "avert":  2,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -446,6 +572,12 @@
     "WAGYWFJ":  {
                     "avert":  0,
                     "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGRYBC":  {
+                    "avert":  2,
+                    "deuxMin":  10,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -515,6 +647,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVCF":  {
+                    "avert":  0,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYGS":  {
                     "avert":  3,
                     "deuxMin":  6,
@@ -532,6 +670,12 @@
                     "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
+                },
+    "WAGRYCA":  {
+                    "avert":  2,
+                    "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  1
                 },
     "WAGRXWS":  {
                     "avert":  1,
@@ -551,12 +695,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSVW":  {
-                    "avert":  2,
-                    "deuxMin":  4,
-                    "bleu":  0,
-                    "rouge":  1
-                },
     "WAGTSAR":  {
                     "avert":  3,
                     "deuxMin":  3,
@@ -575,15 +713,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGYWFZ":  {
-                    "avert":  0,
-                    "deuxMin":  1,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGYWFG":  {
+    "WAGYWFX":  {
                     "avert":  1,
-                    "deuxMin":  1,
+                    "deuxMin":  0,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -605,9 +737,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBN":  {
-                    "avert":  3,
-                    "deuxMin":  2,
+    "WAGTSVN":  {
+                    "avert":  1,
+                    "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -629,6 +761,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGYNMB":  {
+                    "avert":  1,
+                    "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGYAKN":  {
                     "avert":  2,
                     "deuxMin":  7,
@@ -644,6 +782,12 @@
     "WAGYWEY":  {
                     "avert":  2,
                     "deuxMin":  5,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGTSWB":  {
+                    "avert":  0,
+                    "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -683,6 +827,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGRYAV":  {
+                    "avert":  0,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYCL":  {
                     "avert":  2,
                     "deuxMin":  3,
@@ -701,15 +851,15 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVDI":  {
+                    "avert":  3,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  1
+                },
     "WAGRYHG":  {
                     "avert":  4,
                     "deuxMin":  10,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGYWFK":  {
-                    "avert":  1,
-                    "deuxMin":  1,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -718,6 +868,12 @@
                     "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
+                },
+    "WAGVVDH":  {
+                    "avert":  1,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  1
                 },
     "WAGRYBB":  {
                     "avert":  4,
@@ -734,12 +890,6 @@
     "WAGRXWJ":  {
                     "avert":  1,
                     "deuxMin":  7,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGRYGQ":  {
-                    "avert":  1,
-                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -764,6 +914,12 @@
     "WAGRYBJ":  {
                     "avert":  2,
                     "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVCK":  {
+                    "avert":  1,
+                    "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -809,6 +965,18 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVCD":  {
+                    "avert":  1,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBY":  {
+                    "avert":  3,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRXWL":  {
                     "avert":  3,
                     "deuxMin":  6,
@@ -839,9 +1007,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRXWX":  {
+    "WAGYWFN":  {
                     "avert":  1,
-                    "deuxMin":  17,
+                    "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -857,6 +1025,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAHAXBX":  {
+                    "avert":  3,
+                    "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  1
+                },
     "WAGYWFV":  {
                     "avert":  1,
                     "deuxMin":  0,
@@ -869,9 +1043,21 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSBC":  {
+    "WAGVVCS":  {
+                    "avert":  2,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGYWEX":  {
+                    "avert":  2,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDE":  {
                     "avert":  1,
-                    "deuxMin":  17,
+                    "deuxMin":  3,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -893,6 +1079,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVBZ":  {
+                    "avert":  1,
+                    "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGYWFF":  {
                     "avert":  1,
                     "deuxMin":  3,
@@ -908,6 +1100,18 @@
     "WAGTSWA":  {
                     "avert":  2,
                     "deuxMin":  3,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVCV":  {
+                    "avert":  0,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDO":  {
+                    "avert":  1,
+                    "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -965,11 +1169,11 @@
                     "bleu":  0,
                     "rouge":  2
                 },
-    "WAGUJHS":  {
-                    "avert":  2,
-                    "deuxMin":  9,
-                    "bleu":  1,
-                    "rouge":  1
+    "WAHALTJ":  {
+                    "avert":  1,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
                 },
     "WAGTSAI":  {
                     "avert":  2,
@@ -995,11 +1199,11 @@
                     "bleu":  0,
                     "rouge":  1
                 },
-    "WAGTSAX":  {
+    "WAGTSVW":  {
                     "avert":  2,
-                    "deuxMin":  6,
+                    "deuxMin":  4,
                     "bleu":  0,
-                    "rouge":  0
+                    "rouge":  1
                 },
     "WAGYWFI":  {
                     "avert":  1,
@@ -1009,6 +1213,12 @@
                 },
     "WAGTSVT":  {
                     "avert":  0,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBR":  {
+                    "avert":  1,
                     "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
@@ -1049,12 +1259,6 @@
                     "bleu":  0,
                     "rouge":  1
                 },
-    "WAGTSWD":  {
-                    "avert":  1,
-                    "deuxMin":  3,
-                    "bleu":  0,
-                    "rouge":  0
-                },
     "WAGTSWI":  {
                     "avert":  0,
                     "deuxMin":  4,
@@ -1067,21 +1271,27 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVDN":  {
+                    "avert":  1,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBO":  {
+                    "avert":  2,
+                    "deuxMin":  3,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYBI":  {
                     "avert":  0,
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSVU":  {
-                    "avert":  1,
-                    "deuxMin":  3,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGRYBG":  {
-                    "avert":  4,
-                    "deuxMin":  9,
+    "WAGVVBP":  {
+                    "avert":  0,
+                    "deuxMin":  0,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1097,9 +1307,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAHALTJ":  {
-                    "avert":  1,
-                    "deuxMin":  6,
+    "WAGTSAP":  {
+                    "avert":  3,
+                    "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1109,9 +1319,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSVR":  {
+    "WAGTSVU":  {
                     "avert":  1,
-                    "deuxMin":  7,
+                    "deuxMin":  3,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1121,11 +1331,11 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTRZR":  {
-                    "avert":  3,
-                    "deuxMin":  4,
+    "WAGTSWD":  {
+                    "avert":  1,
+                    "deuxMin":  3,
                     "bleu":  0,
-                    "rouge":  1
+                    "rouge":  0
                 },
     "WAGYWGA":  {
                     "avert":  1,
@@ -1136,6 +1346,12 @@
     "WAGXWCN":  {
                     "avert":  4,
                     "deuxMin":  3,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGRYGC":  {
+                    "avert":  4,
+                    "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1175,9 +1391,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGYWEQ":  {
+    "WAGRXXA":  {
                     "avert":  1,
-                    "deuxMin":  3,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1187,9 +1403,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRXVW":  {
-                    "avert":  3,
-                    "deuxMin":  8,
+    "WAGRXWX":  {
+                    "avert":  1,
+                    "deuxMin":  17,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1205,8 +1421,8 @@
                     "bleu":  0,
                     "rouge":  1
                 },
-    "WAGRYAV":  {
-                    "avert":  0,
+    "WAGYWFW":  {
+                    "avert":  1,
                     "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
@@ -1217,9 +1433,9 @@
                     "bleu":  0,
                     "rouge":  2
                 },
-    "WAGYWEX":  {
+    "WAGVVCG":  {
                     "avert":  2,
-                    "deuxMin":  2,
+                    "deuxMin":  8,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1241,9 +1457,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYBC":  {
+    "WAGRYBQ":  {
                     "avert":  2,
-                    "deuxMin":  10,
+                    "deuxMin":  8,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1295,6 +1511,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVDM":  {
+                    "avert":  1,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGTSBA":  {
                     "avert":  1,
                     "deuxMin":  4,
@@ -1343,9 +1565,21 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGVVDK":  {
+                    "avert":  1,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYBE":  {
                     "avert":  2,
                     "deuxMin":  7,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVCE":  {
+                    "avert":  1,
+                    "deuxMin":  0,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1367,15 +1601,21 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYGD":  {
+    "WAGRXVW":  {
                     "avert":  3,
-                    "deuxMin":  6,
+                    "deuxMin":  8,
                     "bleu":  0,
                     "rouge":  0
                 },
     "WAGYWEP":  {
                     "avert":  2,
                     "deuxMin":  13,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDB":  {
+                    "avert":  2,
+                    "deuxMin":  3,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1403,9 +1643,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGWPVI":  {
-                    "avert":  4,
-                    "deuxMin":  8,
+    "WAGYWFZ":  {
+                    "avert":  0,
+                    "deuxMin":  1,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1415,9 +1655,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRXWG":  {
+    "WAGRYGQ":  {
                     "avert":  1,
-                    "deuxMin":  8,
+                    "deuxMin":  6,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1475,11 +1715,11 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRXWD":  {
-                    "avert":  2,
-                    "deuxMin":  5,
+    "WAGWPVI":  {
+                    "avert":  4,
+                    "deuxMin":  8,
                     "bleu":  0,
-                    "rouge":  1
+                    "rouge":  0
                 },
     "WAGRXVZ":  {
                     "avert":  5,
@@ -1487,9 +1727,27 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGXHKE":  {
+                    "avert":  2,
+                    "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDL":  {
+                    "avert":  2,
+                    "deuxMin":  8,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRXVU":  {
                     "avert":  1,
                     "deuxMin":  5,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAHAFXQ":  {
+                    "avert":  0,
+                    "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1505,9 +1763,15 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRYGC":  {
-                    "avert":  4,
-                    "deuxMin":  5,
+    "WAGWPUN":  {
+                    "avert":  1,
+                    "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGRYBN":  {
+                    "avert":  3,
+                    "deuxMin":  2,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1523,15 +1787,27 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAHAXBX":  {
-                    "avert":  3,
-                    "deuxMin":  9,
+    "WAGRXWD":  {
+                    "avert":  2,
+                    "deuxMin":  5,
                     "bleu":  0,
                     "rouge":  1
+                },
+    "WAGVVDD":  {
+                    "avert":  1,
+                    "deuxMin":  2,
+                    "bleu":  0,
+                    "rouge":  0
                 },
     "WAGYNLZ":  {
                     "avert":  0,
                     "deuxMin":  3,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVCJ":  {
+                    "avert":  2,
+                    "deuxMin":  0,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1547,9 +1823,21 @@
                     "bleu":  0,
                     "rouge":  1
                 },
-    "WAGRXXA":  {
+    "WAGVVCW":  {
                     "avert":  1,
-                    "deuxMin":  6,
+                    "deuxMin":  9,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGYBAU":  {
+                    "avert":  3,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGYWFK":  {
+                    "avert":  1,
+                    "deuxMin":  1,
                     "bleu":  0,
                     "rouge":  0
                 },

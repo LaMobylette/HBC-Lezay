@@ -41,6 +41,10 @@ $EQUIPES = @{
            refScope='compétitions départementales des Deux-Sèvres' }
 }
 $CFG = $EQUIPES[$Equipe]; if(-not $CFG){ throw "Equipe inconnue : $Equipe (1 a 4)" }
+# Format des matchs : nombre de périodes x durée (min), tranches des temps forts (min)
+$FORMATS = @{ '1'=@(2,30,10); '2'=@(2,30,10); '3'=@(2,25,5); '4'=@(3,15,5) }
+$NPER=$FORMATS[$Equipe][0]; $PERS=$FORMATS[$Equipe][1]*60; $DUREE=$NPER*$PERS
+$TRS=$FORMATS[$Equipe][2]*60; $NTR=[int]($DUREE/$TRS); $FIN=$DUREE-600   # 10 dernières minutes
 $script:FfhbComp = @{ saison='22'; type=$CFG.type; comp=$CFG.comp; poule=$CFG.poule }
 if($CFG.poule -eq 'auto'){
   # Poule la plus récente (date de début) dans laquelle figure une équipe de Lezay
@@ -217,13 +221,14 @@ foreach($code in @($parsed.Keys)){
 foreach($tid in @($teams.Keys)){
   $T=$teams[$tid]
   $scorers=@{}; $keepers=@{}; $pl=@{}; $hist=New-Object System.Collections.Generic.List[object]
-  $seg=@(0..5 | % { [ordered]@{ bp=0; bc=0 } })
+  $seg=@(0..($NTR-1) | % { [ordered]@{ bp=0; bc=0 } })
   $sus=[ordered]@{ nb=0; bp=0; bc=0 }; $sup=[ordered]@{ nb=0; bp=0; bc=0 }
   $tmOwn=[ordered]@{ nb=0; bp=0; bc=0; premierBut=0; minute=0; ecart=0 }; $tmOpp=[ordered]@{ nb=0; bp=0; bc=0; premierBut=0 }
   $X=[ordered]@{
     dom=[ordered]@{ mj=0; v=0; n=0; d=0; bp=0; bc=0 }; ext=[ordered]@{ mj=0; v=0; n=0; d=0; bp=0; bc=0 }
     tMene=0; tEgal=0; tMeneAdv=0
     mt=[ordered]@{ bp1=0; bc1=0; bp2=0; bc2=0 }
+    per=@(1..$NPER | % { [ordered]@{ bp=0; bc=0 } })
     pause=[ordered]@{ devant=[ordered]@{v=0;n=0;d=0}; egalite=[ordered]@{v=0;n=0;d=0}; derriere=[ordered]@{v=0;n=0;d=0} }
     finSerree=[ordered]@{ v=0; n=0; d=0 }
     premierBut=0
@@ -262,7 +267,7 @@ foreach($tid in @($teams.Keys)){
       }
     }
     # Temps forts / faibles par tranche de 10 min
-    foreach($g in $goals){ $k=[Math]::Min(5,[Math]::Floor($g.t/600)); if($g.s -eq $me){$seg[$k].bp++}elseif($g.s -eq $op){$seg[$k].bc++} }
+    foreach($g in $goals){ $k=[Math]::Min($NTR-1,[Math]::Floor($g.t/$TRS)); if($g.s -eq $me){$seg[$k].bp++}elseif($g.s -eq $op){$seg[$k].bc++} }
     $win={ param($t0,$dur,$st) foreach($g in $goals){ if($g.t -gt $t0 -and $g.t -le $t0+$dur){ if($g.s -eq $me){$st.bp++}elseif($g.s -eq $op){$st.bc++} } } }
     $firstAfter={ param($t0,$st) $f=$goals | Where-Object { $_.t -gt $t0 } | Select-Object -First 1; if($f -and $f.s -eq $me){ $st.premierBut++ } }
     foreach($e in $ev){
@@ -292,7 +297,7 @@ foreach($tid in @($teams.Keys)){
     $getPl={ param($nm) if(-not $pl.ContainsKey($nm)){ $pl[$nm]=[ordered]@{ nom=$nm; buts=0; b7=0; fin=0; mt1=0; apresTM=0; deuxMin=0; avert=0; mj=@{} } }; $pl[$nm] }
     foreach($g in $goals){ if($g.s -eq $me -and $g.n){
       $p_=& $getPl $g.n; $p_.buts++; $p_.mj[$m.code]=1
-      if($g.ty -eq 'but7'){$p_.b7++}; if($g.t -ge 3000){$p_.fin++}; if($g.t -le 1800){$p_.mt1++}
+      if($g.ty -eq 'but7'){$p_.b7++}; if($g.t -ge $FIN){$p_.fin++}; if($g.t -le $PERS){$p_.mt1++}
       foreach($tt in $ownTM){ if($g.t -gt $tt -and $g.t -le $tt+300){ $p_.apresTM++; break } } } }
     foreach($e in $ev){ if($e.s -eq $me -and $e.n){
       if($e.ty -eq '2min'){ $p_=& $getPl $e.n; $p_.deuxMin++; $p_.mj[$m.code]=1 }
@@ -306,7 +311,7 @@ foreach($tid in @($teams.Keys)){
     # Détail par joueur : [buts 7m, tirs ratés, arrêts, 2 min, avertissements, buts 1re mi-temps, buts 10 dernières min]
     $dt=@{}; foreach($nm in $roster){ $dt[$nm]=@(0,0,0,0,0,0,0) }
     foreach($g in $goals){ if($g.s -eq $me -and $g.n){ if(-not $dt.ContainsKey($g.n)){ $dt[$g.n]=@(0,0,0,0,0,0,0) }
-      if($g.ty -eq 'but7'){ $dt[$g.n][0]++ }; if($g.t -le 1800){ $dt[$g.n][5]++ }; if($g.t -ge 3000){ $dt[$g.n][6]++ } } }
+      if($g.ty -eq 'but7'){ $dt[$g.n][0]++ }; if($g.t -le $PERS){ $dt[$g.n][5]++ }; if($g.t -ge $FIN){ $dt[$g.n][6]++ } } }
     foreach($e in $ev){ if($e.s -eq $me -and $e.n){ if(-not $dt.ContainsKey($e.n)){ $dt[$e.n]=@(0,0,0,0,0,0,0) }
       switch($e.ty){ 'tir' { $dt[$e.n][1]++ } 'arret' { $dt[$e.n][2]++ } '2min' { $dt[$e.n][3]++ } 'avert' { $dt[$e.n][4]++ } } } }
     $numSrc= if($me -eq 'h'){ $P.home } else { $P.away }
@@ -317,18 +322,20 @@ foreach($tid in @($teams.Keys)){
     $state={ param($a,$b,$dt) if($a -gt $b){$X.tMene+=$dt}elseif($a -lt $b){$X.tMeneAdv+=$dt}else{$X.tEgal+=$dt} }
     $ht=$null; $at50=$null; $firstDone=$false
     foreach($g in ($goals | Sort-Object t)){
-      if($ht -eq $null -and $g.t -gt 1800){ $ht=$sf-$sc }
-      if($at50 -eq $null -and $g.t -gt 3000){ $at50=$sf-$sc }
+      if($ht -eq $null -and $g.t -gt $PERS){ $ht=$sf-$sc }
+      if($at50 -eq $null -and $g.t -gt $FIN){ $at50=$sf-$sc }
+      $pi=[Math]::Min($NPER-1,[Math]::Max(0,[Math]::Ceiling($g.t/$PERS)-1))
+      if($g.s -eq $me){ $X.per[$pi].bp++ } elseif($g.s -eq $op){ $X.per[$pi].bc++ }
       & $state $sf $sc ($g.t-$last); $last=$g.t
       if(-not $firstDone){ $firstDone=$true; if($g.s -eq $me){$X.premierBut++} }
-      if($g.s -eq $me){ $sf++; if($g.t -le 1800){$X.mt.bp1++}else{$X.mt.bp2++}
+      if($g.s -eq $me){ $sf++; if($g.t -le $PERS){$X.mt.bp1++}else{$X.mt.bp2++}
         $gapMax=[Math]::Max($gapMax,$g.t-$lastMine); $lastMine=$g.t
         if($runSide -eq 'f'){$run++}else{$runSide='f';$run=1}; $mxF=[Math]::Max($mxF,$run) }
-      elseif($g.s -eq $op){ $sc++; if($g.t -le 1800){$X.mt.bc1++}else{$X.mt.bc2++}
+      elseif($g.s -eq $op){ $sc++; if($g.t -le $PERS){$X.mt.bc1++}else{$X.mt.bc2++}
         if($runSide -eq 'c'){$run++}else{$runSide='c';$run=1}; $mxC=[Math]::Max($mxC,$run) }
     }
-    & $state $sf $sc ([Math]::Max(0,3600-$last))
-    $gapMax=[Math]::Max($gapMax,3600-$lastMine)
+    & $state $sf $sc ([Math]::Max(0,$DUREE-$last))
+    $gapMax=[Math]::Max($gapMax,$DUREE-$lastMine)
     if($ht -eq $null){ $ht=$sf-$sc }; if($at50 -eq $null){ $at50=$sf-$sc }
     $pk= if($ht -gt 0){'devant'}elseif($ht -lt 0){'derriere'}else{'egalite'}; $X.pause[$pk][$res]++
     if([Math]::Abs($at50) -le 3){ $X.finSerree[$res]++ }
@@ -414,6 +421,7 @@ try { . (Join-Path $Root 'Videos.ps1') } catch { Write-Warning "  videos : $_" }
 # Le cache des salles est commun aux deux équipes : on ne garde que les équipes de cette poule
 $sallesPoule=[ordered]@{}; foreach($tid in ($teams.Keys | Sort-Object)){ if($salles.ContainsKey($tid)){ $sallesPoule[$tid]=$salles[$tid] } }
 $data=[ordered]@{
+  format=[ordered]@{ periodes=$NPER; min=[int]($PERS/60); tranche=[int]($TRS/60) }
   videos=@($videos)
   arbitres=$refData
   infos=$infos
