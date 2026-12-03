@@ -5,11 +5,11 @@
                     "lat":  "46.35948",
                     "lng":  "-0.30237"
                 },
-    "1846307":  {
-                    "salle":  "SALLE INTERCOMMUNALE",
-                    "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
-                    "lat":  "46.35948",
-                    "lng":  "-0.30237"
+    "1821050":  {
+                    "salle":  "SALLE OMNISPORTS DE NIORT",
+                    "adresse":  "RUE BARRA, 79000 NIORT",
+                    "lat":  "46.32288",
+                    "lng":  "-0.45554"
                 },
     "1821056":  {
                     "salle":  "daugere 1",
@@ -59,6 +59,12 @@
                     "lat":  "46.36062",
                     "lng":  "-0.113"
                 },
+    "1819193":  {
+                    "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
+                    "adresse":  "CHEMIN DU PRE DE L\u0027ETEUF, 79220 CHAMPDENIERS ST DENIS",
+                    "lat":  "46.4877",
+                    "lng":  "-0.40738"
+                },
     "1846309":  {
                     "salle":  "salle omnisports l\u0027agrion",
                     "adresse":  "route des courteilles, 79170 BRIOUX SUR BOUTONNE",
@@ -76,12 +82,6 @@
                     "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
                     "lat":  "46.68151",
                     "lng":  "0.37482"
-                },
-    "1821058":  {
-                    "salle":  "SALLE 2 LA CHENAIE",
-                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
-                    "lat":  "46.72188",
-                    "lng":  "-0.58976"
                 },
     "1821055":  {
                     "salle":  "HALLE DES SPORTS",
@@ -155,17 +155,17 @@
                     "lat":  "44.78831",
                     "lng":  "-0.58921"
                 },
-    "1819193":  {
-                    "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
-                    "adresse":  "CHEMIN DU PRE DE L\u0027ETEUF, 79220 CHAMPDENIERS ST DENIS",
-                    "lat":  "46.4877",
-                    "lng":  "-0.40738"
+    "1846307":  {
+                    "salle":  "SALLE INTERCOMMUNALE",
+                    "adresse":  "ROUTE DE CHANTOISEAU, 79260 LA CRECHE",
+                    "lat":  "46.35948",
+                    "lng":  "-0.30237"
                 },
-    "1821052":  {
-                    "salle":  "GYMNASE DU COI",
-                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
-                    "lat":  "45.94787",
-                    "lng":  "-0.52592"
+    "1821058":  {
+                    "salle":  "SALLE 2 LA CHENAIE",
+                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
+                    "lat":  "46.72188",
+                    "lng":  "-0.58976"
                 },
     "1819192":  {
                     "salle":  "COMPLEXE ROBERT BOBIN",
@@ -209,10 +209,10 @@
                     "lat":  "46.36062",
                     "lng":  "-0.113"
                 },
-    "1821050":  {
-                    "salle":  "SALLE OMNISPORTS DE NIORT",
-                    "adresse":  "RUE BARRA, 79000 NIORT",
-                    "lat":  "46.32288",
-                    "lng":  "-0.45554"
+    "1821052":  {
+                    "salle":  "GYMNASE DU COI",
+                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
+                    "lat":  "45.94787",
+                    "lng":  "-0.52592"
                 }
 }
