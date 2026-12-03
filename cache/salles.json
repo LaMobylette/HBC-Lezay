@@ -5,6 +5,12 @@
                     "lat":  "46.35948",
                     "lng":  "-0.30237"
                 },
+    "1821050":  {
+                    "salle":  "SALLE OMNISPORTS DE NIORT",
+                    "adresse":  "RUE BARRA, 79000 NIORT",
+                    "lat":  "46.32288",
+                    "lng":  "-0.45554"
+                },
     "1821056":  {
                     "salle":  "daugere 1",
                     "adresse":  "AVENUE DE DAUGERE, 33520 BRUGES",
@@ -28,12 +34,6 @@
                     "adresse":  "130 ROUTE DE NIORT, 79270 ST SYMPHORIEN",
                     "lat":  "46.26782",
                     "lng":  "-0.48487"
-                },
-    "1821052":  {
-                    "salle":  "GYMNASE DU COI",
-                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
-                    "lat":  "45.94787",
-                    "lng":  "-0.52592"
                 },
     "1819186":  {
                     "salle":  "GYMNASE DE LEZAY",
@@ -209,10 +209,10 @@
                     "lat":  "46.36062",
                     "lng":  "-0.113"
                 },
-    "1821050":  {
-                    "salle":  "SALLE OMNISPORTS DE NIORT",
-                    "adresse":  "RUE BARRA, 79000 NIORT",
-                    "lat":  "46.32288",
-                    "lng":  "-0.45554"
+    "1821052":  {
+                    "salle":  "GYMNASE DU COI",
+                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
+                    "lat":  "45.94787",
+                    "lng":  "-0.52592"
                 }
 }
