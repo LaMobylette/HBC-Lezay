@@ -251,8 +251,8 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGRXWP":  {
-                    "avert":  0,
+    "WAGTSVR":  {
+                    "avert":  1,
                     "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
@@ -317,11 +317,11 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGYWGB":  {
-                    "avert":  0,
-                    "deuxMin":  1,
+    "WAGVVDI":  {
+                    "avert":  3,
+                    "deuxMin":  6,
                     "bleu":  0,
-                    "rouge":  0
+                    "rouge":  1
                 },
     "WAGTRZM":  {
                     "avert":  1,
@@ -701,9 +701,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGVVDJ":  {
-                    "avert":  2,
-                    "deuxMin":  6,
+    "WAGYWFX":  {
+                    "avert":  1,
+                    "deuxMin":  0,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1151,6 +1151,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGYWGB":  {
+                    "avert":  0,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGTSBG":  {
                     "avert":  4,
                     "deuxMin":  2,
@@ -1226,6 +1232,18 @@
     "WAGYWFX":  {
                     "avert":  1,
                     "deuxMin":  0,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVDN":  {
+                    "avert":  1,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGVVBO":  {
+                    "avert":  2,
+                    "deuxMin":  3,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1568,12 +1586,6 @@
     "WAGYWER":  {
                     "avert":  1,
                     "deuxMin":  0,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGTSVR":  {
-                    "avert":  1,
-                    "deuxMin":  7,
                     "bleu":  0,
                     "rouge":  0
                 },
