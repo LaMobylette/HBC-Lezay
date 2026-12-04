@@ -236,6 +236,7 @@ foreach($tid in @($teams.Keys)){
     buteursParMatch=0
     deuxMin=0; deuxMinAdv=0; avert=0; disq=0
     serieMax=0; serieMaxAdv=0; serieMoy=0; serieMoyAdv=0; disetteMoy=0; disetteMax=0
+    pertes=0; recup=0
   }
   $nbFdm=0
   foreach($m in ($allMatches | Where-Object { ($_.dom -eq $tid -or $_.ext -eq $tid) -and $_.code -and $parsed.ContainsKey($_.code) })){
@@ -265,6 +266,24 @@ foreach($tid in @($teams.Keys)){
         if(-not $keepers.ContainsKey($e.n)){ $keepers[$e.n]=[ordered]@{ nom=$e.n; arrets=0; a7=0; matchs=@{} } }
         $keepers[$e.n].arrets++; if($e.ty -eq 'arret7'){ $keepers[$e.n].a7++ }; $keepers[$e.n].matchs[$m.code]=1
       }
+    }
+    # Pertes de balle estimées : on aligne les actions qui terminent une possession (but ou tir ; un arrêt
+    # va avec le tir adverse de la même seconde, sinon il compte comme un tir adverse). Deux actions de suite
+    # de la même équipe dans une même période = l'adversaire a perdu le ballon entre les deux.
+    $acts=New-Object System.Collections.Generic.List[object]
+    foreach($g in $goals){ if($g.s){ $acts.Add([pscustomobject]@{ t=[int]$g.t; s=$g.s }) } }
+    $tirs=@($ev | Where-Object { $_.ty -eq 'tir' -and $_.s })
+    foreach($e in $tirs){ $acts.Add([pscustomobject]@{ t=[int]$e.t; s=$e.s }) }
+    foreach($e in @($ev | Where-Object { ($_.ty -eq 'arret' -or $_.ty -eq 'arret7') -and $_.s })){
+      $sh= if($e.s -eq 'h'){'a'}else{'h'}
+      if(-not @($tirs | Where-Object { $_.s -eq $sh -and [Math]::Abs([int]$_.t-[int]$e.t) -le 3 }).Count){ $acts.Add([pscustomobject]@{ t=[int]$e.t; s=$sh }) }
+    }
+    $acts=@($acts | Sort-Object t)
+    for($i=1; $i -lt $acts.Count; $i++){
+      $a0=$acts[$i-1]; $a1=$acts[$i]
+      if($a0.s -ne $a1.s){ continue }
+      if([Math]::Ceiling([Math]::Max(1,$a0.t)/$PERS) -ne [Math]::Ceiling([Math]::Max(1,$a1.t)/$PERS)){ continue }   # pas par-dessus une pause
+      if($a1.s -eq $me){ $X.recup++ } else { $X.pertes++ }
     }
     # Temps forts / faibles par tranche de 10 min
     foreach($g in $goals){ $k=[Math]::Min($NTR-1,[Math]::Floor($g.t/$TRS)); if($g.s -eq $me){$seg[$k].bp++}elseif($g.s -eq $op){$seg[$k].bc++} }

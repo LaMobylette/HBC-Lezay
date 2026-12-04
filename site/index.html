@@ -890,8 +890,14 @@ function moreScouting(t){
   const eff=e=>pct(X(e).buts,X(e).buts+X(e).tirs), sv=e=>pct(X(e).arrets,X(e).arrets+X(e).butsAdv), effAdv=e=>pct(X(e).butsAdv,X(e).butsAdv+X(e).tirsAdv);
   const tt=P.tMene+P.tEgal+P.tMeneAdv||1;
   const dm=P.dom, ex=P.ext;
-  return `
-  <div class="sub-h">Profil</div>
+  const hasPB=P.pertes!=null;
+  const fr=v=>r1(v).toLocaleString('fr-FR');
+  const pbKpi=hasPB?kpi('Pertes de balle (estim.)',fr(P.pertes/n),`par match · ${P.pertes} sur la saison`,rankOf(t,e=>(X(e).pertes||0)/N(e),false,v=>fr(v)+' / match')):'';
+  const rcKpi=hasPB?kpi('Ballons récupérés (estim.)',fr(P.recup/n),`par match · ${P.recup} sur la saison`,rankOf(t,e=>(X(e).recup||0)/N(e),true,v=>fr(v)+' / match')):'';
+  const pbNote=hasPB?`<p class="note" style="margin-top:10px">Pertes de balle et ballons récupérés sont estimés : quand une équipe enchaîne deux actions (but ou tir) sans action adverse entre les deux, l'adversaire a perdu le ballon. Un rebond offensif est donc compté à tort comme une perte de balle ; c'est une tendance, pas un chiffre exact.</p>`:'';
+  const sec=(h,body,extra='')=>`<section><h2>${h}</h2>${body}${extra}</section>`;
+  return {
+  profil:sec('Profil',`
   <div class="sc">
     ${kpi('À domicile',`${dm.v}-${dm.n}-${dm.d}`,`V-N-D · ${per(dm.bp,dm.mj)} – ${per(dm.bc,dm.mj)} de moyenne`)}
     ${kpi('À l\'extérieur',`${ex.v}-${ex.n}-${ex.d}`,`V-N-D · ${per(ex.bp,ex.mj)} – ${per(ex.bc,ex.mj)} de moyenne`)}
@@ -900,47 +906,50 @@ function moreScouting(t){
         <span style="width:${100*P.tMene/tt}%;background:var(--win)"></span><span style="width:${100*P.tEgal/tt}%;background:var(--draw)"></span><span style="width:${100*P.tMeneAdv/tt}%;background:var(--loss)"></span></div>
       <div class="legend"><span><i style="background:var(--win)"></i>Devant ${pct(P.tMene,tt)}%</span><span><i style="background:var(--draw)"></i>Égalité ${pct(P.tEgal,tt)}%</span><span><i style="background:var(--loss)"></i>Derrière ${pct(P.tMeneAdv,tt)}%</span></div>
       <div class="d" style="margin-top:6px">Marque le premier but dans <b>${pct(P.premierBut,n)}%</b> des matchs.</div></div>
-  </div>
+  </div>`),
 
-  <div class="sub-h">${tiers()?'Tiers-temps':'Mi-temps'} et fins de match <span class="note">(${fmtLabel()})</span></div>
+  mt:sec(`${tiers()?'Tiers-temps':'Mi-temps'} et fins de match <span class="note">(${fmtLabel()})</span>`,`
   <div class="sc">
     ${perArr(P).map((q,i)=>kpi(perName(i).replace(/^./,c=>c.toUpperCase()),`${per(q.bp,n)}<small> – ${per(q.bc,n)}</small>`,`score moyen · écart ${sign(per(q.bp-q.bc,n))}`,'',q.bp>q.bc?'pos':q.bp<q.bc?'neg':'')).join('')}
     <div class="kpi wide"><div class="k">Résultat final selon la situation</div>
       <div class="vnd" style="margin-top:6px"><div class="h l">Situation</div><div class="h">V</div><div class="h">N</div><div class="h">D</div>
         ${vndRow('Devant '+pauseLbl(),P.pause.devant)}${vndRow('Égalité '+pauseLbl(),P.pause.egalite)}${vndRow('Derrière '+pauseLbl(),P.pause.derriere)}${vndRow(`Match serré à la ${finMin()}e (≤ 3 buts)`,P.finSerree,true)}</div></div>
-  </div>
+  </div>`),
 
-  <div class="sub-h">Attaque</div>
+  attaque:sec('Attaque',`
   <div class="sc">
     ${kpi('Efficacité au tir',`${eff(t)}<small>%</small>`,`${P.buts} buts sur ${P.buts+P.tirs} tirs`,rankOf(t,eff))}
     ${kpi('Buts marqués',per(t.bp,t.j),'par match',rankOf(t,e=>e.bp/(e.j||1)))}
     ${kpi('Buts sur 7m',per(P.buts7,n),`par match · ${pct(P.buts7,P.buts)}% des buts`,rankOf(t,e=>X(e).buts7/N(e)))}
     ${kpi('Buteurs différents',P.buteursParMatch,`par match · ${P.nbButeurs} sur la saison`,rankOf(t,e=>X(e).buteursParMatch))}
     ${kpi('Dépendance',`${P.partTop1}<small>%</small>`,`des buts pour le meilleur buteur · top 3 : ${P.partTop3}%`,rankOf(t,e=>X(e).partTop1,false))}
-  </div>
+    ${pbKpi}
+  </div>`),
 
-  <div class="sub-h">Défense et gardiens</div>
+  defense:sec('Défense et gardiens de but',`
   <div class="sc">
     ${kpi('Arrêts gardiens',`${sv(t)}<small>%</small>`,`${P.arrets} arrêts sur ${P.arrets+P.butsAdv} tirs cadrés subis`,rankOf(t,sv))}
     ${kpi('Buts encaissés',per(t.bc,t.j),'par match',rankOf(t,e=>e.bc/(e.j||1),false))}
     ${kpi('Efficacité adverse',`${effAdv(t)}<small>%</small>`,'des tirs adverses finissent au fond',rankOf(t,effAdv,false))}
     ${kpi('7m encaissés',per(P.buts7Adv,n),'buts sur 7m par match',rankOf(t,e=>X(e).buts7Adv/N(e),false))}
-  </div>
+    ${rcKpi}
+  </div>`,pbNote),
 
-  <div class="sub-h">Discipline</div>
+  discipline:sec('Discipline',`
   <div class="sc">
     ${kpi('2 min pris',per(P.deuxMin,n),`par match · ${P.deuxMin} au total`,rankOf(t,e=>X(e).deuxMin/N(e),false))}
     ${kpi('2 min provoqués',per(P.deuxMinAdv,n),`par match · ${P.deuxMinAdv} au total`,rankOf(t,e=>X(e).deuxMinAdv/N(e)))}
     <div class="kpi wide"><div class="mini"><span>Avertissements <b>${P.avert}</b></span><span>Cartons rouges <b>${P.disq}</b></span></div></div>
-  </div>
+  </div>`),
 
-  <div class="sub-h">Séries et passages à vide</div>
+  series:sec('Séries et passages à vide',`
   <div class="sc">
     ${kpi('Meilleure série',P.serieMax,`buts d'affilée (record) · ${P.serieMoy} en moyenne par match`,rankOf(t,e=>X(e).serieMoy,true,v=>r1(v).toLocaleString('fr-FR')+' en moy.'),'pos')}
     ${kpi('Pire série subie',P.serieMaxAdv,`buts encaissés d'affilée · ${P.serieMoyAdv} en moyenne`,rankOf(t,e=>X(e).serieMoyAdv,false,v=>r1(v).toLocaleString('fr-FR')+' en moy.'),'neg')}
     ${kpi('Passage à vide',`${P.disetteMoy}<small> min</small>`,`plus longue période sans marquer, en moyenne · record ${P.disetteMax} min`,rankOf(t,e=>X(e).disetteMoy,false))}
-  </div>
-  <p class="note" style="margin-top:10px">Rang : 1er = meilleur de la poule sur l'indicateur (vert = top 3, rouge = 3 derniers). Les tirs et arrêts dépendent de la saisie de la table de marque.</p>`;
+  </div>`),
+  note:`<p class="note">Rang (ex. 2e/12) : 1er = meilleur de la poule sur l'indicateur (vert = top 3, rouge = 3 derniers) ; touchez-le pour voir le classement complet. Les tirs et arrêts dépendent de la saisie de la table de marque.</p>`
+  };
 }
 
 function viewTeam(id){
@@ -953,6 +962,7 @@ function viewTeam(id){
   const pq=perArr(S.plus||{mt:{bp1:0,bc1:0,bp2:0,bc2:0}}).map((q,i)=>({i,v:n?(q.bp-q.bc)/n:0}));
   const pBest=[...pq].sort((a,b)=>b.v-a.v)[0], pWorst=[...pq].sort((a,b)=>a.v-b.v)[0];
   const tr=trLbl;
+  const M=moreScouting(t)||{};
   $('#app').innerHTML=`
   <section class="hero">${logo(t,'lg')}
     <div style="min-width:0"><div class="lbl">${isMe?'Notre équipe':'Adversaire'}</div>
@@ -960,15 +970,14 @@ function viewTeam(id){
       <div class="stats"><span><b>${t.pts}</b>pts</span><span><b>${t.bp}</b>marqués</span><span><b>${t.bc}</b>encaissés</span></div>
       ${forme(t.forme)}
     </div></section>
-  <section><h2>Dernier match</h2>${matchCard(t.dernier,t.id,'Dernier match')}</section>
-  <section><h2>Match à venir</h2>${matchCard(t.prochain,t.id,'Prochain match')}</section>
   <section><h2>Top 5 buteurs</h2><div class="card">${t.buteurs.length?`<table class="tbl"><thead><tr><th>Joueur</th><th>Buts</th><th>dont 7m</th><th>Moy.</th></tr></thead><tbody>
     ${t.buteurs.map((b,i)=>`<tr><td><span class="rk">${i+1}</span>${esc(playerName(b.nom))}</td><td class="big">${b.buts}</td><td>${b.b7}</td><td>${r1(b.buts/b.mj)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">Pas encore de données.</p>'}</div></section>
   <section><h2>Top 3 gardiens</h2><div class="card">${t.gardiens.length?`<table class="tbl"><thead><tr><th>Gardien</th><th>Arrêts</th><th>dont 7m</th><th>Matchs</th><th>Moy.</th></tr></thead><tbody>
     ${t.gardiens.map((g,i)=>`<tr><td><span class="rk">${i+1}</span>${esc(playerName(g.nom))}</td><td class="big">${g.arrets}</td><td>${g.a7}</td><td>${g.mj}</td><td>${r1(g.arrets/g.mj)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">Pas encore de données.</p>'}</div></section>
   <section><h2>Joueurs à surveiller</h2>${watchList(t)}</section>
-  ${isMe?'':`<section><h2>Contre Lezay</h2>${(()=>{const ms=h2h(D.equipeFavorite,t.id).filter(m=>m.sd!=null);return ms.length?ms.map((m,i)=>matchCard(m,D.equipeFavorite,i===0?'Match aller':'Match retour')).join('<div style="height:12px"></div>'):'<div class="card"><p class="empty">Pas encore de confrontation cette saison.</p></div>'})()}
-    <a class="btn wide court" href="#adversaire-${t.id}">Face-à-face complet avec Lezay</a></section>`}
+  ${M.profil||''}
+  ${M.attaque||''}
+  ${M.defense||''}
   <section><h2>Scouting</h2>
     <p class="note" style="margin:-4px 0 10px">Calculé sur ${n} feuille${n>1?'s':''} de match de la saison.</p>
     <div class="sc">
@@ -983,8 +992,15 @@ function viewTeam(id){
       ${tmKpi(S.tmAdverse,'Après un temps mort adverse')}
     </div>
     <p class="note" style="margin-top:10px">2 min : buts marqués et encaissés pendant les 120 secondes qui suivent l'exclusion. Temps morts : score sur les 5 minutes qui suivent.</p>
-    ${moreScouting(t)}
-  </section>`;
+  </section>
+  ${M.mt||''}
+  <section><h2>Dernier match</h2>${matchCard(t.dernier,t.id,'Dernier match')}</section>
+  <section><h2>Match à venir</h2>${matchCard(t.prochain,t.id,'Prochain match')}</section>
+  ${isMe?'':`<section><h2>Contre Lezay</h2>${(()=>{const ms=h2h(D.equipeFavorite,t.id).filter(m=>m.sd!=null);return ms.length?ms.map((m,i)=>matchCard(m,D.equipeFavorite,i===0?'Match aller':'Match retour')).join('<div style="height:12px"></div>'):'<div class="card"><p class="empty">Pas encore de confrontation cette saison.</p></div>'})()}
+    <a class="btn wide court" href="#adversaire-${t.id}">Face-à-face complet avec Lezay</a></section>`}
+  ${M.discipline||''}
+  ${M.series||''}
+  ${M.note||''}`;
   window.scrollTo(0,0);
 }
 
