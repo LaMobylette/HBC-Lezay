@@ -334,6 +334,39 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .rmx{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .rmx:last-child{border-bottom:0}
 .rmx.hv{border-bottom:0;padding-bottom:4px}
+.rmx .anl{display:block;text-align:center;font-size:12px;font-weight:800;color:var(--court);margin-top:6px}
+:root[data-theme="dark"] .rmx .anl{color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rmx .anl{color:var(--accent)}}
+/* Pop-up analyse d'un match */
+.ma .rk-list{padding-bottom:4px}
+.ma-sc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;text-align:center;margin:2px 0 6px}
+.ma-sc .tm{display:flex;flex-direction:column;align-items:center;gap:5px;font-weight:800;font-size:12.5px;line-height:1.2;min-width:0}
+.ma-sc .tm .logo{width:40px;height:40px}
+.ma-sc .tm.fav span:first-of-type::after{content:" ★";color:var(--accent)}
+.ma-sc .big{font-family:var(--f-display);font-weight:800;font-size:30px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ma-sc .big small{display:block;font-size:11.5px;font-family:var(--f-body);font-weight:700;color:var(--muted)}
+.ma-verdict{background:var(--surface-2);border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.45;margin:8px 0}
+.ma h4{font-family:var(--f-display);font-weight:800;font-size:15px;margin:16px 0 8px;color:var(--court)}
+:root[data-theme="dark"] .ma h4{color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ma h4{color:var(--accent)}}
+.ma-keys{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.ma-keys li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:6px;font-size:13.5px;line-height:1.4}
+.ma-keys li i{font-style:normal;text-align:center}
+.ma-cmp{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:4px 8px;align-items:center;font-size:12.5px}
+.ma-cmp .v{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular-nums;font-size:14px}
+.ma-cmp .v.r{text-align:right} .ma-cmp .v.good{color:var(--win)}
+.ma-cmp .lb{text-align:center;color:var(--muted);font-weight:700}
+.ma-cmp .bar{grid-column:1/-1;display:flex;height:5px;border-radius:5px;overflow:hidden;background:var(--line);margin-bottom:6px}
+.ma-cmp .bar i:first-child{background:var(--court)} .ma-cmp .bar i:last-child{background:var(--coral)}
+.ma-pl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ma-pl>div{background:var(--surface-2);border-radius:12px;padding:9px 10px;font-size:12.5px;min-width:0}
+.ma-pl b.h{display:block;font-size:12.5px;margin-bottom:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ma-pl ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.ma-pl li{display:flex;justify-content:space-between;gap:6px} .ma-pl li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ma-pl .abs{color:var(--loss)}
+.ma-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.ma-act a{flex:1 1 140px;text-align:center}
+.ma .note{margin:6px 0 0}
 .vbtn{display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 2px;padding:7px 10px 9px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:800;font-size:12.5px;color:var(--coral)}
 .vbtn:last-child{border-bottom:0}
 .vbtn i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--coral);color:#fff;font-style:normal;font-size:9px;padding-left:2px}
@@ -734,7 +767,8 @@ function viewResults(){
         const hit=sc&&!first?(f===outOf(m)):null;
         const lab=f==='h'?shortName(m.domNom):f==='a'?shortName(m.extNom):'Nul';
         const vd=sc?videoOf(m):null;
-        return `<a class="rmx ${vd?'hv':''}" href="${esc(sc?(m.pdf||m.url):m.url)}" target="_blank" rel="noopener">
+        const an=sc&&!m.forfait&&matchStats(m);
+        return `<a class="rmx ${vd?'hv':''}" href="${esc(sc?(m.pdf||m.url):m.url)}" target="_blank" rel="noopener" ${an?`data-an="${esc(m.id)}"`:''}>
           <span class="rrow"><span class="l ${m.dom===me?'me':''} ${w==='d'?'win':''}">${esc(teamName(m.domNom))}</span>
           <span class="s ${sc?'':'prono'}">${sc?`${m.sd} - ${m.se}`:cp?`${p.sh} - ${p.sa}`:'–'}</span>
           <span class="r ${m.ext===me?'me':''} ${w==='e'?'win':''}">${esc(teamName(m.extNom))}</span></span>
@@ -743,7 +777,7 @@ function viewResults(){
             ${hit===true?'<span class="hit ok">✓ Juste</span>':hit===false?'<span class="hit ko">✗ Raté</span>':first?'<span class="hit nd">1re journée</span>':''}</span>`
           :`<span class="fut3"><span class="${f==='h'?'fav':''}"><b>${pc(p.h)}</b>${esc(shortName(m.domNom))}</span><span class="${f==='n'?'fav':''}"><b>${pc(p.n)}</b>Nul</span><span class="${f==='a'?'fav':''}"><b>${pc(p.a)}</b>${esc(shortName(m.extNom))}</span></span>
             <span class="pbx wide"><i style="flex:${Math.max(p.h,.001)}" class="ph"></i><i style="flex:${Math.max(p.n,.001)}" class="pn"></i><i style="flex:${Math.max(p.a,.001)}" class="pa"></i></span>
-            <span class="futd">${m.date?shortDate(m):weekend(m.j)+' · horaire à venir'}</span>`}</a>${vd?`<a class="vbtn" href="${ytUrl(vd)}" target="_blank" rel="noopener"><i>▶</i>Voir la vidéo du match</a>`:''}`}).join('')}</div>
+            <span class="futd">${m.date?shortDate(m):weekend(m.j)+' · horaire à venir'}</span>`}${an?'<span class="anl">🔍 Analyse du match ›</span>':''}</a>${vd?`<a class="vbtn" href="${ytUrl(vd)}" target="_blank" rel="noopener"><i>▶</i>Voir la vidéo du match</a>`:''}`}).join('')}</div>
       <p class="note" style="margin-top:6px">${!cp?(done?'Touchez un match pour ouvrir sa feuille.':'Touchez un match pour voir sa page sur le site FFHandball.'):done?`Pronostic calculé comme avant le match, uniquement avec les journées précédentes (le modèle ne connaît pas le résultat). ${selJ===1?'Pour la 1re journée, aucun match n\'avait été joué : le pronostic ne repose que sur l\'avantage du terrain et n\'est pas compté. ':''}Barre : chances de victoire à domicile (gauche), nul (gris), victoire à l'extérieur (droite). Touchez un match pour ouvrir sa feuille.`:'En gras : l\'issue la plus probable. Les pronostics des journées lointaines peuvent bouger d\'ici là (forme, absences, résultats). Touchez un match pour voir sa page sur le site FFHandball.'}</p>`;
     document.querySelectorAll('.jchip').forEach(b=>{const on=+b.dataset.j===selJ;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   };
@@ -877,6 +911,150 @@ function openRank(btn){
   const cur=ov.querySelector('.rk-row.cur'); cur&&cur.scrollIntoView({block:'nearest'});
   ov.querySelector('.rk-x').focus();
 }
+/* ---------- Analyse d'un match joué (onglet Résultats) ---------- */
+function histOf(tid,m){const t=team(tid),adv=tid===m.dom?m.ext:m.dom;return t&&(t.historique||[]).find(h=>h.j===m.j&&h.adv===adv)}
+function matchStats(m){const a=histOf(m.dom,m),b=histOf(m.ext,m);return a&&b&&a.st&&b.st?{h:a,a:b}:null}
+/* Joueurs habituels absents de la feuille : présents sur au moins la moitié des matchs de l'équipe (3 mini) */
+function absents(tid,h){
+  const H=(team(tid).historique||[]), n=H.length, min=Math.max(3,Math.ceil(n/2)), P={};
+  H.forEach(x=>Object.keys(x.joueurs||{}).forEach(nm=>{const p=P[nm]||(P[nm]={nom:nm,mj:0,buts:0,arr:0});p.mj++;p.buts+=x.joueurs[nm]||0;p.arr+=((x.detail||{})[nm]||[])[2]||0}));
+  const totArr=Object.values(P).reduce((s,p)=>s+p.arr,0)||1;
+  return Object.values(P).filter(p=>p.mj>=min&&!(nm=>nm in (h.joueurs||{}))(p.nom)).map(p=>({...p,gk:p.arr>p.buts*2&&p.arr/totArr>=.2,moy:p.buts/p.mj,arrMoy:p.arr/p.mj}))
+    .sort((a,b)=>(b.gk?99:b.moy)-(a.gk?99:a.moy));
+}
+function matchAnalysis(m){
+  const S=matchStats(m); if(!S) return null;
+  const me=D.equipeFavorite, F=m.ext===me?'a':m.dom===me?'h':(m.sd>=m.se?'h':'a'), O=F==='h'?'a':'h';
+  const id={h:m.dom,a:m.ext}, nm={h:shortName(m.domNom),a:shortName(m.extNom)}, sc={h:m.sd,a:m.se};
+  const st=k=>S[k].st, fr=v=>r1(v).toLocaleString('fr-FR'), pctS=(a,b)=>b?Math.round(100*a/b):0;
+  const att=k=>sc[k]+st(k).tirs, eff=k=>pctS(sc[k],att(k)), sv=k=>{const o=k==='h'?'a':'h';return pctS(st(k).arr,st(k).arr+sc[o])};
+  const res=sc[F]>sc[O]?'v':sc[F]<sc[O]?'d':'n', diff=sc[F]-sc[O];
+  const keys=[]; // {imp: buts gagnés pour F (+) ou perdus (-), ico, txt}
+  // Finition
+  const dEff=eff(F)-eff(O), impEff=dEff/100*att(F);
+  if(Math.abs(dEff)>=4) keys.push({imp:impEff,txt:`<b>Finition</b> : ${nm[F]} a réussi ${eff(F)} % de ses tirs (${sc[F]}/${att(F)}) contre ${eff(O)} % pour ${nm[O]} (${sc[O]}/${att(O)}).`});
+  // Gardiens
+  const dSv=sv(F)-sv(O); if(Math.abs(dSv)>=7) keys.push({imp:dSv/100*(st(F).arr+sc[O])*.6,txt:`<b>Gardiens</b> : ${st(F).arr} arrêts côté ${nm[F]} (${sv(F)} % des tirs cadrés) contre ${st(O).arr} côté ${nm[O]} (${sv(O)} %).`});
+  // Volume de tirs / pertes de balle
+  const dPb=st(O).pertes-st(F).pertes, avgEff=(eff(F)+eff(O))/200;
+  if(Math.abs(dPb)>=3) keys.push({imp:dPb*avgEff,txt:`<b>Pertes de balle</b> (estim.) : ${st(F).pertes} pour ${nm[F]} contre ${st(O).pertes} pour ${nm[O]}. ${dPb>0?nm[F]:nm[O]} a récupéré ${Math.abs(dPb)} ballons de plus, soit autant d'attaques en plus.`});
+  else if(Math.abs(att(F)-att(O))>=6) keys.push({imp:(att(F)-att(O))*avgEff*.7,txt:`<b>Volume de jeu</b> : ${att(F)} tirs pour ${nm[F]} contre ${att(O)} pour ${nm[O]}.`});
+  // 7 mètres
+  const d7=st(F).b7-st(O).b7; if(Math.abs(d7)>=2||st(F).t7-st(F).b7>=2||st(O).t7-st(O).b7>=2)
+    keys.push({imp:d7,txt:`<b>Jets de 7 m</b> : ${st(F).b7}/${st(F).t7} pour ${nm[F]}, ${st(O).b7}/${st(O).t7} pour ${nm[O]}.`});
+  // Exclusions
+  const sup=st(F).sup, sus=st(F).sus, netEx=(sup.bp-sup.bc)+(sus.bp-sus.bc);
+  if(sup.nb+sus.nb>=3&&Math.abs(netEx)>=2) keys.push({imp:netEx,txt:`<b>Exclusions</b> : ${st(F).deuxMin} × 2 min pour ${nm[F]}, ${st(O).deuxMin} pour ${nm[O]}. Bilan de ${nm[F]} pendant ces 2 minutes : ${sign(netEx)} (${sup.bp+sus.bp}-${sup.bc+sus.bc}).`});
+  // Absents
+  const ab={h:absents(id.h,S.h),a:absents(id.a,S.a)};
+  const notable=k=>ab[k].filter(p=>p.gk||p.moy>=2);
+  ['F','O'].forEach(w=>{const k=w==='F'?F:O, L=notable(k); if(!L.length) return;
+    const goals=L.filter(p=>!p.gk).reduce((s,p)=>s+p.moy,0);
+    keys.push({lb:w==='F'?'ses absences':'les absences adverses',imp:(w==='F'?-1:1)*Math.min(5,goals*.5+(L.some(p=>p.gk)?1.5:0)),txt:`<b>Absent${L.length>1?'s':''} côté ${nm[k]}</b> : ${L.map(p=>`${esc(playerName(p.nom))} (${p.gk?`gardien, ${fr(p.arrMoy)} arrêts/match`:`${fr(p.moy)} buts/match`})`).join(', ')}.`});});
+  keys.sort((a,b)=>Math.abs(b.imp)-Math.abs(a.imp));
+  keys.forEach(k=>k.ico=Math.abs(k.imp)<.5?'⚖️':k.imp>0?(res==='d'?'🟢':'✅'):(res==='v'?'🟠':'❌'));
+  // Déroulé
+  const f=st(F), o=st(O), flow=[];
+  const per=f.per||[], pn=i=>perName(i);
+  if(per.length) flow.push(`${per.map((q,i)=>`${pn(i).replace(/^./,c=>c.toUpperCase())} : <b>${q[0]}-${q[1]}</b>`).join(' · ')} (score de ${nm[F]} d'abord).`);
+  const dec=per.map((q,i)=>({i,d:q[0]-q[1]})).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d))[0];
+  if(dec&&Math.abs(dec.d)>=3&&per.length>1) flow.push(`Le match s'est surtout joué ${perIn(dec.i)} (${sign(dec.d)} pour ${nm[F]}).`);
+  if(res!=='d'&&f.retardMax>=3) flow.push(`${nm[F]} a été mené de ${f.retardMax} buts avant de renverser le match.`);
+  if(res!=='v'&&f.ecartMax>=3) flow.push(`${nm[F]} a mené de ${f.ecartMax} buts mais n'a pas su garder son avance.`);
+  if(res==='v'&&f.retardMax<=1&&f.ecartMax>=5) flow.push(`${nm[F]} a mené quasiment tout le match (jusqu'à +${f.ecartMax}).`);
+  if(f.changements>=4) flow.push(`Match accroché : ${f.changements} changements d'équipe en tête.`);
+  if(f.serie>=4||o.serie>=4) flow.push(`Plus longue série : ${f.serie} buts d'affilée pour ${nm[F]}, ${o.serie} pour ${nm[O]}.`);
+  if(Math.max(f.disette,o.disette)>=7){const k=f.disette>=o.disette?F:O;flow.push(`Passage à vide de ${fr(st(k).disette)} min sans marquer pour ${nm[k]}.`)}
+  if(Math.abs(f.at50)<=3) flow.push(`À 10 minutes de la fin, l'écart n'était que de ${Math.abs(f.at50)} but${Math.abs(f.at50)>1?'s':''} : fin de match serrée.`);
+  // Attendu ou surprise ?
+  let exp='';
+  try{ if(typeof canPred==='function'&&canPred()&&m.j>1){const p=backPred(m.j).match(m),ph={h:p.h,a:p.a}[F],pd=p.n,po={h:p.h,a:p.a}[O];
+    const pr=res==='v'?ph:res==='d'?po:pd, fav=favOf(p);
+    exp=pr<.3?`<b>Surprise</b> : le modèle ne donnait que ${pc(pr)} de chances à ce résultat.`:pr>=.55?`Résultat <b>logique</b> : le modèle le donnait à ${pc(pr)}.`:`Résultat <b>ouvert</b> avant match (${pc(pr)} pour ce résultat selon le modèle).`;
+    if(fav!=='n'&&res==='n') exp=`Nul inattendu : le modèle voyait ${nm[fav==='h'?'h':'a']} gagner (${pc(fav==='h'?p.h:p.a)}).`;}}catch(e){}
+  // Comparaison avec la saison
+  const T=team(id[F]); const avgF=T&&T.j?T.bp/T.j:0, avgC=T&&T.j?T.bc/T.j:0, season=[];
+  if(avgF&&Math.abs(sc[F]-avgF)>=4) season.push(`${nm[F]} a marqué ${sc[F]} buts, ${sc[F]>avgF?'bien au-dessus':'bien en dessous'} de sa moyenne (${fr(avgF)}).`);
+  if(avgC&&Math.abs(sc[O]-avgC)>=4) season.push(`Il a encaissé ${sc[O]} buts pour ${fr(avgC)} en moyenne : défense ${sc[O]<avgC?'plus solide':'moins solide'} que d'habitude.`);
+  // Verdict
+  const LBL={Finition:'la finition',Gardiens:'les gardiens','Pertes de balle':'les pertes de balle','Volume de jeu':'le volume de tirs','Jets de 7 m':'les jets de 7 m',Exclusions:'les exclusions'};
+  const lbl=k=>{if(k.lb) return k.lb; const b=k.txt.match(/<b>([^<]+)<\/b>/)[1].replace(/ \(estim\.\)/,'');return LBL[b]||(/^Absent/.test(b)?'les absences':b.toLowerCase())};
+  const top=[...new Set(keys.filter(k=>res==='v'?k.imp>=.5:res==='d'?k.imp<=-.5:false).slice(0,2).map(lbl))];
+  const verdict=res==='v'?`<b>${nm[F]}</b> s'impose de ${diff} but${diff>1?'s':''}${top.length?`, grâce surtout à ${top.join(' et ')}`:''}.`
+    .replace(/grâce surtout à (.+)\.$/,(x,l)=>'grâce surtout '+l.split(' et ').map(s=>s.replace(/^les /,'aux ').replace(/^le /,'au ').replace(/^la /,'à la ').replace(/^ses /,'à ses ')).join(' et ')+'.')
+    :res==='d'?`<b>${nm[F]}</b> s'incline de ${-diff} but${diff<-1?'s':''}${top.length?` : la différence s'est faite sur ${top.join(' et ')}`:''}.`
+    :`<b>${nm[F]}</b> et <b>${nm[O]}</b> se quittent sur un match nul.`;
+  return {S,F,O,nm,id,sc,st,att,eff,sv,keys,flow,exp,season,ab,verdict,res};
+}
+function scoreCurve(m,A){
+  const c=A.st(A.F).courbe||[], D0=FM().periodes*FM().min*60, W=320,H=120,pl=22,pr=8,pt=10,pb=18;
+  let d=0,mx=1; const pts=[[0,0]]; c.forEach(t=>{const x=Math.abs(t);pts.push([x,d]);d+=t>0?1:-1;pts.push([x,d]);mx=Math.max(mx,Math.abs(d))}); pts.push([D0,d]);
+  const X=x=>pl+(W-pl-pr)*Math.min(x,D0)/D0, Y=v=>pt+(H-pt-pb)/2-(H-pt-pb)/2*v/mx;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Évolution de l'écart au score">`;
+  s+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)" stroke-width="1.5"/>`;
+  for(let p=1;p<FM().periodes;p++){const x=X(p*FM().min*60);s+=`<line x1="${x}" x2="${x}" y1="${pt}" y2="${H-pb}" stroke="var(--muted)" stroke-dasharray="3 3" opacity=".5"/>`}
+  const path=pts.map((p,i)=>`${i?'L':'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
+  s+=`<path d="${path}L${X(D0)},${Y(0)}L${X(0)},${Y(0)}Z" fill="var(--court)" opacity=".12"/><path d="${path}" fill="none" stroke="var(--court)" stroke-width="2"/>`;
+  s+=`<text x="2" y="${Y(mx)+4}" font-size="9.5" fill="var(--muted)" font-family="Nunito,sans-serif">+${mx}</text><text x="2" y="${Y(-mx)+4}" font-size="9.5" fill="var(--muted)" font-family="Nunito,sans-serif">-${mx}</text>`;
+  for(let k=0;k<=FM().periodes;k++){const x=X(k*FM().min*60);s+=`<text x="${x}" y="${H-4}" text-anchor="middle" font-size="9.5" fill="var(--muted)" font-family="Nunito,sans-serif">${k*FM().min}'</text>`}
+  return s+'</svg>';
+}
+function openMatch(mid){
+  const m=D.matchs.find(x=>String(x.id)===String(mid)); if(!m) return;
+  const A=matchAnalysis(m); if(!A) return;
+  const {F,O,nm,sc,st}=A, fav=D.equipeFavorite;
+  const fr=v=>r1(v).toLocaleString('fr-FR');
+  const row=(lb,vF,vO,better='hi',fmt=v=>v)=>{const nF=+vF,nO=+vO,hi=better==='hi',no=better==='none',gF=!no&&(hi?nF>nO:nF<nO),gO=!no&&(hi?nO>nF:nO<nF),tot=Math.abs(nF)+Math.abs(nO)||1;
+    return `<div class="v ${gF?'good':''}">${fmt(vF)}</div><div class="lb">${lb}</div><div class="v r ${gO?'good':''}">${fmt(vO)}</div><div class="bar"><i style="flex:${Math.abs(nF)/tot}"></i><i style="flex:${Math.abs(nO)/tot}"></i></div>`};
+  const fS=st(F), oS=st(O);
+  const players=k=>{const h=A.S[k], J=Object.entries(h.joueurs||{}).filter(([,b])=>b>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
+    const G=Object.entries(h.detail||{}).filter(([,d])=>d[2]>0).sort((a,b)=>b[1][2]-a[1][2]).slice(0,2);
+    const ab=A.ab[k];
+    return `<div><b class="h">${esc(nm[k])}</b><ul>${J.map(([n,b])=>`<li><span>${esc(playerName(n))}</span><b>${b}</b></li>`).join('')||'<li><span class="note">–</span></li>'}
+      ${G.map(([n,d])=>`<li><span>🧤 ${esc(playerName(n))}</span><b>${d[2]}</b></li>`).join('')}</ul>
+      ${ab.length?`<div class="abs" style="margin-top:6px"><b>Absents :</b> ${ab.slice(0,4).map(p=>esc(playerName(p.nom))+(p.gk?' (GB)':p.moy>=1?` (${fr(p.moy)} b/m)`:'')).join(', ')}</div>`:''}</div>`};
+  const order=[F,O];
+  const vd=videoOf(m);
+  const ov=document.createElement('div'); ov.className='rk-ov';
+  ov.innerHTML=`<div class="rk-sh ma" role="dialog" aria-modal="true" aria-labelledby="ma-t"><div class="rk-grab"></div>
+    <div class="rk-hd"><h3 id="ma-t">Analyse · J${m.j}</h3><button type="button" class="rk-x" aria-label="Fermer">×</button></div>
+    <div class="rk-list">
+      <div class="ma-sc">${order.map((k,i)=>`${i===1?`<div class="big">${sc[F]}-${sc[O]}<small>${tiers()?'1er tiers':'mi-temps'} ${(F==='h'?m.sdMT:m.seMT)??'-'}-${(F==='h'?m.seMT:m.sdMT)??'-'}</small></div>`:''}<div class="tm ${A.id[k]===fav?'fav':''}">${logo(team(A.id[k]))}<span>${esc(nm[k])}</span><span class="note">${k==='h'?'à domicile':'à l\'extérieur'}</span></div>`).join('')}</div>
+      <div class="ma-verdict">${A.verdict}${A.exp?`<br><span class="note" style="font-size:12.5px">${A.exp}</span>`:''}</div>
+      ${A.keys.length?`<h4>Les clés du match</h4><ul class="ma-keys">${A.keys.slice(0,5).map(k=>`<li><i>${k.ico}</i><span>${k.txt}</span></li>`).join('')}</ul>`:''}
+      <h4>Déroulé</h4><div class="chart">${scoreCurve(m,A)}</div>
+      <p class="note">Écart au score pour ${esc(nm[F])} minute par minute (au-dessus de la ligne : ${esc(nm[F])} mène).</p>
+      ${A.flow.length?`<ul class="ma-keys" style="margin-top:8px">${A.flow.map(t=>`<li><i>•</i><span>${t}</span></li>`).join('')}</ul>`:''}
+      <h4>Les chiffres</h4>
+      <div class="ma-cmp"><div class="v" style="font-size:12px">${esc(nm[F])}</div><div></div><div class="v r" style="font-size:12px">${esc(nm[O])}</div>
+        ${row('Tirs réussis',A.eff(F),A.eff(O),'hi',v=>v+'%')}
+        ${row('Tirs tentés',A.att(F),A.att(O))}
+        ${row('Arrêts gardiens',fS.arr,oS.arr)}
+        ${row('% arrêts',A.sv(F),A.sv(O),'hi',v=>v+'%')}
+        ${row('Pertes de balle*',fS.pertes,oS.pertes,'lo')}
+        ${row('Ballons récupérés*',fS.recup,oS.recup)}
+        ${row('7 m marqués',fS.b7,oS.b7,'hi',(v)=>v)}
+        ${row('2 minutes',fS.deuxMin,oS.deuxMin,'lo')}
+        ${row('Temps en tête (min)',Math.round(fS.tMene),Math.round(oS.tMene))}
+        ${row('Meilleure série',fS.serie,oS.serie)}
+        ${row('Plus long trou (min)',fS.disette,oS.disette,'lo',fr)}
+        ${row('Buteurs différents',fS.buteurs,oS.buteurs)}
+        ${row('Temps morts posés',fS.tm,oS.tm,'none')}
+      </div>
+      <p class="note">7 m : ${fS.b7}/${fS.t7} contre ${oS.b7}/${oS.t7}. * Estimé : deux actions de suite de la même équipe = une perte de balle de l'adversaire (un rebond offensif compte à tort).</p>
+      ${A.season.length?`<h4>Par rapport à la saison</h4><ul class="ma-keys">${A.season.map(t=>`<li><i>📊</i><span>${t}</span></li>`).join('')}</ul>`:''}
+      <h4>Les joueurs</h4><div class="ma-pl">${order.map(players).join('')}</div>
+      <p class="note">Buts des 3 meilleurs buteurs et arrêts (🧤). Absents : joueurs présents sur au moins la moitié des matchs de la saison mais pas sur cette feuille.</p>
+      <div class="ma-act">${m.pdf?`<a class="btn ghost" href="${esc(m.pdf)}" target="_blank" rel="noopener">Feuille de match</a>`:''}${vd?`<a class="btn" href="${ytUrl(vd)}" target="_blank" rel="noopener">▶ Vidéo du match</a>`:''}</div>
+    </div></div>`;
+  const prevFocus=document.activeElement;
+  const close=()=>{ov.remove();document.removeEventListener('keydown',onKey);document.body.style.overflow='';prevFocus&&prevFocus.focus&&prevFocus.focus()};
+  const onKey=e=>{if(e.key==='Escape')close()};
+  ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('.rk-x'))close()});
+  document.addEventListener('keydown',onKey); document.body.style.overflow='hidden';
+  document.body.appendChild(ov); ov.querySelector('.rk-x').focus();
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-an]');if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();openMatch(a.dataset.an)}});
 document.addEventListener('click',e=>{const b=e.target.closest('button.rank[data-rk]');if(b){e.preventDefault();e.stopPropagation();openRank(b)}});
 addEventListener('hashchange',()=>{document.querySelectorAll('.rk-ov').forEach(o=>o.remove());document.body.style.overflow=''});
 const pct=(a,b)=>b?Math.round(100*a/b):0;

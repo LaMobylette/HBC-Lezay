@@ -270,7 +270,7 @@ foreach($tid in @($teams.Keys)){
     # Pertes de balle estimées : on aligne les actions qui terminent une possession (but ou tir ; un arrêt
     # va avec le tir adverse de la même seconde, sinon il compte comme un tir adverse). Deux actions de suite
     # de la même équipe dans une même période = l'adversaire a perdu le ballon entre les deux.
-    $acts=New-Object System.Collections.Generic.List[object]
+    $acts=New-Object System.Collections.Generic.List[object]; $pM=0; $rM=0
     foreach($g in $goals){ if($g.s){ $acts.Add([pscustomobject]@{ t=[int]$g.t; s=$g.s }) } }
     $tirs=@($ev | Where-Object { $_.ty -eq 'tir' -and $_.s })
     foreach($e in $tirs){ $acts.Add([pscustomobject]@{ t=[int]$e.t; s=$e.s }) }
@@ -283,7 +283,7 @@ foreach($tid in @($teams.Keys)){
       $a0=$acts[$i-1]; $a1=$acts[$i]
       if($a0.s -ne $a1.s){ continue }
       if([Math]::Ceiling([Math]::Max(1,$a0.t)/$PERS) -ne [Math]::Ceiling([Math]::Max(1,$a1.t)/$PERS)){ continue }   # pas par-dessus une pause
-      if($a1.s -eq $me){ $X.recup++ } else { $X.pertes++ }
+      if($a1.s -eq $me){ $X.recup++; $rM++ } else { $X.pertes++; $pM++ }
     }
     # Temps forts / faibles par tranche de 10 min
     foreach($g in $goals){ $k=[Math]::Min($NTR-1,[Math]::Floor($g.t/$TRS)); if($g.s -eq $me){$seg[$k].bp++}elseif($g.s -eq $op){$seg[$k].bc++} }
@@ -361,6 +361,36 @@ foreach($tid in @($teams.Keys)){
     $X.serieMax=[Math]::Max($X.serieMax,$mxF); $X.serieMaxAdv=[Math]::Max($X.serieMaxAdv,$mxC)
     $X.serieMoy+=$mxF; $X.serieMoyAdv+=$mxC
     $X.disetteMoy+=$gapMax/60.0; $X.disetteMax=[Math]::Max($X.disetteMax,[Math]::Round($gapMax/60.0,1))
+    # Stats du match (analyse du résultat dans l'onglet Résultats), du point de vue de l'équipe
+    $cnt={ param($fn) @($ev | Where-Object $fn).Count }
+    $tA=0; $tE=0; $tD=0; $s1=0; $s2=0; $lt=0; $mxL=0; $mxD=0; $chg=0; $lead=0; $courbe=@()
+    $perM=@(1..$NPER | % { ,@(0,0) })
+    foreach($g in ($goals | Sort-Object t)){
+      if($s1 -gt $s2){$tA+=$g.t-$lt}elseif($s1 -lt $s2){$tD+=$g.t-$lt}else{$tE+=$g.t-$lt}; $lt=$g.t
+      $pi=[Math]::Min($NPER-1,[Math]::Max(0,[Math]::Ceiling($g.t/$PERS)-1))
+      if($g.s -eq $me){ $s1++; $perM[$pi][0]++; $courbe+=[int]$g.t } elseif($g.s -eq $op){ $s2++; $perM[$pi][1]++; $courbe+=-[int]$g.t } else { continue }
+      $mxL=[Math]::Max($mxL,$s1-$s2); $mxD=[Math]::Max($mxD,$s2-$s1)
+      $nl=[Math]::Sign($s1-$s2); if($nl -ne 0 -and $lead -ne 0 -and $nl -ne $lead){ $chg++ }; if($nl -ne 0){ $lead=$nl }
+    }
+    if($s1 -gt $s2){$tA+=[Math]::Max(0,$DUREE-$lt)}elseif($s1 -lt $s2){$tD+=[Math]::Max(0,$DUREE-$lt)}else{$tE+=[Math]::Max(0,$DUREE-$lt)}
+    $susM=[ordered]@{ nb=0; bp=0; bc=0 }; $supM=[ordered]@{ nb=0; bp=0; bc=0 }
+    foreach($e in $ev){ if($e.ty -eq '2min' -or $e.ty -eq 'disq'){ if($e.s -eq $me){ $susM.nb++; & $win $e.t 120 $susM } elseif($e.s -eq $op){ $supM.nb++; & $win $e.t 120 $supM } } }
+    $t7=& $cnt { $_.ty -eq 'tir' -and $_.s -eq $me -and $_.raw -match '^Tir 7m' }
+    $t7A=& $cnt { $_.ty -eq 'tir' -and $_.s -eq $op -and $_.raw -match '^Tir 7m' }
+    $b7=@($goals | Where-Object { $_.s -eq $me -and $_.ty -eq 'but7' }).Count; $b7A=@($goals | Where-Object { $_.s -eq $op -and $_.ty -eq 'but7' }).Count
+    $hist[$hist.Count-1].st=[ordered]@{
+      tirs=(& $cnt { $_.ty -eq 'tir' -and $_.s -eq $me }); tirsAdv=(& $cnt { $_.ty -eq 'tir' -and $_.s -eq $op })
+      arr=$arM; arrAdv=(& $cnt { $_.ty -eq 'arret' -and $_.s -eq $op })
+      b7=$b7; t7=$b7+$t7; b7Adv=$b7A; t7Adv=$b7A+$t7A
+      deuxMin=(& $cnt { $_.ty -eq '2min' -and $_.s -eq $me }); deuxMinAdv=(& $cnt { $_.ty -eq '2min' -and $_.s -eq $op })
+      avert=(& $cnt { $_.ty -eq 'avert' -and $_.s -eq $me }); disq=(& $cnt { $_.ty -eq 'disq' -and $_.s -eq $me })
+      tm=@($ownTM).Count; pertes=$pM; recup=$rM
+      tMene=[Math]::Round($tA/60.0,1); tEgal=[Math]::Round($tE/60.0,1); tMeneAdv=[Math]::Round($tD/60.0,1)
+      serie=$mxF; serieAdv=$mxC; disette=[Math]::Round($gapMax/60.0,1)
+      ht=$ht; at50=$at50; per=$perM; ecartMax=$mxL; retardMax=$mxD; changements=$chg
+      premierBut=[bool](@($goals | Sort-Object t | Select-Object -First 1 | Where-Object { $_.s -eq $me }).Count)
+      sus=$susM; sup=$supM; buteurs=$scorersMatch.Count; courbe=$courbe
+    }
   }
   if($nbFdm){
     $X.serieMoy=[Math]::Round($X.serieMoy/$nbFdm,1); $X.serieMoyAdv=[Math]::Round($X.serieMoyAdv/$nbFdm,1)
@@ -464,6 +494,6 @@ foreach($T in $data.equipes){
     $T.logo = if((Test-Path $dst) -and (Get-Item $dst).Length -gt 200){ "logos/$fn" } else { '' }
   }
 }
-$json=$data | ConvertTo-Json -Depth 8 -Compress
+$json=$data | ConvertTo-Json -Depth 10 -Compress
 [IO.File]::WriteAllText((Join-Path $site $CFG.out), $json, (New-Object Text.UTF8Encoding($false)))
 Write-Host "OK : $($played.Count) matchs joues, $($parsed.Count) feuilles analysees -> site\$($CFG.out)"
