@@ -146,6 +146,30 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 .list .me{font-weight:800;color:var(--court)}
 .rank{display:inline-block;font-family:var(--f-body);font-size:11px;font-weight:800;padding:1px 8px;border-radius:999px;background:var(--surface-2);color:var(--muted);vertical-align:middle;margin-left:5px}
 .rank.top{background:var(--win);color:#fff} .rank.bot{background:var(--loss);color:#fff}
+button.rank{appearance:none;border:0;cursor:pointer;line-height:inherit;-webkit-tap-highlight-color:transparent}
+button.rank::after{content:"›";margin-left:3px;opacity:.75}
+button.rank:focus-visible{outline:2px solid var(--court);outline-offset:2px}
+/* Pop-up classement d'une stat */
+.rk-ov{position:fixed;inset:0;z-index:50;background:rgba(10,18,40,.5);display:flex;align-items:flex-end;justify-content:center;animation:rkf .18s ease-out}
+.rk-sh{background:var(--surface);color:var(--fg);width:100%;max-width:520px;max-height:82vh;border-radius:20px 20px 0 0;box-shadow:var(--shadow);display:flex;flex-direction:column;padding:8px 16px calc(14px + env(safe-area-inset-bottom,0px));animation:rku .22s ease-out}
+@media(min-width:640px){.rk-ov{align-items:center}.rk-sh{border-radius:20px}}
+.rk-grab{width:40px;height:4px;border-radius:4px;background:var(--line);margin:2px auto 10px}
+.rk-hd{display:flex;align-items:flex-start;gap:10px;margin-bottom:4px}
+.rk-hd h3{flex:1;margin:0;font-family:var(--f-display);font-weight:800;font-size:18px;line-height:1.2}
+.rk-x{appearance:none;border:0;background:var(--surface-2);color:var(--fg);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;flex:none}
+.rk-sub{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.rk-list{overflow-y:auto;margin:0 -6px;padding:0 6px;-webkit-overflow-scrolling:touch}
+.rk-row{display:grid;grid-template-columns:28px 30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 8px;border-radius:12px;text-decoration:none;color:inherit;font-weight:700;font-size:14px}
+.rk-row+.rk-row{margin-top:2px}
+.rk-row .p{font-family:var(--f-display);font-weight:800;text-align:center;color:var(--muted)}
+.rk-row.rk-top .p{color:var(--win)} .rk-row.rk-bot .p{color:var(--loss)}
+.rk-row .logo{width:30px;height:30px}
+.rk-row .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-row .val{white-space:nowrap;font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular-nums}
+.rk-row.cur{background:var(--surface-2);box-shadow:inset 3px 0 0 var(--court)}
+.rk-row.fav .n::after{content:" ★";color:var(--accent)}
+@keyframes rkf{from{background:rgba(10,18,40,0)}} @keyframes rku{from{transform:translateY(40px)}}
+@media(prefers-reduced-motion:reduce){.rk-ov,.rk-sh{animation:none}}
 .kpi .v small{font-size:17px;font-weight:700}
 .sub-h{font-family:var(--f-display);font-weight:800;font-size:16px;color:var(--court);margin:22px 0 10px;display:flex;align-items:center;gap:10px}
 :root[data-theme="dark"] .sub-h{color:var(--accent)}
@@ -817,12 +841,44 @@ function tmKpi(o,label){
 }
 
 /* Rang dans la poule pour un indicateur (1 = meilleur) */
-function rankOf(t,fn,higherBetter=true){
+/* Classement complet d'une stat (ex æquo : même rang) */
+function rankList(fn,higherBetter=true){
   const vals=D.equipes.filter(e=>e.nbFdm).map(e=>({id:e.id,v:fn(e)}));
   vals.sort((a,b)=>higherBetter?b.v-a.v:a.v-b.v);
-  const r=vals.findIndex(x=>x.id===t.id)+1;
-  return `<span class="rank ${r<=3?'top':r>=vals.length-2?'bot':''}">${r}e/${vals.length}</span>`;
+  vals.forEach((x,i)=>{x.r=i&&Math.abs(x.v-vals[i-1].v)<1e-9?vals[i-1].r:i+1});
+  return vals;
 }
+const RANKS=[];
+function rankOf(t,fn,higherBetter=true,fmt=null){
+  const vals=rankList(fn,higherBetter), me=vals.find(x=>x.id===t.id), r=me?me.r:vals.length;
+  const k=RANKS.push({t:t.id,fn,hb:higherBetter,fmt})-1;
+  return `<button type="button" class="rank ${r<=3?'top':r>=vals.length-2?'bot':''}" data-rk="${k}" aria-label="${r}e sur ${vals.length} : voir le classement complet">${r}e/${vals.length}</button>`;
+}
+function openRank(btn){
+  const R=RANKS[+btn.dataset.rk]; if(!R) return;
+  const box=btn.closest('.kpi'), kEl=box&&box.querySelector('.k');
+  const title=kEl?[...kEl.childNodes].filter(n=>n!==btn).map(n=>n.textContent).join('').trim():'Classement';
+  const unit=(()=>{const v=box&&box.querySelector('.v');const s=v?v.textContent.trim():'';return /%$/.test(s)?'%':/min$/.test(s)?' min':''})();
+  const fmt=R.fmt||(v=>r1(v).toLocaleString('fr-FR')+unit);
+  const vals=rankList(R.fn,R.hb), n=vals.length;
+  const ov=document.createElement('div'); ov.className='rk-ov';
+  ov.innerHTML=`<div class="rk-sh" role="dialog" aria-modal="true" aria-labelledby="rk-t"><div class="rk-grab"></div>
+    <div class="rk-hd"><h3 id="rk-t">${esc(title)}</h3><button type="button" class="rk-x" aria-label="Fermer">×</button></div>
+    <p class="rk-sub">Classement de la poule · ${R.hb?'du plus élevé au plus bas':'du plus bas au plus élevé'} (1er = meilleur) · touchez une équipe pour l'ouvrir</p>
+    <div class="rk-list">${vals.map(x=>{const e=team(x.id);
+      return `<a class="rk-row ${x.r<=3?'rk-top':x.r>=n-2?'rk-bot':''} ${x.id===R.t?'cur':''} ${x.id===D.equipeFavorite?'fav':''}" href="#equipe-${x.id}">
+        <span class="p">${x.r}</span>${logo(e)}<span class="n">${esc(teamName(e.nom))}</span><span class="val">${fmt(x.v)}</span></a>`}).join('')}</div></div>`;
+  const prevFocus=document.activeElement;
+  const close=()=>{ov.remove();document.removeEventListener('keydown',onKey);document.body.style.overflow='';prevFocus&&prevFocus.focus&&prevFocus.focus()};
+  const onKey=e=>{if(e.key==='Escape')close()};
+  ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('.rk-x')||e.target.closest('.rk-row'))close()});
+  document.addEventListener('keydown',onKey); document.body.style.overflow='hidden';
+  document.body.appendChild(ov);
+  const cur=ov.querySelector('.rk-row.cur'); cur&&cur.scrollIntoView({block:'nearest'});
+  ov.querySelector('.rk-x').focus();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button.rank[data-rk]');if(b){e.preventDefault();e.stopPropagation();openRank(b)}});
+addEventListener('hashchange',()=>{document.querySelectorAll('.rk-ov').forEach(o=>o.remove());document.body.style.overflow=''});
 const pct=(a,b)=>b?Math.round(100*a/b):0;
 const per=(x,n)=>n?r1(x/n):0;
 function kpi(label,val,desc,rk='',cls=''){return `<div class="kpi"><div class="k">${label}${rk}</div><div class="v ${cls}">${val}</div><div class="d">${desc}</div></div>`}
@@ -839,7 +895,7 @@ function moreScouting(t){
   <div class="sc">
     ${kpi('À domicile',`${dm.v}-${dm.n}-${dm.d}`,`V-N-D · ${per(dm.bp,dm.mj)} – ${per(dm.bc,dm.mj)} de moyenne`)}
     ${kpi('À l\'extérieur',`${ex.v}-${ex.n}-${ex.d}`,`V-N-D · ${per(ex.bp,ex.mj)} – ${per(ex.bc,ex.mj)} de moyenne`)}
-    <div class="kpi wide"><div class="k">Temps de jeu passé…${rankOf(t,e=>X(e).tMene)}</div>
+    <div class="kpi wide"><div class="k">Temps de jeu passé devant…${rankOf(t,e=>pct(X(e).tMene,X(e).tMene+X(e).tEgal+X(e).tMeneAdv),true,v=>v+'%')}</div>
       <div class="stack" role="img" aria-label="Temps devant ${P.tMene} min, égalité ${P.tEgal} min, derrière ${P.tMeneAdv} min">
         <span style="width:${100*P.tMene/tt}%;background:var(--win)"></span><span style="width:${100*P.tEgal/tt}%;background:var(--draw)"></span><span style="width:${100*P.tMeneAdv/tt}%;background:var(--loss)"></span></div>
       <div class="legend"><span><i style="background:var(--win)"></i>Devant ${pct(P.tMene,tt)}%</span><span><i style="background:var(--draw)"></i>Égalité ${pct(P.tEgal,tt)}%</span><span><i style="background:var(--loss)"></i>Derrière ${pct(P.tMeneAdv,tt)}%</span></div>
@@ -880,8 +936,8 @@ function moreScouting(t){
 
   <div class="sub-h">Séries et passages à vide</div>
   <div class="sc">
-    ${kpi('Meilleure série',P.serieMax,`buts d'affilée (record) · ${P.serieMoy} en moyenne par match`,rankOf(t,e=>X(e).serieMoy),'pos')}
-    ${kpi('Pire série subie',P.serieMaxAdv,`buts encaissés d'affilée · ${P.serieMoyAdv} en moyenne`,rankOf(t,e=>X(e).serieMoyAdv,false),'neg')}
+    ${kpi('Meilleure série',P.serieMax,`buts d'affilée (record) · ${P.serieMoy} en moyenne par match`,rankOf(t,e=>X(e).serieMoy,true,v=>r1(v).toLocaleString('fr-FR')+' en moy.'),'pos')}
+    ${kpi('Pire série subie',P.serieMaxAdv,`buts encaissés d'affilée · ${P.serieMoyAdv} en moyenne`,rankOf(t,e=>X(e).serieMoyAdv,false,v=>r1(v).toLocaleString('fr-FR')+' en moy.'),'neg')}
     ${kpi('Passage à vide',`${P.disetteMoy}<small> min</small>`,`plus longue période sans marquer, en moyenne · record ${P.disetteMax} min`,rankOf(t,e=>X(e).disetteMoy,false))}
   </div>
   <p class="note" style="margin-top:10px">Rang : 1er = meilleur de la poule sur l'indicateur (vert = top 3, rouge = 3 derniers). Les tirs et arrêts dépendent de la saisie de la table de marque.</p>`;
