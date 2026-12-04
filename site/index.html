@@ -476,6 +476,31 @@ a,button{touch-action:manipulation}
 .pbl span:last-child{text-align:right}
 .pbl b{font-family:var(--f-display);font-size:18px;color:var(--fg);font-weight:800}
 .pscore{margin-top:10px;font-size:13px;font-weight:700;color:var(--muted);text-align:center}
+/* Ma compo */
+.btn.sm{padding:7px 12px;font-size:12.5px}
+button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
+.cp-live{background:var(--surface-2);border-radius:14px;padding:12px;margin-bottom:12px}
+.cp-big{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.cp-big b{font-family:var(--f-display);font-weight:800;font-size:32px;color:var(--win);line-height:1}
+.cp-big span{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-top:3px}
+.cp-d{text-align:right;font-family:var(--f-display);font-weight:800;font-size:17px;color:var(--muted)}
+.cp-d.up{color:var(--win)} .cp-d.down{color:var(--loss)}
+.cp-why{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:12.5px}
+.cp-why li{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.cp-why b{white-space:nowrap;font-family:var(--f-display)} .cp-why .pos{color:var(--win)} .cp-why .neg{color:var(--loss)}
+.cp-warn{margin:8px 0 0;font-size:12.5px;font-weight:800;color:var(--loss)}
+.cp-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.cp-h{font-weight:800;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:12px 0 4px}
+.cp-list{display:flex;flex-direction:column}
+.cp-r{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13.5px}
+.cp-r input{width:20px;height:20px;accent-color:var(--court);margin:0}
+.cp-n{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cp-n i{font-style:normal;display:inline-block;min-width:24px;font-family:var(--f-display);font-weight:800;color:var(--muted)}
+.cp-r:has(input:checked) .cp-n{color:var(--fg)} .cp-r:has(input:not(:checked)){opacity:.6}
+.cp-s{font-size:12px;color:var(--muted);font-weight:700;white-space:nowrap}
+.cp-add{display:flex;gap:8px;margin-top:12px}
+.cp-add input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.cp-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px} .cp-act .btn{flex:1 1 160px;justify-content:center}
 .pscore b{font-family:var(--f-display);font-size:17px;color:var(--fg)}
 .hist{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;height:150px;align-items:end}
 .hb{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
@@ -1472,13 +1497,97 @@ function seasonAccuracy(){
   const ok=played.filter(m=>favOf(backPred(m.j).match(m))===outOf(m)).length;
   return {ok,n:played.length};
 }
+/* ---------- Ma compo : le pronostic du prochain match recalculé selon les joueurs choisis ---------- */
+const compoKey=m=>`hbc-compo-${EQ}-${m.id}`;
+function compoSaved(m){try{const v=JSON.parse(localStorage.getItem(compoKey(m))||'null');return Array.isArray(v)&&v.length?v:null}catch(e){return null}}
+function compoModel(){
+  const me=team(D.equipeFavorite), H=(me.historique||[]).slice().sort((a,b)=>a.j-b.j), P={};
+  H.forEach(h=>{const det=h.detail||{};let best=null,bs=-1;
+    Object.keys(h.joueurs||{}).forEach(nm=>{const p=P[nm]||(P[nm]={nom:nm,num:null,mj:0,buts:0,arr:0,main:0,mA:0,mB:0});p.mj++;p.buts+=h.joueurs[nm]||0;p.arr+=(det[nm]||[])[2]||0;if(h.num&&h.num[nm])p.num=h.num[nm];
+      const a=(det[nm]||[])[2]||0; if(a>bs){bs=a;best=nm}});
+    if(best&&bs>0){P[best].main++;P[best].mA+=h.arrets;P[best].mB+=h.butsAdv}});
+  const L=Object.values(P).map(p=>({...p,gk:p.arr>=5&&p.arr>p.buts*2,avg:p.mj?p.buts/p.mj:0}));
+  const A=H.reduce((s,h)=>s+h.arrets,0), B=H.reduce((s,h)=>s+h.butsAdv,0), svTeam=A+B?A/(A+B):.3, faced=H.length?(A+B)/H.length:40;
+  L.forEach(p=>{if(p.gk) p.sv=p.mA+p.mB>=20?p.mA/(p.mA+p.mB):svTeam-.03});
+  const avgOf=nm=>{const p=P[nm];return p&&!L.find(x=>x.nom===nm).gk?p.buts/p.mj:0};
+  const typC=H.length?H.reduce((s,h)=>s+Object.keys(h.joueurs||{}).reduce((x,nm)=>x+avgOf(nm),0),0)/H.length:0;
+  const typN=H.length?H.reduce((s,h)=>s+Object.keys(h.joueurs||{}).filter(nm=>!L.find(x=>x.nom===nm).gk).length,0)/H.length:10;
+  L.sort((a,b)=>(b.gk-a.gk)||(b.mj-a.mj)||(b.buts-a.buts));
+  return {L,svTeam,faced,typC,typN,last:H.length?Object.keys(H[H.length-1].joueurs||{}):[]};
+}
+/* sel : noms choisis. Renvoie les probabilités, les scores attendus et le détail des ajustements */
+function compoProbs(m,sel){
+  const P=buildPred(), C=compoModel(), meId=D.equipeFavorite, s=m.dom===meId?'h':'a', o=s==='h'?'a':'h';
+  const ps={h:P.parts(m,'h'),a:P.parts(m,'a')}, by=nm=>C.L.find(p=>p.nom===nm);
+  const chosen=sel.map(nm=>by(nm)||{nom:nm,gk:false,avg:1,mj:0,nouveau:true});
+  const field=chosen.filter(p=>!p.gk), gks=chosen.filter(p=>p.gk).sort((a,b)=>(b.main-a.main)||(b.sv-a.sv));
+  const cSel=field.reduce((x,p)=>x+p.avg,0);
+  let att=0.5*(cSel-C.typC); att=Math.max(-6,Math.min(3,att));
+  let fat=0; if(field.length<9) fat=0.6*(9-field.length);
+  let gk=0, svEff=null; if(gks.length){svEff=gks.length>1?.75*gks[0].sv+.25*gks[1].sv:gks[0].sv; gk=-(svEff-C.svTeam)*C.faced*0.5; gk=Math.max(-2.5,Math.min(2.5,gk))} else gk=5;
+  const mine={...ps[s],absences:att-fat}, opp={...ps[o],gardiens:gk+(field.length<9?0.4*(9-field.length):0)};
+  const tot=p=>p.base+p.terrain+p.att+p.def+p.forme+p.joueurs+p.absences+p.gardiens+p.classement;
+  const e={[s]:tot(mine),[o]:tot(opp)};
+  const missing=C.L.filter(p=>!p.gk&&p.mj>=Math.max(3,Math.ceil(team(meId).historique.length/2))&&!sel.includes(p.nom)).sort((a,b)=>b.avg-a.avg);
+  return {p:probsFrom(e.h,e.a,P.sigma),base:P.match(m),s,o,att,fat,gk,svEff,cSel,C,field,gks,missing,chosen};
+}
+function compoSection(m){
+  const C=compoModel(); if(!C.L.length) return '';
+  const saved=compoSaved(m), sel=new Set(saved||C.last), me=D.equipeFavorite, home=m.dom===me;
+  const fr=v=>r1(v).toLocaleString('fr-FR');
+  const row=p=>`<label class="cp-r"><input type="checkbox" value="${esc(p.nom)}" ${sel.has(p.nom)?'checked':''}><span class="cp-n">${p.num?`<i>${esc(p.num)}</i>`:'<i>–</i>'}${esc(playerName(p.nom))}</span>
+    <span class="cp-s">${p.gk?`🧤 ${Math.round(100*p.sv)} %${p.main?` · ${p.main} tit.`:''}`:`${fr(p.avg)} b/m`} · ${p.mj} m.</span></label>`;
+  return `<section id="compo"><h2>Ma compo</h2><div class="card cp">
+    <p class="note" style="margin:0 0 10px">Coche les joueurs de ta feuille de match : le pronostic se recalcule tout de suite. Valide pour l'appliquer partout dans l'appli (sur ce téléphone).</p>
+    <div class="cp-live" id="cp-live"></div>
+    <div class="cp-tools"><button type="button" class="btn ghost sm" data-cp="last">Feuille du dernier match</button><button type="button" class="btn ghost sm" data-cp="none">Tout décocher</button></div>
+    <div class="cp-h">Gardiens</div><div class="cp-list">${C.L.filter(p=>p.gk).map(row).join('')}</div>
+    <div class="cp-h">Joueurs de champ</div><div class="cp-list">${C.L.filter(p=>!p.gk).map(row).join('')}
+      ${(saved||[]).filter(nm=>!C.L.find(p=>p.nom===nm)).map(nm=>row({nom:nm,gk:false,avg:1,mj:0})).join('')}</div>
+    <form class="cp-add" id="cp-add"><input type="text" placeholder="Ajouter un joueur (nouveau, sans stats)" aria-label="Nom du joueur à ajouter" maxlength="40"><button type="submit" class="btn ghost sm">Ajouter</button></form>
+    <div class="cp-act"><button type="button" class="btn court" data-cp="save">Valider ma compo</button>${saved?'<button type="button" class="btn ghost" data-cp="reset">Revenir au pronostic sans compo</button>':''}</div>
+    ${saved?'<p class="note" style="margin:8px 0 0">✅ Compo validée : le pronostic de ce match en tient compte dans toute l\'appli.</p>':''}
+  </div></section>`;
+}
+function compoLive(m){
+  const box=document.getElementById('cp-live'); if(!box) return;
+  const sel=[...document.querySelectorAll('#compo input[type=checkbox]:checked')].map(i=>i.value);
+  const R=compoProbs(m,sel), s=R.s, fr=v=>r1(v).toLocaleString('fr-FR'), sg=v=>r1(v)===0?'0':(v>0?'+':'')+fr(v);
+  const pW=R.p[s], bW=R.base[s], dW=Math.round(100*pW)-Math.round(100*bW);
+  const warn=[]; if(!R.gks.length) warn.push('Aucun gardien coché !'); if(R.field.length<9) warn.push(`Seulement ${R.field.length} joueurs de champ : banc court, fatigue prise en compte.`); if(sel.length>16) warn.push(`${sel.length} joueurs : la feuille de match est limitée à 16.`);
+  box.innerHTML=`<div class="cp-big"><div><b>${pc(pW)}</b><span>victoire avec cette compo</span></div><div class="cp-d ${dW>0?'up':dW<0?'down':''}">${dW>0?'▲':dW<0?'▼':'='} ${Math.abs(dW)} pt${Math.abs(dW)>1?'s':''}<span>vs ${pc(bW)} sans compo</span></div></div>
+    <div class="pb">${['h','n','a'].map(k=>`<span style="flex:${Math.max(R.p[k],.0001)};background:${k==='n'?'var(--draw)':k===s?'var(--win)':'var(--loss)'}">${R.p[k]>=.12?pc(R.p[k]):''}</span>`).join('')}</div>
+    <div class="pscore">Nul ${pc(R.p.n)} · défaite ${pc(R.p[R.o])} · score probable de Lezay <b>${s==='h'?R.p.sh:R.p.sa} – ${s==='h'?R.p.sa:R.p.sh}</b></div>
+    <ul class="cp-why">
+      <li><span>Attaque : ${R.field.length} joueurs de champ, ${fr(R.cSel)} buts/match cumulés (habituellement ${fr(R.C.typC)})</span><b class="${R.att-R.fat>=0?'pos':'neg'}">${sg(R.att-R.fat)} but</b></li>
+      <li><span>${R.gks.length?`Gardien : ${esc(playerName(R.gks[0].nom))}${R.gks[1]?` + ${esc(playerName(R.gks[1].nom))}`:''} (${Math.round(100*R.svEff)} % d'arrêts, moyenne équipe ${Math.round(100*R.C.svTeam)} %)`:'Pas de gardien'}</span><b class="${r1(R.gk)===0?'':R.gk<0?'pos':'neg'}">${sg(-R.gk)} but</b></li>
+      ${R.missing.length?`<li><span>Habituels absents : ${R.missing.slice(0,5).map(p=>`${esc(playerName(p.nom))} (${fr(p.avg)})`).join(', ')}</span></li>`:''}
+    </ul>
+    ${warn.length?`<p class="cp-warn">⚠️ ${warn.join(' ')}</p>`:''}
+    <p class="note" style="margin:6px 0 0">${sel.length} joueur${sel.length>1?'s':''} coché${sel.length>1?'s':''}. Un joueur qui manque est en partie compensé par les autres (50 % de ses buts habituels).</p>`;
+}
+function bindCompo(m){
+  const sec=document.getElementById('compo'); if(!sec) return;
+  const C=compoModel();
+  const set=list=>sec.querySelectorAll('input[type=checkbox]').forEach(i=>{i.checked=list.includes(i.value)});
+  sec.addEventListener('change',()=>compoLive(m));
+  sec.addEventListener('click',e=>{const b=e.target.closest('[data-cp]'); if(!b) return; const a=b.dataset.cp;
+    if(a==='last'){set(C.last);compoLive(m)} else if(a==='none'){set([]);compoLive(m)}
+    else if(a==='save'){const sel=[...sec.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);try{localStorage.setItem(compoKey(m),JSON.stringify(sel))}catch(e){};route();setTimeout(()=>{const s=document.getElementById('compo');s&&s.scrollIntoView({block:'start'})},50)}
+    else if(a==='reset'){try{localStorage.removeItem(compoKey(m))}catch(e){};route()}});
+  sec.querySelector('#cp-add').addEventListener('submit',e=>{e.preventDefault();const inp=e.target.querySelector('input'),nm=inp.value.trim().toUpperCase().replace(/\s+/g,' ');if(!nm) return;
+    if(![...sec.querySelectorAll('input[type=checkbox]')].some(i=>i.value===nm)){const l=document.createElement('label');l.className='cp-r';l.innerHTML=`<input type="checkbox" value="${esc(nm)}" checked><span class="cp-n"><i>–</i>${esc(playerName(nm))}</span><span class="cp-s">nouveau · 1 b/m estimé</span>`;sec.querySelectorAll('.cp-list')[1].appendChild(l)}
+    inp.value='';compoLive(m)});
+  compoLive(m);
+}
 function probBar(m,meId){
-  const p=buildPred().match(m), hn=teamName(m.domNom), an=teamName(m.extNom);
+  const cs=meId&&compoSaved(m)&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite)?compoProbs(m,compoSaved(m)):null;
+  const p=cs?cs.p:buildPred().match(m), hn=teamName(m.domNom), an=teamName(m.extNom);
   const cH=meId?(m.dom===meId?'var(--win)':'var(--loss)'):'var(--court)', cA=meId?(m.ext===meId?'var(--win)':'var(--loss)'):'var(--coral)';
   const seg=(v,c)=>`<span style="flex:${Math.max(v,.0001)};background:${c}">${v>=.12?pc(v):''}</span>`;
   return `<div class="pb">${seg(p.h,cH)}${seg(p.n,'var(--draw)')}${seg(p.a,cA)}</div>
     <div class="pbl"><span>${esc(hn)}<b>${pc(p.h)}</b></span><span>Nul<b>${pc(p.n)}</b></span><span>${esc(an)}<b>${pc(p.a)}</b></span></div>
-    <div class="pscore">Score le plus probable : <b>${p.sh} – ${p.sa}</b></div>`;
+    <div class="pscore">Score le plus probable : <b>${p.sh} – ${p.sa}</b>${cs?'<br><span class="note">✅ avec ta compo validée</span>':''}</div>`;
 }
 function rankHist(id){
   const t=buildPred().teams[id], mx=Math.max(...t.dist);
@@ -1765,12 +1874,14 @@ function viewDuel(advId,asTab){
   </section>
   ${next?`<section><h2>Le rendez-vous</h2><div class="card">${practical(next)}</div></section>`:''}
   ${next&&canPred()?`<section><h2>Pronostic</h2><div class="card">${probBar(next,me.id)}</div></section>
+  ${isNext?compoSection(next):''}
   <section><h2>Pourquoi ce pronostic ?</h2>${whyPred(next,me.id)}</section>`:''}
   <section><h2>Points clés</h2>${keyPoints(adv,next)}</section>
   <section><h2>Match aller</h2>${played.length?played.map((m,i)=>matchCard(m,me.id,i===0?'Match aller':'Match retour')).join('<div style="height:12px"></div>'):`<div class="card"><p class="empty">${next?`Pas encore de confrontation cette saison : le match de la J${next.j} est le match aller.`:'Aucune confrontation.'}</p></div>`}</section>
   <section><h2>Face-à-face</h2>${faceTable(me,adv)}</section>
   <section><h2>Joueurs à surveiller</h2>${watchList(adv)}
     <a class="btn wide ghost" href="#equipe-${adv.id}">Voir la fiche complète de ${esc(teamName(adv.nom))}</a></section>`;
+  if(next&&isNext&&canPred()) bindCompo(next);
   window.scrollTo(0,0);
 }
 
