@@ -104,6 +104,7 @@ async function initFirebase() {
     },
     deleteEvent: id => F.deleteDoc(F.doc(db, 'events', id)),
     setResp: (occ, pid, v) => F.setDoc(F.doc(db, 'reponses', occ), { r: { [pid]: v } }, { merge: true }),
+    setResps: (occ, map) => F.setDoc(F.doc(db, 'reponses', occ), { r: map }, { merge: true }),
     clearResp: (occ, pid) => F.updateDoc(F.doc(db, 'reponses', occ), new F.FieldPath('r', pid), F.deleteField()),
     saveJoueur: (id, data) => F.setDoc(F.doc(db, 'joueurs', id), clean(data), { merge: true }),
     // Bilan rangé dans l'événement lui-même (champ bilans.<date>) : mêmes droits que la modification d'un entraînement,
@@ -129,6 +130,7 @@ function initDemo() {
     saveEvent: async (id, data) => { id = id || 'e' + Date.now().toString(36); db.events[id] = { ...JSON.parse(JSON.stringify(data)), id }; save(); return id; },
     deleteEvent: async id => { delete db.events[id]; save(); },
     setResp: async (occ, pid, v) => { (db.reps[occ] = db.reps[occ] || {})[pid] = v; save(); },
+    setResps: async (occ, map) => { db.reps[occ] = { ...(db.reps[occ] || {}), ...JSON.parse(JSON.stringify(map)) }; save(); },
     clearResp: async (occ, pid) => { if (db.reps[occ]) delete db.reps[occ][pid]; save(); },
     saveJoueur: async (id, data) => { db.joueurs[id] = { ...(db.joueurs[id] || {}), ...data }; save(); },
     saveSeance: async (occ, data) => { db.seances[occ] = JSON.parse(JSON.stringify(data)); save(); },
@@ -518,7 +520,13 @@ document.addEventListener('click', async ev => {
         const pres = {}; box.querySelectorAll('.pblr.on').forEach(x => { pres[x.dataset.bp] = 1; });
         const int = +((box.querySelector('[data-int].on') || {}).dataset || {}).int || 2;
         await api.saveSeance(occ, { date: o.date, equipe: audOf(o.equipe), int, pres, maj: Date.now() });
-        box.classList.remove('dirty'); toast(`Bilan enregistré : ${Object.keys(pres).length} présent${Object.keys(pres).length > 1 ? 's' : ''}, séance ${INT[int].lab.toLowerCase()}`); render(); return;
+        // Les présences de la séance suivent le bilan : coché = présent, décoché = absent (commentaires conservés)
+        const R = st.reps[occ] || {}, t = Date.now(), map = {};
+        box.querySelectorAll('[data-bp]').forEach(x => { const id = x.dataset.bp, s = pres[id] ? 'p' : 'a', cur = R[id];
+          if (!cur || cur.s !== s) map[id] = { s, c: (cur && cur.c) || '', t }; });
+        if (Object.keys(map).length) await api.setResps(occ, map);
+        const nP = Object.keys(pres).length, nA = box.querySelectorAll('[data-bp]').length - nP;
+        box.classList.remove('dirty'); toast(`Bilan enregistré : ${nP} présent${nP > 1 ? 's' : ''}, ${nA} absent${nA > 1 ? 's' : ''}, séance ${INT[int].lab.toLowerCase()}`); render(); return;
       }
       case 'bilan-del': {
         if (!confirm('Effacer le bilan de cette séance ?')) return;
