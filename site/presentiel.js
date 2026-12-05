@@ -55,6 +55,13 @@ const moi = () => ls.get(moiKey());
 const estJoueur = () => { const m = moi(); return !!m && m !== '-'; };
 const isReady = () => st.ready.e && st.ready.j && st.ready.r;
 const isCoach = () => !!st.user;
+const splitOcc = occ => { const k = occ.lastIndexOf('_'); return [occ.slice(0, k), occ.slice(k + 1)]; };
+// Tous les bilans de séance : ceux rangés dans les événements + l'ancienne collection « seances »
+function seancesAll() {
+  const o = { ...st.seances };
+  Object.values(st.events).forEach(e => Object.entries(e.bilans || {}).forEach(([d, b]) => { o[`${e.id}_${d}`] = b; }));
+  return o;
+}
 const inPres = () => /^#(presentiel|presence-)/.test(location.hash);
 const today = () => new Date().toLocaleDateString('sv-SE', { timeZone: TZ });
 const addDays = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
@@ -66,7 +73,9 @@ const setHead = (t, s, back) => { $('#ttl').textContent = t; $('#subttl').textCo
 const dataOk = () => !!DATA['1'];
 function toast(m) {
   let txt = typeof m === 'string' ? m : (m && (m.code || m.message)) || 'Erreur';
-  if (/permission/i.test(txt)) txt = "Action refusée : il faut être connecté comme coach.";
+  if (/permission/i.test(txt)) txt = st.user
+    ? `Firebase a refusé l’enregistrement pour ${st.user.email} : cet e-mail doit être celui écrit dans les règles Firestore (estCoach).`
+    : 'Action refusée : il faut être connecté comme coach.';
   else if (/invalid-credential|wrong-password|user-not-found|invalid-email/i.test(txt)) txt = 'E-mail ou mot de passe incorrect.';
   else if (/too-many-requests/i.test(txt)) txt = 'Trop d’essais, réessaie dans quelques minutes.';
   else if (/network|unavailable/i.test(txt)) txt = 'Pas de connexion internet.';
@@ -80,7 +89,7 @@ async function initFirebase() {
   const [A, F, U] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-firestore.js'), import(SDK + 'firebase-auth.js')]);
   const app = A.initializeApp(firebaseConfig), db = F.getFirestore(app), auth = U.getAuth(app);
   const fail = e => { st.err = e.message || String(e); changed(); };
-  F.onSnapshot(F.collection(db, 'events'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.events = o; st.ready.e = true; changed(); }, fail);
+  F.onSnapshot(F.collection(db, 'events'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.events = o; st.ready.e = true; changed(true); }, fail);
   F.onSnapshot(F.collection(db, 'joueurs'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.joueurs = o; st.ready.j = true; changed(); }, fail);
   F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; changed(); }, fail);
   // Bilans de séance : une erreur ici (règles pas encore mises à jour) ne bloque pas le présentiel
@@ -97,8 +106,14 @@ async function initFirebase() {
     setResp: (occ, pid, v) => F.setDoc(F.doc(db, 'reponses', occ), { r: { [pid]: v } }, { merge: true }),
     clearResp: (occ, pid) => F.updateDoc(F.doc(db, 'reponses', occ), new F.FieldPath('r', pid), F.deleteField()),
     saveJoueur: (id, data) => F.setDoc(F.doc(db, 'joueurs', id), clean(data), { merge: true }),
-    saveSeance: (occ, data) => F.setDoc(F.doc(db, 'seances', occ), clean(data)),
-    deleteSeance: occ => F.deleteDoc(F.doc(db, 'seances', occ)),
+    // Bilan rangé dans l'événement lui-même (champ bilans.<date>) : mêmes droits que la modification d'un entraînement,
+    // aucune règle Firestore supplémentaire à publier. L'ancienne collection « seances » reste lue si elle existe.
+    saveSeance: (occ, data) => { const [eid, d] = splitOcc(occ); return F.updateDoc(F.doc(db, 'events', eid), new F.FieldPath('bilans', d), clean(data)); },
+    deleteSeance: async occ => {
+      const [eid, d] = splitOcc(occ);
+      await F.updateDoc(F.doc(db, 'events', eid), new F.FieldPath('bilans', d), F.deleteField());
+      if (st.seances[occ]) await F.deleteDoc(F.doc(db, 'seances', occ)).catch(() => {});
+    },
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
     logout: () => U.signOut(auth)
   };
@@ -234,7 +249,7 @@ function card(o, past) {
 /* ---------- Bilan de séance (coach) : présents réels + intensité ---------- */
 function bilanSection(o, people) {
   if (o.type !== 'entrainement' || o.annule || o.date > today()) return '';
-  const B = st.seances[o.id], R = st.reps[o.id] || {}, coach = isCoach();
+  const B = seancesAll()[o.id], R = st.reps[o.id] || {}, coach = isCoach();
   const presOf = id => (B ? !!(B.pres || {})[id] : !!(R[id] && R[id].s === 'p'));
   if (!coach) {
     if (!B) return '';
@@ -563,6 +578,7 @@ document.addEventListener('submit', async ev => {
     } else {
       data.date = g('date'); if (!data.date) { toast('Choisis une date.'); return; }
     }
+    if (old && old.bilans) data.bilans = old.bilans;   // ne pas perdre les bilans de séance en modifiant l'événement
     const id = await api.saveEvent(eid, data);
     f.remove(); toast(eid ? 'Modifications enregistrées' : 'Événement créé');
     location.hash = data.recur ? 'presentiel' : 'presence-' + id;
@@ -572,7 +588,7 @@ document.addEventListener('submit', async ev => {
 
 /* ---------- Démarrage ---------- */
 // Bilans de séance lus par index.html pour la fatigue : [{ date:'AAAA-MM-JJ', equipe, int:1|2|3, pres:{ idJoueur:1 } }]
-window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.entries(st.seances).map(([id, s]) => ({ id, ...s })) };
+window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.entries(seancesAll()).map(([id, s]) => ({ id, ...s })) };
 (async () => {
   // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
   await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
