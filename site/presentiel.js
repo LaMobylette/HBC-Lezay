@@ -258,10 +258,18 @@ function bilanSection(o, people) {
       <p class="note" style="margin:6px 0 0">${P.map(j => esc(playerName(j.nom))).join(', ') || 'Personne'}</p></div></section>`;
   }
   const cur = B ? B.int : 2;
+  // Assiduité : présences sur les 12 derniers bilans de ce groupe (hors cette séance) → les habitués en haut de la liste
+  const aud = audOf(o.equipe), past = Object.entries(seancesAll())
+    .filter(([id, s]) => id !== o.id && s && s.date && audOf(s.equipe) === aud && s.date <= today())
+    .sort((a, b) => b[1].date.localeCompare(a[1].date)).slice(0, 12).map(([, s]) => s.pres || {});
+  const nb = id => past.reduce((n, p) => n + (p[id] ? 1 : 0), 0);
+  people = people.slice().sort((a, b) => nb(b.id) - nb(a.id) || playerName(a.nom).localeCompare(playerName(b.nom), 'fr'));
+  const badge = id => past.length ? `<b class="pbln" title="Présent à ${nb(id)} des ${past.length} dernières séances avec bilan">${nb(id)}/${past.length}</b>` : '';
   return `<section><h2>Bilan de la séance <span class="note">(coach)</span></h2><div class="card" id="pbilan" data-occ="${esc(o.id)}">
     <p class="note" style="margin:0 0 10px">Qui était vraiment là, et à quelle intensité ? Le bilan alimente la fatigue des joueurs (onglet Préparation) en temps réel.${B ? '' : ' Présents pré-cochés d’après les réponses.'}</p>
     <div class="pint">${[1, 2, 3].map(k => `<button type="button" class="${k === cur ? 'on' : ''}" data-int="${k}" aria-pressed="${k === cur}">${INT[k].ico} ${INT[k].lab}</button>`).join('')}</div>
-    <div class="pbg">${people.map(j => `<button type="button" class="pblr ${presOf(j.id) ? 'on' : ''}" data-bp="${esc(j.id)}" aria-pressed="${presOf(j.id)}"><span class="pblc">${presOf(j.id) ? '✅' : '⬜'}</span><span>${j.num ? `<i>${esc(j.num)}</i>` : ''}${esc(playerName(j.nom))}</span></button>`).join('')}</div>
+    <div class="pbg">${people.map(j => `<button type="button" class="pblr ${presOf(j.id) ? 'on' : ''}" data-bp="${esc(j.id)}" aria-pressed="${presOf(j.id)}"><span class="pblc">${presOf(j.id) ? '✅' : '⬜'}</span><span>${j.num ? `<i>${esc(j.num)}</i>` : ''}${esc(playerName(j.nom))}</span>${badge(j.id)}</button>`).join('')}</div>
+    ${past.length ? `<p class="note" style="margin:6px 0 0">Classés par assiduité : en haut, les joueurs les plus souvent présents sur les ${past.length} dernières séances avec bilan.</p>` : ''}
     <div class="actions"><button type="button" class="btn court" data-act="bilan">${B ? 'Mettre à jour le bilan' : 'Enregistrer le bilan'}</button>${B ? '<button type="button" class="btn ghost pdanger" data-act="bilan-del">Effacer le bilan</button>' : ''}</div>
     ${B ? `<p class="note" style="margin:8px 0 0">✅ Bilan enregistré : ${INT[B.int].lab.toLowerCase()}, ${Object.keys(B.pres || {}).length} présents.</p>` : ''}
   </div></section>`;
