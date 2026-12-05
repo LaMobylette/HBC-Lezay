@@ -107,5 +107,14 @@ div.pmrow{cursor:default}
 .pst i{display:block;width:100%;max-width:60px;height:5px;border-radius:999px;margin-top:3px;background:linear-gradient(90deg,var(--win) var(--w),var(--surface-2) var(--w))}
 .ptoast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;background:var(--fg);color:var(--bg);font-weight:800;font-size:13.5px;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:calc(100% - 32px);text-align:center;animation:pt .25s ease-out}
 @keyframes pt{from{opacity:0;transform:translate(-50%,8px)}}
+/* Bilan de séance (coach) */
+.pint{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.pint button{appearance:none;font:inherit;font-weight:800;font-size:13px;border:2px solid var(--line);background:var(--surface);color:var(--fg);border-radius:12px;padding:9px 4px;cursor:pointer}
+.pint button.on{border-color:var(--court);background:var(--surface-2)}
+.pbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.pblr{appearance:none;font:inherit;display:flex;align-items:center;gap:6px;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:10px;padding:8px;font-size:13px;font-weight:700;cursor:pointer;min-width:0}
+.pblr span:last-child{min-width:0;overflow-wrap:anywhere;line-height:1.2}
+.pblr i{font-style:normal;color:var(--muted);margin-right:4px}
+.pblr.on{color:var(--fg);border-color:var(--win);background:var(--surface-2)}
 :root[data-theme="dark"] .pmeg,:root[data-theme="dark"] .pfoot a,:root[data-theme="dark"] .pmrow.on{color:var(--accent)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pmeg,:root:not([data-theme="light"]) .pfoot a,:root:not([data-theme="light"]) .pmrow.on{color:var(--accent)} }

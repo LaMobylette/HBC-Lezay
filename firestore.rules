@@ -17,6 +17,11 @@ service cloud.firestore {
       allow read: if true;
       allow write: if estCoach();
     }
+    // Bilans de séance (présents réels + intensité 1 à 3) : tout le monde lit, seul le coach écrit
+    match /seances/{id} {
+      allow read: if true;
+      allow write: if estCoach();
+    }
     // Réponses des joueurs : un document par séance, contenant seulement la liste des réponses
     match /reponses/{id} {
       allow read: if true;

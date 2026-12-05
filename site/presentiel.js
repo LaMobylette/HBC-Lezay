@@ -16,7 +16,9 @@ const JOURS = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];          // ind
 const ORDRE_JOURS = [1, 2, 3, 4, 5, 6, 0];
 const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '❔' }, a: { lab: 'Absent', ico: '❌' } };
 
-const st = { events: {}, joueurs: {}, reps: {}, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+const st = { events: {}, joueurs: {}, reps: {}, seances: {}, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+// Bilan d'une séance d'entraînement (rempli par le coach) : présents réels et intensité, pour la fatigue des joueurs
+const INT = { 1: { lab: 'Légère', ico: '🟢' }, 2: { lab: 'Moyenne', ico: '🟠' }, 3: { lab: 'Intense', ico: '🔴' } };
 let api = null, filtre = 'tous', feq = 'auto', passes = false, horizon = 60, formType = 'entrainement', lastHash = '';
 const EQS = { '1': 'data.json', '2': 'data-2.json', '3': 'data-3.json', '4': 'data-4.json' };
 // Public d'un événement : une équipe ('1'..'4'), les seniors ('seniors' = équipes 1 et 2) ou tout le club ('club').
@@ -81,6 +83,8 @@ async function initFirebase() {
   F.onSnapshot(F.collection(db, 'events'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.events = o; st.ready.e = true; changed(); }, fail);
   F.onSnapshot(F.collection(db, 'joueurs'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.joueurs = o; st.ready.j = true; changed(); }, fail);
   F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; changed(); }, fail);
+  // Bilans de séance : une erreur ici (règles pas encore mises à jour) ne bloque pas le présentiel
+  F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; changed(true); }, e => console.warn('seances :', e.message));
   U.onAuthStateChanged(auth, u => { st.user = u ? { email: u.email } : null; changed(); });
   const clean = o => JSON.parse(JSON.stringify(o));
   return {
@@ -93,14 +97,16 @@ async function initFirebase() {
     setResp: (occ, pid, v) => F.setDoc(F.doc(db, 'reponses', occ), { r: { [pid]: v } }, { merge: true }),
     clearResp: (occ, pid) => F.updateDoc(F.doc(db, 'reponses', occ), new F.FieldPath('r', pid), F.deleteField()),
     saveJoueur: (id, data) => F.setDoc(F.doc(db, 'joueurs', id), clean(data), { merge: true }),
+    saveSeance: (occ, data) => F.setDoc(F.doc(db, 'seances', occ), clean(data)),
+    deleteSeance: occ => F.deleteDoc(F.doc(db, 'seances', occ)),
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
     logout: () => U.signOut(auth)
   };
 }
 function initDemo() {
   st.mode = 'demo';
-  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} });
-  const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.ready = { e: true, j: true, r: true }; changed(); };
+  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {};
+  const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.seances = JSON.parse(JSON.stringify(db.seances)); st.ready = { e: true, j: true, r: true }; changed(true); };
   const save = () => { ls.set('hbc-pres-demo', db); sync(); };
   st.user = ls.get('hbc-pres-demo-coach') ? { email: 'coach (démo)' } : null;
   sync();
@@ -110,6 +116,8 @@ function initDemo() {
     setResp: async (occ, pid, v) => { (db.reps[occ] = db.reps[occ] || {})[pid] = v; save(); },
     clearResp: async (occ, pid) => { if (db.reps[occ]) delete db.reps[occ][pid]; save(); },
     saveJoueur: async (id, data) => { db.joueurs[id] = { ...(db.joueurs[id] || {}), ...data }; save(); },
+    saveSeance: async (occ, data) => { db.seances[occ] = JSON.parse(JSON.stringify(data)); save(); },
+    deleteSeance: async occ => { delete db.seances[occ]; save(); },
     login: async () => { ls.set('hbc-pres-demo-coach', 1); st.user = { email: 'coach (démo)' }; changed(); },
     logout: async () => { ls.set('hbc-pres-demo-coach', 0); st.user = null; changed(); }
   };
@@ -223,6 +231,27 @@ function card(o, past) {
   </div>`;
 }
 
+/* ---------- Bilan de séance (coach) : présents réels + intensité ---------- */
+function bilanSection(o, people) {
+  if (o.type !== 'entrainement' || o.annule || o.date > today()) return '';
+  const B = st.seances[o.id], R = st.reps[o.id] || {}, coach = isCoach();
+  const presOf = id => (B ? !!(B.pres || {})[id] : !!(R[id] && R[id].s === 'p'));
+  if (!coach) {
+    if (!B) return '';
+    const P = people.filter(j => presOf(j.id));
+    return `<section><h2>Bilan de la séance</h2><div class="card"><p class="read" style="margin:0">${INT[B.int].ico} Intensité <b>${INT[B.int].lab.toLowerCase()}</b> · <b>${P.length}</b> présent${P.length > 1 ? 's' : ''}</p>
+      <p class="note" style="margin:6px 0 0">${P.map(j => esc(playerName(j.nom))).join(', ') || 'Personne'}</p></div></section>`;
+  }
+  const cur = B ? B.int : 2;
+  return `<section><h2>Bilan de la séance <span class="note">(coach)</span></h2><div class="card" id="pbilan" data-occ="${esc(o.id)}">
+    <p class="note" style="margin:0 0 10px">Qui était vraiment là, et à quelle intensité ? Le bilan alimente la fatigue des joueurs (onglet Préparation) en temps réel.${B ? '' : ' Présents pré-cochés d’après les réponses.'}</p>
+    <div class="pint">${[1, 2, 3].map(k => `<button type="button" class="${k === cur ? 'on' : ''}" data-int="${k}" aria-pressed="${k === cur}">${INT[k].ico} ${INT[k].lab}</button>`).join('')}</div>
+    <div class="pbg">${people.map(j => `<button type="button" class="pblr ${presOf(j.id) ? 'on' : ''}" data-bp="${esc(j.id)}" aria-pressed="${presOf(j.id)}"><span class="pblc">${presOf(j.id) ? '✅' : '⬜'}</span><span>${j.num ? `<i>${esc(j.num)}</i>` : ''}${esc(playerName(j.nom))}</span></button>`).join('')}</div>
+    <div class="actions"><button type="button" class="btn court" data-act="bilan">${B ? 'Mettre à jour le bilan' : 'Enregistrer le bilan'}</button>${B ? '<button type="button" class="btn ghost pdanger" data-act="bilan-del">Effacer le bilan</button>' : ''}</div>
+    ${B ? `<p class="note" style="margin:8px 0 0">✅ Bilan enregistré : ${INT[B.int].lab.toLowerCase()}, ${Object.keys(B.pres || {}).length} présents.</p>` : ''}
+  </div></section>`;
+}
+
 /* ---------- Vues ---------- */
 function viewSetup() {
   setHead('Présentiel', 'Pas encore activé', false);
@@ -298,6 +327,7 @@ function viewDetail(id) {
     ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, mine && mine.s, 'lg')}
        <div class="pcomr"><input id="pcom" maxlength="120" placeholder="Commentaire : blessé, en retard…" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ghost" data-act="com" data-occ="${esc(o.id)}">OK</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
+  ${bilanSection(o, people)}
   <section><h2>Réponses</h2><div class="card plists">${grp('p', '✅ Présents')}${grp('i', '❔ Incertains')}${grp('a', '❌ Absents')}${grp('n', '⏳ Sans réponse')}</div></section>
   ${actions}`;
 }
@@ -416,7 +446,9 @@ function render() {
 }
 // Données reçues : on redessine, sauf pendant une saisie (pour ne pas effacer ce qui est tapé)
 let lastUser = null;
-function changed() {
+function changed(seances) {
+  // Nouveaux bilans de séance : la fatigue (onglet Préparation) se met à jour tout de suite
+  if (seances && !inPres()) { try { window.onSeances && window.onSeances(); } catch (e) {} }
   // Connexion / déconnexion du coach : le reste de l'appli se redessine (pronostics des jeunes réservés au coach)
   const u = st.user ? String(st.user.email) : '';
   if (u !== lastUser) {
@@ -426,7 +458,7 @@ function changed() {
   if (!inPres()) return;
   const a = document.activeElement;
   if (a && a.closest && a.closest('#app') && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
-  if (document.querySelector('#pform')) return;
+  if (document.querySelector('#pform') || document.querySelector('#pbilan.dirty')) return;
   render();
 }
 
@@ -451,10 +483,24 @@ document.addEventListener('click', async ev => {
     if (ds.passes != null) { passes = ds.passes === '1'; return viewList(); }
     if (ds.ftype) { formType = ds.ftype; return viewForm(null); }
     if (ds.mask) { await api.saveJoueur(ds.mask, { masque: ds.v === '1' }); return; }
+    // Bilan de séance : choix locaux jusqu'à « Enregistrer » (la carte est marquée « dirty » pour ne pas être redessinée)
+    if (ds.int) { const box = b.closest('#pbilan'); box.classList.add('dirty'); box.querySelectorAll('[data-int]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); return; }
+    if (ds.bp) { const on = !b.classList.contains('on'); b.closest('#pbilan').classList.add('dirty'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.querySelector('.pblc').textContent = on ? '✅' : '⬜'; return; }
     switch (ds.act) {
       case 'demo': ls.set('hbc-pres-demo-on', 1); api = initDemo(); return render();
       case 'plus': horizon += 60; return viewList();
       case 'logout': await api.logout(); return;
+      case 'bilan': {
+        const box = b.closest('#pbilan'), occ = box.dataset.occ, o = occById(occ); if (!o) return;
+        const pres = {}; box.querySelectorAll('.pblr.on').forEach(x => { pres[x.dataset.bp] = 1; });
+        const int = +((box.querySelector('[data-int].on') || {}).dataset || {}).int || 2;
+        await api.saveSeance(occ, { date: o.date, equipe: audOf(o.equipe), int, pres, maj: Date.now() });
+        box.classList.remove('dirty'); toast(`Bilan enregistré : ${Object.keys(pres).length} présent${Object.keys(pres).length > 1 ? 's' : ''}, séance ${INT[int].lab.toLowerCase()}`); render(); return;
+      }
+      case 'bilan-del': {
+        if (!confirm('Effacer le bilan de cette séance ?')) return;
+        await api.deleteSeance(b.closest('#pbilan').dataset.occ); render(); return;
+      }
       case 'com': {
         const occ = ds.occ, cur = (st.reps[occ] || {})[moi()], c = document.getElementById('pcom').value.trim();
         if (!cur) { toast('Choisis d’abord Présent, Incertain ou Absent.'); return; }
@@ -525,7 +571,8 @@ document.addEventListener('submit', async ev => {
 });
 
 /* ---------- Démarrage ---------- */
-window.PRES = { route: render, isCoach: () => isCoach() };
+// Bilans de séance lus par index.html pour la fatigue : [{ date:'AAAA-MM-JJ', equipe, int:1|2|3, pres:{ idJoueur:1 } }]
+window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.entries(st.seances).map(([id, s]) => ({ id, ...s })) };
 (async () => {
   // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
   await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })

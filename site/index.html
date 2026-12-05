@@ -501,6 +501,24 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .cp-add{display:flex;gap:8px;margin-top:12px}
 .cp-add input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .cp-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px} .cp-act .btn{flex:1 1 160px;justify-content:center}
+/* Fatigue et calendrier */
+.ft{font-size:11px;vertical-align:1px}
+.fx-s{margin:0 0 12px;font-size:13px;line-height:1.45} .fx-s a{font-weight:800;color:var(--court)}
+.fx-top{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.fx-top div{background:var(--surface-2);border-radius:12px;padding:8px 4px}
+.fx-top b{display:block;font-family:var(--f-display);font-weight:800;font-size:22px}
+.fx-top span{font-size:11px;color:var(--muted);font-weight:700}
+.fx-list{margin-top:10px}
+.fx-r{display:grid;grid-template-columns:20px minmax(0,1fr) 54px;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.fx-r:last-child{border-bottom:0}
+.fx-n{min-width:0;display:flex;flex-direction:column;gap:2px;font-size:13.5px}
+.fx-n span{font-size:12px;color:var(--muted);font-weight:600}
+.fx-n .fx-w{color:var(--fg);font-weight:700}
+.fx-multi{font-style:normal;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:0 6px;font-size:10.5px;font-weight:800}
+.fx-bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;position:relative}
+.fx-bar::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--muted);opacity:.6}
+.fx-bar i{display:block;height:100%;background:var(--court);border-radius:6px}
+.ft-rouge~.fx-bar i,.fx-r:has(.ft-rouge) .fx-bar i{background:var(--loss)} .fx-r:has(.ft-orange) .fx-bar i{background:#f0a020}
 .pscore b{font-family:var(--f-display);font-size:17px;color:var(--fg)}
 .hist{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;height:150px;align-items:end}
 .hb{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
@@ -564,6 +582,7 @@ function loadTeam(eq){
   return fetch(EQUIPES[eq].file+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
     D=j; PRED=null; CAL=null; _TM=null; selJ=null; for(const k in BT) delete BT[k];
     route();
+    setTimeout(loadClub,300);   // autres équipes du club, pour la fatigue des joueurs
   }).catch(()=>{
     // Équipe ajoutée récemment : son fichier n'existe qu'après la première mise à jour automatique
     $('#ttl').textContent=eqTitre(); $('#subttl').textContent=compCourte(); $('#back').hidden=true;
@@ -1497,6 +1516,106 @@ function seasonAccuracy(){
   const ok=played.filter(m=>favOf(backPred(m.j).match(m))===outOf(m)).length;
   return {ok,n:played.length};
 }
+/* ---------- Fatigue et calendrier par joueur ----------
+   On recense les matchs de chaque joueur dans TOUTES les équipes du club (feuilles de match),
+   puis une charge = somme des matchs récents pondérés par leur ancienneté (demi-vie ~5 jours)
+   et par l'implication du joueur (tirs, exclusions), comparée à un rythme normal d'un match par semaine. */
+let CLUB=null, CLUBP=null;
+function loadClub(){
+  if(CLUBP) return CLUBP;
+  CLUBP=Promise.all(Object.entries(EQUIPES).map(([k,e])=>fetch(e.file+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>[k,j]).catch(()=>[k,null])))
+    .then(a=>{CLUB=Object.fromEntries(a.filter(x=>x[1]));return CLUB}).catch(()=>null);
+  return CLUBP;
+}
+const DAY=864e5;
+function matchDay(dd,m){if(m.date) return new Date(m.date); const J=(dd.journees||[]).find(x=>x.j===m.j); return J?new Date(J.debut+'T15:00:00'):null}
+const EQC={'1':'É1','2':'É2','3':'-15','4':'-13'};
+function clubSets(){const c=CLUB||{}; if(!c[EQ]&&D) c[EQ]=D; return Object.entries(c)}
+function playerApps(nm){
+  const out=[];
+  clubSets().forEach(([k,dd])=>{const fav=dd.equipes.find(t=>t.id===dd.equipeFavorite); if(!fav) return;
+    (fav.historique||[]).forEach(h=>{if(!(h.joueurs&&nm in h.joueurs)) return;
+      const mm=dd.matchs.find(x=>x.j===h.j&&((x.dom===fav.id&&x.ext===h.adv)||(x.ext===fav.id&&x.dom===h.adv))); const d=mm&&matchDay(dd,mm); if(!d) return;
+      const det=(h.detail||{})[nm]||[], gk=(det[2]||0)>=3;
+      const inten=gk?1.1:1+Math.min(.6,.04*((h.joueurs[nm]||0)+(det[1]||0))+.05*(det[3]||0));
+      out.push({eq:k,d,j:h.j,inten,gk,adv:h.adv,dd})})});
+  return out.sort((a,b)=>a.d-b.d);
+}
+/* Séances d'entraînement avec bilan du coach (onglet Présentiel), pour l'équipe affichée */
+const SW={1:.25,2:.45,3:.7};   // poids d'une séance légère / moyenne / intense (un match ≈ 1,2)
+function seancesFor(T){
+  const L=(window.PRES&&PRES.seances)?PRES.seances():[];
+  const aud=a=>a==='seniors'||!a?['1','2']:a==='club'?['1','2','3','4']:[a];
+  return L.filter(s=>s.date&&aud(s.equipe).includes(EQ)).map(s=>({...s,d:new Date(s.date+'T19:30:00')})).filter(s=>s.d<T&&(T-s.d)/DAY<=28).sort((a,b)=>a.d-b.d);
+}
+function fatigueOf(nm,T){
+  const apps=playerApps(nm).filter(a=>a.d<T-3600e3), last=apps[apps.length-1];
+  let load=0; apps.forEach(a=>{const days=(T-a.d)/DAY; if(days<=28) load+=Math.exp(-days/7)*a.inten});
+  // Entraînements : charge du joueur s'il était présent ; la norme du groupe = présence de 70 % à intensité moyenne
+  const S=seancesFor(T), pid=slug(nm); let BASE=0.66;
+  const mineS=S.filter(s=>(s.pres||{})[pid]);
+  S.forEach(s=>{const e=Math.exp(-(T-s.d)/DAY/7); BASE+=e*SW[2]*.7; if((s.pres||{})[pid]) load+=e*(SW[s.int]||SW[2])});
+  const S14=S.filter(s=>(T-s.d)/DAY<=14), m14=S14.filter(s=>(s.pres||{})[pid]).length;
+  const lastS=mineS[mineS.length-1], veille=lastS&&lastS.int===3&&(T-lastS.d)/DAY<=1.2;
+  const ratio=load/BASE, rest=last?Math.floor((T-last.d)/DAY):null;
+  const n14=apps.filter(a=>(T-a.d)/DAY<=14).length, n28=apps.filter(a=>(T-a.d)/DAY<=28).length;
+  // Matchs prévus dans une autre équipe du club autour de ce match (joueur habitué de cette équipe)
+  const around=[];
+  clubSets().forEach(([k,dd])=>{if(k===EQ) return; const fav=dd.equipes.find(t=>t.id===dd.equipeFavorite); if(!fav) return;
+    const H=fav.historique||[], mine=H.filter(h=>h.joueurs&&nm in h.joueurs).length; if(!H.length||mine/H.length<.4) return;
+    dd.matchs.filter(x=>x.sd==null&&(x.dom===fav.id||x.ext===fav.id)).forEach(x=>{const d=matchDay(dd,x); if(d&&Math.abs(d-T)<=2.5*DAY) around.push({eq:k,d,x})})});
+  let st='ok', f=1, why='';
+  if(rest!=null&&rest<=2){st='rouge';f=.87;why=`a joué il y a ${rest} jour${rest>1?'s':''}`}
+  else if(ratio>=1.25){const x=(Math.round(ratio*10)/10).toLocaleString('fr-FR');st=ratio>=1.6?'rouge':'orange';f=ratio>=1.6?.87:.94;
+    why=`charge ${x} fois la normale (${n14} match${n14>1?'s':''}${S14.length?` et ${m14}/${S14.length} séance${S14.length>1?'s':''}`:''} en 14 jours${rest!=null?`, dernier match il y a ${rest} j`:''}${last&&last.inten>=1.4?', très sollicité':''})`}
+  else if(apps.length&&rest!=null&&rest>=21){st='rythme';f=.95;why=`pas joué depuis ${rest} jours`}
+  else if(!apps.length){st='rythme';f=.95;why='aucun match cette saison'}
+  if(around.length&&st==='ok'){st='orange';f=.96;why=`joue aussi en ${EQC[around[0].eq]} le même week-end`}
+  if(veille&&(st==='ok'||st==='rythme')){st='orange';f=.94;why='séance intense la veille du match'}
+  // Absent de toutes les séances récentes et pas de match depuis 10 jours : manque de rythme (ou blessure ?)
+  if(st==='ok'&&S14.length>=2&&!m14&&(rest==null||rest>=10)){st='rythme';f=.95;why=`absent des ${S14.length} dernières séances`}
+  return {nm,apps,last,rest,load,ratio,n14,n28,st,f,why,around,seances:{n:S.length,n14:S14.length,m14,mine:mineS.length,last:lastS}};
+}
+const FAT={ok:['🟢','En forme'],orange:['🟠','Charge élevée'],rouge:['🔴','Fatigue'],rythme:['⚪','Manque de rythme']};
+const fatChip=F=>`<span class="ft ft-${F.st}" title="${esc(FAT[F.st][1]+(F.why?' : '+F.why:''))}">${FAT[F.st][0]}</span>`;
+function nextT(m){return matchDay(D,m)||new Date()}
+/* Redessine les blocs Fatigue et Ma compo (cases cochées conservées), sans bouger la page */
+function refreshFatigue(m){
+  const fs=document.getElementById('fatigue'), cs=document.getElementById('compo'); if(!fs||!cs||!m) return;
+  const sel=[...cs.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);
+  fs.outerHTML=fatigueSection(m);
+  const tmp=document.createElement('div'); tmp.innerHTML=compoSection(m); const ns=tmp.firstElementChild; cs.replaceWith(ns);
+  ns.querySelectorAll('input[type=checkbox]').forEach(i=>{i.checked=sel.includes(i.value)}); bindCompo(m);
+}
+// Nouveau bilan de séance reçu de Firebase (présentiel.js) : mise à jour en direct
+window.onSeances=()=>{if(location.hash!=='#preparation'||!D) return; const me=team(D.equipeFavorite); me&&me.prochain&&refreshFatigue(me.prochain)};
+function fatigueSection(m){
+  const C=compoModel(); if(!C.L.length) return '';
+  const T=nextT(m), me=D.equipeFavorite, adv=m.dom===me?m.ext:m.dom;
+  const rows=C.L.filter(p=>p.mj>=2||p.avg>=1).map(p=>({p,F:fatigueOf(p.nom,T)}));
+  const rank={rouge:0,orange:1,rythme:2,ok:3}; rows.sort((a,b)=>rank[a.F.st]-rank[b.F.st]||b.F.ratio-a.F.ratio);
+  const fmtD=d=>d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'numeric'});
+  // Repos des deux équipes avant ce match
+  const lastOf=id=>{const ms=D.matchs.filter(x=>x.sd!=null&&(x.dom===id||x.ext===id)).map(x=>matchDay(D,x)).filter(d=>d&&d<T).sort((a,b)=>b-a);return ms[0]};
+  const rs=id=>{const d=lastOf(id);return d?Math.round((T-d)/DAY):null};
+  const rMe=rs(me), rAdv=rs(adv);
+  const cnt=k=>rows.filter(r=>r.F.st===k).length, S=seancesFor(T);
+  const coach=window.PRES&&PRES.isCoach&&PRES.isCoach();
+  return `<section id="fatigue"><h2>Fatigue et calendrier</h2><div class="card">
+    <p class="fx-s">${S.length?`🏋️ <b>${S.length}</b> séance${S.length>1?'s':''} avec bilan ces 4 dernières semaines (${S.map(s=>['','🟢','🟠','🔴'][s.int]).join('')}). Mise à jour en direct.`
+      :`🏋️ Aucun bilan de séance pour l'instant : seuls les matchs comptent.`} ${coach?'<a href="#presentiel">Remplir un bilan ›</a>':'<span class="note">Le coach remplit le bilan dans Présentiel, sur la page de chaque entraînement.</span>'}</p>
+    <div class="fx-top"><div><b>${cnt('rouge')}</b><span>🔴 fatigués</span></div><div><b>${cnt('orange')}</b><span>🟠 charge élevée</span></div><div><b>${cnt('rythme')}</b><span>⚪ manque de rythme</span></div><div><b>${cnt('ok')}</b><span>🟢 en forme</span></div></div>
+    ${rMe!=null&&rAdv!=null?`<p class="note" style="margin:10px 0 0">Repos avant le match : <b>${rMe} jours</b> pour ${esc(shortName(team(me).nom))}, <b>${rAdv} jours</b> pour ${esc(shortName(team(adv).nom))}.</p>`:''}
+    <div class="fx-list">${rows.map(({p,F})=>`<div class="fx-r">${fatChip(F)}<div class="fx-n"><b>${esc(playerName(p.nom))}</b>
+        <span>${F.last?`dernier match ${fmtD(F.last.d)} en ${EQC[F.last.eq]} (${F.rest} j)`:'pas encore joué'} · ${F.n28} match${F.n28>1?'s':''} en 4 semaines${[...new Set(F.apps.filter(a=>(T-a.d)/DAY<=28).map(a=>a.eq))].length>1?' <i class="fx-multi">plusieurs équipes</i>':''}</span>
+        ${F.seances.n?`<span>Entraînements : <b>${F.seances.m14}/${F.seances.n14}</b> sur 14 jours${F.seances.last?` · dernier ${fmtD(F.seances.last.d)} ${['','🟢','🟠','🔴'][F.seances.last.int]||''}`:''}</span>`:''}
+        ${F.why&&F.st!=='ok'?`<span class="fx-w">${esc(FAT[F.st][1])} : ${esc(F.why)}</span>`:''}
+        ${F.around.length?`<span class="fx-w">📅 ${F.around.map(a=>`${EQC[a.eq]} joue ${fmtD(a.d)}`).join(', ')}</span>`:''}</div>
+        <div class="fx-bar" title="Charge : ${Math.round(100*F.ratio)} % d'un rythme normal"><i style="width:${Math.min(100,F.ratio/2*100)}%"></i></div></div>`).join('')}</div>
+    <p class="note" style="margin:10px 0 0">Charge = matchs joués dans toutes les équipes du club et entraînements suivis (bilans du coach : séance légère, moyenne ou intense) sur 4 semaines, les plus récents comptant le plus. Un match pèse comme 2 à 5 séances selon l'intensité. La barre vaut 50 % pour un rythme normal du groupe. ${CLUB?'':'Chargement des autres équipes du club…'} Les matchs hors club ne sont pas connus. Dans « Ma compo », un joueur fatigué compte un peu moins (−6 à −13 % de ses buts habituels).</p>
+  </div></section>`;
+}
+
 /* ---------- Ma compo : le pronostic du prochain match recalculé selon les joueurs choisis ---------- */
 const compoKey=m=>`hbc-compo-${EQ}-${m.id}`;
 function compoSaved(m){try{const v=JSON.parse(localStorage.getItem(compoKey(m))||'null');return Array.isArray(v)&&v.length?v:null}catch(e){return null}}
@@ -1520,8 +1639,10 @@ function compoProbs(m,sel){
   const P=buildPred(), C=compoModel(), meId=D.equipeFavorite, s=m.dom===meId?'h':'a', o=s==='h'?'a':'h';
   const ps={h:P.parts(m,'h'),a:P.parts(m,'a')}, by=nm=>C.L.find(p=>p.nom===nm);
   const chosen=sel.map(nm=>by(nm)||{nom:nm,gk:false,avg:1,mj:0,nouveau:true});
-  const field=chosen.filter(p=>!p.gk), gks=chosen.filter(p=>p.gk).sort((a,b)=>(b.main-a.main)||(b.sv-a.sv));
-  const cSel=field.reduce((x,p)=>x+p.avg,0);
+  const T=nextT(m); chosen.forEach(p=>{p.F=p.nouveau?{f:1,st:'ok'}:fatigueOf(p.nom,T)});
+  const field=chosen.filter(p=>!p.gk), gks=chosen.filter(p=>p.gk).map(p=>({...p,sv:p.sv-(1-p.F.f)*.15})).sort((a,b)=>(b.main-a.main)||(b.sv-a.sv));
+  const cSel=field.reduce((x,p)=>x+p.avg*p.F.f,0), fatLoss=0.5*field.reduce((x,p)=>x+p.avg*(1-p.F.f),0);
+  const tired=chosen.filter(p=>p.F.st!=='ok');
   let att=0.5*(cSel-C.typC); att=Math.max(-6,Math.min(3,att));
   let fat=0; if(field.length<9) fat=0.6*(9-field.length);
   let gk=0, svEff=null; if(gks.length){svEff=gks.length>1?.75*gks[0].sv+.25*gks[1].sv:gks[0].sv; gk=-(svEff-C.svTeam)*C.faced*0.5; gk=Math.max(-2.5,Math.min(2.5,gk))} else gk=5;
@@ -1529,13 +1650,13 @@ function compoProbs(m,sel){
   const tot=p=>p.base+p.terrain+p.att+p.def+p.forme+p.joueurs+p.absences+p.gardiens+p.classement;
   const e={[s]:tot(mine),[o]:tot(opp)};
   const missing=C.L.filter(p=>!p.gk&&p.mj>=Math.max(3,Math.ceil(team(meId).historique.length/2))&&!sel.includes(p.nom)).sort((a,b)=>b.avg-a.avg);
-  return {p:probsFrom(e.h,e.a,P.sigma),base:P.match(m),s,o,att,fat,gk,svEff,cSel,C,field,gks,missing,chosen};
+  return {p:probsFrom(e.h,e.a,P.sigma),base:P.match(m),s,o,att,fat,gk,svEff,cSel,C,field,gks,missing,chosen,fatLoss,tired};
 }
 function compoSection(m){
   const C=compoModel(); if(!C.L.length) return '';
   const saved=compoSaved(m), sel=new Set(saved||C.last), me=D.equipeFavorite, home=m.dom===me;
-  const fr=v=>r1(v).toLocaleString('fr-FR');
-  const row=p=>`<label class="cp-r"><input type="checkbox" value="${esc(p.nom)}" ${sel.has(p.nom)?'checked':''}><span class="cp-n">${p.num?`<i>${esc(p.num)}</i>`:'<i>–</i>'}${esc(playerName(p.nom))}</span>
+  const fr=v=>r1(v).toLocaleString('fr-FR'), T=nextT(m);
+  const row=p=>`<label class="cp-r"><input type="checkbox" value="${esc(p.nom)}" ${sel.has(p.nom)?'checked':''}><span class="cp-n">${p.num?`<i>${esc(p.num)}</i>`:'<i>–</i>'}${p.mj?fatChip(fatigueOf(p.nom,T))+' ':''}${esc(playerName(p.nom))}</span>
     <span class="cp-s">${p.gk?`🧤 ${Math.round(100*p.sv)} %${p.main?` · ${p.main} tit.`:''}`:`${fr(p.avg)} b/m`} · ${p.mj} m.</span></label>`;
   return `<section id="compo"><h2>Ma compo</h2><div class="card cp">
     <p class="note" style="margin:0 0 10px">Coche les joueurs de ta feuille de match : le pronostic se recalcule tout de suite. Valide pour l'appliquer partout dans l'appli (sur ce téléphone).</p>
@@ -1561,6 +1682,7 @@ function compoLive(m){
     <ul class="cp-why">
       <li><span>Attaque : ${R.field.length} joueurs de champ, ${fr(R.cSel)} buts/match cumulés (habituellement ${fr(R.C.typC)})</span><b class="${R.att-R.fat>=0?'pos':'neg'}">${sg(R.att-R.fat)} but</b></li>
       <li><span>${R.gks.length?`Gardien : ${esc(playerName(R.gks[0].nom))}${R.gks[1]?` + ${esc(playerName(R.gks[1].nom))}`:''} (${Math.round(100*R.svEff)} % d'arrêts, moyenne équipe ${Math.round(100*R.C.svTeam)} %)`:'Pas de gardien'}</span><b class="${r1(R.gk)===0?'':R.gk<0?'pos':'neg'}">${sg(-R.gk)} but</b></li>
+      ${R.tired.length?`<li><span>Fatigue : ${R.tired.map(p=>`${FAT[p.F.st][0]} ${esc(playerName(p.nom))}`).join(', ')}</span><b class="neg">${R.fatLoss>=0.05?'-'+fr(R.fatLoss):'0'} but</b></li>`:''}
       ${R.missing.length?`<li><span>Habituels absents : ${R.missing.slice(0,5).map(p=>`${esc(playerName(p.nom))} (${fr(p.avg)})`).join(', ')}</span></li>`:''}
     </ul>
     ${warn.length?`<p class="cp-warn">⚠️ ${warn.join(' ')}</p>`:''}
@@ -1875,13 +1997,16 @@ function viewDuel(advId,asTab){
   ${next?`<section><h2>Le rendez-vous</h2><div class="card">${practical(next)}</div></section>`:''}
   ${next&&canPred()?`<section><h2>Pronostic</h2><div class="card">${probBar(next,me.id)}</div></section>
   ${isNext?compoSection(next):''}
+  ${isNext?fatigueSection(next):''}
   <section><h2>Pourquoi ce pronostic ?</h2>${whyPred(next,me.id)}</section>`:''}
   <section><h2>Points clés</h2>${keyPoints(adv,next)}</section>
   <section><h2>Match aller</h2>${played.length?played.map((m,i)=>matchCard(m,me.id,i===0?'Match aller':'Match retour')).join('<div style="height:12px"></div>'):`<div class="card"><p class="empty">${next?`Pas encore de confrontation cette saison : le match de la J${next.j} est le match aller.`:'Aucune confrontation.'}</p></div>`}</section>
   <section><h2>Face-à-face</h2>${faceTable(me,adv)}</section>
   <section><h2>Joueurs à surveiller</h2>${watchList(adv)}
     <a class="btn wide ghost" href="#equipe-${adv.id}">Voir la fiche complète de ${esc(teamName(adv.nom))}</a></section>`;
-  if(next&&isNext&&canPred()) bindCompo(next);
+  if(next&&isNext&&canPred()){ bindCompo(next);
+    // Les autres équipes du club arrivent après coup : on rafraîchit fatigue et compo sans bouger la page
+    if(!CLUB) loadClub().then(()=>refreshFatigue(next)); }
   window.scrollTo(0,0);
 }
 
