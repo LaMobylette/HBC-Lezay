@@ -117,5 +117,26 @@ div.pmrow{cursor:default}
 .pblr i{font-style:normal;color:var(--muted);margin-right:4px}
 .pbln{margin-left:auto;flex:none;font-size:11px;font-weight:800;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:1px 6px}
 .pblr.on{color:var(--fg);border-color:var(--win);background:var(--surface-2)}
+/* Blessures (coach) */
+.blist{display:flex;flex-direction:column;gap:10px}
+.blc{background:var(--surface);border-radius:16px;box-shadow:var(--shadow);border-left:5px solid #2a4bb5;padding:12px 14px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;font-weight:700}
+.blc.late{border-left-color:var(--loss)}
+.blh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.blh b{font-size:15.5px;font-weight:800}
+.blc .pacts{margin-top:6px}
+.blbar{display:block;height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin:2px 0}
+.blbar i{display:block;height:100%;background:#2a4bb5;border-radius:999px}
+.blw{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.blsv{display:flex;flex-direction:column;margin:4px 0 8px}
+.pcode{background:var(--surface-2);border-radius:10px;padding:10px 12px;font-size:12.5px;overflow-x:auto;margin:6px 0 0}
+.blf{display:flex;flex-direction:column;gap:6px}
+.blf-r{display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:8px;align-items:center}
+.blf-n{font-size:12px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.blf-t{position:relative;height:16px;background:var(--surface-2);border-radius:6px}
+.blf-m .blf-t{background:none;height:14px}
+.blf-m i{position:absolute;top:0;font-style:normal;font-size:10px;font-weight:800;color:var(--muted);transform:translateX(2px)}
+.blf-s{position:absolute;top:2px;bottom:2px;border-radius:4px;background:var(--muted);opacity:.55}
+.blf-s.on{background:var(--loss);opacity:1}
+.blf-today{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--fg);border-radius:2px}
 :root[data-theme="dark"] .pmeg,:root[data-theme="dark"] .pfoot a,:root[data-theme="dark"] .pmrow.on{color:var(--accent)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pmeg,:root:not([data-theme="light"]) .pfoot a,:root:not([data-theme="light"]) .pmrow.on{color:var(--accent)} }

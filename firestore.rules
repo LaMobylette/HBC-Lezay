@@ -22,6 +22,10 @@ service cloud.firestore {
       allow read: if true;
       allow write: if estCoach();
     }
+    // Blessures (données de santé) : seul le coach lit et écrit
+    match /blessures/{id} {
+      allow read, write: if estCoach();
+    }
     // Réponses des joueurs : un document par séance, contenant seulement la liste des réponses
     match /reponses/{id} {
       allow read: if true;

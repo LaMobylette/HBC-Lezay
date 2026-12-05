@@ -16,7 +16,7 @@ const JOURS = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];          // ind
 const ORDRE_JOURS = [1, 2, 3, 4, 5, 6, 0];
 const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '❔' }, a: { lab: 'Absent', ico: '❌' } };
 
-const st = { events: {}, joueurs: {}, reps: {}, seances: {}, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
 // Bilan d'une séance d'entraînement (rempli par le coach) : présents réels et intensité, pour la fatigue des joueurs
 const INT = { 1: { lab: 'Légère', ico: '🟢' }, 2: { lab: 'Moyenne', ico: '🟠' }, 3: { lab: 'Intense', ico: '🔴' } };
 let api = null, filtre = 'tous', feq = 'auto', passes = false, horizon = 60, formType = 'entrainement', lastHash = '';
@@ -94,7 +94,16 @@ async function initFirebase() {
   F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; changed(); }, fail);
   // Bilans de séance : une erreur ici (règles pas encore mises à jour) ne bloque pas le présentiel
   F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; changed(true); }, e => console.warn('seances :', e.message));
-  U.onAuthStateChanged(auth, u => { st.user = u ? { email: u.email } : null; changed(); });
+  // Blessures : lisibles par le coach seulement (données de santé) → on ne s'abonne qu'une fois connecté
+  let unBl = null;
+  U.onAuthStateChanged(auth, u => {
+    st.user = u ? { email: u.email } : null;
+    if (unBl) { unBl(); unBl = null; }
+    st.blessures = {}; st.blErr = null;
+    if (u) unBl = F.onSnapshot(F.collection(db, 'blessures'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.blessures = o; st.blErr = null; blChanged(); },
+      e => { st.blErr = e.code || e.message; blChanged(); });
+    changed();
+  });
   const clean = o => JSON.parse(JSON.stringify(o));
   return {
     saveEvent: async (id, data) => {
@@ -115,14 +124,21 @@ async function initFirebase() {
       await F.updateDoc(F.doc(db, 'events', eid), new F.FieldPath('bilans', d), F.deleteField());
       if (st.seances[occ]) await F.deleteDoc(F.doc(db, 'seances', occ)).catch(() => {});
     },
+    saveBlessure: async (id, data) => {
+      data = clean(data); delete data.id;
+      if (id) { await F.setDoc(F.doc(db, 'blessures', id), data); return id; }
+      return (await F.addDoc(F.collection(db, 'blessures'), data)).id;
+    },
+    deleteBlessure: id => F.deleteDoc(F.doc(db, 'blessures', id)),
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
     logout: () => U.signOut(auth)
   };
 }
 function initDemo() {
   st.mode = 'demo';
-  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {};
-  const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.seances = JSON.parse(JSON.stringify(db.seances)); st.ready = { e: true, j: true, r: true }; changed(true); };
+  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {}; db.blessures = db.blessures || {};
+  const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.seances = JSON.parse(JSON.stringify(db.seances));
+    st.blessures = st.user ? JSON.parse(JSON.stringify(db.blessures)) : {}; st.ready = { e: true, j: true, r: true }; changed(true); blChanged(); };
   const save = () => { ls.set('hbc-pres-demo', db); sync(); };
   st.user = ls.get('hbc-pres-demo-coach') ? { email: 'coach (démo)' } : null;
   sync();
@@ -135,8 +151,10 @@ function initDemo() {
     saveJoueur: async (id, data) => { db.joueurs[id] = { ...(db.joueurs[id] || {}), ...data }; save(); },
     saveSeance: async (occ, data) => { db.seances[occ] = JSON.parse(JSON.stringify(data)); save(); },
     deleteSeance: async occ => { delete db.seances[occ]; save(); },
-    login: async () => { ls.set('hbc-pres-demo-coach', 1); st.user = { email: 'coach (démo)' }; changed(); },
-    logout: async () => { ls.set('hbc-pres-demo-coach', 0); st.user = null; changed(); }
+    saveBlessure: async (id, data) => { id = id || 'b' + Date.now().toString(36); db.blessures[id] = { ...JSON.parse(JSON.stringify(data)), id }; save(); return id; },
+    deleteBlessure: async id => { delete db.blessures[id]; save(); },
+    login: async () => { ls.set('hbc-pres-demo-coach', 1); st.user = { email: 'coach (démo)' }; sync(); changed(); },
+    logout: async () => { ls.set('hbc-pres-demo-coach', 0); st.user = null; sync(); changed(); }
   };
 }
 
@@ -327,7 +345,7 @@ function viewList() {
     <div class="pchips">${chip('tous', 'Tout')}${chip('entrainement', 'Entraînements')}${chip('match', 'Matchs')}${chip('evenement', 'Événements')}</div>
     <div class="pseg"><button type="button" class="${passes ? '' : 'on'}" data-passes="0">À venir</button><button type="button" class="${passes ? 'on' : ''}" data-passes="1">Passés</button></div>
   </section>
-  ${coach ? `<section class="pcoach"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a></section>` : ''}
+  ${coach ? `<section class="pcoach"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures${blGrp().filter(b => b.enCours).length ? ` (${blGrp().filter(b => b.enCours).length})` : ''}</a></section>` : ''}
   ${months.length ? months.map(g => `<section><h3 class="pmonth">${new Date(g.k + '-15T12:00:00Z').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h3>
     <div class="plist">${g.l.map(o => card(o, passes)).join('')}</div></section>`).join('')
     : `<div class="card"><p class="empty">${passes ? 'Aucun événement passé.' : `Rien de prévu dans les ${horizon} prochains jours.`}${coach && !passes ? ' Crée un entraînement récurrent avec « Nouvel événement ».' : ''}</p></div>`}
@@ -393,7 +411,7 @@ function viewCoach() {
   if (st.user) {
     $('#app').innerHTML = `<section><div class="card"><p class="read" style="margin:0">Connecté avec <b>${esc(st.user.email)}</b>.</p>
       <p class="note">Tu peux créer, modifier et supprimer des événements, gérer la liste des joueurs et répondre à la place d'un joueur.</p>
-      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>`;
+      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>`;
     return;
   }
   $('#app').innerHTML = `<section><form class="card pform" id="plogin">
@@ -473,6 +491,90 @@ function viewStats() {
       <p class="note" style="margin:10px 0 0">Présences sur les événements passés et non annulés. Une absence de réponse compte comme une absence.</p></div></section>`;
 }
 
+/* ---------- Blessures (coach seulement) ----------
+   Une blessure : { pid, nom, equipe (présentiel), nature, debut, retour (prévu), fin (retour effectif, vide = toujours blessé),
+   notes, suivi: [{ d, txt }] }. Les dates sont au format AAAA-MM-JJ. */
+const NATURES = ['Entorse cheville', 'Entorse genou', 'Ligaments croisés', 'Ménisque', 'Déchirure ischio-jambiers', 'Élongation', 'Contracture', 'Tendinite',
+  'Épaule (luxation)', 'Doigt / main', 'Poignet', 'Dos / lombaires', 'Commotion', 'Fracture', 'Pubalgie', 'Maladie'];
+const dJ = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5);
+const fmtC = d => new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const saison = () => { const t = today(), y = +t.slice(0, 4), m = +t.slice(5, 7), a = m >= 7 ? y : y - 1; return [`${a}-07-01`, `${a + 1}-06-30`]; };
+const jours = n => `${n} jour${n > 1 ? 's' : ''}`;
+function blAll() { return Object.values(st.blessures).map(b => ({ ...b, enCours: !b.fin })); }
+function blGrp() { return blAll().filter(b => !b.equipe || b.equipe === grpKey()); }
+function blRetour(b) {
+  const t = today();
+  if (b.fin) return `De retour le ${fmtC(b.fin)} · absent ${jours(dJ(b.debut, b.fin))}${b.retour ? ` (prévu : ${jours(Math.max(0, dJ(b.debut, b.retour)))})` : ''}`;
+  if (!b.retour) return 'Date de retour inconnue';
+  const r = dJ(t, b.retour);
+  return r > 0 ? `Retour prévu le <b>${fmtC(b.retour)}</b> · dans ${jours(r)}` : r === 0 ? 'Retour prévu <b>aujourd’hui</b>' : `⚠️ Retour prévu le ${fmtC(b.retour)}, dépassé de ${jours(-r)}`;
+}
+function blRulesHelp() {
+  return `<div class="card"><p class="read" style="margin:0">🔒 Firebase refuse la lecture des blessures : il manque la règle dans la console.</p>
+    <p class="note">Console Firebase › Firestore Database › <b>Règles</b> : colle ce bloc à côté des autres, puis <b>Publier</b>. Les blessures restent visibles par toi seul.</p>
+    <pre class="pcode">match /blessures/{id} {
+  allow read, write: if estCoach();
+}</pre></div>`;
+}
+function viewBlessures() {
+  if (!isCoach()) { location.hash = 'presence-coach'; return; }
+  setHead('Blessures', grp().nom, true);
+  if (st.blErr) { $('#app').innerHTML = `<section>${blRulesHelp()}</section>`; return; }
+  const t = today(), [s0, s1] = saison(), L = blGrp(), cur = L.filter(b => b.enCours).sort((a, b) => (a.retour || '9').localeCompare(b.retour || '9'));
+  const sais = L.filter(b => b.debut >= s0 || !b.fin || b.fin >= s0);
+  const past = sais.filter(b => !b.enCours).sort((a, b) => b.debut.localeCompare(a.debut));
+  const joursSais = sais.reduce((n, b) => n + Math.max(0, dJ(b.debut < s0 ? s0 : b.debut, b.fin || t)), 0);
+  const prog = b => { if (!b.retour) return ''; const tot = Math.max(1, dJ(b.debut, b.retour)), done = Math.min(tot, Math.max(0, dJ(b.debut, t)));
+    return `<span class="blbar" title="${Math.round(done / tot * 100)} % de l'indisponibilité prévue"><i style="width:${Math.round(done / tot * 100)}%"></i></span>`; };
+  const last = b => { const s = (b.suivi || []).slice().sort((x, y) => y.d.localeCompare(x.d))[0]; return s ? `<span class="note">📝 ${fmtC(s.d)} : ${esc(s.txt)}</span>` : ''; };
+  const curCard = b => `<div class="blc ${b.retour && b.retour < t ? 'late' : ''}">
+      <div class="blh"><b>${esc(playerName(b.nom))}</b><span class="note">${esc(b.nature)}</span></div>
+      <span class="note">Depuis le ${fmtC(b.debut)} (${jours(Math.max(0, dJ(b.debut, t)))})</span>
+      <span>${blRetour(b)}</span>${prog(b)}${last(b)}
+      <div class="pacts"><a class="btn ghost psm" href="#presence-blessure-${esc(b.id)}">Mettre à jour</a><button type="button" class="btn court psm" data-act="bl-fin" data-id="${esc(b.id)}">✅ De retour aujourd’hui</button></div></div>`;
+  // Frise de la saison : une ligne par joueur blessé, un segment par blessure
+  const W = dJ(s0, s1), pos = d => Math.min(100, Math.max(0, dJ(s0, d) / W * 100));
+  const byP = {}; sais.forEach(b => (byP[b.pid] || (byP[b.pid] = { nom: b.nom, L: [] })).L.push(b));
+  const months = Array.from({ length: 12 }, (_, i) => `${(i < 6 ? s0 : s1).slice(0, 4)}-${String(((6 + i) % 12) + 1).padStart(2, '0')}-01`);
+  const frise = Object.values(byP).sort((a, b) => b.L.reduce((n, x) => n + dJ(x.debut, x.fin || t), 0) - a.L.reduce((n, x) => n + dJ(x.debut, x.fin || t), 0)).map(p => `<div class="blf-r"><span class="blf-n">${esc(playerName(p.nom))}</span><span class="blf-t">${p.L.map(b => {
+      const a = pos(b.debut), z = pos(b.fin || (b.retour && b.retour > t ? b.retour : t)), w = Math.max(1.2, z - a);
+      return `<a href="#presence-blessure-${esc(b.id)}" class="blf-s ${b.enCours ? 'on' : ''}" style="left:${a}%;width:${w}%" title="${esc(b.nature)} · ${fmtC(b.debut)} → ${b.fin ? fmtC(b.fin) : b.retour ? 'prévu ' + fmtC(b.retour) : 'en cours'}"></a>`; }).join('')}<i class="blf-today" style="left:${pos(t)}%"></i></span></div>`).join('');
+  $('#app').innerHTML = `
+  <section class="pcoach"><a class="btn court" href="#presence-blessure-new">＋ Déclarer une blessure</a></section>
+  <section><div class="sc">
+    ${kpi('Blessés en ce moment', cur.length, cur.length ? `retour le plus proche : ${cur[0].retour ? fmtC(cur[0].retour) : 'inconnu'}` : 'personne 🎉')}
+    ${kpi('Blessures cette saison', sais.length, `${jours(joursSais)} d’indisponibilité cumulée`)}
+  </div></section>
+  <section><h2>En cours</h2>${cur.length ? `<div class="blist">${cur.map(curCard).join('')}</div>` : '<div class="card"><p class="empty" style="margin:0">Aucun joueur blessé.</p></div>'}</section>
+  ${sais.length ? `<section><h2>La saison</h2><div class="card blf nb-skip"><div class="blf-r blf-m"><span class="blf-n"></span><span class="blf-t">${months.map((m, i) => `<i style="left:${pos(m)}%">${['J', 'A', 'S', 'O', 'N', 'D', 'J', 'F', 'M', 'A', 'M', 'J'][i]}</i>`).join('')}</span></div>${frise}
+    <p class="note" style="margin:8px 0 0">De juillet à juin. En rouge : blessure en cours (jusqu’au retour prévu), en gris : terminée. Le trait marque aujourd’hui. Touchez un segment pour l’ouvrir.</p></div></section>` : ''}
+  ${past.length ? `<section><h2>Historique</h2><div class="card plist2">${past.map(b => `<a class="pmrow" href="#presence-blessure-${esc(b.id)}"><span><b>${esc(playerName(b.nom))}</b> · ${esc(b.nature)}<br><span class="note">${fmtC(b.debut)} → ${fmtC(b.fin)} · ${blRetour(b).replace(/^De retour le [^·]+· /, '')}</span></span><span class="pmeg">Modifier ›</span></a>`).join('')}</div></section>` : ''}
+  <p class="note">🔒 Visible par toi seul. Les blessés sont signalés par 🩹 à côté de leur nom dans toute l’appli quand tu es connecté.</p>`;
+}
+function viewBlessureForm(id) {
+  if (!isCoach()) { location.hash = 'presence-coach'; return; }
+  const b = id ? st.blessures[id] : null;
+  if (id && !b) { setHead('Blessure', '', true); $('#app').innerHTML = st.blErr ? `<section>${blRulesHelp()}</section>` : '<div class="card"><p class="empty">Blessure introuvable.</p><a class="btn ghost" href="#presence-blessures">Retour</a></div>'; return; }
+  setHead(b ? 'Modifier la blessure' : 'Déclarer une blessure', b ? playerName(b.nom) : grp().nom, true);
+  const R = roster().slice().sort((x, y) => playerName(x.nom).localeCompare(playerName(y.nom), 'fr'));
+  if (b && !R.some(j => j.id === b.pid)) R.unshift({ id: b.pid, nom: b.nom });
+  const v = k => esc((b && b[k]) || ''), suivi = ((b && b.suivi) || []).map((s, i) => ({ ...s, i })).sort((x, y) => y.d.localeCompare(x.d));
+  $('#app').innerHTML = `<section><form class="card pform" id="pbform" data-id="${esc(id || '')}">
+    <label>Joueur<select class="pinput" name="pid" required><option value="">Choisir…</option>${R.map(j => `<option value="${esc(j.id)}" ${b && b.pid === j.id ? 'selected' : ''}>${esc(playerName(j.nom))}</option>`).join('')}</select></label>
+    <label>Blessure<input class="pinput" name="nature" list="blnat" value="${v('nature')}" placeholder="ex. Entorse cheville droite" maxlength="80" required></label>
+    <datalist id="blnat">${NATURES.map(n => `<option value="${esc(n)}">`).join('')}</datalist>
+    <div class="p2"><label>Blessé le<input class="pinput" type="date" name="debut" value="${(b && b.debut) || today()}" required></label><label>Retour prévu<input class="pinput" type="date" name="retour" value="${v('retour')}"></label></div>
+    <div class="blw"><span class="note">Indisponible environ :</span>${[1, 2, 3, 4, 6, 8, 12].map(n => `<button type="button" class="pchip eq" data-blw="${n}">${n} sem.</button>`).join('')}</div>
+    ${b ? `<label>Retour effectif <span class="note">(laisser vide s’il est toujours blessé)</span><input class="pinput" type="date" name="fin" value="${v('fin')}"></label>` : ''}
+    <label>Notes <span class="note">(facultatif : soins, kiné, examens…)</span><textarea class="pinput" name="notes" rows="2" maxlength="500">${v('notes')}</textarea></label>
+    ${b ? `<div><div class="pgh">Évolution</div>
+      ${suivi.length ? `<div class="blsv">${suivi.map(s => `<div class="prow2"><span><b>${fmtC(s.d)}</b> · ${esc(s.txt)}</span><button type="button" class="btn ghost psm pdanger" data-act="bl-suivi-del" data-i="${s.i}" aria-label="Supprimer ce point">✕</button></div>`).join('')}</div>` : '<p class="note" style="margin:4px 0 8px">Aucun point d’évolution pour l’instant.</p>'}
+      <div class="p2"><label style="flex:1">Date<input class="pinput" type="date" name="sd" value="${today()}"></label><label style="flex:2">Nouveau point<input class="pinput" name="stxt" placeholder="ex. reprise course, plus de douleur" maxlength="160"></label></div></div>` : ''}
+    <button class="btn court wide" type="submit">${b ? 'Enregistrer' : 'Déclarer la blessure'}</button>
+    ${b ? '<button type="button" class="btn ghost wide pdanger" data-act="bl-del">Supprimer cette blessure</button>' : ''}
+    <a class="btn ghost wide" href="#presence-blessures">Annuler</a></form></section>`;
+}
+
 /* ---------- Routeur et rafraîchissement ---------- */
 function render() {
   const h = location.hash;
@@ -487,10 +589,18 @@ function render() {
   if (h === '#presence-coach') return viewCoach();
   if (h === '#presence-stats') return viewStats();
   if (h === '#presence-joueurs') return viewJoueurs();
+  if (h === '#presence-blessures') return viewBlessures();
+  if (h === '#presence-blessure-new') return viewBlessureForm(null);
+  if ((m = h.match(/^#presence-blessure-(.+)$/))) return viewBlessureForm(decodeURIComponent(m[1]));
   if (h === '#presence-nouveau') return viewForm(null);
   if ((m = h.match(/^#presence-edit-(.+)$/))) return viewForm(decodeURIComponent(m[1]));
   if ((m = h.match(/^#presence-exc-(.+)$/))) return viewExc(decodeURIComponent(m[1]));
   if ((m = h.match(/^#presence-(.+)$/))) return viewDetail(decodeURIComponent(m[1]));
+}
+// Blessures reçues : pastilles 🩹 à jour partout, et la page Blessures se redessine
+function blChanged() {
+  try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {}
+  if (inPres()) changed();
 }
 // Données reçues : on redessine, sauf pendant une saisie (pour ne pas effacer ce qui est tapé)
 let lastUser = null;
@@ -506,7 +616,7 @@ function changed(seances) {
   if (!inPres()) return;
   const a = document.activeElement;
   if (a && a.closest && a.closest('#app') && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
-  if (document.querySelector('#pform') || document.querySelector('#pbilan.dirty')) return;
+  if (document.querySelector('#pform') || document.querySelector('#pbform') || document.querySelector('#pbilan.dirty')) return;
   render();
 }
 
@@ -531,6 +641,8 @@ document.addEventListener('click', async ev => {
     if (ds.passes != null) { passes = ds.passes === '1'; return viewList(); }
     if (ds.ftype) { formType = ds.ftype; return viewForm(null); }
     if (ds.mask) { await api.saveJoueur(ds.mask, { masque: ds.v === '1' }); return; }
+    // Blessure : durée rapide → date de retour prévue = date de blessure + n semaines
+    if (ds.blw) { const f = b.closest('#pbform'), d = f.querySelector('[name=debut]').value || today(); f.querySelector('[name=retour]').value = addDays(d, 7 * +ds.blw); return; }
     // Bilan de séance : choix locaux jusqu'à « Enregistrer » (la carte est marquée « dirty » pour ne pas être redessinée)
     if (ds.int) { const box = b.closest('#pbilan'); box.classList.add('dirty'); box.querySelectorAll('[data-int]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); return; }
     if (ds.bp) { const on = !b.classList.contains('on'); b.closest('#pbilan').classList.add('dirty'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.querySelector('.pblc').textContent = on ? '✅' : '⬜'; return; }
@@ -554,6 +666,20 @@ document.addEventListener('click', async ev => {
       case 'bilan-del': {
         if (!confirm('Effacer le bilan de cette séance ?')) return;
         await api.deleteSeance(b.closest('#pbilan').dataset.occ); render(); return;
+      }
+      case 'bl-fin': {
+        const x = st.blessures[ds.id]; if (!x) return;
+        await api.saveBlessure(x.id, { ...x, fin: today(), maj: Date.now() }); toast(`${playerName(x.nom)} est de retour`); return;
+      }
+      case 'bl-del': {
+        const id = b.closest('#pbform').dataset.id, x = st.blessures[id];
+        if (!confirm(`Supprimer définitivement la blessure « ${x.nature} » de ${playerName(x.nom)} ?`)) return;
+        b.closest('#pbform').remove(); await api.deleteBlessure(id); location.hash = 'presence-blessures'; return;
+      }
+      case 'bl-suivi-del': {
+        const f = b.closest('#pbform'), x = st.blessures[f.dataset.id]; if (!x) return;
+        const suivi = (x.suivi || []).filter((_, i) => i !== +ds.i);
+        await api.saveBlessure(x.id, { ...x, suivi, maj: Date.now() }); f.remove(); viewBlessureForm(x.id); return;
       }
       case 'com': {
         const occ = ds.occ, cur = (st.reps[occ] || {})[moi()], c = document.getElementById('pcom').value.trim();
@@ -589,12 +715,26 @@ document.addEventListener('input', ev => {
   document.querySelectorAll('.pmrow[data-q]').forEach(r => { r.hidden = q && !r.dataset.q.includes(q); });
 });
 document.addEventListener('submit', async ev => {
-  const f = ev.target; if (!['pform', 'plogin', 'pjform'].includes(f.id)) return;
+  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform'].includes(f.id)) return;
   ev.preventDefault();
   const F = new FormData(f), g = k => String(F.get(k) || '').trim(), btn = f.querySelector('[type=submit]');
   btn.disabled = true;
   try {
     if (f.id === 'plogin') { await api.login(g('email'), String(F.get('pass') || '')); location.hash = 'presentiel'; return; }
+    if (f.id === 'pbform') {
+      const id = f.dataset.id || null, old = id ? st.blessures[id] : null, pid = g('pid');
+      const j = roster().find(x => x.id === pid) || (old && old.pid === pid ? { nom: old.nom } : null);
+      if (!j) { toast('Choisis le joueur.'); return; }
+      const debut = g('debut'), retour = g('retour'), fin = g('fin');
+      if (!debut) { toast('Indique la date de la blessure.'); return; }
+      if (retour && retour < debut) { toast('Le retour prévu est avant la blessure.'); return; }
+      if (fin && fin < debut) { toast('Le retour effectif est avant la blessure.'); return; }
+      const suivi = ((old && old.suivi) || []).slice();
+      if (g('stxt')) suivi.push({ d: g('sd') || today(), txt: g('stxt') });
+      const data = { pid, nom: j.nom, equipe: (old && old.equipe) || grpKey(), nature: g('nature'), debut, retour, fin, notes: g('notes'), suivi, maj: Date.now() };
+      await api.saveBlessure(id, data);
+      f.remove(); toast(id ? 'Blessure mise à jour' : `Blessure de ${playerName(j.nom)} enregistrée`); location.hash = 'presence-blessures'; return;
+    }
     if (f.id === 'pjform') {
       const nom = g('nom').replace(/\s+/g, ' '); if (!nom) return;
       await api.saveJoueur(slug(nom), { nom, num: g('num') || null, equipe: g('equipe') || '1', masque: false }); f.reset(); toast('Joueur ajouté'); viewJoueurs(); return;
@@ -627,12 +767,15 @@ document.addEventListener('submit', async ev => {
 
 /* ---------- Démarrage ---------- */
 // Bilans de séance lus par index.html pour la fatigue : [{ date:'AAAA-MM-JJ', equipe, int:1|2|3, pres:{ idJoueur:1 } }]
-window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.entries(seancesAll()).map(([id, s]) => ({ id, ...s })) };
+window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.entries(seancesAll()).map(([id, s]) => ({ id, ...s })),
+  // Blessures (vide si le coach n'est pas connecté) et données de l'équipe 1 (brûlage) pour index.html
+  blessures: () => blAll(), data1: () => DATA['1'] || null };
 (async () => {
   // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
   await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
     .then(r => (r.ok ? r.json() : null)).then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })));
   RC = null; LM = {};
+  try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {}
   try {
     if (firebaseConfig) api = await initFirebase();
     else if (ls.get('hbc-pres-demo-on')) api = initDemo();

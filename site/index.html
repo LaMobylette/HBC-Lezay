@@ -483,6 +483,12 @@ a,button{touch-action:manipulation}
 /* Ma compo */
 .btn.sm{padding:7px 12px;font-size:12.5px}
 button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
+.nb{display:inline-block;margin-left:5px;font-size:10.5px;font-weight:800;line-height:1.5;padding:0 6px;border-radius:999px;white-space:nowrap;vertical-align:1px;letter-spacing:0;text-transform:none;font-family:Nunito,system-ui,sans-serif}
+.nb-burn{background:#fde2dd;color:#b42318}
+.nb-warn{background:#fff1c2;color:#8a5a00}
+.nb-inj{background:#e6ecff;color:#2a4bb5}
+:root[data-theme="dark"] .nb-burn{background:#5a1f17;color:#ffb4a8} :root[data-theme="dark"] .nb-warn{background:#4d3a00;color:#ffd666} :root[data-theme="dark"] .nb-inj{background:#1f2c5c;color:#b8c8ff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nb-burn{background:#5a1f17;color:#ffb4a8}:root:not([data-theme="light"]) .nb-warn{background:#4d3a00;color:#ffd666}:root:not([data-theme="light"]) .nb-inj{background:#1f2c5c;color:#b8c8ff}}
 .inst{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;align-items:center;gap:10px;background:var(--surface);color:var(--fg);border-radius:18px;padding:10px 10px 10px 12px;box-shadow:0 8px 28px rgba(0,0,0,.22);max-width:520px;margin:0 auto}
 .inst img{width:44px;height:44px;border-radius:12px;flex:none}
 .inst-t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1;font-size:12.5px;font-weight:600;color:var(--muted);line-height:1.3}
@@ -1535,13 +1541,74 @@ let CLUB=null, CLUBP=null;
 function loadClub(){
   if(CLUBP) return CLUBP;
   CLUBP=Promise.all(Object.entries(EQUIPES).map(([k,e])=>fetch(e.file+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>[k,j]).catch(()=>[k,null])))
-    .then(a=>{CLUB=Object.fromEntries(a.filter(x=>x[1]));return CLUB}).catch(()=>null);
+    .then(a=>{CLUB=Object.fromEntries(a.filter(x=>x[1]));try{window.refreshNameFlags()}catch(e){};return CLUB}).catch(()=>null);
   return CLUBP;
 }
 const DAY=864e5;
 function matchDay(dd,m){if(m.date) return new Date(m.date); const J=(dd.journees||[]).find(x=>x.j===m.j); return J?new Date(J.debut+'T15:00:00'):null}
 const EQC={'1':'É1','2':'É2','3':'-15','4':'-13'};
 function clubSets(){const c=CLUB||{}; if(!c[EQ]&&D) c[EQ]=D; return Object.entries(c)}
+
+/* ---------- Brûlage seniors : 9 matchs joués en équipe 1 → ne peut plus jouer en équipe 2 ----------
+   Compté sur les feuilles de match de l'équipe 1. Affiché seulement quand on regarde les seniors (équipes 1 et 2). */
+const BRULE=9, BRULE_ALERTE=7;
+const seniorCtx=()=>EQ==='1'||EQ==='2';
+function burnSrc(){return (EQ==='1'&&D)||(CLUB&&CLUB['1'])||(window.PRES&&PRES.data1&&PRES.data1())||null}
+let BURN=null, BURNSRC=null;
+function burnMap(){
+  const S=burnSrc(); if(!S) return {};
+  if(BURN&&BURNSRC===S) return BURN;
+  const fav=(S.equipes||[]).find(t=>t.id===S.equipeFavorite), out={};
+  ((fav&&fav.historique)||[]).forEach(h=>Object.keys(h.joueurs||{}).forEach(nm=>{const k=slug(nm);(out[k]||(out[k]={nom:nm,n:0})).n++}));
+  BURNSRC=S; return (BURN=out);
+}
+const burnOf=nm=>(burnMap()[slug(nm)]||{n:0}).n;
+function burnCard(){
+  if(!seniorCtx()) return '';
+  const L=Object.values(burnMap()).filter(x=>x.n>=BRULE_ALERTE).sort((a,b)=>b.n-a.n||a.nom.localeCompare(b.nom));
+  return `<section><h2>Brûlage équipe 1 → équipe 2</h2><div class="card nb-skip">
+    ${L.length?`<div class="squad">${L.map(x=>`<div class="sq"><span class="sqn">${x.n>=BRULE?'🔥':'⚠️'}</span><span class="sqi"><span class="sqa">${esc(playerName(x.nom))}</span><span class="pd">${x.n>=BRULE?'Brûlé : ne peut plus jouer en équipe 2':`Encore ${BRULE-x.n} match${BRULE-x.n>1?'s':''} en équipe 1 avant d'être brûlé`}</span></span><span class="sqv">${x.n}<small>/ ${BRULE}</small></span></div>`).join('')}</div>`:`<p class="empty" style="margin:0">Aucun joueur proche du brûlage (${BRULE_ALERTE} matchs ou plus en équipe 1).</p>`}
+    <p class="note" style="margin:8px 0 0">Un joueur qui a joué ${BRULE} matchs en équipe 1 ne peut plus jouer en équipe 2. Comptage d'après les feuilles de match de l'équipe 1. 🔥 = brûlé, ⚠️ = à ${BRULE_ALERTE} ou ${BRULE-1} matchs.</p></div></section>`;
+}
+
+/* ---------- Pastilles à côté des noms, partout dans l'appli ----------
+   🔥 / ⚠️ brûlage (seniors, tout le monde) et 🩹 blessure (coach seulement, saisie dans Présentiel › Blessures). */
+function nameFlags(){
+  const F={};
+  if(seniorCtx()) Object.values(burnMap()).forEach(x=>{if(x.n<BRULE_ALERTE) return;
+    (F[playerName(x.nom)]||(F[playerName(x.nom)]=[])).push(x.n>=BRULE
+      ?{cls:'burn',txt:'🔥 Brûlé',tip:`${x.n} matchs en équipe 1 : ne peut plus jouer en équipe 2`}
+      :{cls:'warn',txt:`⚠️ ${x.n}/${BRULE}`,tip:`${x.n} matchs en équipe 1 : brûlé dans ${BRULE-x.n} match${BRULE-x.n>1?'s':''}`})});
+  if(coachOK()&&window.PRES&&PRES.blessures) PRES.blessures().filter(b=>b.enCours).forEach(b=>{
+    (F[playerName(b.nom)]||(F[playerName(b.nom)]=[])).push({cls:'inj',txt:'🩹 Blessé',tip:`${b.nature}${b.retour?` · retour prévu le ${new Date(b.retour+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}`:''}`})});
+  return F;
+}
+let NF_T=null, NF_OBS=null;
+function decorateNames(){
+  const F=nameFlags(), names=Object.keys(F).filter(Boolean).sort((a,b)=>b.length-a.length);
+  NF_OBS&&NF_OBS.disconnect();
+  document.querySelectorAll('.nb').forEach(e=>{if(!names.includes(e.dataset.n)) e.remove()});
+  if(names.length){
+    const re=new RegExp(names.map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
+    const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:t=>{const p=t.parentElement;
+      if(!p||p.closest('script,style,textarea,select,option,title,.nb,.nb-skip,svg,.tabbar,header')) return NodeFilter.FILTER_REJECT;
+      return t.nodeValue&&re.test(t.nodeValue)?(re.lastIndex=0,NodeFilter.FILTER_ACCEPT):NodeFilter.FILTER_REJECT}});
+    const todo=[]; while(W.nextNode()) todo.push(W.currentNode);
+    todo.forEach(t=>{const s=t.nodeValue, frag=document.createDocumentFragment(); let i=0, m, changedNode=false; re.lastIndex=0;
+      while((m=re.exec(s))){const end=m.index+m[0].length, nx=s.slice(end);
+        // déjà décoré (le texte qui suit est déjà une pastille) : on ne double pas
+        if(end===s.length&&t.nextSibling&&t.nextSibling.classList&&t.nextSibling.classList.contains('nb')) continue;
+        frag.append(s.slice(i,end)); F[m[0]].forEach(f=>{const e=document.createElement('span');e.className='nb nb-'+f.cls;e.dataset.n=m[0];e.title=f.tip;e.textContent=f.txt;frag.append(e)}); i=end; changedNode=true}
+      if(changedNode){frag.append(s.slice(i)); t.replaceWith(frag)}});
+  }
+  NF_OBS&&NF_OBS.observe(document.body,{childList:true,subtree:true});
+}
+function watchNames(){
+  if(NF_OBS) return;
+  NF_OBS=new MutationObserver(()=>{clearTimeout(NF_T);NF_T=setTimeout(decorateNames,60)});
+  NF_OBS.observe(document.body,{childList:true,subtree:true});
+}
+window.refreshNameFlags=()=>{BURN=null;document.querySelectorAll('.nb').forEach(e=>e.remove());decorateNames()};
 function playerApps(nm){
   const out=[];
   clubSets().forEach(([k,dd])=>{const fav=dd.equipes.find(t=>t.id===dd.equipeFavorite); if(!fav) return;
@@ -1866,6 +1933,7 @@ function viewSquad(){
     ${kpi('Joueurs utilisés',S.list.length,`dont ${gks.length} gardien${gks.length>1?'s':''}`)}
     ${kpi('Buteurs différents',field.filter(p=>p.buts>0).length,`${tot} buts au total`)}
   </div></section>
+  ${burnCard()}
   <section><h2>Joueurs de champ</h2><div class="card squad">${field.map(row).join('')}</div></section>
   <section><h2>Gardiens</h2><div class="card squad">${gks.length?gks.map(row).join(''):'<p class="empty">Aucun gardien repéré.</p>'}</div></section>
   <p class="note">Touchez un joueur pour voir ses statistiques détaillées. Données tirées des feuilles de match de la saison.</p>`;
@@ -2091,6 +2159,7 @@ $('#back').onclick=()=>{
 };
 window.addEventListener('hashchange',route);
 loadTeam(EQ);
+watchNames();
 
 /* ---------- Appli installable (écran d'accueil du téléphone, hors connexion) ---------- */
 if('serviceWorker' in navigator && location.protocol!=='file:') window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
