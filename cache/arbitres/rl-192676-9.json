@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2676122",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGTSGJ",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "HANDBALL MOTHAIS 3",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676123",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGTSGK",
+        "dom":  "S.C. PARTHENAY HANDBALL 2",
+        "ext":  "MAULEON 1",
+        "sd":  "16",
+        "se":  "24",
+        "a1":  "305491",
+        "a2":  null,
+        "n1":  "RUIZ MARTINEZ SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2676124",
+        "date":  "2026-12-05T19:15:00+01:00",
+        "code":  "WAGTSGL",
+        "dom":  "avenir hbc brioux 2",
+        "ext":  "PRAHECQ HBC 3",
+        "sd":  "19",
+        "se":  "33",
+        "a1":  "302158",
+        "a2":  null,
+        "n1":  "COUE YAN",
+        "n2":  null
+    },
+    {
+        "id":  "2676125",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGTSGM",
+        "dom":  "SAINT MAIXENT HBCSM 1",
+        "ext":  "COURLAY2",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    },
+    {
+        "id":  "2676126",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGTSGN",
+        "dom":  "HANDBALL MOTHAIS 4",
+        "ext":  "CERIZAY COC 1",
+        "sd":  null,
+        "se":  null,
+        "a1":  "301606",
+        "a2":  null,
+        "n1":  "VIVIER KEVIN",
+        "n2":  null
+    },
+    {
+        "id":  "2676127",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGTSGO",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "THOUARS UST HB 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "964358",
+        "a2":  null,
+        "n1":  "BRAZIL CORENTIN",
+        "n2":  null
+    }
+]

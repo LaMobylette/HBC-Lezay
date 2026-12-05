@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643678",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGRUYV",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "sd":  "30",
+        "se":  "25",
+        "a1":  "2930871",
+        "a2":  "3124588",
+        "n1":  "GERMAIN JULES",
+        "n2":  "SCHMITT RAFAEL"
+    },
+    {
+        "id":  "2643679",
+        "date":  "2026-12-05T16:30:00+01:00",
+        "code":  "WAGRUYW",
+        "dom":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "48",
+        "se":  "35",
+        "a1":  "2791870",
+        "a2":  "2791877",
+        "n1":  "COLIN ANTONIN",
+        "n2":  "COLIN CLEMENT"
+    },
+    {
+        "id":  "2643680",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAHAXZW",
+        "dom":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    }
+]

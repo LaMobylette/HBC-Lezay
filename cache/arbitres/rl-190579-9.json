@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645267",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGRXIO",
+        "dom":  "PALAIS - AMBAZAC (PRN F)",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1367154",
+        "a2":  "1148157",
+        "n1":  "DENOS ELIOTT",
+        "n2":  "BELLINA ARTHUR"
+    },
+    {
+        "id":  "2645268",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRXIP",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "sd":  "40",
+        "se":  "31",
+        "a1":  "218062",
+        "a2":  "218707",
+        "n1":  "DOMENZI LAURENT",
+        "n2":  "HASSENE DAOUADJI MOHAMED EL HABIB"
+    },
+    {
+        "id":  "2645269",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRXIQ",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "sd":  "31",
+        "se":  "32",
+        "a1":  "127024",
+        "a2":  "685145",
+        "n1":  "RAYNE PIERRE",
+        "n2":  "TRIBILLON HUGO"
+    },
+    {
+        "id":  "2645270",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGRXIR",
+        "dom":  "MONCOUTANT SAM 2",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "sd":  null,
+        "se":  null,
+        "a1":  "3116183",
+        "a2":  "1365434",
+        "n1":  "GUYODO EVAN",
+        "n2":  "DERES TOM"
+    },
+    {
+        "id":  "2645271",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRXIS",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "300776",
+        "a2":  "302001",
+        "n1":  "BIN BENOIT",
+        "n2":  "CHANTECAILLE ROMAIN"
+    },
+    {
+        "id":  "2645272",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRXIT",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "30",
+        "se":  "23",
+        "a1":  "766723",
+        "a2":  "217755",
+        "n1":  "PETIT YANN",
+        "n2":  "CHATAURET ERIC"
+    }
+]

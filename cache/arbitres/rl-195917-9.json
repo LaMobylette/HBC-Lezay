@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720589",
+        "date":  "2026-12-05T16:00:00+01:00",
+        "code":  "WAHAUBP",
+        "dom":  "HBC CHAMPCEVINEL",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "40",
+        "se":  "17",
+        "a1":  "2953857",
+        "a2":  "3356921",
+        "n1":  "HARDY MANY",
+        "n2":  "MOLLER TIMOTHEE"
+    },
+    {
+        "id":  "2720590",
+        "date":  "2026-12-05T18:00:00+01:00",
+        "code":  "WAGWJFN",
+        "dom":  "CORREZE HANDBALL (U17 M)",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "32",
+        "se":  "41",
+        "a1":  "2602280",
+        "a2":  "2092502",
+        "n1":  "DINESH VASANTHALAL MATHUSH",
+        "n2":  "PARTHONNAUD GIRARD LOIC"
+    },
+    {
+        "id":  "2720591",
+        "date":  "2026-12-05T16:00:00+01:00",
+        "code":  "WAGWJFO",
+        "dom":  "AL AGEN HB",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (U17 M)",
+        "sd":  "18",
+        "se":  "39",
+        "a1":  "3421965",
+        "a2":  "130100",
+        "n1":  "LOURENCO SIMOES LUIS FILIPE",
+        "n2":  "BERTRAND SYLVAIN"
+    }
+]

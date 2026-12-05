@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720619",
+        "date":  "2026-12-06T14:00:00+01:00",
+        "code":  "WAGWJGQ",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "SAINTES",
+        "sd":  null,
+        "se":  null,
+        "a1":  "3235648",
+        "a2":  "2741041",
+        "n1":  "ACHHAB YASSINE",
+        "n2":  "SCHMITZ REMI"
+    },
+    {
+        "id":  "2720620",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWJGR",
+        "dom":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "ext":  "TERRITOIRE NIORTAIS (U17 M)",
+        "sd":  "40",
+        "se":  "40",
+        "a1":  "3273416",
+        "a2":  "2124504",
+        "n1":  "POURTEAU SOLEDAD",
+        "n2":  "KLEINHANS PAULINE"
+    },
+    {
+        "id":  "2720621",
+        "date":  "2026-12-05T15:00:00+01:00",
+        "code":  "WAGXNVG",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  "28",
+        "se":  "27",
+        "a1":  "3326375",
+        "a2":  "2900881",
+        "n1":  "BAZOIN JOLAN",
+        "n2":  "MAINSON MATIS"
+    }
+]

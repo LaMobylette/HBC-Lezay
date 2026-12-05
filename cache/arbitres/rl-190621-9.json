@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644871",
+        "date":  "2026-12-05T19:30:00+01:00",
+        "code":  "WAGRWTI",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "HBC OLORON",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1875241",
+        "a2":  "2328776",
+        "n1":  "BICHON ANTONIN",
+        "n2":  "MOREAU LENY"
+    },
+    {
+        "id":  "2644872",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRWTJ",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "CANEJAN HBC",
+        "sd":  "26",
+        "se":  "35",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2644873",
+        "date":  "2026-12-05T20:30:00+01:00",
+        "code":  "WAGRWTK",
+        "dom":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "ext":  "OSSAU HANDBALL CLUB",
+        "sd":  "27",
+        "se":  "27",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2644874",
+        "date":  "2026-12-06T15:00:00+01:00",
+        "code":  "WAGRWTL",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2644875",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRWTM",
+        "dom":  "STADE MONTOIS",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "128927",
+        "a2":  "1798746",
+        "n1":  "FANTIN MAXIME",
+        "n2":  "KRAK MIRZA"
+    },
+    {
+        "id":  "2644876",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRWTN",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "ASSON SPORTS 2",
+        "sd":  "43",
+        "se":  "25",
+        "a1":  "1903774",
+        "a2":  "2792063",
+        "n1":  "ARTAUD ALEXANDRE",
+        "n2":  "MUHLEMATTER MATTHIEU"
+    }
+]

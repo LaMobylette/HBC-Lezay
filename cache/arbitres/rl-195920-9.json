@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720383",
+        "date":  "2026-12-05T18:00:00+01:00",
+        "code":  "WAHAXBW",
+        "dom":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "sd":  "27",
+        "se":  "20",
+        "a1":  "2052828",
+        "a2":  null,
+        "n1":  "CORFEC LOUIS",
+        "n2":  null
+    },
+    {
+        "id":  "2720384",
+        "date":  "2026-12-06T11:00:00+01:00",
+        "code":  "WAHBKSS",
+        "dom":  "US TYROSSE 2",
+        "ext":  "SAINT PEE UNION CLUB",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2922533",
+        "a2":  "2776000",
+        "n1":  "ARNOULET PAILLER JUSTINE",
+        "n2":  "LAMADIE LUCIE"
+    },
+    {
+        "id":  "2720385",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWIXO",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1221490",
+        "a2":  null,
+        "n1":  "VIGOUROUX GUILLAUME",
+        "n2":  null
+    }
+]

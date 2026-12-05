@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720473",
+        "date":  "2026-12-05T15:00:00+01:00",
+        "code":  "WAGWJAY",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "44",
+        "se":  "37",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720474",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGWJAZ",
+        "dom":  "FILIERE 87 / LH87 (U17F R)",
+        "ext":  "COGNAC ALJO 17F",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2112650",
+        "a2":  "3509631",
+        "n1":  "FILLOUX HUGO",
+        "n2":  "PHILIPPON KIREG"
+    },
+    {
+        "id":  "2720475",
+        "date":  "2026-12-06T11:00:00+01:00",
+        "code":  "WAGWJBA",
+        "dom":  "ENT. CHAURAY LA CRECHE",
+        "ext":  "RUFFEC",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2088771",
+        "a2":  null,
+        "n1":  "COMPAGNON SOLENE",
+        "n2":  null
+    }
+]

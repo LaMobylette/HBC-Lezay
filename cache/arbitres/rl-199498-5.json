@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2757637",
+        "date":  "2026-12-05T13:30:00+01:00",
+        "code":  "WAGYWFO",
+        "dom":  "HANDBALL SUD DEUX-SÈVRES",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "sd":  "25",
+        "se":  "47",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2757638",
+        "date":  "2026-12-05T15:45:00+01:00",
+        "code":  "WAGYWFP",
+        "dom":  "RT LEZAY-AVENIR BRIOUX U13M",
+        "ext":  "CELLES SUR BELLE MELLOIS EN POITOU 1",
+        "sd":  "26",
+        "se":  "41",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2757639",
+        "date":  "2026-12-05T15:00:00+01:00",
+        "code":  "WAGYWFQ",
+        "dom":  "RT PARTHENAY-AIRVAULT U13M",
+        "ext":  "SAINT MAIXENT HBCSM 1",
+        "sd":  "17",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

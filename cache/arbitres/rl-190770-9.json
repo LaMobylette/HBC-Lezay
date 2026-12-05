@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647442",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAHAVEC",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "29",
+        "se":  "16",
+        "a1":  "1148157",
+        "a2":  null,
+        "n1":  "BELLINA ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647443",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGSAOP",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (HNR M)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "767885",
+        "a2":  "300612",
+        "n1":  "DAZET PIERRE",
+        "n2":  "BOUHOURS CLEMENT"
+    },
+    {
+        "id":  "2647444",
+        "date":  "2026-12-06T14:00:00+01:00",
+        "code":  "WAGYDDC",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "HBC IZONNAIS",
+        "sd":  null,
+        "se":  null,
+        "a1":  "128067",
+        "a2":  "2520122",
+        "n1":  "CHINZI YANNICK",
+        "n2":  "CAPES ENZO"
+    },
+    {
+        "id":  "2647446",
+        "date":  "2026-12-05T20:45:00+01:00",
+        "code":  "WAGSAOS",
+        "dom":  "MERIGNAC GIRONDE HANDBALL",
+        "ext":  "VILLEBOIS",
+        "sd":  "40",
+        "se":  "28",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647447",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAHAXBI",
+        "dom":  "ENTENTE ROYAN ST-GEORGES HB",
+        "ext":  "PE2M HB",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "298862",
+        "a2":  null,
+        "n1":  "NGOME JEAN",
+        "n2":  null
+    }
+]

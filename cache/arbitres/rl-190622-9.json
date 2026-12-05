@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645003",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRWYK",
+        "dom":  "BIARD HBC",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  "40",
+        "se":  "34",
+        "a1":  "298997",
+        "a2":  "299075",
+        "n1":  "DE SOUSA OLIVIER",
+        "n2":  "PRAUD WILLY"
+    },
+    {
+        "id":  "2645004",
+        "date":  "2026-12-05T18:30:00+01:00",
+        "code":  "WAGRWYL",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "32",
+        "se":  "23",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2645005",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRWYM",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "ext":  "ST MEDARD HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2645006",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGZDGY",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1338473",
+        "a2":  "2292985",
+        "n1":  "FERRANDON MATHIS",
+        "n2":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO"
+    },
+    {
+        "id":  "2645007",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRWYO",
+        "dom":  "ASPOM BEGLES HB 2",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  "40",
+        "se":  "36",
+        "a1":  "975408",
+        "a2":  "304055",
+        "n1":  "GHERRAS MELISSA",
+        "n2":  "ROUDAVITCH REMY"
+    },
+    {
+        "id":  "2645008",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGRWYP",
+        "dom":  "HAND BALL MOTHAIS 1",
+        "ext":  "LIMOGES HAND 87 3",
+        "sd":  null,
+        "se":  null,
+        "a1":  "302041",
+        "a2":  "305098",
+        "n1":  "ARCHIMBAULT AURELIE",
+        "n2":  "BERNA YVES"
+    }
+]

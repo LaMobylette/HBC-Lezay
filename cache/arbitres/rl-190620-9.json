@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648102",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGSBNY",
+        "dom":  "HBC CHATELLERAULT",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1916357",
+        "a2":  null,
+        "n1":  "RAHILI JIBRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2648103",
+        "date":  "2026-12-05T20:00:00+01:00",
+        "code":  "WAGSBNZ",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "28",
+        "se":  "38",
+        "a1":  "298428",
+        "a2":  null,
+        "n1":  "SANSONNET LUDOVIC",
+        "n2":  null
+    },
+    {
+        "id":  "2648104",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGSBOA",
+        "dom":  "RE HANDBALL CLUB",
+        "ext":  "LOUDUN HB HAUT POITOU",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1401945",
+        "a2":  "1812389",
+        "n1":  "CHAUVEAU ALISEE",
+        "n2":  "THORETON DYLAN"
+    },
+    {
+        "id":  "2648106",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSBOC",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "BIARD HBC 2",
+        "sd":  "28",
+        "se":  "23",
+        "a1":  "2103201",
+        "a2":  "2950783",
+        "n1":  "DEPARIS HUGO",
+        "n2":  "AUDIDIER MATHIS"
+    },
+    {
+        "id":  "2648107",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGSBOD",
+        "dom":  "GOND PONTOUVRE HB 2",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "745690",
+        "a2":  null,
+        "n1":  "RADUREAU THOMAS",
+        "n2":  null
+    }
+]

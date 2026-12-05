@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647178",
+        "date":  "2026-12-06T14:00:00+01:00",
+        "code":  "WAGWPOY",
+        "dom":  "LESCAR HB",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1181512",
+        "a2":  "1181505",
+        "n1":  "CEDET NICOLAS",
+        "n2":  "CEDET VINCENT"
+    },
+    {
+        "id":  "2647179",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGYVXL",
+        "dom":  "STADE LANGONNAIS HB",
+        "ext":  "US MIOS BIGANOS",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "129534",
+        "a2":  "137162",
+        "n1":  "HUGUET VINCENT",
+        "n2":  "MULLER GERALDINE"
+    },
+    {
+        "id":  "2647180",
+        "date":  "2026-12-05T20:00:00+01:00",
+        "code":  "WAGSAEM",
+        "dom":  "LACANAU OCEHAND",
+        "ext":  "MIMIZAN HANDBALL CLUB",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "279307",
+        "a2":  null,
+        "n1":  "LAFRECHOUX CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647182",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSAEO",
+        "dom":  "US CAPBRETON HB",
+        "ext":  "HANDBALL CLUB GAN",
+        "sd":  "30",
+        "se":  "37",
+        "a1":  "1595286",
+        "a2":  null,
+        "n1":  "DATIN THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647183",
+        "date":  "2026-11-21T21:00:00+01:00",
+        "code":  "WAHANWY",
+        "dom":  "STADE HENDAYAIS HB 2",
+        "ext":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "sd":  "34",
+        "se":  "29",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    }
+]

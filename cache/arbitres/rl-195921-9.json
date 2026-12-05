@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720413",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWIYQ",
+        "dom":  "ST LOUBES HB",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2326287",
+        "a2":  "3331410",
+        "n1":  "SEELWEGER NOA",
+        "n2":  "FAURE NOAH"
+    },
+    {
+        "id":  "2720414",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGWIYR",
+        "dom":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "ext":  "LEOGNAN - TALENCE (U17F)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1620384",
+        "a2":  "1815615",
+        "n1":  "TOURAUD LUCAS",
+        "n2":  "VILLARS LUCAS"
+    },
+    {
+        "id":  "2720415",
+        "date":  "2026-12-05T14:00:00+01:00",
+        "code":  "WAGWIYS",
+        "dom":  "AL AGEN HB",
+        "ext":  "HANDBALL CLUB VALLEE VEZERE",
+        "sd":  "39",
+        "se":  "34",
+        "a1":  "2606925",
+        "a2":  null,
+        "n1":  "CAZEAU LEO",
+        "n2":  null
+    }
+]

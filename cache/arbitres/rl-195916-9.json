@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720559",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGWJEI",
+        "dom":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "42",
+        "se":  "35",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2720560",
+        "date":  "2026-12-06T14:30:00+01:00",
+        "code":  "WAGWJEJ",
+        "dom":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  null,
+        "se":  null,
+        "a1":  "463260",
+        "a2":  null,
+        "n1":  "KAUFFER JULIE",
+        "n2":  null
+    },
+    {
+        "id":  "2720561",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWJEK",
+        "dom":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "1867910",
+        "a2":  null,
+        "n1":  "VILLA MAELYS",
+        "n2":  null
+    }
+]

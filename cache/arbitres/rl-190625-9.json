@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645913",
+        "date":  "2026-12-05T18:00:00+01:00",
+        "code":  "WAGRYHR",
+        "dom":  "GRAND POITIERS HANDBALL 86 3",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "34",
+        "se":  "27",
+        "a1":  "1553834",
+        "a2":  null,
+        "n1":  "VALLET MAXENCE",
+        "n2":  null
+    },
+    {
+        "id":  "2645914",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAHAVWL",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "PRAHECQ HBC",
+        "sd":  null,
+        "se":  null,
+        "a1":  "246267",
+        "a2":  "1354972",
+        "n1":  "PLOUHINEC KARINE",
+        "n2":  "PETIT VAN-TORNHOUT FANNY"
+    },
+    {
+        "id":  "2645915",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRYHT",
+        "dom":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "ext":  "UNION SPORTIVE TALENCE HANDBALL",
+        "sd":  "44",
+        "se":  "30",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645916",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRYHU",
+        "dom":  "MONCOUTANT SAM",
+        "ext":  "HBC LEZAY 1",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "562982",
+        "a2":  "299927",
+        "n1":  "COMBES PHILIPPE",
+        "n2":  "LAFFONT LAURENT"
+    },
+    {
+        "id":  "2645917",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRYHV",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "BIARD HBC 2",
+        "sd":  "30",
+        "se":  "41",
+        "a1":  "296987",
+        "a2":  null,
+        "n1":  "PAQUET ERIC",
+        "n2":  null
+    },
+    {
+        "id":  "2645918",
+        "date":  "2026-12-06T15:00:00+01:00",
+        "code":  "WAGRYHW",
+        "dom":  "BRUGES 33 HANDBALL 3",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1185728",
+        "a2":  "129612",
+        "n1":  "DELOURTET ALYCE",
+        "n2":  "ACURCIO BENOIT"
+    }
+]

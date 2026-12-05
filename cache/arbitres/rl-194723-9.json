@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700558",
+        "date":  "2026-12-04T21:00:00+01:00",
+        "code":  "WAHBOJV",
+        "dom":  "AIRVAULT FAT 1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "17",
+        "se":  "33",
+        "a1":  "302765",
+        "a2":  null,
+        "n1":  "ODET MARION",
+        "n2":  null
+    },
+    {
+        "id":  "2700560",
+        "date":  "2026-12-05T18:00:00+01:00",
+        "code":  "WAGVDZU",
+        "dom":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "ext":  "avenir hbc brioux 1",
+        "sd":  "18",
+        "se":  "32",
+        "a1":  "1565585",
+        "a2":  null,
+        "n1":  "BOISNARD AUBIN",
+        "n2":  null
+    },
+    {
+        "id":  "2700561",
+        "date":  "2026-12-05T18:30:00+01:00",
+        "code":  "WAGVDZV",
+        "dom":  "BRESSUIRE HCB1",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "13",
+        "se":  "44",
+        "a1":  "2310575",
+        "a2":  null,
+        "n1":  "PINGANAUD KILLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2700562",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGVDZW",
+        "dom":  "HBC LEZAY 3",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "36",
+        "se":  "23",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    },
+    {
+        "id":  "2700563",
+        "date":  "2027-02-13T19:00:00+01:00",
+        "code":  "WAHBZQV",
+        "dom":  "MAULEON 1",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

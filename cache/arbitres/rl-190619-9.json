@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647970",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSBIW",
+        "dom":  "SAINT XANDRE HB",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  "20",
+        "se":  "17",
+        "a1":  "1158427",
+        "a2":  null,
+        "n1":  "RAUD ELLIOT",
+        "n2":  null
+    },
+    {
+        "id":  "2647972",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSBIY",
+        "dom":  "SAINT YRIEIX",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "49",
+        "se":  "23",
+        "a1":  "138551",
+        "a2":  null,
+        "n1":  "BOY SANDRINE",
+        "n2":  null
+    },
+    {
+        "id":  "2647973",
+        "date":  "2026-12-05T18:30:00+01:00",
+        "code":  "WAGSBIZ",
+        "dom":  "CA RIBERACOIS HB",
+        "ext":  "UNION RUELLE MORNAC HANDBALL",
+        "sd":  "28",
+        "se":  "38",
+        "a1":  "808535",
+        "a2":  null,
+        "n1":  "RACLOT BAPTISTE",
+        "n2":  null
+    },
+    {
+        "id":  "2647974",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGSBJA",
+        "dom":  "COGNAC ALJO 2",
+        "ext":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "sd":  null,
+        "se":  null,
+        "a1":  "559061",
+        "a2":  null,
+        "n1":  "BERBETT MARC",
+        "n2":  null
+    },
+    {
+        "id":  "2647975",
+        "date":  "2026-12-05T20:30:00+01:00",
+        "code":  "WAGSBJB",
+        "dom":  "LIMOGES HAND 87 2",
+        "ext":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "sd":  "26",
+        "se":  "14",
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    }
+]

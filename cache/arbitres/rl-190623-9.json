@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645649",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRXXN",
+        "dom":  "PAU NOUSTY SPORTS 2",
+        "ext":  "BUROS HB",
+        "sd":  "44",
+        "se":  "29",
+        "a1":  "2925670",
+        "a2":  "977832",
+        "n1":  "MIRANDE-LAMANE ROMANE",
+        "n2":  "VANDENBON CHLOE"
+    },
+    {
+        "id":  "2645650",
+        "date":  "2026-12-05T20:30:00+01:00",
+        "code":  "WAGRXXO",
+        "dom":  "LORMONT HB HAUTS DE GARONNE 2",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "30",
+        "se":  "41",
+        "a1":  "1167353",
+        "a2":  "959241",
+        "n1":  "OUDARD CORANTIN",
+        "n2":  "JOYEUX CLEMENT"
+    },
+    {
+        "id":  "2645651",
+        "date":  "2026-12-05T18:30:00+01:00",
+        "code":  "WAGRXXP",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "ext":  "EYSINES HANDBALL CLUB",
+        "sd":  "31",
+        "se":  "35",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    },
+    {
+        "id":  "2645652",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRXXQ",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "HANDBALL BRAX",
+        "sd":  "24",
+        "se":  "32",
+        "a1":  "1218615",
+        "a2":  "1200110",
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  "EL BADAOUI ILIAS"
+    },
+    {
+        "id":  "2645653",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAGRXXR",
+        "dom":  "ORTHEZ HANDBALL 2",
+        "ext":  "LASSEUBE HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "251454",
+        "a2":  null,
+        "n1":  "LAUTOUR ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645654",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRXXS",
+        "dom":  "IRISARTARRAK HB 2",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "26",
+        "se":  "34",
+        "a1":  "1150860",
+        "a2":  null,
+        "n1":  "GALAND ELSA",
+        "n2":  null
+    }
+]

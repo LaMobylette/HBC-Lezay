@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647838",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAHATTN",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "218432",
+        "a2":  null,
+        "n1":  "PASQUET BRIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647839",
+        "date":  "2026-12-05T19:30:00+01:00",
+        "code":  "WAHAUJF",
+        "dom":  "HBC CREONNAIS",
+        "ext":  "CO COULOUNIEIX CHAMIERS HB",
+        "sd":  "24",
+        "se":  "21",
+        "a1":  "1401070",
+        "a2":  null,
+        "n1":  "WATSON ANDREW",
+        "n2":  null
+    },
+    {
+        "id":  "2647840",
+        "date":  "2026-12-06T14:00:00+01:00",
+        "code":  "WAGSBDW",
+        "dom":  "ES BLANQUEFORTAISE HBC 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "127769",
+        "a2":  null,
+        "n1":  "JAANS JENNIFER",
+        "n2":  null
+    },
+    {
+        "id":  "2647842",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSBDY",
+        "dom":  "SARLAT HANDBALL PERIGORD NOIR",
+        "ext":  "HBC MARMANDAIS 2",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  "1623044",
+        "a2":  "1623048",
+        "n1":  "CANCES BRYAN",
+        "n2":  "CANCES MATHIS"
+    },
+    {
+        "id":  "2647843",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSBDZ",
+        "dom":  "HBC LIBOURNE",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "24",
+        "se":  "35",
+        "a1":  "574902",
+        "a2":  null,
+        "n1":  "DORIDANT LAURA",
+        "n2":  null
+    }
+]

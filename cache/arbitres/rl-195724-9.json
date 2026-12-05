@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711606",
+        "date":  "2026-12-05T11:00:00+01:00",
+        "code":  "WAGVVGD",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "RT COURLAY-MAULEON U18F",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2711607",
+        "date":  "2026-12-05T19:30:00+01:00",
+        "code":  "WAGVVGE",
+        "dom":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "ext":  "HBC LEZAY 2",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  "2376102",
+        "a2":  null,
+        "n1":  "PAQUIER MARINE",
+        "n2":  null
+    },
+    {
+        "id":  "2711608",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGVVGF",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1648511",
+        "a2":  null,
+        "n1":  "AURIAULT ARTHUR",
+        "n2":  null
+    }
+]

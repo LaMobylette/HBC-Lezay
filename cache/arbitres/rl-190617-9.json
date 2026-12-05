@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647706",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGSAYS",
+        "dom":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  "33",
+        "se":  "20",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2647707",
+        "date":  "2026-12-06T14:00:00+01:00",
+        "code":  "WAGSAYT",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "STADE LANGONNAIS HB",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1622701",
+        "a2":  "395797",
+        "n1":  "FAURET AMANDINE",
+        "n2":  "GAUZERE LUCAS"
+    },
+    {
+        "id":  "2647708",
+        "date":  "2026-12-05T20:00:00+01:00",
+        "code":  "WAGSAYU",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "2545644",
+        "a2":  null,
+        "n1":  "ALBUGUES THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647710",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGSAYW",
+        "dom":  "ENTENTE BARZUNAISE",
+        "ext":  "SICS BOUCAU TARNOS",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "135134",
+        "a2":  null,
+        "n1":  "DA COSTA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2647711",
+        "date":  "2026-12-06T15:30:00+01:00",
+        "code":  "WAHBYKG",
+        "dom":  "PE2M HB",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  null,
+        "se":  null,
+        "a1":  "130100",
+        "a2":  null,
+        "n1":  "BERTRAND SYLVAIN",
+        "n2":  null
+    }
+]

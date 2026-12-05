@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643738",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGRVBD",
+        "dom":  "IRISARTARRAK HB",
+        "ext":  "ASSON SPORTS",
+        "sd":  "37",
+        "se":  "34",
+        "a1":  "2944147",
+        "a2":  null,
+        "n1":  "HENNEBELLE NOA",
+        "n2":  null
+    },
+    {
+        "id":  "2643739",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRVBE",
+        "dom":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "ext":  "BRUGES 33 HANDBALL",
+        "sd":  "33",
+        "se":  "50",
+        "a1":  "3106261",
+        "a2":  "2955277",
+        "n1":  "BURREN--DAMOUR THEODORE",
+        "n2":  "CARO NATHAN"
+    },
+    {
+        "id":  "2643740",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGRVBF",
+        "dom":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "ext":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2734649",
+        "a2":  null,
+        "n1":  "CAMPION ISMAEL",
+        "n2":  null
+    }
+]

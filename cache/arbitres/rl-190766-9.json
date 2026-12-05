@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643630",
+        "date":  "2026-12-05T15:00:00+01:00",
+        "code":  "WAGRUWZ",
+        "dom":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "31",
+        "se":  "29",
+        "a1":  "2177809",
+        "a2":  "2935164",
+        "n1":  "DINARD--HEBERT NOAH",
+        "n2":  "GARBAN LOUIS"
+    },
+    {
+        "id":  "2643631",
+        "date":  "2026-12-05T18:00:00+01:00",
+        "code":  "WAGRUXA",
+        "dom":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "ext":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "3502815",
+        "a2":  "2104664",
+        "n1":  "JASON TOM",
+        "n2":  "GIRAULT DANAEL"
+    },
+    {
+        "id":  "2643632",
+        "date":  "2026-12-06T14:00:00+01:00",
+        "code":  "WAGRUXB",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2522520",
+        "a2":  "2520084",
+        "n1":  "CHALOT GASPARD",
+        "n2":  "YVEN AMAURY"
+    },
+    {
+        "id":  "2643633",
+        "date":  "2026-12-05T18:30:00+01:00",
+        "code":  "WAGRUXC",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "sd":  "25",
+        "se":  "26",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

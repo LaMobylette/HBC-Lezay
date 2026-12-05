@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720649",
+        "date":  "2026-12-05T15:00:00+01:00",
+        "code":  "WAGWJHU",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2945626",
+        "a2":  "2575769",
+        "n1":  "RENAUX ANTOINE",
+        "n2":  "NEEL AMBROISE"
+    },
+    {
+        "id":  "2720650",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWJHV",
+        "dom":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "ext":  "VERNEUIL SAINT G. HBC",
+        "sd":  "42",
+        "se":  "64",
+        "a1":  "2311824",
+        "a2":  null,
+        "n1":  "PIJASSOU YAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2720651",
+        "date":  "2026-12-05T16:00:00+01:00",
+        "code":  "WAGWJHW",
+        "dom":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "ext":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "sd":  "0",
+        "se":  "0",
+        "a1":  "2911144",
+        "a2":  "2715419",
+        "n1":  "PELLERIN KATEL",
+        "n2":  "PELLERIN INES"
+    }
+]

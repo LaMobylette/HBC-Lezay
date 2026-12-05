@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643574",
+        "date":  "2026-12-05T19:15:00+01:00",
+        "code":  "WAGRUUV",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "sd":  "34",
+        "se":  "31",
+        "a1":  "2443317",
+        "a2":  null,
+        "n1":  "CASTERA PAUL",
+        "n2":  null
+    },
+    {
+        "id":  "2643575",
+        "date":  "2026-12-19T15:00:00+01:00",
+        "code":  "WAGXIKL",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "ext":  "US TYROSSE",
+        "sd":  null,
+        "se":  null,
+        "a1":  "3125501",
+        "a2":  "3085730",
+        "n1":  "LAFONTAINE ETHAN",
+        "n2":  "MEUNISSIER MAHE"
+    },
+    {
+        "id":  "2643576",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRUUX",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1672148",
+        "a2":  "1628550",
+        "n1":  "LACABE IDOIA",
+        "n2":  "AROTCARENA NAIA"
+    },
+    {
+        "id":  "2643577",
+        "date":  "2026-12-05T18:30:00+01:00",
+        "code":  "WAGRUUY",
+        "dom":  "ASSON SPORTS",
+        "ext":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "sd":  "38",
+        "se":  "28",
+        "a1":  "354340",
+        "a2":  null,
+        "n1":  "BEGUE TITOUAN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720443",
+        "date":  "2026-12-05T15:00:00+01:00",
+        "code":  "WAGWIZU",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "HBC MARMANDAIS",
+        "sd":  "40",
+        "se":  "24",
+        "a1":  "2180282",
+        "a2":  "2280268",
+        "n1":  "COUTANT ANDREA",
+        "n2":  "LENOIR CORENTIN"
+    },
+    {
+        "id":  "2720444",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWIZV",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "sd":  "25",
+        "se":  "20",
+        "a1":  "1550523",
+        "a2":  null,
+        "n1":  "ARCELON CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2720445",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGWIZW",
+        "dom":  "PE2M HB",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "26",
+        "se":  "31",
+        "a1":  "1374078",
+        "a2":  "2165276",
+        "n1":  "FELIX--ANDRIEU AXEL",
+        "n2":  "SAUBUSSE MELINE"
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643309",
+        "date":  "2026-12-05T21:30:00+01:00",
+        "code":  "WAGRUKM",
+        "dom":  "ES BLANQUEFORTAISE HBC",
+        "ext":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "sd":  "27",
+        "se":  "34",
+        "a1":  "3050238",
+        "a2":  "3346809",
+        "n1":  "BLAIZEAU LILOU",
+        "n2":  "TONNELLIER MATHYS"
+    },
+    {
+        "id":  "2643310",
+        "date":  "2026-12-05T20:30:00+01:00",
+        "code":  "WAGRUKN",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "MERIGNAC GIRONDE HANDBALL 2",
+        "sd":  "44",
+        "se":  "31",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2643311",
+        "date":  "2026-12-06T16:00:00+01:00",
+        "code":  "WAHBDAZ",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1221993",
+        "a2":  "1403053",
+        "n1":  "JOSEPH MARTIN",
+        "n2":  "LAUR ROBIN"
+    },
+    {
+        "id":  "2643312",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRUKP",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "COTE BASQUE HANDBALL (N3F)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2643313",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGRUKQ",
+        "dom":  "STADE MONTOIS",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "sd":  "27",
+        "se":  "36",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2643314",
+        "date":  "2026-12-05T20:30:00+01:00",
+        "code":  "WAGRUKR",
+        "dom":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "ext":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "sd":  "29",
+        "se":  "29",
+        "a1":  "2068084",
+        "a2":  "2090317",
+        "n1":  "MONLLOR LEO",
+        "n2":  "PONS KYLLIAN"
+    }
+]

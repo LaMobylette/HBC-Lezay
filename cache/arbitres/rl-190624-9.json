@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645781",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRYCP",
+        "dom":  "PANA LOISIRS",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "25",
+        "se":  "37",
+        "a1":  "304019",
+        "a2":  null,
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2645782",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRYCQ",
+        "dom":  "STADE PESSACAIS UNION CLUB HB 2",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "sd":  "33",
+        "se":  "32",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    },
+    {
+        "id":  "2645783",
+        "date":  "2026-12-05T19:30:00+01:00",
+        "code":  "WAGRYCR",
+        "dom":  "JA ISLE HANDBALL 2",
+        "ext":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "sd":  "28",
+        "se":  "36",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645784",
+        "date":  "2027-02-13T19:00:00+01:00",
+        "code":  "WAHBWSM",
+        "dom":  "CAPO LIMOGES HANDBALL 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1652890",
+        "a2":  "2534686",
+        "n1":  "LOPEZ PACO",
+        "n2":  "BAILLET MAXIME"
+    },
+    {
+        "id":  "2645785",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRYCT",
+        "dom":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "ext":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2292985",
+        "a2":  null,
+        "n1":  "ROJAS VELASQUEZ AGUSTIN-EDUARDO",
+        "n2":  null
+    },
+    {
+        "id":  "2645786",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGRYCU",
+        "dom":  "GOND PONTOUVRE HB",
+        "ext":  "MEDOC HANDBALL",
+        "sd":  "36",
+        "se":  "32",
+        "a1":  "2322842",
+        "a2":  "1914363",
+        "n1":  "DROUARD SAMUEL",
+        "n2":  "MONTHARU FLORENT"
+    }
+]

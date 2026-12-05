@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2675990",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGTSBH",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "HANDBALL MOTHAIS 2",
+        "sd":  "23",
+        "se":  "39",
+        "a1":  "1383298",
+        "a2":  null,
+        "n1":  "PATTE MICKAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2675991",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGTSBI",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "BRESSUIRE HCB1",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "1812741",
+        "a2":  null,
+        "n1":  "HAYE THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2675992",
+        "date":  "2026-12-05T21:15:00+01:00",
+        "code":  "WAGTSBJ",
+        "dom":  "avenir hbc brioux 1",
+        "ext":  "PRAHECQ HBC 2",
+        "sd":  "30",
+        "se":  "28",
+        "a1":  "302131",
+        "a2":  null,
+        "n1":  "CLUSEAU MICKAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2675993",
+        "date":  "2026-12-05T17:00:00+01:00",
+        "code":  "WAGTSBK",
+        "dom":  "SAM HANDBALL MONCOUTANT 2",
+        "ext":  "COURLAY 1",
+        "sd":  "23",
+        "se":  "26",
+        "a1":  "1803536",
+        "a2":  null,
+        "n1":  "LAURENTIN STEPHANE",
+        "n2":  null
+    },
+    {
+        "id":  "2675994",
+        "date":  "2026-12-05T21:00:00+01:00",
+        "code":  "WAGTSBL",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES 2",
+        "ext":  "HANDBALL SUD DEUX-SÈVRES",
+        "sd":  "26",
+        "se":  "37",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2675995",
+        "date":  "2026-12-05T19:00:00+01:00",
+        "code":  "WAGTSBM",
+        "dom":  "ENT. CHAURAY LA CRECHE 1",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  "27",
+        "se":  "46",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    }
+]
