@@ -763,7 +763,7 @@ function forme(f){
 function planning(me){
   const rest=D.matchs.filter(m=>m.sd==null&&(m.dom===me.id||m.ext===me.id)).sort((a,b)=>a.j-b.j);
   if(!rest.length) return '<div class="card"><p class="empty">Plus aucun match à jouer cette saison.</p></div>';
-  const P=buildPred(), cp=canPred();
+  const P=buildPred(), cp=myPredOK();
   const row=(m,i)=>{const p=P.match(m),home=m.dom===me.id,w=home?p.h:p.a,l=home?p.a:p.h,adv=team(home?m.ext:m.dom);
     return `<a class="plan" href="${i===0?'#preparation':'#adversaire-'+adv.id}">
       <span class="pj">J${m.j}</span>${logo(adv,'sm')}
@@ -800,13 +800,13 @@ function viewResults(){
   const render=()=>{
     const ms=D.matchs.filter(m=>m.j===selJ).sort((a,b)=>(a.date?new Date(a.date):0)-(b.date?new Date(b.date):0));
     const J=(D.journees||[]).find(x=>x.j===selJ);
-    const done=ms.some(m=>m.sd!=null), cp=canPred();
+    const done=ms.some(m=>m.sd!=null), cp=canPred(), cpAll=cp;
     document.getElementById('jres').innerHTML=`
       <div class="jhead"><b>Journée ${selJ}</b><span class="note">${J?weekend(selJ).replace('week-end du ','Week-end du '):''}</span></div>
       ${done&&selJ>1&&cp?(()=>{const pl=ms.filter(m=>m.sd!=null),ok=pl.filter(m=>favOf(backPred(selJ).match(m))===outOf(m)).length,S=seasonAccuracy();
         return `<div class="accu"><div><b>${ok}/${pl.length}</b><span>pronostics justes sur la journée</span></div><div><b>${S.n?Math.round(100*S.ok/S.n):0} %</b><span>de réussite sur la saison (${S.ok}/${S.n})</span></div></div>${calBox(true)}`})():''}
       ${!done&&cp?`<p class="note" style="margin:0 0 10px">🔮 Pronostics du modèle, réglé sur ses erreurs passées. Le score en pointillés est le score le plus probable.</p>`:''}
-      <div class="card rlistj">${ms.map(m=>{const sc=m.sd!=null;const w=sc&&m.sd>m.se?'d':sc&&m.se>m.sd?'e':'';
+      <div class="card rlistj">${ms.map(m=>{const sc=m.sd!=null, cp=cpAll&&predOK(m);const w=sc&&m.sd>m.se?'d':sc&&m.se>m.sd?'e':'';
         const p=sc?backPred(selJ).match(m):buildPred().match(m), f=favOf(p), first=sc&&selJ===1;
         const hit=sc&&!first?(f===outOf(m)):null;
         const lab=f==='h'?shortName(m.domNom):f==='a'?shortName(m.extNom):'Nul';
@@ -857,7 +857,7 @@ function viewHome(){
   $('#app').innerHTML=`
   ${eqSwitch()}
   <section><h2>Prochaine journée</h2>${matchCard(me.prochain,me.id,'Prochain match')}
-    ${me.prochain?`${canPred()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
+    ${me.prochain?`${myPredOK()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
   <section>${planCard(me)}</section>
   <section><h2>Classement</h2><div class="card standings">
@@ -865,7 +865,7 @@ function viewHome(){
     ${(()=>{const T=tableMoves();return D.equipes.slice().sort((a,b)=>a.place-b.place).map(t=>`<a class="st ${t.id===me.id?'me':''}" href="#equipe-${t.id}">
       <span class="sp">${t.place}${mvTag(T.prev?T.prev[t.id]-T.cur[t.id]:null)}</span><span class="sn">${logo(t,'xs')}<span>${esc(shortName(t.nom))}</span></span><span>${t.j}</span><span>${t.g}-${t.n}-${t.p}</span><span class="${t.diff>0?'pos':t.diff<0?'neg':''}">${sign(t.diff)}</span><span class="spts">${t.pts}</span></a>`).join('')})()}
     <p class="note" style="margin:8px 0 0">Classement officiel FFHandball (victoire 3, nul 2, défaite 1). Flèches : places gagnées <b style="color:var(--win)">▲</b> ou perdues <b style="color:var(--loss)">▼</b> depuis la journée précédente${(()=>{const T=tableMoves();return T.lastJ?` (après la J${T.lastJ-1})`:''})()}, <b style="color:var(--muted)">=</b> si l'équipe n'a pas bougé. Touchez une équipe pour voir sa fiche.</p></div></section>
-  ${canPred()?predTable(me):''}
+  ${myPredOK()?predTable(me):''}
   <section><h2>La poule</h2>
     <div class="grid">${D.equipes.map(t=>`<button class="team ${t.id===me.id?'fav':''}" data-id="${t.id}" aria-label="${esc(teamName(t.nom))}, ${t.place}e">
       <span class="pl num">${t.place}</span>${logo(t)}<span class="tn">${esc(teamName(t.nom))}</span><span class="pts num">${t.pts} pts</span></button>`).join('')}</div>
@@ -1012,7 +1012,7 @@ function matchAnalysis(m){
   if(Math.abs(f.at50)<=3) flow.push(`À 10 minutes de la fin, l'écart n'était que de ${Math.abs(f.at50)} but${Math.abs(f.at50)>1?'s':''} : fin de match serrée.`);
   // Attendu ou surprise ?
   let exp='';
-  try{ if(typeof canPred==='function'&&canPred()&&m.j>1){const p=backPred(m.j).match(m),ph={h:p.h,a:p.a}[F],pd=p.n,po={h:p.h,a:p.a}[O];
+  try{ if(typeof predOK==='function'&&predOK(m)&&m.j>1){const p=backPred(m.j).match(m),ph={h:p.h,a:p.a}[F],pd=p.n,po={h:p.h,a:p.a}[O];
     const pr=res==='v'?ph:res==='d'?po:pd, fav=favOf(p);
     exp=pr<.3?`<b>Surprise</b> : le modèle ne donnait que ${pc(pr)} de chances à ce résultat.`:pr>=.55?`Résultat <b>logique</b> : le modèle le donnait à ${pc(pr)}.`:`Résultat <b>ouvert</b> avant match (${pc(pr)} pour ce résultat selon le modèle).`;
     if(fav!=='n'&&res==='n') exp=`Nul inattendu : le modèle voyait ${nm[fav==='h'?'h':'a']} gagner (${pc(fav==='h'?p.h:p.a)}).`;}}catch(e){}
@@ -1542,7 +1542,7 @@ function playerApps(nm){
   return out.sort((a,b)=>a.d-b.d);
 }
 /* Séances d'entraînement avec bilan du coach (onglet Présentiel), pour l'équipe affichée */
-const SW={1:.25,2:.45,3:.7};   // poids d'une séance légère / moyenne / intense (un match ≈ 1,2)
+const SW={1:.1,2:.2,3:.3};   // poids d'une séance légère / moyenne / intense : bien plus faible qu'un match (≈ 1,2)
 function seancesFor(T){
   const L=(window.PRES&&PRES.seances)?PRES.seances():[];
   const aud=a=>a==='seniors'||!a?['1','2']:a==='club'?['1','2','3','4']:[a];
@@ -1571,7 +1571,7 @@ function fatigueOf(nm,T){
   else if(apps.length&&rest!=null&&rest>=21){st='rythme';f=.95;why=`pas joué depuis ${rest} jours`}
   else if(!apps.length){st='rythme';f=.95;why='aucun match cette saison'}
   if(around.length&&st==='ok'){st='orange';f=.96;why=`joue aussi en ${EQC[around[0].eq]} le même week-end`}
-  if(veille&&(st==='ok'||st==='rythme')){st='orange';f=.94;why='séance intense la veille du match'}
+  if(veille&&(st==='ok'||st==='rythme')){st='orange';f=.97;why='séance intense la veille du match'}
   // Absent de toutes les séances récentes et pas de match depuis 10 jours : manque de rythme (ou blessure ?)
   if(st==='ok'&&S14.length>=2&&!m14&&(rest==null||rest>=10)){st='rythme';f=.95;why=`absent des ${S14.length} dernières séances`}
   return {nm,apps,last,rest,load,ratio,n14,n28,st,f,why,around,seances:{n:S.length,n14:S14.length,m14,mine:mineS.length,last:lastS}};
@@ -1581,9 +1581,10 @@ const fatChip=F=>`<span class="ft ft-${F.st}" title="${esc(FAT[F.st][1]+(F.why?'
 function nextT(m){return matchDay(D,m)||new Date()}
 /* Redessine les blocs Fatigue et Ma compo (cases cochées conservées), sans bouger la page */
 function refreshFatigue(m){
-  const fs=document.getElementById('fatigue'), cs=document.getElementById('compo'); if(!fs||!cs||!m) return;
-  const sel=[...cs.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);
+  const fs=document.getElementById('fatigue'), cs=document.getElementById('compo'); if(!fs||!m) return;
   fs.outerHTML=fatigueSection(m);
+  if(!cs) return;
+  const sel=[...cs.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);
   const tmp=document.createElement('div'); tmp.innerHTML=compoSection(m); const ns=tmp.firstElementChild; cs.replaceWith(ns);
   ns.querySelectorAll('input[type=checkbox]').forEach(i=>{i.checked=sel.includes(i.value)}); bindCompo(m);
 }
@@ -1612,7 +1613,7 @@ function fatigueSection(m){
         ${F.why&&F.st!=='ok'?`<span class="fx-w">${esc(FAT[F.st][1])} : ${esc(F.why)}</span>`:''}
         ${F.around.length?`<span class="fx-w">📅 ${F.around.map(a=>`${EQC[a.eq]} joue ${fmtD(a.d)}`).join(', ')}</span>`:''}</div>
         <div class="fx-bar" title="Charge : ${Math.round(100*F.ratio)} % d'un rythme normal"><i style="width:${Math.min(100,F.ratio/2*100)}%"></i></div></div>`).join('')}</div>
-    <p class="note" style="margin:10px 0 0">Charge = matchs joués dans toutes les équipes du club et entraînements suivis (bilans du coach : séance légère, moyenne ou intense) sur 4 semaines, les plus récents comptant le plus. Un match pèse comme 2 à 5 séances selon l'intensité. La barre vaut 50 % pour un rythme normal du groupe. ${CLUB?'':'Chargement des autres équipes du club…'} Les matchs hors club ne sont pas connus. Dans « Ma compo », un joueur fatigué compte un peu moins (−6 à −13 % de ses buts habituels).</p>
+    <p class="note" style="margin:10px 0 0">Charge = matchs joués dans toutes les équipes du club et entraînements suivis (bilans du coach : séance légère, moyenne ou intense) sur 4 semaines, les plus récents comptant le plus. Une séance pèse bien moins qu'un match : un match compte comme 4 séances intenses, 6 moyennes ou 12 légères. La barre vaut 50 % pour un rythme normal du groupe. ${CLUB?'':'Chargement des autres équipes du club…'} Les matchs hors club ne sont pas connus.${coach?' Dans « Ma compo », un joueur fatigué compte un peu moins (−3 à −13 % de ses buts habituels).':''}</p>
   </div></section>`;
 }
 
@@ -1732,19 +1733,20 @@ function viewPred(){
   const mine=P.left.filter(m=>m.dom===me.id||m.ext===me.id).sort((a,b)=>a.j-b.j);
   const rows=D.equipes.map(t=>({t,p:P.teams[t.id]})).sort((a,b)=>a.p.exp-b.p.exp);
   const expPts=mine.reduce((s,m)=>{const p=P.match(m);const w=m.dom===me.id?p.h:p.a,l=m.dom===me.id?p.a:p.h;return s+3*w+2*p.n+l},0);
+  const co=coachOK(), lock='<div class="card"><p class="empty" style="margin:0">🔒 Les pronostics de Lezay sont réservés au coach (Présentiel › Espace coach).</p></div>';
   $('#app').innerHTML=`
-  <section><h2>Lezay en fin de saison</h2><div class="card">${rankHist(me.id)}
+  ${co?`<section><h2>Lezay en fin de saison</h2><div class="card">${rankHist(me.id)}
     <p class="note" style="margin:8px 0 0">Probabilité de terminer à chaque place (en jaune : la plus probable).</p></div>
-    ${predSummary(me.id)}</section>
+    ${predSummary(me.id)}</section>`:`<section><h2>Lezay</h2>${lock}</section>`}
   <section><h2>Classement final projeté</h2><div class="card proj">
     <div class="prow hd"><span>#</span><span>Équipe</span><span class="pp">Pts</span><span class="heat">${Array.from({length:12},(_,k)=>`<i>${k+1}</i>`).join('')}</span></div>
-    ${rows.map((x,k)=>`<a class="prow ${x.t.id===me.id?'me':''}" href="#equipe-${x.t.id}"><span class="pk">${k+1}</span><span class="pn">${esc(teamName(x.t.nom))}</span><span class="pp">${Math.round(x.p.pts)}</span><span class="heat">${x.p.dist.map(p=>`<i style="--a:${Math.min(1,p*2.2).toFixed(2)}" title="${pc(p)}"></i>`).join('')}</span></a>`).join('')}
-  </div><p class="note" style="margin-top:8px">Pts = points projetés en fin de saison. Plus la case est foncée, plus la place est probable.</p></section>
-  <section><h2>Pronostics · J${nextJ}</h2><div class="list-p">${nextMs.map(m=>`<div class="card">${probBar(m,(m.dom===me.id||m.ext===me.id)?me.id:null)}</div>`).join('')}</div></section>
-  <section><h2>Le calendrier de Lezay</h2><div class="card">
+    ${rows.map((x,k)=>!co&&x.t.id===me.id?'':`<a class="prow ${x.t.id===me.id?'me':''}" href="#equipe-${x.t.id}"><span class="pk">${k+1}</span><span class="pn">${esc(teamName(x.t.nom))}</span><span class="pp">${Math.round(x.p.pts)}</span><span class="heat">${x.p.dist.map(p=>`<i style="--a:${Math.min(1,p*2.2).toFixed(2)}" title="${pc(p)}"></i>`).join('')}</span></a>`).join('')}
+  </div><p class="note" style="margin-top:8px">Pts = points projetés en fin de saison. Plus la case est foncée, plus la place est probable.${co?'':' Lezay n\'apparaît que pour le coach.'}</p></section>
+  <section><h2>Pronostics · J${nextJ}</h2><div class="list-p">${nextMs.filter(m=>co||!isMine(m)).map(m=>`<div class="card">${probBar(m,(m.dom===me.id||m.ext===me.id)?me.id:null)}</div>`).join('')}</div></section>
+  ${co?`<section><h2>Le calendrier de Lezay</h2><div class="card">
     ${mine.map((m,i)=>{const p=P.match(m),w=m.dom===me.id?p.h:p.a,adv=m.dom===me.id?m.extNom:m.domNom;
       return `<a class="cal ${i===mine.length-1?'last':''}" href="#adversaire-${m.dom===me.id?m.ext:m.dom}"><span class="cj">J${m.j}</span><span class="cn">${m.dom===me.id?'vs':'à'} ${esc(teamName(adv))}</span><span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span></a>`}).join('')}
-    <p class="note" style="margin:10px 0 0">Chances de victoire de Lezay. Sur ces ${mine.length} matchs, le modèle attend environ <b>${Math.round(expPts)} points</b>.</p></div></section>
+    <p class="note" style="margin:10px 0 0">Chances de victoire de Lezay. Sur ces ${mine.length} matchs, le modèle attend environ <b>${Math.round(expPts)} points</b>.</p></div></section>`:''}
   <section><h2>Comment c'est calculé</h2><div class="card"><p class="read" style="margin:0">Chaque équipe reçoit une force d'attaque et une force de défense calculées sur tous les résultats de la saison, en tenant compte du niveau des adversaires. ${P.DECAY>=0.999?'Tous les matchs de la saison comptent autant.':`La <b>forme récente</b> compte davantage : un match d'il y a 4 journées pèse ${Math.round(Math.pow(P.DECAY,4)*100)} % du dernier.`} Pour les 2 prochains matchs de chaque équipe, le modèle ajoute la <b>forme des principaux buteurs</b> (3 derniers matchs comparés à la saison), les <b>absences</b> d'un buteur important sur les dernières feuilles de match et la <b>forme des gardiens</b> (% d'arrêts récent). Le <b>classement</b> (points par match gagnés sur le terrain) compte aussi, à ${Math.round(P.WCL*100)} %, pour récompenser les équipes qui savent gagner les matchs serrés. L'avantage du terrain vaut environ <b>${sign(r1(2*P.H))} buts</b> pour l'équipe qui reçoit dans cette poule. Pour chaque match restant, le modèle estime le score, avec une marge d'incertitude d'environ ${Math.round(P.sigma)} buts, puis rejoue toute la fin de saison ${P.N.toLocaleString('fr-FR')} fois à partir des points officiels (victoire 3, nul 2, défaite 1).</p>
     ${calBox()}
     <p class="note" style="margin:8px 0 0">Ce sont des probabilités, pas des certitudes : blessures, effectifs et forme du moment ne sont pas pris en compte. En cas d'égalité de points, le modèle départage à la différence de buts (le règlement regarde d'abord les confrontations directes). Les prédictions se recalculent à chaque mise à jour des données.</p></div></section>`;
@@ -1995,16 +1997,16 @@ function viewDuel(advId,asTab){
     <div class="when">${next?`J${next.j} · ${fmtDate(next.date,next.j)} · ${home?'à domicile':'en déplacement'}`:'Plus de confrontation prévue cette saison'}</div>
   </section>
   ${next?`<section><h2>Le rendez-vous</h2><div class="card">${practical(next)}</div></section>`:''}
-  ${next&&canPred()?`<section><h2>Pronostic</h2><div class="card">${probBar(next,me.id)}</div></section>
-  ${isNext?compoSection(next):''}
-  ${isNext?fatigueSection(next):''}
-  <section><h2>Pourquoi ce pronostic ?</h2>${whyPred(next,me.id)}</section>`:''}
+  ${next&&myPredOK()?`<section><h2>Pronostic</h2><div class="card">${probBar(next,me.id)}</div></section>
+  ${isNext?compoSection(next):''}`:''}
+  ${next&&isNext&&myPredOK()?fatigueSection(next):''}
+  ${next&&myPredOK()?`<section><h2>Pourquoi ce pronostic ?</h2>${whyPred(next,me.id)}</section>`:''}
   <section><h2>Points clés</h2>${keyPoints(adv,next)}</section>
   <section><h2>Match aller</h2>${played.length?played.map((m,i)=>matchCard(m,me.id,i===0?'Match aller':'Match retour')).join('<div style="height:12px"></div>'):`<div class="card"><p class="empty">${next?`Pas encore de confrontation cette saison : le match de la J${next.j} est le match aller.`:'Aucune confrontation.'}</p></div>`}</section>
   <section><h2>Face-à-face</h2>${faceTable(me,adv)}</section>
   <section><h2>Joueurs à surveiller</h2>${watchList(adv)}
     <a class="btn wide ghost" href="#equipe-${adv.id}">Voir la fiche complète de ${esc(teamName(adv.nom))}</a></section>`;
-  if(next&&isNext&&canPred()){ bindCompo(next);
+  if(next&&isNext&&myPredOK()){ bindCompo(next);
     // Les autres équipes du club arrivent après coup : on rafraîchit fatigue et compo sans bouger la page
     if(!CLUB) loadClub().then(()=>refreshFatigue(next)); }
   window.scrollTo(0,0);
@@ -2036,6 +2038,10 @@ const hasVideos=()=>!!EQUIPES[EQ].videos;
 // C'est un masquage d'affichage : les données des matchs restent publiques sur le site FFHandball.
 const coachOK=()=>!!(window.PRES&&PRES.isCoach&&PRES.isCoach());
 const canPred=()=>!['3','4'].includes(EQ)||coachOK();
+// Pronostics qui concernent notre équipe (matchs, classement projeté, Ma compo) : réservés au coach connecté
+const isMine=m=>!!m&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite);
+const myPredOK=()=>canPred()&&coachOK();
+const predOK=m=>canPred()&&(!isMine(m)||coachOK());
 // Sélecteur d'équipe de l'accueil (4 équipes : grille 2 x 2)
 const eqSwitch=()=>`<section class="eqsw" role="group" aria-label="Choix de l'équipe">${Object.keys(EQUIPES).map(k=>`<button type="button" class="${k===EQ?'on':''}" data-eq="${k}" aria-pressed="${k===EQ}"><b>${EQUIPES[k].nom}</b><span>${EQUIPES[k].comp}</span></button>`).join('')}</section>`;
 function setTab(){
