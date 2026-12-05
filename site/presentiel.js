@@ -40,8 +40,8 @@ let RC = null, LM = {}, lastGrp = null; // caches : effectif, matchs FFHandball 
 const eqLab = q => EQNOM[audOf(q)][0];
 const eqLong = q => EQNOM[audOf(q)][1];
 function withData(q, fn) {
-  const prev = D; D = DATA[q];
-  try { return fn(); } finally { D = prev; }
+  const prev = D, pe = EQ; D = DATA[q]; EQ = q;
+  try { return fn(); } finally { D = prev; EQ = pe; }
 }
 
 /* ---------- Petits outils ---------- */

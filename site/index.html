@@ -705,14 +705,16 @@ function viewRefs(matchId){
   window.scrollTo(0,0);
 }
 
-/* Trajet depuis le gymnase de Lezay et heure de départ pour arriver 1 h 30 avant le coup d'envoi.
+/* Trajet depuis le gymnase de Lezay et heure de départ pour arriver à l'heure du rendez-vous avant le coup d'envoi.
+   Rendez-vous : Seniors 1 → 1 h 30 avant à l'extérieur, 1 h 15 à domicile ; autres équipes → 1 h avant partout.
    Estimation : distance à vol d'oiseau × 1,3 (routes), 70 km/h de moyenne, + 10 min de marge, arrondi aux 5 min. */
-const AVANCE_MIN=90;
+const avanceMin=home=>EQ==='1'?(home?75:90):60;
+const avanceTxt=home=>dur(avanceMin(home)).replace(' 00','');
 const hhmm=d=>d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}).replace(':','h');
 function travel(m){
   if(!m.date) return null;
   const me=D.equipeFavorite, home=m.dom===me, V=venue(m), O=D.salles&&D.salles[me];
-  const ko=new Date(m.date), arr=new Date(ko.getTime()-AVANCE_MIN*60000);
+  const ko=new Date(m.date), arr=new Date(ko.getTime()-avanceMin(home)*60000);
   if(home) return {home:true,arr,ko};
   if(!O||!O.lat||!V.lat) return {home:false,arr,ko,unknown:true};
   const R=6371,rad=x=>x*Math.PI/180,la1=rad(+O.lat),la2=rad(+V.lat),dla=la2-la1,dlo=rad(+V.lng-+O.lng);
@@ -724,9 +726,9 @@ function travel(m){
 const dur=m=>m>=60?`${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')}`:`${m} min`;
 function travelRow(m){
   const T=travel(m); if(!T) return `<div class="pr"><span class="rl">Départ</span><span class="rv">Horaire du match pas encore fixé</span></div>`;
-  if(T.home) return `<div class="pr"><span class="rl">Rendez-vous</span><span class="rv">${hhmm(T.arr)} au gymnase<br><span class="note">1 h 30 avant le coup d'envoi (${hhmm(T.ko)})</span></span></div>`;
-  if(T.unknown) return `<div class="pr"><span class="rl">Arrivée</span><span class="rv">${hhmm(T.arr)} sur place<br><span class="note">1 h 30 avant le coup d'envoi · trajet non calculable (salle inconnue)</span></span></div>`;
-  return `<div class="pr"><span class="rl">Départ</span><span class="rv"><span class="dep">${hhmm(T.dep)}</span> du gymnase de Lezay<br><span class="note">Arrivée ${hhmm(T.arr)}, 1 h 30 avant le coup d'envoi (${hhmm(T.ko)}) · environ ${T.km} km, ${dur(T.mins)} de route marge comprise</span></span></div>`;
+  if(T.home) return `<div class="pr"><span class="rl">Rendez-vous</span><span class="rv">${hhmm(T.arr)} au gymnase<br><span class="note">${avanceTxt(true)} avant le coup d'envoi (${hhmm(T.ko)})</span></span></div>`;
+  if(T.unknown) return `<div class="pr"><span class="rl">Arrivée</span><span class="rv">${hhmm(T.arr)} sur place<br><span class="note">${avanceTxt(false)} avant le coup d'envoi · trajet non calculable (salle inconnue)</span></span></div>`;
+  return `<div class="pr"><span class="rl">Départ</span><span class="rv"><span class="dep">${hhmm(T.dep)}</span> du gymnase de Lezay<br><span class="note">Arrivée ${hhmm(T.arr)}, ${avanceTxt(false)} avant le coup d'envoi (${hhmm(T.ko)}) · environ ${T.km} km, ${dur(T.mins)} de route marge comprise</span></span></div>`;
 }
 
 function practical(m){
@@ -739,8 +741,8 @@ function practical(m){
   return `<div class="prac">
     ${isLezay?travelRow(m):''}
     <div class="pr"><span class="rl">Gymnase</span><span class="rv">${V.salle?`${esc(cap(V.salle))}${V.confirmed?'':' <span class="note">(salle habituelle, à confirmer)</span>'}<br><span class="note">${esc(cap(V.adresse))}</span>`:'Pas encore connu'}</span></div>
-    <div class="pr"><span class="rl">${A.length>1?'Arbitres':'Arbitre'}</span><span class="rv">${A.length?refNames(m).map(x=>`<span class="rref">${esc(playerName(x.nom))} ${refChip(x.id)}${refAvg(x.id)}</span>`).join(''):'Pas encore désigné'}${(()=>{const P=A.length>1?pairStats(refNames(m).map(x=>x.id)):null;if(!P)return '';const c=refCat(P.indice,P.n);return `<span class="note" style="display:inline-block;margin-top:2px">Binôme :</span> <span class="rchip ${c.cls}">${c.emo} ${c.lab}</span>`})()}</span></div>
-    ${A.length&&refNames(m).some(x=>refOf(x.id))?`<a class="btn court" style="align-self:flex-start" href="#arbitres-${m.id}">Voir l'évaluation des arbitres</a>`:''}
+    <div class="pr"><span class="rl">${A.length>1?'Arbitres':'Arbitre'}</span><span class="rv">${A.length?refNames(m).map(x=>`<span class="rref">${esc(playerName(x.nom))} ${refsOK()?refChip(x.id)+refAvg(x.id):''}</span>`).join(''):'Pas encore désigné'}${(()=>{const P=A.length>1&&refsOK()?pairStats(refNames(m).map(x=>x.id)):null;if(!P)return '';const c=refCat(P.indice,P.n);return `<span class="note" style="display:inline-block;margin-top:2px">Binôme :</span> <span class="rchip ${c.cls}">${c.emo} ${c.lab}</span>`})()}</span></div>
+    ${refsOK()&&A.length&&refNames(m).some(x=>refOf(x.id))?`<a class="btn court" style="align-self:flex-start" href="#arbitres-${m.id}">Voir l'évaluation des arbitres</a>`:''}
     ${V.adresse?`<div class="actions" style="margin-top:4px"><a class="btn" href="${gm}" target="_blank" rel="noopener">Itinéraire Google Maps</a><a class="btn ghost" href="${wz}" target="_blank" rel="noopener">Waze</a></div>`:''}
   </div>`;
 }
@@ -779,7 +781,7 @@ function planning(me){
       <span class="pi"><span class="pa">${home?'vs':'à'} ${esc(teamName(adv.nom))}</span>
         <span class="pd">${shortDate(m)} · ${home?'domicile':'extérieur'}</span>
         ${(()=>{const T=travel(m);if(!T)return '';return T.home?`<span class="pd"><b class="dep">RDV ${hhmm(T.arr)}</b> au gymnase</span>`:T.dep?`<span class="pd"><b class="dep">Départ ${hhmm(T.dep)}</b> de Lezay · ${T.km} km, ${dur(T.mins)}</span>`:''})()}
-        ${(()=>{const V=venue(m),A=V.arbitres||[];return `${V.salle?`<span class="pv">${esc(cap(V.salle))}${villeOf(V.adresse)?' · '+esc(villeOf(V.adresse)):''}${V.confirmed?'':' <span class="note">(habituelle)</span>'}</span>`:''}${A.length?`<span class="pd">Arbitres : ${refNames(m).map(x=>{const r=refOf(x.id);return esc(playerName(x.nom))+(r&&r.n?' '+refCat(r.indice,r.n).emo:'')}).join(', ')}</span>`:''}`})()}
+        ${(()=>{const V=venue(m),A=V.arbitres||[];return `${V.salle?`<span class="pv">${esc(cap(V.salle))}${villeOf(V.adresse)?' · '+esc(villeOf(V.adresse)):''}${V.confirmed?'':' <span class="note">(habituelle)</span>'}</span>`:''}${A.length?`<span class="pd">Arbitres : ${refNames(m).map(x=>{const r=refOf(x.id);return esc(playerName(x.nom))+(r&&r.n&&refsOK()?' '+refCat(r.indice,r.n).emo:'')}).join(', ')}</span>`:''}`})()}
         ${cp?`<span class="pmini"><i style="flex:${Math.max(w,.001)};background:var(--win)"></i><i style="flex:${Math.max(p.n,.001)};background:var(--draw)"></i><i style="flex:${Math.max(l,.001)};background:var(--loss)"></i></span>
         <span class="pd">V ${pc(w)} · N ${pc(p.n)} · D ${pc(l)}</span>`:''}</span>
       ${cp?`<span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span>`:'<span></span>'}</a>`};
@@ -1746,11 +1748,11 @@ function viewPred(){
   $('#app').innerHTML=`
   ${co?`<section><h2>Lezay en fin de saison</h2><div class="card">${rankHist(me.id)}
     <p class="note" style="margin:8px 0 0">Probabilité de terminer à chaque place (en jaune : la plus probable).</p></div>
-    ${predSummary(me.id)}</section>`:`<section><h2>Lezay</h2>${lock}</section>`}
-  <section><h2>Classement final projeté</h2><div class="card proj">
+    ${predSummary(me.id)}</section>`:`<section><h2>Lezay et classement final</h2><div class="card"><p class="empty" style="margin:0">🔒 Les pronostics de Lezay et le classement final projeté sont réservés au coach (Présentiel › Espace coach).</p></div></section>`}
+  ${co?`<section><h2>Classement final projeté</h2><div class="card proj">
     <div class="prow hd"><span>#</span><span>Équipe</span><span class="pp">Pts</span><span class="heat">${Array.from({length:12},(_,k)=>`<i>${k+1}</i>`).join('')}</span></div>
-    ${rows.map((x,k)=>!co&&x.t.id===me.id?'':`<a class="prow ${x.t.id===me.id?'me':''}" href="#equipe-${x.t.id}"><span class="pk">${k+1}</span><span class="pn">${esc(teamName(x.t.nom))}</span><span class="pp">${Math.round(x.p.pts)}</span><span class="heat">${x.p.dist.map(p=>`<i style="--a:${Math.min(1,p*2.2).toFixed(2)}" title="${pc(p)}"></i>`).join('')}</span></a>`).join('')}
-  </div><p class="note" style="margin-top:8px">Pts = points projetés en fin de saison. Plus la case est foncée, plus la place est probable.${co?'':' Lezay n\'apparaît que pour le coach.'}</p></section>
+    ${rows.map((x,k)=>`<a class="prow ${x.t.id===me.id?'me':''}" href="#equipe-${x.t.id}"><span class="pk">${k+1}</span><span class="pn">${esc(teamName(x.t.nom))}</span><span class="pp">${Math.round(x.p.pts)}</span><span class="heat">${x.p.dist.map(p=>`<i style="--a:${Math.min(1,p*2.2).toFixed(2)}" title="${pc(p)}"></i>`).join('')}</span></a>`).join('')}
+  </div><p class="note" style="margin-top:8px">Pts = points projetés en fin de saison. Plus la case est foncée, plus la place est probable.</p></section>`:''}
   <section><h2>Pronostics · J${nextJ}</h2><div class="list-p">${nextMs.filter(m=>co||!isMine(m)).map(m=>`<div class="card">${probBar(m,(m.dom===me.id||m.ext===me.id)?me.id:null)}</div>`).join('')}</div></section>
   ${co?`<section><h2>Le calendrier de Lezay</h2><div class="card">
     ${mine.map((m,i)=>{const p=P.match(m),w=m.dom===me.id?p.h:p.a,adv=m.dom===me.id?m.extNom:m.domNom;
@@ -2051,6 +2053,8 @@ const canPred=()=>!['3','4'].includes(EQ)||coachOK();
 const isMine=m=>!!m&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite);
 const myPredOK=()=>canPred()&&coachOK();
 const predOK=m=>canPred()&&(!isMine(m)||coachOK());
+// Évaluation des arbitres (profil, cartons, 2 min) : réservée au coach, toutes équipes
+const refsOK=()=>coachOK();
 // Sélecteur d'équipe de l'accueil (4 équipes : grille 2 x 2)
 const eqSwitch=()=>`<section class="eqsw" role="group" aria-label="Choix de l'équipe">${Object.keys(EQUIPES).map(k=>`<button type="button" class="${k===EQ?'on':''}" data-eq="${k}" aria-pressed="${k===EQ}"><b>${EQUIPES[k].nom}</b><span>${EQUIPES[k].comp}</span></button>`).join('')}</section>`;
 function setTab(){
@@ -2076,7 +2080,7 @@ function route(){
   m=location.hash.match(/^#joueur-([a-z0-9-]+)$/);
   if(m) return viewPlayer(m[1]);
   m=location.hash.match(/^#arbitres-(\d+)$/);
-  if(m) return viewRefs(m[1]);
+  if(m){ if(!refsOK()){ location.hash='preparation'; return; } return viewRefs(m[1]); }
   viewHome();
 }
 // Retour : page précédente de l'appli, sinon l'onglet parent
