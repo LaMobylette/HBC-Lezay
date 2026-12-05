@@ -223,8 +223,30 @@ function occById(id) {
   const day = d || e.date; if (!day) return null;
   return occurrences(day, day).find(o => o.id === id) || null;
 }
+/* Matchs de championnat déjà joués : la feuille de match fait foi.
+   Sur la feuille = présent, joueur de l'équipe absent de la feuille = absent (commentaires des joueurs conservés). */
+const FDM = {};
+function sheetOf(o) {
+  if (!o || !o.ffhb || o.ffhb.sd == null) return null;
+  if (o.id in FDM) return FDM[o.id];
+  let ids = null;
+  try { withData(o.equipe, () => {
+    const me = team(D.equipeFavorite), h = ((me && me.historique) || []).find(x => x.j === o.ffhb.j && Object.keys(x.joueurs || {}).length);
+    if (h) ids = new Set(Object.keys(h.joueurs).map(slug));
+  }); } catch (e) {}
+  return (FDM[o.id] = ids);
+}
+function repsOf(o) {
+  const r = st.reps[o.id] || {}, S = sheetOf(o);
+  if (!S) return r;
+  // Le commentaire du joueur n'est gardé que s'il va dans le même sens que la feuille (ex. « blessé » pour un absent)
+  const out = {}, mk = (id, s) => ({ s, c: (r[id] && r[id].s === s && r[id].c) || '', t: 0, fdm: 1 });
+  concerned(o).forEach(j => { out[j.id] = mk(j.id, S.has(j.id) ? 'p' : 'a'); });
+  S.forEach(id => { out[id] = mk(id, 'p'); });
+  return out;
+}
 function counts(o) {
-  const r = st.reps[o.id] || {}, c = { p: 0, a: 0, i: 0, n: 0 }, ids = new Set(concerned(o).map(j => j.id));
+  const r = repsOf(o), c = { p: 0, a: 0, i: 0, n: 0 }, ids = new Set(concerned(o).map(j => j.id));
   ids.forEach(id => { const v = r[id]; if (v && c[v.s] != null) c[v.s]++; else c.n++; });
   // renfort : un joueur de l'autre équipe qui répond compte aussi
   Object.entries(r).forEach(([id, v]) => { if (!ids.has(id) && c[v.s] != null && rosterAll().some(j => j.id === id && !j.masque)) c[v.s]++; });
@@ -236,7 +258,7 @@ function respBtns(occ, cur, size, pid) {
   return `<span class="prb ${size}">${['p', 'i', 'a'].map(s => `<button type="button" class="s-${s} ${cur === s ? 'on' : ''}" data-resp="${s}" data-occ="${esc(occ)}"${pid ? ` data-pid="${esc(pid)}"` : ''} aria-pressed="${cur === s}" title="${ST[s].lab}">${ST[s].ico}${size === 'xs' ? '' : ' ' + ST[s].lab}</button>`).join('')}</span>`;
 }
 function card(o, past) {
-  const c = counts(o), r = estJoueur() ? (st.reps[o.id] || {})[moi()] : null, d = new Date(o.date + 'T12:00:00Z');
+  const c = counts(o), r = estJoueur() ? repsOf(o)[moi()] : null, d = new Date(o.date + 'T12:00:00Z');
   return `<div class="pv t-${o.type} ${o.annule ? 'off' : ''}">
     <a class="pvh" href="#presence-${esc(o.id)}">
       <span class="pvd"><i>${JOURS[d.getUTCDay()]}</i><b>${d.getUTCDate()}</b><small>${d.toLocaleDateString('fr-FR', { month: 'short', timeZone: 'UTC' })}</small></span>
@@ -316,7 +338,7 @@ function viewList() {
 function viewDetail(id) {
   const o = occById(id);
   if (!o) { setHead('Présentiel', '', true); $('#app').innerHTML = '<div class="card"><p class="empty">Cet événement n’existe plus (supprimé ou modifié).</p><a class="btn ghost" href="#presentiel">Retour au présentiel</a></div>'; return; }
-  const R = st.reps[o.id] || {}, mine = estJoueur() ? R[moi()] : null, past = o.date < today(), coach = isCoach();
+  const R = repsOf(o), fdm = !!sheetOf(o), mine = estJoueur() ? R[moi()] : null, past = o.date < today(), coach = isCoach() && !fdm;
   setHead(TYPES[o.type].lab, fmtLong(o.date), true);
   // Convoqués (équipe visée) + renforts d'une autre équipe qui ont répondu
   const groups = { p: [], i: [], a: [], n: [] }, conc = concerned(o), cids = new Set(conc.map(j => j.id));
@@ -348,7 +370,8 @@ function viewDetail(id) {
     </div>
     <div class="actions">${maps ? `<a class="btn" href="${maps}" target="_blank" rel="noopener">Itinéraire</a>` : ''}${o.ffhb ? `<a class="btn ghost" href="${esc(o.ffhb.url)}" target="_blank" rel="noopener">Détail FFHandball</a>` : ''}</div>
   </section>
-  ${o.annule ? '' : `<section><h2>Ma réponse</h2><div class="card">${estJoueur()
+  ${fdm ? `<section><div class="card"><p class="read" style="margin:0">📋 Présences remplies automatiquement d’après la <b>feuille de match</b> : sur la feuille = présent, sinon absent.</p>${o.ffhb.pdf ? `<a class="btn ghost" style="margin-top:8px" href="${esc(o.ffhb.pdf)}" target="_blank" rel="noopener">Voir la feuille de match</a>` : ''}</div></section>`
+  : o.annule ? '' : `<section><h2>Ma réponse</h2><div class="card">${estJoueur()
     ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, mine && mine.s, 'lg')}
        <div class="pcomr"><input id="pcom" maxlength="120" placeholder="Commentaire : blessé, en retard…" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ghost" data-act="com" data-occ="${esc(o.id)}">OK</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
@@ -437,7 +460,7 @@ function viewStats() {
   const t = today(), occ = occurrences(addDays(t, -400), addDays(t, -1)).filter(o => !o.annule);
   const E = occ.filter(o => o.type === 'entrainement'), M = occ.filter(o => o.type === 'match');
   // Pour chaque joueur, seules comptent les séances de son équipe (ou des deux) ; un renfort présent compte en plus
-  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = (st.reps[o.id] || {})[j.id], c = inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
+  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = repsOf(o)[j.id], c = inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
   const rows = roster().map(j => ({ j, e: f(E, j), m: f(M, j) })).sort((a, b) => b.e.p - a.e.p || b.m.p - a.m.p || String(a.j.nom).localeCompare(String(b.j.nom), 'fr'));
   const moyE = E.length ? E.reduce((s, o) => s + counts(o).p, 0) / E.length : 0;
   const cell = x => x.t ? `<span class="pst"><b>${x.p}</b>/${x.t}<i style="--w:${(x.p / x.t * 100).toFixed(0)}%"></i></span>` : '<span class="note">–</span>';
