@@ -1415,6 +1415,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGYWGD":  {
+                    "avert":  1,
+                    "deuxMin":  1,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYBJ":  {
                     "avert":  2,
                     "deuxMin":  9,
