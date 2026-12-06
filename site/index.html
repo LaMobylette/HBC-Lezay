@@ -483,6 +483,32 @@ a,button{touch-action:manipulation}
 /* Ma compo */
 .btn.sm{padding:7px 12px;font-size:12.5px}
 button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
+.cp-inj{display:flex;flex-direction:column;gap:2px;background:var(--surface-2);border-left:4px solid #2a4bb5;border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:13px;font-weight:700}
+.list-coach{display:flex;flex-direction:column}
+.cch{display:grid;grid-template-columns:24px auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.cch:last-child{border-bottom:0}
+.cch.me{background:var(--surface-2);border-radius:12px;padding-inline:8px}
+.cch-r{font-family:var(--f-display);font-weight:800;color:var(--muted);text-align:center}
+.cch-i{display:flex;flex-direction:column;min-width:0}
+.cch-i b{font-size:14.5px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cch-n{font-family:var(--f-display);font-weight:800;font-size:22px}
+.cch-n small,.cnote-big small{font-size:11px;color:var(--muted);font-weight:700;margin-left:1px}
+.fb{font-style:normal;font-weight:800;padding:0 6px;border-radius:999px;font-size:11px}
+.fb-ok{background:#dcf5e3;color:#1c7a3c}.fb-mid{background:#fff1c2;color:#8a5a00}.fb-low{background:#fde2dd;color:#b42318}
+.cnote{display:flex;align-items:center;gap:16px}
+.cnote-big{font-family:var(--f-display);font-weight:800;font-size:52px;line-height:1}
+.cnote-i{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:700}
+.ccats{display:flex;flex-direction:column;gap:14px}
+.ccat-h{display:flex;justify-content:space-between;font-size:14px}
+.ccat-h span{font-family:var(--f-display);font-weight:800}
+.ccat-b{display:block;height:7px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin:5px 0}
+.ccat-b i{display:block;height:100%;background:var(--court);border-radius:999px}
+.ccat ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.ccat li{display:grid;grid-template-columns:minmax(0,1fr) auto 58px;gap:8px;font-size:12.5px;font-weight:600;color:var(--muted)}
+.ccat li b{color:var(--fg);text-align:right;font-weight:800}
+.cmrow{display:grid;grid-template-columns:34px minmax(0,1fr) auto 52px;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:13.5px;font-weight:700}
+.cmrow:last-child{border-bottom:0}
+.cmrow b{text-align:right;font-family:var(--f-display)}
 .nb{display:inline-block;margin-left:5px;font-size:10.5px;font-weight:800;line-height:1.5;padding:0 6px;border-radius:999px;white-space:nowrap;vertical-align:1px;letter-spacing:0;text-transform:none;font-family:Nunito,system-ui,sans-serif}
 .nb-burn{background:#fde2dd;color:#b42318}
 .nb-warn{background:#fff1c2;color:#8a5a00}
@@ -877,6 +903,8 @@ function viewHome(){
     ${me.prochain?`${myPredOK()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
   <section>${planCard(me)}</section>
+  ${coachesOK()?(()=>{const L=coachList().filter(c=>c.R.length>=COACH_MIN),i=L.findIndex(c=>c.t===me.id),c=L[i];return `<section><a class="plancard" href="#coachs" aria-label="Voir l'évaluation des coachs">
+    <span class="pcico" aria-hidden="true">🧑‍🏫</span><span class="pctx"><b>Évaluation des coachs</b><span class="pcsub">${c?`${esc(playerName(c.nom))} : <b>${c.S.note}/100</b> · ${i+1}${i?'e':'er'} sur ${L.length} dans la poule`:'Note sur 100 d’après les feuilles de match'}</span></span><span class="pcgo" aria-hidden="true">›</span></a></section>`})():''}
   <section><h2>Classement</h2><div class="card standings">
     <div class="st hd"><span>#</span><span>Équipe</span><span>J</span><span>V-N-D</span><span>Diff</span><span>Pts</span></div>
     ${(()=>{const T=tableMoves();return D.equipes.slice().sort((a,b)=>a.place-b.place).map(t=>`<a class="st ${t.id===me.id?'me':''}" href="#equipe-${t.id}">
@@ -1583,6 +1611,8 @@ function nameFlags(){
     (F[playerName(b.nom)]||(F[playerName(b.nom)]=[])).push({cls:'inj',txt:'🩹 Blessé',tip:`${b.nature}${b.retour?` · retour prévu le ${new Date(b.retour+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}`:''}`})});
   return F;
 }
+// Blessés en cours (coach connecté), par identifiant de nom
+function injuredMap(){const o={}; if(coachOK()&&window.PRES&&PRES.blessures) PRES.blessures().filter(b=>b.enCours).forEach(b=>o[slug(b.nom)]=b); return o}
 let NF_T=null, NF_OBS=null;
 function decorateNames(){
   const F=nameFlags(), names=Object.keys(F).filter(Boolean).sort((a,b)=>b.length-a.length);
@@ -1607,6 +1637,137 @@ function watchNames(){
   if(NF_OBS) return;
   NF_OBS=new MutationObserver(()=>{clearTimeout(NF_T);NF_T=setTimeout(decorateNames,60)});
   NF_OBS.observe(document.body,{childList:true,subtree:true});
+}
+/* ---------- Évaluation des entraîneurs (seniors, saison en cours) : note sur 100 ----------
+   Entraîneur d'un match = officiel responsable A de la feuille de match (m.ent.d / m.ent.e).
+   Chaque indicateur est comparé à la poule (moyenne et écart-type des équipes sur la saison) :
+   au niveau de la moyenne = la moitié des points, +1,5 écart-type = tous les points.
+   Un indicateur impossible à calculer (pas de match à l'extérieur, pas d'adversaire mieux classé…) ne compte pas :
+   ses points sont retirés du total et la note est ramenée sur 100. */
+const CW={res:{lab:'Résultats sportifs',max:25,it:[['win','Points pris (nul = ½ victoire)',10],['diff','Différence de buts (selon l’adversaire)',10],['ext','À l’extérieur',5]]},
+  off:{lab:'Attaque',max:20,it:[['bp','Buts marqués',8],['effT','Efficacité au tir',7],['repB','Répartition des buts',5]]},
+  def:{lab:'Défense',max:20,it:[['bc','Buts encaissés',8,1],['effG','Efficacité des gardiens',7],['effA','Efficacité adverse limitée',5,1]]},
+  eff:{lab:'Gestion de l’effectif',max:15,it:[['nJ','Joueurs utilisés',5],['top','Buts moins dépendants du meilleur buteur',5,1],['nB','Buteurs différents par match',5]]},
+  reg:{lab:'Régularité',max:10,it:[['regR','Résultats réguliers (5 derniers)',5,1],['regG','Attaque et défense régulières',5,1]]},
+  adv:{lab:'Face à l’adversité',max:10,it:[['mieux','Contre les mieux classés',5],['direct','Contre les adversaires directs',5]]}};
+function coachRows(){
+  // Une ligne par match joué et par équipe, avec l'entraîneur et les stats de la feuille
+  const T={}; D.equipes.forEach(t=>T[t.id]=t);
+  const rows=[];
+  D.equipes.forEach(t=>(t.historique||[]).forEach(h=>{
+    const m=D.matchs.find(x=>x.j===h.j&&((x.dom===t.id&&x.ext===h.adv)||(x.ext===t.id&&x.dom===h.adv)));
+    if(!m||m.forfait||m.sd==null) return;
+    const home=m.dom===t.id, coach=m.ent?(home?m.ent.d:m.ent.e):'', st=h.st||{}, adv=T[h.adv]||{};
+    const J=h.joueurs||{}, B=Object.values(J);
+    rows.push({t:t.id,coach:coach||'',j:h.j,home,adv:h.adv,advPlace:adv.place,place:t.place,bp:h.sf,bc:h.sc,res:h.sf>h.sc?1:h.sf===h.sc?.5:0,
+      tirs:st.tirs,tirsA:st.tirsAdv,arr:st.arr,b7:st.b7,t7:st.t7,dm:st.deuxMin,nJ:Object.keys(J).length,nB:B.filter(x=>x>0).length,J,
+      advDiff:adv.j?(adv.diff/adv.j):0});
+  }));
+  return rows;
+}
+const mean=a=>a.length?a.reduce((s,x)=>s+x,0)/a.length:null;
+const sdv=a=>{if(a.length<2) return null; const m=mean(a); return Math.sqrt(a.reduce((s,x)=>s+(x-m)**2,0)/(a.length-1))};
+// Indicateurs bruts d'une série de matchs (null = donnée absente)
+function coachMetrics(R){
+  if(!R.length) return null;
+  const n=R.length, sum=k=>R.reduce((s,r)=>s+(r[k]||0),0), has=k=>R.every(r=>r[k]!=null);
+  const ext=R.filter(r=>!r.home), mieux=R.filter(r=>r.advPlace&&r.place&&r.advPlace<r.place), direct=R.filter(r=>r.advPlace&&r.place&&Math.abs(r.advPlace-r.place)<=2);
+  const goals={}; R.forEach(r=>Object.entries(r.J).forEach(([k,v])=>goals[k]=(goals[k]||0)+v));
+  const totB=Object.values(goals).reduce((s,x)=>s+x,0), topB=Math.max(0,...Object.values(goals));
+  const last=R.slice().sort((a,b)=>a.j-b.j).slice(-5);
+  return {n, w:R.filter(r=>r.res===1).length, d:R.filter(r=>r.res===.5).length, l:R.filter(r=>r.res===0).length,
+    win:mean(R.map(r=>r.res)), diff:mean(R.map(r=>r.bp-r.bc+r.advDiff)), diffBrut:mean(R.map(r=>r.bp-r.bc)),
+    ext:ext.length?mean(ext.map(r=>r.res)):null, nExt:ext.length,
+    bp:sum('bp')/n, bc:sum('bc')/n,
+    effT:has('tirs')&&sum('bp')+sum('tirs')?sum('bp')/(sum('bp')+sum('tirs')):null,
+    effG:has('arr')&&sum('arr')+sum('bc')?sum('arr')/(sum('arr')+sum('bc')):null,
+    effA:has('tirsA')&&sum('bc')+sum('tirsA')?sum('bc')/(sum('bc')+sum('tirsA')):null,
+    repB:totB?1-topB/totB:null, top:totB?topB/totB:null, topNom:Object.keys(goals).find(k=>goals[k]===topB)||'',
+    nJ:sum('nJ')/n, nB:sum('nB')/n, nBDist:Object.values(goals).filter(x=>x>0).length,
+    regR:last.length>=3?sdv(last.map(r=>r.res)):null, regG:n>=3?mean([sdv(R.map(r=>r.bp)),sdv(R.map(r=>r.bc))]):null,
+    mieux:mieux.length?mean(mieux.map(r=>r.res)):null, nMieux:mieux.length, direct:direct.length?mean(direct.map(r=>r.res)):null, nDirect:direct.length,
+    dm:has('dm')?sum('dm')/n:null, eff7:has('b7')&&sum('b7')+sum('t7')?sum('b7')/(sum('b7')+sum('t7')):null};
+}
+let CREF=null, CREFD=null;
+function coachRef(){
+  if(CREF&&CREFD===D) return CREF;
+  const rows=coachRows(), byT={}; rows.forEach(r=>(byT[r.t]||(byT[r.t]=[])).push(r));
+  const M=Object.values(byT).map(coachMetrics).filter(Boolean), ref={};
+  Object.values(CW).forEach(c=>c.it.forEach(([k])=>{const v=M.map(x=>x[k]).filter(x=>x!=null);ref[k]={m:mean(v),s:sdv(v)||1e-9}}));
+  CREFD=D; return (CREF={rows,ref});
+}
+// Note d'une série de matchs : détail par catégorie et total sur 100
+function coachScore(R){
+  const X=coachMetrics(R); if(!X) return null;
+  const {ref}=coachRef(), cats={}; let got=0, poss=0;
+  Object.entries(CW).forEach(([ck,c])=>{let g=0,p=0; const it=c.it.map(([k,lab,w,low])=>{const v=X[k];
+      if(v==null||ref[k].m==null) return {k,lab,w,v:null};
+      const z=(v-ref[k].m)/ref[k].s*(low?-1:1), pts=w*Math.max(0,Math.min(1,.5+z/3)); g+=pts; p+=w; return {k,lab,w,v,pts}});
+    cats[ck]={lab:c.lab,max:c.max,pts:p?g/p*c.max:null,it,partiel:p<c.max}; got+=g; poss+=p});
+  return {X,cats,note:poss?Math.round(got/poss*100):null,couv:poss/100};
+}
+const fiab=(n,couv)=>n>=8&&couv>=.9?['Bonne','fb-ok']:n>=4&&couv>=.7?['Moyenne','fb-mid']:['Faible','fb-low'];
+function coachList(){
+  const {rows}=coachRef(), by={};
+  rows.filter(r=>r.coach).forEach(r=>{const k=slug(r.coach)+'~'+r.t;(by[k]||(by[k]={k,nom:r.coach,t:r.t,R:[]})).R.push(r)});
+  // Classés : au moins 3 matchs dirigés (en dessous, la note n'a pas de sens : listés à part)
+  return Object.values(by).map(c=>{c.R.sort((a,b)=>a.j-b.j);c.S=coachScore(c.R);c.L5=coachScore(c.R.slice(-5));return c}).filter(c=>c.S&&c.S.note!=null)
+    .sort((a,b)=>(b.R.length>=COACH_MIN)-(a.R.length>=COACH_MIN)||b.S.note-a.S.note);
+}
+const COACH_MIN=3;
+const coachesOK=()=>seniorCtx()&&coachOK();
+function noteCls(v){return v>=65?'pos':v<45?'neg':''}
+function viewCoaches(){
+  $('#ttl').textContent='Évaluation des coachs'; $('#subttl').textContent=compCourte(); $('#back').hidden=false;
+  const A=coachList(), L=A.filter(c=>c.R.length>=COACH_MIN), O=A.filter(c=>c.R.length<COACH_MIN), withEnt=D.matchs.some(m=>m.ent);
+  $('#app').innerHTML=`
+  <section><div class="card"><p class="read" style="margin:0">Note sur 100 calculée sur les <b>feuilles de match</b> de la saison, pour l'entraîneur inscrit comme responsable d'équipe. Chaque indicateur est comparé aux autres équipes de la poule et tient compte du niveau des adversaires.</p></div></section>
+  <section><h2>Classement</h2><div class="card list-coach">${L.length?L.map((c,i)=>{const F=fiab(c.S.X.n,c.S.couv),t=team(c.t);
+    return `<a class="cch ${c.t===D.equipeFavorite?'me':''}" href="#coach-${encodeURIComponent(c.k)}"><span class="cch-r">${i+1}</span>${logo(t,'xs')}
+      <span class="cch-i"><b>${esc(playerName(c.nom))}</b><span class="note">${esc(shortName(t.nom))} · ${c.S.X.n} match${c.S.X.n>1?'s':''} · fiabilité <i class="fb ${F[1]}">${F[0]}</i></span></span>
+      <span class="cch-n ${noteCls(c.S.note)}">${c.S.note}<small>/100</small></span></a>`}).join('')
+    :`<p class="empty" style="margin:0">${withEnt?'Pas encore assez de matchs.':'Les noms des entraîneurs arriveront avec la prochaine mise à jour des données.'}</p>`}</div></section>
+  ${O.length?`<section><h2>Non classés (moins de ${COACH_MIN} matchs)</h2><div class="card list-coach">${O.map(c=>{const t=team(c.t);return `<a class="cch" href="#coach-${encodeURIComponent(c.k)}"><span class="cch-r">–</span>${logo(t,'xs')}<span class="cch-i"><b>${esc(playerName(c.nom))}</b><span class="note">${esc(shortName(t.nom))} · ${c.R.length} match${c.R.length>1?'s':''} (remplacement ponctuel ?)</span></span><span class="cch-n note">${c.S.note}</span></a>`}).join('')}</div></section>`:''}
+  <p class="note">Cette note mesure la performance observable de l'équipe sur les feuilles de match. Elle ne mesure pas la qualité pédagogique ou tactique de l'entraîneur. Fiabilité : bonne à partir de 8 matchs avec des feuilles complètes.</p>`;
+  window.scrollTo(0,0);
+}
+function viewCoach(k){
+  const A=coachList(), c=A.find(x=>x.k===k); if(!c){location.hash='coachs';return}
+  const L=A.filter(x=>x.R.length>=COACH_MIN), S=c.S, X=S.X, t=team(c.t), F=fiab(X.n,S.couv), rank=L.indexOf(c)+1;
+  $('#ttl').textContent=playerName(c.nom); $('#subttl').textContent=`${shortName(t.nom)}${rank?` · ${rank}e sur ${L.length}`:' · non classé'}`; $('#back').hidden=false;
+  const pc0=v=>v==null?'–':Math.round(100*v)+' %', f1=v=>v==null?'–':(Math.round(v*10)/10).toLocaleString('fr-FR'), sg=v=>v==null?'–':(v>0?'+':'')+f1(v);
+  // Évolution : note après chaque match (toute la saison jusque-là) et moyenne glissante sur 5 matchs
+  const evo=c.R.map((r,i)=>({j:r.j,s:coachScore(c.R.slice(0,i+1)).note,g:coachScore(c.R.slice(Math.max(0,i-4),i+1)).note}));
+  const W=320,H=130,x=i=>14+i*(W-28)/Math.max(1,evo.length-1),y=v=>H-18-(v/100)*(H-30);
+  const line=k=>evo.map((e,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(e[k]).toFixed(1)}`).join(' ');
+  const chart=evo.length>1?`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Évolution de la note"><line x1="14" x2="${W-14}" y1="${y(50)}" y2="${y(50)}" stroke="var(--line)" stroke-dasharray="3 3"/>
+    <path d="${line('g')}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 3"/><path d="${line('s')}" fill="none" stroke="var(--court)" stroke-width="2.5"/>
+    ${evo.map((e,i)=>`<circle cx="${x(i)}" cy="${y(e.s)}" r="3" fill="var(--court)"/><text x="${x(i)}" y="${H-4}" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="Nunito,sans-serif">J${e.j}</text>`).join('')}</svg>
+    <p class="note" style="margin:4px 0 0">Trait plein : note sur la saison après chaque match. Pointillés : moyenne glissante des 5 derniers matchs. Ligne pointillée grise : 50, la moyenne de la poule.</p>`:'<p class="note" style="margin:0">L’évolution s’affichera après 2 matchs.</p>';
+  const fmtV=(k,v)=>v==null?'non disponible':['win','ext','effT','effG','effA','repB','top','mieux','direct'].includes(k)?pc0(v):['diff'].includes(k)?sg(v):['regR','regG'].includes(k)?'écart '+f1(v):f1(v);
+  $('#app').innerHTML=`
+  <section><div class="card cnote"><div class="cnote-big ${noteCls(S.note)}">${S.note}<small>/100</small></div>
+    <div class="cnote-i"><span>${rank?`${rank}${rank===1?'er':'e'} sur ${L.length} entraîneurs classés de la poule`:`Non classé : moins de ${COACH_MIN} matchs dirigés`}</span><span>5 derniers matchs : <b>${c.L5.note}</b>/100</span><span>Fiabilité <i class="fb ${F[1]}">${F[0]}</i> · ${X.n} match${X.n>1?'s':''} analysé${X.n>1?'s':''}${S.couv<1?` · ${Math.round(S.couv*100)} % des critères calculables`:''}</span></div></div></section>
+  <section><h2>Les 6 catégories</h2><div class="card ccats">${Object.values(S.cats).map(ct=>`<div class="ccat"><div class="ccat-h"><b>${ct.lab}</b><span>${ct.pts==null?'–':f1(ct.pts)} / ${ct.max}</span></div>
+      <span class="ccat-b"><i style="width:${ct.pts==null?0:ct.pts/ct.max*100}%"></i></span>
+      <ul>${ct.it.map(i=>`<li><span>${i.lab}</span><span>${fmtV(i.k,i.v)}</span><b>${i.pts==null?'–':f1(i.pts)+' / '+i.w}</b></li>`).join('')}</ul></div>`).join('')}</div></section>
+  <section><h2>Évolution de la note</h2><div class="card">${chart}</div></section>
+  <section><h2>Statistiques</h2><div class="sc">
+    ${kpi('Matchs analysés',X.n,`${X.w} V · ${X.d} N · ${X.l} D`)}
+    ${kpi('Victoires',pc0(X.w/X.n),`points pris : ${pc0(X.win)}`)}
+    ${kpi('Buts marqués',f1(X.bp),'par match')}
+    ${kpi('Buts encaissés',f1(X.bc),'par match')}
+    ${kpi('Différence',sg(X.diffBrut),`par match · ${sg(X.diff)} selon l’adversaire`)}
+    ${kpi('Efficacité au tir',pc0(X.effT),'buts / tirs tentés')}
+    ${kpi('Gardiens',pc0(X.effG),'arrêts / tirs cadrés subis')}
+    ${kpi('Buteurs par match',f1(X.nB),`${X.nBDist} buteurs différents sur la saison`)}
+    ${kpi('Meilleur buteur',pc0(X.top),`des buts${X.topNom?' · '+esc(playerName(X.topNom)):''}`)}
+    ${kpi('Exclusions 2 min',f1(X.dm),'par match')}
+    ${kpi('Jets de 7 m',pc0(X.eff7),'réussite')}
+  </div></section>
+  <section><h2>Matchs</h2><div class="card list">${c.R.slice().reverse().map(r=>`<div class="cmrow"><span class="pj">J${r.j}</span><span>${r.home?'vs':'à'} ${esc(shortName(team(r.adv).nom))}${r.advPlace?` <span class="note">(${r.advPlace}e)</span>`:''}</span><span class="res ${r.res===1?'V':r.res===.5?'N':'D'}">${r.res===1?'V':r.res===.5?'N':'D'}</span><b>${r.bp}-${r.bc}</b></div>`).join('')}</div></section>
+  <p class="note">Calcul : chaque indicateur est comparé aux équipes de la poule (moyenne = moitié des points). La différence de buts est corrigée par la force de l’adversaire (sa différence moyenne de la saison). Les critères sans donnée ne sont pas comptés. La note mesure la performance observable sur les feuilles de match, pas la qualité pédagogique ou tactique.</p>`;
+  window.scrollTo(0,0);
 }
 window.refreshNameFlags=()=>{BURN=null;document.querySelectorAll('.nb').forEach(e=>e.remove());decorateNames()};
 function playerApps(nm){
@@ -1739,6 +1900,8 @@ function compoSection(m){
     <span class="cp-s">${p.gk?`🧤 ${Math.round(100*p.sv)} %${p.main?` · ${p.main} tit.`:''}`:`${fr(p.avg)} b/m`} · ${p.mj} m.</span></label>`;
   return `<section id="compo"><h2>Ma compo</h2><div class="card cp">
     <p class="note" style="margin:0 0 10px">Coche les joueurs de ta feuille de match : le pronostic se recalcule tout de suite. Valide pour l'appliquer partout dans l'appli (sur ce téléphone).</p>
+    ${(()=>{const I=injuredMap(), B=C.L.filter(p=>I[slug(p.nom)]); if(!B.length) return '';
+      return `<div class="cp-inj"><b>🩹 Blessés</b>${B.map(p=>{const b=I[slug(p.nom)];return `<span>${esc(playerName(p.nom))} — ${esc(b.nature)}${b.retour?` · retour prévu le ${new Date(b.retour+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}`:''}</span>`}).join('')}</div>`})()}
     <div class="cp-live" id="cp-live"></div>
     <div class="cp-tools"><button type="button" class="btn ghost sm" data-cp="last">Feuille du dernier match</button><button type="button" class="btn ghost sm" data-cp="none">Tout décocher</button></div>
     <div class="cp-h">Gardiens</div><div class="cp-list">${C.L.filter(p=>p.gk).map(row).join('')}</div>
@@ -1754,7 +1917,9 @@ function compoLive(m){
   const sel=[...document.querySelectorAll('#compo input[type=checkbox]:checked')].map(i=>i.value);
   const R=compoProbs(m,sel), s=R.s, fr=v=>r1(v).toLocaleString('fr-FR'), sg=v=>r1(v)===0?'0':(v>0?'+':'')+fr(v);
   const pW=R.p[s], bW=R.base[s], dW=Math.round(100*pW)-Math.round(100*bW);
-  const warn=[]; if(!R.gks.length) warn.push('Aucun gardien coché !'); if(R.field.length<9) warn.push(`Seulement ${R.field.length} joueurs de champ : banc court, fatigue prise en compte.`); if(sel.length>16) warn.push(`${sel.length} joueurs : la feuille de match est limitée à 16.`);
+  const warn=[], I=injuredMap(), inj=sel.filter(nm=>I[slug(nm)]); if(!R.gks.length) warn.push('Aucun gardien coché !');
+  if(inj.length) warn.push(`🩹 ${inj.map(nm=>playerName(nm)).join(', ')} ${inj.length>1?'sont blessés':'est blessé'}.`);
+  if(EQ==='2'){const br=sel.filter(nm=>burnOf(nm)>=BRULE); if(br.length) warn.push(`🔥 ${br.map(nm=>playerName(nm)).join(', ')} ${br.length>1?'sont brûlés':'est brûlé'} : interdit en équipe 2.`)} if(R.field.length<9) warn.push(`Seulement ${R.field.length} joueurs de champ : banc court, fatigue prise en compte.`); if(sel.length>16) warn.push(`${sel.length} joueurs : la feuille de match est limitée à 16.`);
   box.innerHTML=`<div class="cp-big"><div><b>${pc(pW)}</b><span>victoire avec cette compo</span></div><div class="cp-d ${dW>0?'up':dW<0?'down':''}">${dW>0?'▲':dW<0?'▼':'='} ${Math.abs(dW)} pt${Math.abs(dW)>1?'s':''}<span>vs ${pc(bW)} sans compo</span></div></div>
     <div class="pb">${['h','n','a'].map(k=>`<span style="flex:${Math.max(R.p[k],.0001)};background:${k==='n'?'var(--draw)':k===s?'var(--win)':'var(--loss)'}">${R.p[k]>=.12?pc(R.p[k]):''}</span>`).join('')}</div>
     <div class="pscore">Nul ${pc(R.p.n)} · défaite ${pc(R.p[R.o])} · score probable de Lezay <b>${s==='h'?R.p.sh:R.p.sa} – ${s==='h'?R.p.sa:R.p.sh}</b></div>
@@ -2149,6 +2314,9 @@ function route(){
   if(m) return viewPlayer(m[1]);
   m=location.hash.match(/^#arbitres-(\d+)$/);
   if(m){ if(!refsOK()){ location.hash='preparation'; return; } return viewRefs(m[1]); }
+  if(location.hash==='#coachs'){ if(!coachesOK()){ location.hash='accueil'; return; } setTab(); return viewCoaches(); }
+  m=location.hash.match(/^#coach-(.+)$/);
+  if(m){ if(!coachesOK()){ location.hash='accueil'; return; } setTab(); return viewCoach(decodeURIComponent(m[1])); }
   viewHome();
 }
 // Retour : page précédente de l'appli, sinon l'onglet parent

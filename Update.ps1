@@ -91,6 +91,22 @@ Write-Host "  $($matches_.Count) rencontres"
 $cl = (Get-FfhbBlock 'competitions---mini-classement-or-ads').classements
 
 # ---------- 3. Feuilles de match ----------
+# Officiels de chaque équipe (page 1) : « Officiel Resp. A | NOM Prénom | licence » → A = responsable d'équipe (l'entraîneur du match)
+function Get-FdmOfficials([string[]]$lines){
+  $off=[ordered]@{ h=@(); a=@() }; $section=0; $page=0
+  foreach($l in $lines){
+    if($l -match '^##PAGE (\d+)'){ $page=[int]$Matches[1]; continue }
+    if($page -ne 1){ continue }
+    if($l -like 'Capt | N°*'){ $section++; continue }
+    if($l -like 'Période 1*' -or $l -like 'Détail score*'){ break }
+    if(($section -eq 1 -or $section -eq 2) -and $l -match 'Officiel Resp\. ([A-D]) \| ([^|]+?) \|'){
+      $nm=(($Matches[2] -replace '\(N[ée]\.?e? [^)]*\)','') -replace '\s+',' ').Trim()
+      $o=[ordered]@{ r=$Matches[1]; n=$nm }
+      if($section -eq 1){ $off.h+=$o } else { $off.a+=$o }
+    }
+  }
+  $off
+}
 function Parse-Fdm([string[]]$lines){
   $hmP=@{}; $awP=@{}; $section=0; $events=New-Object System.Collections.Generic.List[object]
   $rxPlayer=[regex]'(?:^|\| )(\d{1,3}) \| ([^|]+?) \| (\d{13})'
@@ -140,7 +156,7 @@ function Parse-Fdm([string[]]$lines){
     $out.Add([pscustomobject]@{ t=$e.t; h=$e.h; a=$e.a; ty=$type; s=$side; n=(Normalize $name); raw=$a })
   }
   # Correction : le côté d'un but se déduit aussi du score qui évolue
-  @{ home=$hmP; away=$awP; ev=$out }
+  @{ home=$hmP; away=$awP; ev=$out; off=(Get-FdmOfficials $lines) }
 }
 
 $parsed=@{}
@@ -149,7 +165,22 @@ $n=0
 foreach($r in $played){
   $n++
   $code=$r.fdmCode; $pdf=Join-Path $cache "$code.pdf"; $js=Join-Path $cache "$code.json"
-  if(Test-Path $js){ $parsed[$code]=(Get-Content $js -Raw -Encoding utf8 | ConvertFrom-Json); continue }
+  if(Test-Path $js){
+    $P=(Get-Content $js -Raw -Encoding utf8 | ConvertFrom-Json)
+    # Anciennes feuilles en cache sans les officiels : on les relit une fois (PDF local, sinon téléchargé)
+    if(-not ($P.PSObject.Properties.Name -contains 'off')){
+      $url="https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf"
+      try {
+        if(-not (Test-Path $pdf)){ Invoke-Http $url $pdf; Start-Sleep -Milliseconds 1500 }
+        if([Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($pdf)[0..3]) -eq '%PDF'){
+          $P | Add-Member -NotePropertyName off -NotePropertyValue (Get-FdmOfficials (Get-PdfLines $pdf)) -Force
+          $P | ConvertTo-Json -Depth 6 -Compress | Out-File $js -Encoding utf8
+          $P=(Get-Content $js -Raw -Encoding utf8 | ConvertFrom-Json)
+        }
+      } catch { Write-Warning "  $code : officiels illisibles ($_)" }
+    }
+    $parsed[$code]=$P; continue
+  }
   Write-Host "  FDM $n/$($played.Count) $code"
   $url="https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf"
   for($try=1; $try -le 5; $try++){
@@ -162,7 +193,7 @@ foreach($r in $played){
   try {
     $head=[IO.File]::ReadAllBytes($pdf)[0..3]; if([Text.Encoding]::ASCII.GetString($head) -ne '%PDF'){ throw 'pas un PDF' }
     $res=Parse-Fdm (Get-PdfLines $pdf)
-    $obj=[pscustomobject]@{ home=$res.home; away=$res.away; ev=$res.ev }
+    $obj=[pscustomobject]@{ home=$res.home; away=$res.away; ev=$res.ev; off=$res.off }
     $obj | ConvertTo-Json -Depth 6 -Compress | Out-File $js -Encoding utf8
     $parsed[$code]=(Get-Content $js -Raw -Encoding utf8 | ConvertFrom-Json)
   } catch { Write-Warning "  $code : $_"; Remove-Item $pdf -ErrorAction SilentlyContinue }
@@ -186,6 +217,9 @@ $allMatches = foreach($r in $matches_){
     sdMT=(To-Score $r.equipe1ScoreMT); seMT=(To-Score $r.equipe2ScoreMT); forfait=$fo
     pdf= if($fo){ '' } else { (Get-PdfUrl $r.fdmCode) }; code= if($fo){ $null } else { $r.fdmCode }
     a1=$r.arbitre1Id; a2=$r.arbitre2Id; n1=$r.arbitre1; n2=$r.arbitre2
+    # Entraîneur du match de chaque équipe = officiel responsable A de la feuille de match
+    ent=$(if(-not $fo -and $r.fdmCode -and $parsed[$r.fdmCode] -and $parsed[$r.fdmCode].off){ $O=$parsed[$r.fdmCode].off
+      [ordered]@{ d="$((@($O.h) | Where-Object { $_.r -eq 'A' } | Select-Object -First 1).n)"; e="$((@($O.a) | Where-Object { $_.r -eq 'A' } | Select-Object -First 1).n)" } } else { $null })
     url="$compUrl/rencontre-$($r.ext_rencontreId)/" }
 }
 

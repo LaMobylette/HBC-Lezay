@@ -600,6 +600,7 @@ function render() {
 // Blessures reçues : pastilles 🩹 à jour partout, et la page Blessures se redessine
 function blChanged() {
   try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {}
+  try { if (!inPres() && window.onSeances) window.onSeances(); } catch (e) {}   // Ma compo : liste des blessés à jour
   if (inPres()) changed();
 }
 // Données reçues : on redessine, sauf pendant une saisie (pour ne pas effacer ce qui est tapé)
