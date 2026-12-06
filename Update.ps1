@@ -5,7 +5,8 @@
 #   Équipe 3 : -15 Garçons RT Lezay / Brioux (79)        -> site\data-3.json
 #   Équipe 4 : -13 Garçons RT Lezay / Brioux (79)        -> site\data-4.json
 # poule='auto' : le script prend la poule la plus récente où joue Lezay (les jeunes changent de poule à chaque phase)
-param([string]$Equipe = '1')
+#   -Rapide : passages du week-end ; saute l'équipe si rien n'est attendu, et réutilise arbitres et vidéos du dernier passage
+param([string]$Equipe = '1', [switch]$Rapide)
 $ErrorActionPreference = 'Stop'
 $Root = $PSScriptRoot
 . "$Root\Ffhb.ps1"
@@ -45,6 +46,21 @@ $CFG = $EQUIPES[$Equipe]; if(-not $CFG){ throw "Equipe inconnue : $Equipe (1 a 4
 $FORMATS = @{ '1'=@(2,30,10); '2'=@(2,30,10); '3'=@(2,25,5); '4'=@(3,15,5) }
 $NPER=$FORMATS[$Equipe][0]; $PERS=$FORMATS[$Equipe][1]*60; $DUREE=$NPER*$PERS
 $TRS=$FORMATS[$Equipe][2]*60; $NTR=[int]($DUREE/$TRS); $FIN=$DUREE-600   # 10 dernières minutes
+# Mode rapide (passages du week-end) : rien à faire si aucun match de la poule des 48 dernières heures
+# n'attend encore son score ou sa feuille de match. Le passage quotidien de 16h refait tout.
+$oldData=$null; $oldFile=Join-Path $Root "site\$($CFG.out)"
+if(Test-Path $oldFile){ try { $oldData=Get-Content $oldFile -Raw -Encoding utf8 | ConvertFrom-Json } catch { $oldData=$null } }
+if($Rapide -and $oldData){
+  $now=[DateTimeOffset]::Now; $attente=0
+  foreach($m in @($oldData.matchs)){
+    $d=[DateTimeOffset]::MinValue
+    if(-not [DateTimeOffset]::TryParse("$($m.date)",[ref]$d)){ continue }
+    if($d -gt $now -or $d -lt $now.AddHours(-48) -or $m.forfait){ continue }
+    if($m.sd -eq $null -or -not $m.code -or -not (Test-Path (Join-Path $Root "cache\$($m.code).json"))){ $attente++ }
+  }
+  if(-not $attente){ Write-Host "OK : mode rapide, aucun match en attente de score ou de feuille -> site\$($CFG.out) inchange"; exit 0 }
+  Write-Host "Mode rapide : $attente match(s) en attente de score ou de feuille"
+}
 $script:FfhbComp = @{ saison='22'; type=$CFG.type; comp=$CFG.comp; poule=$CFG.poule }
 if($CFG.poule -eq 'auto'){
   # Poule la plus récente (date de début) dans laquelle figure une équipe de Lezay
@@ -505,12 +521,16 @@ foreach($tid in @($teams.Keys)){
 ($salles | ConvertTo-Json -Depth 4) | Out-File $sallesFile -Encoding utf8
 
 # Évaluation des arbitres désignés sur les matchs de Lezay
-$refData=$null
-try { . (Join-Path $Root 'Referees.ps1') } catch { Write-Warning "  arbitres : $_" }
-
-# Vidéos des matchs (playlist YouTube)
-$videos=@()
-try { . (Join-Path $Root 'Videos.ps1') } catch { Write-Warning "  videos : $_" }
+# En mode rapide, arbitres et vidéos sont repris du dernier passage (le passage de 16h les recalcule)
+$refData=$null; $videos=@()
+if($Rapide -and $oldData){
+  $refData=$oldData.arbitres; $videos=@($oldData.videos | Where-Object { $_ })
+  Write-Host "  arbitres et videos : repris du dernier passage (mode rapide)"
+} else {
+  try { . (Join-Path $Root 'Referees.ps1') } catch { Write-Warning "  arbitres : $_" }
+  # Vidéos des matchs (playlist YouTube)
+  try { . (Join-Path $Root 'Videos.ps1') } catch { Write-Warning "  videos : $_" }
+}
 
 # Le cache des salles est commun aux deux équipes : on ne garde que les équipes de cette poule
 $sallesPoule=[ordered]@{}; foreach($tid in ($teams.Keys | Sort-Object)){ if($salles.ContainsKey($tid)){ $sallesPoule[$tid]=$salles[$tid] } }

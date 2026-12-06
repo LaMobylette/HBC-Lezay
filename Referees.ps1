@@ -13,6 +13,7 @@ $saveComp = $script:FfhbComp.Clone()
 $refComps = $CFG.refComps
 $REF_N = 5
 $today = (Get-Date).Date
+$runStart = $null; if($env:MAJ_DEBUT){ $tmpD=[datetime]::MinValue; if([datetime]::TryParse($env:MAJ_DEBUT,[ref]$tmpD)){ $runStart=$tmpD } }
 
 function Get-RefPoules([string]$saison,[string]$type,[string]$comp){
   $f = Join-Path $refCache "poules-$comp.json"
@@ -39,7 +40,9 @@ foreach($rc in $refComps){
       if($fin -gt $today){ continue }
       $f = Join-Path $refCache "rl-$($p.id)-$($j.journee_numero).json"
       $frozen = $fin -lt $today.AddDays(-10)        # journée ancienne : on garde le cache
-      if((Test-Path $f) -and $frozen){ $rl = Get-Content $f -Raw -Encoding utf8 | ConvertFrom-Json }
+      # Déjà téléchargée pendant ce passage par une autre équipe (MAJ_DEBUT fixé par le workflow) : on la réutilise
+      $fresh = $runStart -and (Test-Path $f) -and ((Get-Item $f).LastWriteTime -ge $runStart)
+      if((Test-Path $f) -and ($frozen -or $fresh)){ $rl = Get-Content $f -Raw -Encoding utf8 | ConvertFrom-Json }
       else {
         try {
           $script:FfhbComp.saison=$saison; $script:FfhbComp.type=$ctype; $script:FfhbComp.comp=$comp; $script:FfhbComp.poule=$p.id
