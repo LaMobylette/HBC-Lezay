@@ -371,6 +371,62 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .ma-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .ma-act a{flex:1 1 140px;text-align:center}
 .ma .note{margin:6px 0 0}
+.ma h4{display:flex;align-items:center;gap:6px;margin:20px 0 8px}
+.ma-box{background:var(--surface-2);border-radius:16px;padding:10px 10px 8px}
+.ma-cv{margin:0;cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.ma-hint{margin:4px 2px 6px;font-size:11.5px;color:var(--muted);font-weight:700}
+.ma-at{background:var(--surface);border-radius:12px;padding:8px 10px;box-shadow:var(--shadow)}
+.ma-at-h{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px}
+.ma-at-h .t{font-family:var(--f-display);font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;line-height:1.1}
+.ma-at-h .t small{display:block;font-family:var(--f-body);font-size:10.5px;color:var(--muted);font-weight:700}
+.ma-at-h .s{text-align:center;font-family:var(--f-display);font-weight:800;font-size:24px;font-variant-numeric:tabular-nums}
+.ma-at-h .s i{font-style:normal;color:var(--muted);margin:0 6px}
+.ma-at-h .e{font-size:12px;font-weight:800;padding:3px 8px;border-radius:99px;background:var(--surface-2);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis}
+.ma-at-h .e.pos{background:color-mix(in srgb,var(--court) 16%,transparent);color:var(--court)}
+.ma-at-h .e.neg{background:color-mix(in srgb,var(--coral) 18%,transparent);color:var(--coral)}
+.ma-feed{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.ma-feed li{display:grid;grid-template-columns:38px 20px minmax(0,1fr) auto;gap:4px;align-items:center;font-size:12.5px;padding:3px 6px;border-radius:8px;border-left:3px solid var(--court);background:var(--surface-2);cursor:pointer}
+.ma-feed li.op{border-left-color:var(--coral)}
+.ma-feed li.note{display:block;border:0;background:none;cursor:default}
+.ma-feed .tt{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}
+.ma-feed i{font-style:normal;text-align:center}
+.ma-feed .tx{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ma-feed .sc{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular-nums}
+.ma-at .ma-feed li{background:var(--bg)}
+.ma-leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin:8px 2px 0;font-size:11px;color:var(--muted);font-weight:700}
+.ma-leg span{display:inline-flex;align-items:center;gap:4px}
+.ma-leg .lg-x{width:4px;height:9px;border-radius:1px;background:var(--court)} .ma-leg .lg-x.op{background:var(--coral)} .ma-leg .lg-x.rd{background:var(--loss)}
+.ma-leg .lg-t{width:7px;height:7px;border-radius:50%;border:1.6px solid var(--muted)}
+.ma-tr{display:flex;flex-direction:column;gap:4px}
+.ma-tr button{all:unset;display:grid;grid-template-columns:52px 1fr 1fr;gap:6px;align-items:center;padding:3px 4px;border-radius:8px;cursor:pointer;font-size:12px}
+.ma-tr button:focus-visible{outline:2px solid var(--court)} .ma-tr button.on{background:var(--surface)}
+.ma-tr .l{color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.ma-tr .bf,.ma-tr .bo{display:flex;align-items:center;gap:5px;min-width:0}
+.ma-tr .bf{flex-direction:row-reverse} .ma-tr .bf{justify-content:flex-start}
+.ma-tr i{height:10px;border-radius:5px;background:var(--court);opacity:.45;min-width:2px} .ma-tr .bo i{background:var(--coral)}
+.ma-tr .w i{opacity:1} .ma-tr b{font-family:var(--f-display);font-variant-numeric:tabular-nums;min-width:14px;text-align:center}
+.ma-mo{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ma-mo li{display:grid;grid-template-columns:40px 22px minmax(0,1fr);gap:6px;align-items:start;background:var(--surface-2);border-radius:12px;padding:8px 10px;font-size:13px;line-height:1.4;cursor:pointer}
+.ma-mo li:focus-visible{outline:2px solid var(--court)}
+.ma-mo .tt{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:800;font-size:12px;padding-top:1px}
+.ma-mo i{font-style:normal;text-align:center}
+.ma-ky{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.ma-ky li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px;background:var(--surface-2);border-radius:12px;padding:9px 10px;border-left:4px solid var(--draw);font-size:13px;line-height:1.4}
+.ma-ky li.pos{border-left-color:var(--win)} .ma-ky li.neg{border-left-color:var(--loss)}
+.ma-ky i{font-style:normal;text-align:center}
+.ma-ky em{display:block;font-style:normal;font-size:11.5px;font-weight:800;color:var(--muted);margin-top:3px}
+.ma-ky li.pos em{color:var(--win)} .ma-ky li.neg em{color:var(--loss)}
+.ma-all{margin-top:12px;background:var(--surface-2);border-radius:12px;padding:8px 10px}
+.ma-all summary{cursor:pointer;font-weight:800;font-size:13px}
+.ma-all .ma-feed li{background:var(--surface)}
+.ma-pl>div.me{border-top:3px solid var(--court)} .ma-pl>div.op{border-top:3px solid var(--coral)}
+.ma-bt li{display:grid!important;grid-template-columns:minmax(0,1fr) 34px 16px auto;align-items:center;gap:5px}
+.ma-bt .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ma-bt .bb{height:6px;border-radius:3px;background:var(--line);overflow:hidden;display:block}
+.ma-bt .bb i{display:block;height:100%;background:var(--court)} .ma-pl .op .ma-bt .bb i{background:var(--coral)}
+.ma-bt b{text-align:right} .ma-bt small{color:var(--muted);font-size:10px;font-weight:700}
+.ma-gk,.ma-x2{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);line-height:1.5}
+.ma-pl .abs{margin-top:6px}
 .vbtn{display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 2px;padding:7px 10px 9px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:800;font-size:12.5px;color:var(--coral)}
 .vbtn:last-child{border-bottom:0}
 .vbtn i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--coral);color:#fff;font-style:normal;font-size:9px;padding-left:2px}
@@ -1075,18 +1131,102 @@ function matchAnalysis(m){
     :`<b>${nm[F]}</b> et <b>${nm[O]}</b> se quittent sur un match nul.`;
   return {S,F,O,nm,id,sc,st,att,eff,sv,keys,flow,exp,season,ab,verdict,res};
 }
-function scoreCurve(m,A){
-  const c=A.st(A.F).courbe||[], D0=FM().periodes*FM().min*60, W=320,H=120,pl=22,pr=8,pt=10,pb=18;
-  let d=0,mx=1; const pts=[[0,0]]; c.forEach(t=>{const x=Math.abs(t);pts.push([x,d]);d+=t>0?1:-1;pts.push([x,d]);mx=Math.max(mx,Math.abs(d))}); pts.push([D0,d]);
-  const X=x=>pl+(W-pl-pr)*Math.min(x,D0)/D0, Y=v=>pt+(H-pt-pb)/2-(H-pt-pb)/2*v/mx;
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Évolution de l'écart au score">`;
-  s+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)" stroke-width="1.5"/>`;
-  for(let p=1;p<FM().periodes;p++){const x=X(p*FM().min*60);s+=`<line x1="${x}" x2="${x}" y1="${pt}" y2="${H-pb}" stroke="var(--muted)" stroke-dasharray="3 3" opacity=".5"/>`}
-  const path=pts.map((p,i)=>`${i?'L':'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
-  s+=`<path d="${path}L${X(D0)},${Y(0)}L${X(0)},${Y(0)}Z" fill="var(--court)" opacity=".12"/><path d="${path}" fill="none" stroke="var(--court)" stroke-width="2"/>`;
-  s+=`<text x="2" y="${Y(mx)+4}" font-size="9.5" fill="var(--muted)" font-family="Nunito,sans-serif">+${mx}</text><text x="2" y="${Y(-mx)+4}" font-size="9.5" fill="var(--muted)" font-family="Nunito,sans-serif">-${mx}</text>`;
-  for(let k=0;k<=FM().periodes;k++){const x=X(k*FM().min*60);s+=`<text x="${x}" y="${H-4}" text-anchor="middle" font-size="9.5" fill="var(--muted)" font-family="Nunito,sans-serif">${k*FM().min}'</text>`}
+/* Fil du match : buts (avec buteur quand la donnée existe), 2 min, cartons, temps morts, score courant (équipe F d'abord) */
+function matchFeed(A){
+  const s=A.st(A.F), ev=s.ev, rich=!!(ev&&ev.length);
+  const inv=k=>{const o={};Object.entries(A.S[k].num||{}).forEach(([n,v])=>o[String(v)]=n);return o}, nF=inv(A.F), nO=inv(A.O);
+  const L=rich?ev.map(([t,ty,me,num])=>({t,ty,me:!!me,num:num||'',nom:num?((me?nF:nO)[num]||''):''}))
+    :(s.courbe||[]).map(x=>({t:Math.abs(x),ty:'b',me:x>0,num:'',nom:''}));
+  let f=0,o=0; L.forEach(e=>{if(e.ty==='b'||e.ty==='7'){e.me?f++:o++;e.g=1} e.f=f;e.o=o});
+  return {L,G:L.filter(e=>e.g),rich,D0:FM().periodes*FM().min*60};
+}
+function scoreAt(FD,t){let f=0,o=0;for(const e of FD.G){if(e.t>t)break;f=e.f;o=e.o}return {f,o}}
+const fmtT=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+const CV={W:340,H:150,pl:24,pr:8,pt:16,pb:30};
+function scoreCurve(A,FD){
+  const {W,H,pl,pr,pt,pb}=CV, D0=FD.D0, Hc=H-pt-pb, P=FM().periodes, PM=FM().min, ff='font-family="Nunito,sans-serif"';
+  let d=0,mx=1; const pts=[[0,0]]; FD.G.forEach(e=>{pts.push([e.t,d]);d=e.f-e.o;pts.push([e.t,d]);mx=Math.max(mx,Math.abs(d))}); pts.push([D0,d]);
+  const X=x=>pl+(W-pl-pr)*Math.min(x,D0)/D0, Y=v=>pt+Hc/2-Hc/2*v/mx, y0=Y(0), uid='cv'+Math.random().toString(36).slice(2,7);
+  let s=`<svg viewBox="0 0 ${W} ${H}" data-mx="${mx}" role="img" aria-label="Évolution de l'écart au score : touchez le graphique pour voir le score à cet instant">`;
+  s+=`<defs><clipPath id="${uid}a"><rect x="0" y="0" width="${W}" height="${y0}"/></clipPath><clipPath id="${uid}b"><rect x="0" y="${y0}" width="${W}" height="${H}"/></clipPath></defs>`;
+  for(let t=600;t<D0;t+=600) s+=`<line x1="${X(t)}" x2="${X(t)}" y1="${pt}" y2="${pt+Hc}" stroke="var(--line)" stroke-width=".7"/>`;
+  for(let p=1;p<P;p++){const x=X(p*PM*60);s+=`<line x1="${x}" x2="${x}" y1="${pt-4}" y2="${pt+Hc}" stroke="var(--muted)" stroke-dasharray="3 3" opacity=".6"/>`}
+  s+=`<line x1="${pl}" x2="${W-pr}" y1="${y0}" y2="${y0}" stroke="var(--muted)" stroke-width="1" opacity=".5"/>`;
+  const path=pts.map((p,i)=>`${i?'L':'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(''), area=`${path}L${X(D0)},${y0}L${X(0)},${y0}Z`;
+  s+=`<path d="${area}" fill="var(--court)" opacity=".2" clip-path="url(#${uid}a)"/><path d="${area}" fill="var(--coral)" opacity=".22" clip-path="url(#${uid}b)"/>`;
+  s+=`<path d="${path}" fill="none" stroke="var(--court)" stroke-width="2" stroke-linejoin="round"/>`;
+  s+=`<text x="2" y="${Y(mx)+4}" font-size="9.5" fill="var(--muted)" ${ff}>+${mx}</text><text x="2" y="${y0+3}" font-size="9.5" fill="var(--muted)" ${ff}>0</text><text x="2" y="${Y(-mx)+4}" font-size="9.5" fill="var(--muted)" ${ff}>-${mx}</text>`;
+  s+=`<text x="${pl+2}" y="${pt-5}" font-size="9" font-weight="800" fill="var(--court)" ${ff}>▲ ${esc(A.nm[A.F])} mène</text><text x="${W-pr}" y="${pt-5}" text-anchor="end" font-size="9" font-weight="800" fill="var(--coral)" ${ff}>${esc(A.nm[A.O])} mène ▼</text>`;
+  // Exclusions, cartons et temps morts sous la courbe : ligne du haut = équipe analysée, ligne du bas = adversaire
+  const lane=me=>pt+Hc+(me?7:15);
+  FD.L.filter(e=>e.ty==='2'||e.ty==='r'||e.ty==='t').forEach(e=>{const x=X(e.t),y=lane(e.me),c=e.ty==='r'?'var(--loss)':e.me?'var(--court)':'var(--coral)';
+    s+=e.ty==='t'?`<circle cx="${x}" cy="${y}" r="3.2" fill="var(--surface)" stroke="${c}" stroke-width="1.6"/>`:`<rect x="${x-1.7}" y="${y-3.2}" width="3.4" height="6.4" rx="1" fill="${c}"/>`});
+  for(let t=0;t<=D0;t+=600) s+=`<text x="${X(t)}" y="${H-2}" text-anchor="middle" font-size="9.5" fill="var(--muted)" ${ff}>${t/60}'</text>`;
+  s+=`<g class="cv-cur" style="display:none"><line y1="${pt-4}" y2="${pt+Hc}" stroke="var(--fg)" stroke-width="1.2"/><circle r="4.5" fill="var(--surface)" stroke="var(--fg)" stroke-width="2"/></g>`;
   return s+'</svg>';
+}
+/* Moments forts déduits du fil du match (chacun renvoie au déroulé) */
+function matchMoments(A,FD){
+  const {F,O,nm}=A, G=FD.G, M=[], sc=e=>`${e.f}-${e.o}`, nmOf=me=>esc(me?nm[F]:nm[O]), who=e=>e&&e.nom?` (${esc(playerName(e.nom))})`:'';
+  if(!G.length) return M;
+  M.push({t:G[0].t,ico:'🏁',txt:`Premier but du match pour <b>${nmOf(G[0].me)}</b>${who(G[0])}.`});
+  // Séries de buts sans réponse
+  const runs=[]; let cur=null;
+  G.forEach((e,i)=>{if(cur&&cur.me===e.me){cur.n++;cur.end=e}else{cur&&runs.push(cur);cur={me:e.me,n:1,start:e,end:e,prev:G[i-1]}}}); cur&&runs.push(cur);
+  runs.filter(r=>r.n>=3).sort((a,b)=>b.n-a.n).slice(0,3).forEach(r=>M.push({t:r.start.t,ico:r.me?'🔥':'🥶',
+    txt:`Série de <b>${r.n}-0</b> pour ${nmOf(r.me)} entre ${fmtT(r.start.t)} et ${fmtT(r.end.t)} : de ${r.prev?sc(r.prev):'0-0'} à ${sc(r.end)}.`}));
+  // Plus grosse avance / plus gros retard
+  const best=sg=>G.reduce((b,e)=>{const d=(e.f-e.o)*sg;return d>(b?b.d:0)?{e,d}:b},null), bF=best(1), bO=best(-1);
+  if(bF&&bF.d>=3) M.push({t:bF.e.t,ico:'📈',txt:`Plus grosse avance de ${esc(nm[F])} : <b>+${bF.d}</b> à ${fmtT(bF.e.t)} (${sc(bF.e)}).`});
+  if(bO&&bO.d>=3) M.push({t:bO.e.t,ico:'📉',txt:`Plus gros retard de ${esc(nm[F])} : <b>−${bO.d}</b> à ${fmtT(bO.e.t)} (${sc(bO.e)}).`});
+  // But de la gagne : celui après lequel le vainqueur n'a plus été rejoint
+  const last=G[G.length-1], fin=Math.sign(last.f-last.o);
+  if(fin){let k=G.length-1; while(k>0&&Math.sign(G[k-1].f-G[k-1].o)===fin) k--; const e=G[k];
+    M.push(k===0?{t:e.t,ico:'🔑',txt:`${nmOf(fin>0)} a mené du premier au dernier but.`}
+      :{t:e.t,ico:'🔑',txt:`À ${fmtT(e.t)}, ${nmOf(fin>0)} passe devant pour de bon à <b>${sc(e)}</b>${e.nom?`, sur un but de ${esc(playerName(e.nom))}`:''}.`});}
+  // Temps morts : ce qui s'est passé dans les 5 minutes suivantes
+  FD.L.filter(e=>e.ty==='t').forEach(e=>{const a=scoreAt(FD,e.t), b=scoreAt(FD,e.t+300), df=(b.f-a.f)-(b.o-a.o), g=e.me?df:-df;
+    M.push({t:e.t,ico:'⏸️',txt:`Temps mort ${nmOf(e.me)} à ${fmtT(e.t)} (${a.f}-${a.o}), puis <b>${b.f-a.f}-${b.o-a.o}</b> sur les 5 minutes suivantes ${g>0?'· efficace ✅':g<0?'· sans effet ❌':''}.`})});
+  FD.L.filter(e=>e.ty==='r').forEach(e=>M.push({t:e.t,ico:'🟥',txt:`Carton (rouge ou bleu) pour ${nmOf(e.me)}${who(e)} à ${fmtT(e.t)}.`}));
+  // Fin de match
+  const t50=FD.D0-600, s50=scoreAt(FD,t50);
+  M.push({t:t50,ico:'⏱️',txt:`10 dernières minutes : <b>${last.f-s50.f}-${last.o-s50.o}</b>, de ${s50.f}-${s50.o} à ${last.f}-${last.o}.`});
+  return M.sort((x,y)=>x.t-y.t);
+}
+/* Score par tranche de 10 minutes (barres cliquables) */
+function trancheBars(A,FD){
+  const n=Math.ceil(FD.D0/600), R=[...Array(n)].map((_,i)=>({f:0,o:0,i}));
+  FD.G.forEach(e=>{const k=Math.min(n-1,Math.max(0,Math.ceil(e.t/600)-1));e.me?R[k].f++:R[k].o++});
+  const mx=Math.max(1,...R.map(r=>Math.max(r.f,r.o)));
+  return `<div class="ma-tr">${R.map(r=>`<button type="button" data-t="${(r.i+1)*600}" aria-label="De la ${r.i*10}e à la ${(r.i+1)*10}e minute : ${r.f}-${r.o}">
+    <span class="l">${r.i*10}-${(r.i+1)*10}'</span><span class="bf ${r.f>r.o?'w':''}"><b>${r.f}</b><i style="width:${r.f/mx*100}%"></i></span><span class="bo ${r.o>r.f?'w':''}"><i style="width:${r.o/mx*100}%"></i><b>${r.o}</b></span></button>`).join('')}</div>`;
+}
+function evLine(e,A){
+  const tm=esc(A.nm[e.me?A.F:A.O]), who=e.nom?esc(playerName(e.nom)):e.num?`n°${esc(e.num)}`:'';
+  const ico={b:'⚽',7:'🎯',2:'⛔',r:'🟥',t:'⏸️'}[e.ty], what={b:'But',7:'But sur 7 m',2:'2 minutes',r:'Carton',t:'Temps mort'}[e.ty];
+  return `<li class="${e.me?'me':'op'}" data-t="${e.t}"><span class="tt">${fmtT(e.t)}</span><i>${ico}</i><span class="tx"><b>${what}</b> ${tm}${who?` · ${who}`:''}</span>${e.g?`<span class="sc">${e.f}-${e.o}</span>`:''}</li>`;
+}
+/* Déroulé interactif : toucher ou glisser n'importe où sur la courbe affiche le score à cet instant */
+function bindDeroule(ov,A,FD){
+  const box=ov.querySelector('.ma-cv'), svg=box&&box.querySelector('svg'), out=ov.querySelector('.ma-at'); if(!svg||!out) return;
+  const {W,H,pl,pr,pt,pb}=CV, D0=FD.D0, mx=+svg.dataset.mx, Hc=H-pt-pb, X=t=>pl+(W-pl-pr)*t/D0, Y=v=>pt+Hc/2-Hc/2*v/mx;
+  const cur=svg.querySelector('.cv-cur'), ln=cur.querySelector('line'), dot=cur.querySelector('circle'), {F,O,nm}=A;
+  const show=t=>{t=Math.round(Math.max(0,Math.min(D0,t))); const s=scoreAt(FD,t), d=s.f-s.o, x=X(t).toFixed(1);
+    cur.style.display=''; ln.setAttribute('x1',x); ln.setAttribute('x2',x); dot.setAttribute('cx',x); dot.setAttribute('cy',Y(d).toFixed(1));
+    const recent=FD.L.filter(e=>e.t<=t).slice(-4).reverse(), pi=Math.min(FM().periodes-1,Math.floor(t/(FM().min*60)));
+    out.innerHTML=`<div class="ma-at-h"><span class="t">${fmtT(t)}<small>${t>=D0?'fin du match':perName(pi)}</small></span>
+      <span class="s"><b>${s.f}</b><i>–</i><b>${s.o}</b></span>
+      <span class="e ${d>0?'pos':d<0?'neg':''}">${d?`${esc(d>0?nm[F]:nm[O])} +${Math.abs(d)}`:'Égalité'}</span></div>
+      <ul class="ma-feed">${recent.map(e=>evLine(e,A)).join('')||'<li class="note">Aucune action pour l\'instant</li>'}</ul>`;
+    ov.querySelectorAll('.ma-tr button').forEach(b=>b.classList.toggle('on',+b.dataset.t-600<t&&t<=+b.dataset.t));
+  };
+  const tOf=e=>{const r=svg.getBoundingClientRect();return ((e.clientX-r.left)/r.width*W-pl)/(W-pl-pr)*D0};
+  let drag=false;
+  box.addEventListener('pointerdown',e=>{drag=true;try{box.setPointerCapture(e.pointerId)}catch(_){};show(tOf(e))});
+  box.addEventListener('pointermove',e=>{if(drag||e.pointerType==='mouse') show(tOf(e))});
+  ['pointerup','pointercancel'].forEach(k=>box.addEventListener(k,()=>drag=false));
+  ov.addEventListener('click',e=>{const b=e.target.closest('[data-t]'); if(!b||box.contains(b)) return; show(+b.dataset.t); box.scrollIntoView({block:'nearest',behavior:'smooth'})});
+  show(D0);
 }
 function openMatch(mid){
   const m=D.matchs.find(x=>String(x.id)===String(mid)); if(!m) return;
@@ -1096,12 +1236,17 @@ function openMatch(mid){
   const row=(lb,vF,vO,better='hi',fmt=v=>v)=>{const nF=+vF,nO=+vO,hi=better==='hi',no=better==='none',gF=!no&&(hi?nF>nO:nF<nO),gO=!no&&(hi?nO>nF:nO<nF),tot=Math.abs(nF)+Math.abs(nO)||1;
     return `<div class="v ${gF?'good':''}">${fmt(vF)}</div><div class="lb">${lb}</div><div class="v r ${gO?'good':''}">${fmt(vO)}</div><div class="bar"><i style="flex:${Math.abs(nF)/tot}"></i><i style="flex:${Math.abs(nO)/tot}"></i></div>`};
   const fS=st(F), oS=st(O);
-  const players=k=>{const h=A.S[k], J=Object.entries(h.joueurs||{}).filter(([,b])=>b>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
-    const G=Object.entries(h.detail||{}).filter(([,d])=>d[2]>0).sort((a,b)=>b[1][2]-a[1][2]).slice(0,2);
-    const ab=A.ab[k];
-    return `<div><b class="h">${esc(nm[k])}</b><ul>${J.map(([n,b])=>`<li><span>${esc(playerName(n))}</span><b>${b}</b></li>`).join('')||'<li><span class="note">–</span></li>'}
-      ${G.map(([n,d])=>`<li><span>🧤 ${esc(playerName(n))}</span><b>${d[2]}</b></li>`).join('')}</ul>
-      ${ab.length?`<div class="abs" style="margin-top:6px"><b>Absents :</b> ${ab.slice(0,4).map(p=>esc(playerName(p.nom))+(p.gk?' (GB)':p.moy>=1?` (${fr(p.moy)} b/m)`:'')).join(', ')}</div>`:''}</div>`};
+  // Tous les buteurs (barres), gardiens, exclus et absents de chaque équipe
+  const players=k=>{const h=A.S[k], dt=h.detail||{}, J=Object.entries(h.joueurs||{}).filter(([,b])=>b>0).sort((a,b)=>b[1]-a[1]), mxB=J.length?J[0][1]:1;
+    const G=Object.entries(dt).filter(([,d])=>d[2]>0).sort((a,b)=>b[1][2]-a[1][2]), X2=Object.entries(dt).filter(([,d])=>d[3]>0), ab=A.ab[k];
+    return `<div class="${k===F?'me':'op'}"><b class="h">${esc(nm[k])}</b>
+      <ul class="ma-bt">${J.map(([n,b])=>{const d=dt[n]||[];return `<li><span class="n">${esc(playerName(n))}</span><span class="bb"><i style="width:${b/mxB*100}%"></i></span><b>${b}</b>${d[0]?`<small>${d[0]}×7m</small>`:''}</li>`}).join('')||'<li class="note">Aucun buteur relevé</li>'}</ul>
+      ${G.length?`<div class="ma-gk">${G.map(([n,d])=>`🧤 ${esc(playerName(n))} <b>${d[2]}</b> arrêt${d[2]>1?'s':''}`).join('<br>')}</div>`:''}
+      ${X2.length?`<div class="ma-x2">⛔ ${X2.map(([n,d])=>`${esc(playerName(n))}${d[3]>1?` ×${d[3]}`:''}`).join(', ')}</div>`:''}
+      ${ab.length?`<div class="abs"><b>Absents :</b> ${ab.slice(0,4).map(p=>esc(playerName(p.nom))+(p.gk?' (GB)':p.moy>=1?` (${fr(p.moy)} b/m)`:'')).join(', ')}</div>`:''}</div>`};
+  const FD=matchFeed(A), MO=matchMoments(A,FD);
+  const keyCls=k=>Math.abs(k.imp)<.5?'neu':k.imp>0?'pos':'neg';
+  const impTxt=k=>Math.abs(k.imp)<.5?'effet neutre':`≈ ${k.imp>0?'+':'−'}${fr(Math.abs(k.imp))} but${Math.abs(k.imp)>=1.5?'s':''} pour ${esc(nm[F])}`;
   const order=[F,O];
   const vd=videoOf(m);
   const ov=document.createElement('div'); ov.className='rk-ov';
@@ -1110,11 +1255,22 @@ function openMatch(mid){
     <div class="rk-list">
       <div class="ma-sc">${order.map((k,i)=>`${i===1?`<div class="big">${sc[F]}-${sc[O]}<small>${tiers()?'1er tiers':'mi-temps'} ${(F==='h'?m.sdMT:m.seMT)??'-'}-${(F==='h'?m.seMT:m.sdMT)??'-'}</small></div>`:''}<div class="tm ${A.id[k]===fav?'fav':''}">${logo(team(A.id[k]))}<span>${esc(nm[k])}</span><span class="note">${k==='h'?'à domicile':'à l\'extérieur'}</span></div>`).join('')}</div>
       <div class="ma-verdict">${A.verdict}${A.exp?`<br><span class="note" style="font-size:12.5px">${A.exp}</span>`:''}</div>
-      ${A.keys.length?`<h4>Les clés du match</h4><ul class="ma-keys">${A.keys.slice(0,5).map(k=>`<li><i>${k.ico}</i><span>${k.txt}</span></li>`).join('')}</ul>`:''}
-      <h4>Déroulé</h4><div class="chart">${scoreCurve(m,A)}</div>
-      <p class="note">Écart au score pour ${esc(nm[F])} minute par minute (au-dessus de la ligne : ${esc(nm[F])} mène).</p>
-      ${A.flow.length?`<ul class="ma-keys" style="margin-top:8px">${A.flow.map(t=>`<li><i>•</i><span>${t}</span></li>`).join('')}</ul>`:''}
-      <h4>Les chiffres</h4>
+      <h4>📈 Le déroulé</h4>
+      <div class="ma-box">
+        <div class="chart ma-cv">${scoreCurve(A,FD)}</div>
+        <p class="ma-hint">👆 Touchez ou faites glisser le doigt n'importe où sur la courbe pour voir le score à cet instant.</p>
+        <div class="ma-at" aria-live="polite"></div>
+        ${FD.L.some(e=>!e.g)?`<p class="ma-leg"><span><i class="lg-x me"></i>2 min ${esc(nm[F])}</span><span><i class="lg-x op"></i>2 min ${esc(nm[O])}</span><span><i class="lg-t"></i>temps mort</span><span><i class="lg-x rd"></i>carton</span></p>`:''}
+      </div>
+      <h4>⏱️ Score par tranche de 10 minutes</h4>
+      <div class="ma-box">${trancheBars(A,FD)}<p class="note">${esc(nm[F])} à gauche, ${esc(nm[O])} à droite. Touchez une tranche pour la voir sur la courbe.</p></div>
+      ${MO.length?`<h4>⭐ Les moments forts</h4><ul class="ma-mo">${MO.map(x=>`<li data-t="${x.t}" tabindex="0"><span class="tt">${fmtT(x.t)}</span><i>${x.ico}</i><span>${x.txt}</span></li>`).join('')}</ul>
+        <p class="note">Scores donnés avec ${esc(nm[F])} d'abord. Touchez un moment pour le retrouver sur la courbe.</p>`:''}
+      ${A.keys.length?`<h4>🔑 Les clés du match</h4><ul class="ma-ky">${A.keys.slice(0,5).map(k=>`<li class="${keyCls(k)}"><i>${k.ico}</i><div><span>${k.txt}</span><em>${impTxt(k)}</em></div></li>`).join('')}</ul>
+        <p class="note">Impact estimé en buts : ce que chaque facteur a rapporté ou coûté à ${esc(nm[F])}.</p>`:''}
+      ${A.flow.length?`<h4>📝 En résumé</h4><ul class="ma-keys">${A.flow.filter(t=>!/^Plus longue série/.test(t)).map(t=>`<li><i>•</i><span>${t}</span></li>`).join('')}</ul>`:''}
+      ${FD.rich?`<details class="ma-all"><summary>Tout le fil du match (${FD.L.length} actions)</summary><ul class="ma-feed">${FD.L.map(e=>evLine(e,A)).join('')}</ul></details>`:''}
+      <h4>📊 Les chiffres</h4>
       <div class="ma-cmp"><div class="v" style="font-size:12px">${esc(nm[F])}</div><div></div><div class="v r" style="font-size:12px">${esc(nm[O])}</div>
         ${row('Tirs réussis',A.eff(F),A.eff(O),'hi',v=>v+'%')}
         ${row('Tirs tentés',A.att(F),A.att(O))}
@@ -1131,17 +1287,18 @@ function openMatch(mid){
         ${row('Temps morts posés',fS.tm,oS.tm,'none')}
       </div>
       <p class="note">7 m : ${fS.b7}/${fS.t7} contre ${oS.b7}/${oS.t7}. * Estimé : deux actions de suite de la même équipe = une perte de balle de l'adversaire (un rebond offensif compte à tort).</p>
-      ${A.season.length?`<h4>Par rapport à la saison</h4><ul class="ma-keys">${A.season.map(t=>`<li><i>📊</i><span>${t}</span></li>`).join('')}</ul>`:''}
-      <h4>Les joueurs</h4><div class="ma-pl">${order.map(players).join('')}</div>
-      <p class="note">Buts des 3 meilleurs buteurs et arrêts (🧤). Absents : joueurs présents sur au moins la moitié des matchs de la saison mais pas sur cette feuille.</p>
+      ${A.season.length?`<h4>📅 Par rapport à la saison</h4><ul class="ma-keys">${A.season.map(t=>`<li><i>📊</i><span>${t}</span></li>`).join('')}</ul>`:''}
+      <h4>👥 Les joueurs</h4><div class="ma-pl">${order.map(players).join('')}</div>
+      <p class="note">Buts de chaque joueur, arrêts (🧤) et 2 minutes (⛔). Absents : joueurs présents sur au moins la moitié des matchs de la saison mais pas sur cette feuille.</p>
       <div class="ma-act">${m.pdf?`<a class="btn ghost" href="${esc(m.pdf)}" target="_blank" rel="noopener">Feuille de match</a>`:''}${vd?`<a class="btn" href="${ytUrl(vd)}" target="_blank" rel="noopener">▶ Vidéo du match</a>`:''}</div>
     </div></div>`;
   const prevFocus=document.activeElement;
   const close=()=>{ov.remove();document.removeEventListener('keydown',onKey);document.body.style.overflow='';prevFocus&&prevFocus.focus&&prevFocus.focus()};
   const onKey=e=>{if(e.key==='Escape')close()};
   ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('.rk-x'))close()});
+  ov.addEventListener('keydown',e=>{const li=e.target.closest&&e.target.closest('.ma-mo li');if(li&&(e.key==='Enter'||e.key===' ')){e.preventDefault();li.click()}});
   document.addEventListener('keydown',onKey); document.body.style.overflow='hidden';
-  document.body.appendChild(ov); ov.querySelector('.rk-x').focus();
+  document.body.appendChild(ov); bindDeroule(ov,A,FD); ov.querySelector('.rk-x').focus();
 }
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-an]');if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();openMatch(a.dataset.an)}});
 document.addEventListener('click',e=>{const b=e.target.closest('button.rank[data-rk]');if(b){e.preventDefault();e.stopPropagation();openRank(b)}});

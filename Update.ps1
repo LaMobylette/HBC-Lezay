@@ -412,6 +412,17 @@ foreach($tid in @($teams.Keys)){
     $t7=& $cnt { $_.ty -eq 'tir' -and $_.s -eq $me -and $_.raw -match '^Tir 7m' }
     $t7A=& $cnt { $_.ty -eq 'tir' -and $_.s -eq $op -and $_.raw -match '^Tir 7m' }
     $b7=@($goals | Where-Object { $_.s -eq $me -and $_.ty -eq 'but7' }).Count; $b7A=@($goals | Where-Object { $_.s -eq $op -and $_.ty -eq 'but7' }).Count
+    # Fil du match pour le déroulé cliquable : [seconde, type (b but, 7 but 7 m, 2 deux minutes, r carton, t temps mort), 1 = équipe / 0 = adversaire, numéro]
+    $numOp= if($me -eq 'h'){ $P.away } else { $P.home }
+    $nOf={ param($s,$n) if(-not $n){ return '' }; $src= if($s -eq $me){$numSrc}else{$numOp}; $v=$src.$n; if($v){ "$v" } else { '' } }
+    $evL=New-Object System.Collections.Generic.List[object]
+    foreach($g in $goals){ if($g.s){ $evL.Add([pscustomobject]@{ i=$evL.Count; a=@([int]$g.t, $(if($g.ty -eq 'but7'){'7'}else{'b'}), [int]($g.s -eq $me), (& $nOf $g.s $g.n)) }) } }
+    foreach($e in $ev){
+      $c=switch($e.ty){ '2min'{'2'} 'disq'{'r'} 'tm'{'t'} default{''} }
+      if($c -and $e.s){ $evL.Add([pscustomobject]@{ i=$evL.Count; a=@([int]$e.t, $c, [int]($e.s -eq $me), $(if($c -eq 't'){''}else{& $nOf $e.s $e.n})) }) }
+    }
+    # Tri par seconde ; à seconde égale, l'ordre d'origine (les buts restent dans l'ordre du score)
+    $evM=@($evL | Sort-Object @{e={$_.a[0]}}, @{e={$_.i}} | ForEach-Object { ,$_.a })
     $hist[$hist.Count-1].st=[ordered]@{
       tirs=(& $cnt { $_.ty -eq 'tir' -and $_.s -eq $me }); tirsAdv=(& $cnt { $_.ty -eq 'tir' -and $_.s -eq $op })
       arr=$arM; arrAdv=(& $cnt { $_.ty -eq 'arret' -and $_.s -eq $op })
@@ -423,7 +434,7 @@ foreach($tid in @($teams.Keys)){
       serie=$mxF; serieAdv=$mxC; disette=[Math]::Round($gapMax/60.0,1)
       ht=$ht; at50=$at50; per=$perM; ecartMax=$mxL; retardMax=$mxD; changements=$chg
       premierBut=[bool](@($goals | Sort-Object t | Select-Object -First 1 | Where-Object { $_.s -eq $me }).Count)
-      sus=$susM; sup=$supM; buteurs=$scorersMatch.Count; courbe=$courbe
+      sus=$susM; sup=$supM; buteurs=$scorersMatch.Count; courbe=$courbe; ev=$evM
     }
   }
   if($nbFdm){
