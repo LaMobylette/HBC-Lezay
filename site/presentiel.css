@@ -3,6 +3,11 @@
 .pbar{display:flex;flex-direction:column;gap:10px}
 .pme{display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:16px;padding:11px 14px;box-shadow:var(--shadow);text-decoration:none;font-size:14px;font-weight:600}
 .pme b{font-weight:800}
+/* Mon espace joueur */
+.esp-fh{display:flex;align-items:center;gap:12px}
+.esp-fh b{display:block;font-size:16px}
+.esp-fi{font-size:30px;line-height:1}
+.home-esp{margin-top:12px}
 .pmei{width:32px;height:32px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;flex:none}
 .pmeg{margin-left:auto;font-size:12.5px;font-weight:800;color:var(--court);white-space:nowrap}
 .pchips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}

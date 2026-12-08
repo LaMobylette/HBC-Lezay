@@ -253,6 +253,11 @@ button.rank:focus-visible{outline:2px solid var(--court);outline-offset:2px}
 .prac .rv{font-weight:800;overflow-wrap:anywhere}
 .prac .rv .note{font-weight:600}
 .plan .pvn2{display:block;font-size:12px;color:var(--fg);font-weight:700}
+.agd{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
+.agd-g{font-size:12.5px;font-weight:700;color:var(--muted)}
+.agd-all{margin-bottom:12px}
+.agd-all .agd .btn{width:100%;justify-content:center}
+.agd-all .agd{display:flex}
 .dep{font-family:var(--f-display);font-weight:800;color:var(--court)}
 .prac .dep{font-size:18px}
 :root[data-theme="dark"] .dep{color:var(--accent)}
@@ -673,8 +678,8 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 <main class="wrap" id="app"><p class="empty">Chargement des données…</p></main>
 <nav class="tabbar" aria-label="Navigation principale"><div class="tabs">
   <a href="#accueil" data-tab="accueil"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Accueil</a>
-  <a href="#preparation" data-tab="preparation"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6a1 1 0 0 1 1 1v1h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V3a1 1 0 0 1 1-1m1 2v2h4V4zM8 10v2h8v-2zm0 4v2h5v-2z"/></svg></span>Préparation</a>
   <a href="#presentiel" data-tab="presentiel"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8m0 10c3.9 0 7 1.8 7 4v2H2v-2c0-2.2 3.1-4 7-4m7.6-3.6 1.4-1.4 1.6 1.6 3-3 1.4 1.4-4.4 4.4z"/></svg></span>Présentiel</a>
+  <a href="#presence-espace" data-tab="espace"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20m0 3.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7m0 9c-2.6 0-4.9 1.2-6.2 3.1A8 8 0 0 0 12 20a8 8 0 0 0 6.2-2.4c-1.3-1.9-3.6-3.1-6.2-3.1"/></svg></span>Mon espace</a>
   <a href="#resultats" data-tab="resultats"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg></span>Résultats</a>
   <a href="#videos" data-tab="videos"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2m6 3.5v7l6-3.5z"/></svg></span>Vidéos</a>
   <a href="#predictions" data-tab="predictions"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h3.5v10zM10.25 20V4h3.5v16zM16.5 20v-7H20v7z"/></svg></span>Prédictions</a>
@@ -853,6 +858,51 @@ function practical(m){
     ${V.adresse?`<div class="actions" style="margin-top:4px"><a class="btn" href="${gm}" target="_blank" rel="noopener">Itinéraire Google Maps</a><a class="btn ghost" href="${wz}" target="_blank" rel="noopener">Waze</a></div>`:''}
   </div>`;
 }
+/* ---------- Ajouter à mon agenda ----------
+   Fichier .ics (ouvert par l'agenda de l'iPhone, d'Android, d'Outlook…) ou lien Google Agenda.
+   Évènement : { uid, titre, debut: Date (ou null + jour 'AAAA-MM-JJ' = journée entière), fin: Date, lieu, desc } */
+const AG={};   // évènements des boutons affichés, par clé
+const parisDate=(d,h)=>{const [Y,M,J]=d.split('-').map(Number),[hh,mm]=String(h).split(':').map(Number),base=Date.UTC(Y,M-1,J,hh,mm||0);let t=base;
+  for(let i=0;i<2;i++){const p=new Date(t).toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T')+'Z';t=base-(Date.parse(p)-t)}return new Date(t)};
+const icsT=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+const icsEsc=s=>String(s||'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/([,;])/g,'\\$1');
+// Lignes de 75 octets au plus (accents et emoji comptent plusieurs octets, jamais coupés en deux)
+const icsFold=l=>{let o='',n=0;for(const c of l){const b=new TextEncoder().encode(c).length;if(n+b>73){o+='\r\n ';n=1}o+=c;n+=b}return o};
+function icsText(L){
+  const day=d=>d.replace(/-/g,''), next=d=>new Date(Date.parse(d+'T12:00:00Z')+DAY).toISOString().slice(0,10).replace(/-/g,'');
+  const ev=e=>['BEGIN:VEVENT','UID:'+e.uid,'DTSTAMP:'+icsT(new Date()),
+    ...(e.debut?['DTSTART:'+icsT(e.debut),'DTEND:'+icsT(e.fin)]:['DTSTART;VALUE=DATE:'+day(e.jour),'DTEND;VALUE=DATE:'+next(e.jour)]),
+    'SUMMARY:'+icsEsc(e.titre),...(e.lieu?['LOCATION:'+icsEsc(e.lieu)]:[]),...(e.desc?['DESCRIPTION:'+icsEsc(e.desc)]:[]),
+    ...(e.debut?['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(e.titre),'TRIGGER:-PT2H','END:VALARM']:[]),'END:VEVENT'];
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//HBC Lezay//Appli//FR','CALSCALE:GREGORIAN','METHOD:PUBLISH',...L.flatMap(ev),'END:VCALENDAR'].map(icsFold).join('\r\n')+'\r\n';
+}
+function agendaSave(L,nom){
+  const blob=new Blob([icsText(L)],{type:'text/calendar;charset=utf-8'}), url=URL.createObjectURL(blob);
+  const a=document.createElement('a'); a.href=url; a.download=(nom||'hbc-lezay')+'.ics'; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+const gcalUrl=e=>'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:e.titre,
+  dates:e.debut?icsT(e.debut)+'/'+icsT(e.fin):e.jour.replace(/-/g,'')+'/'+new Date(Date.parse(e.jour+'T12:00:00Z')+DAY).toISOString().slice(0,10).replace(/-/g,''),
+  location:e.lieu||'',details:e.desc||''}).toString();
+// Bouton « Ajouter à mon agenda » (+ lien Google Agenda pour un seul évènement)
+function agendaBtn(key,L,nom,lab){
+  if(!L||!L.length) return '';
+  AG[key]={L,nom};
+  return `<span class="agd"><button type="button" class="btn ghost" data-agenda="${esc(key)}">📅 ${lab||'Ajouter à mon agenda'}</button>${L.length===1?`<a class="agd-g" href="${esc(gcalUrl(L[0]))}" target="_blank" rel="noopener">ou Google Agenda</a>`:''}</span>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-agenda]'); if(!b) return; const x=AG[b.dataset.agenda]; if(x){e.preventDefault(); agendaSave(x.L,x.nom)}});
+window.agendaBtn=agendaBtn; window.parisDate=parisDate;
+// Match FFHandball de l'équipe affichée : début au rendez-vous (ou au départ de Lezay), fin 1 h 30 après le coup d'envoi
+function matchEvent(m){
+  if(!m||!m.date||m.sd!=null) return null;
+  const me=D.equipeFavorite, home=m.dom===me, adv=team(home?m.ext:m.dom), V=venue(m), T=travel(m), ko=new Date(m.date);
+  const debut=T&&T.dep?T.dep:T&&T.arr?T.arr:ko;
+  const desc=[`Championnat · J${m.j} · ${home?'à domicile':'à l\'extérieur'}`,`Coup d'envoi ${hhmm(ko)}`,
+    T?(T.home?`Rendez-vous ${hhmm(T.arr)} au gymnase`:T.dep?`Départ ${hhmm(T.dep)} du gymnase de Lezay (${T.km} km)`:`Arrivée ${hhmm(T.arr)} sur place`):'',
+    V.confirmed?'':'Salle habituelle, à confirmer',m.url?'Détail : '+m.url:''].filter(Boolean).join('\n');
+  return {uid:`hbc-${EQ}-m${m.id}@hbc-lezay`,titre:`🤾 ${shortName(team(me).nom)} ${home?'vs':'à'} ${shortName(adv.nom)} (J${m.j})`,debut,fin:new Date(ko.getTime()+90*60000),
+    lieu:[V.salle&&cap(V.salle),V.adresse&&cap(V.adresse)].filter(Boolean).join(', '),desc};
+}
 function matchCard(m,tid,label){
   if(!m) return `<div class="card match"><div class="meta"><span>${label}</span></div><p class="empty">Aucun match.</p></div>`;
   const h=team(m.dom),a=team(m.ext),played=m.sd!=null,R=result(m,tid);
@@ -867,6 +917,7 @@ function matchCard(m,tid,label){
     <div class="where">${fmtDate(m.date,m.j)}</div>
     ${!played?practical(m):''}
     ${played?videoCard(m):''}
+    ${!played&&m.date&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite)?`<div class="actions">${agendaBtn('m'+m.id,[matchEvent(m)],'hbc-j'+m.j)}</div>`:''}
     <div class="actions">
       ${played&&m.pdf?`<a class="btn" href="${esc(m.pdf)}" target="_blank" rel="noopener">Feuille de match (PDF)</a>`:''}
       <a class="btn ghost" href="${esc(m.url)}" target="_blank" rel="noopener">Détail FFHandball</a>
@@ -882,6 +933,10 @@ function planning(me){
   const rest=D.matchs.filter(m=>m.sd==null&&(m.dom===me.id||m.ext===me.id)).sort((a,b)=>a.j-b.j);
   if(!rest.length) return '<div class="card"><p class="empty">Plus aucun match à jouer cette saison.</p></div>';
   const P=buildPred(), cp=myPredOK();
+  // Tous les matchs à venir dont l'horaire est fixé, en un seul fichier d'agenda
+  const E=rest.map(matchEvent).filter(Boolean), sans=rest.length-E.length;
+  const ag=E.length?`<div class="card agd-all">${agendaBtn('all'+EQ,E,'hbc-matchs',`Ajouter les ${E.length} prochains matchs à mon agenda`)}
+    <p class="note" style="margin:6px 0 0">${sans?`${sans} match${sans>1?'s':''} sans horaire fixé pour l'instant : reviens les ajouter plus tard. `:''}Si un horaire change, ajoute à nouveau le match : l'agenda met à jour le même évènement.</p></div>`:'';
   const row=(m,i)=>{const p=P.match(m),home=m.dom===me.id,w=home?p.h:p.a,l=home?p.a:p.h,adv=team(home?m.ext:m.dom);
     return `<a class="plan" href="${i===0?'#preparation':'#adversaire-'+adv.id}">
       <span class="pj">J${m.j}</span>${logo(adv,'sm')}
@@ -892,7 +947,7 @@ function planning(me){
         ${cp?`<span class="pmini"><i style="flex:${Math.max(w,.001)};background:var(--win)"></i><i style="flex:${Math.max(p.n,.001)};background:var(--draw)"></i><i style="flex:${Math.max(l,.001)};background:var(--loss)"></i></span>
         <span class="pd">V ${pc(w)} · N ${pc(p.n)} · D ${pc(l)}</span>`:''}</span>
       ${cp?`<span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span>`:'<span></span>'}</a>`};
-  return `<div class="card planning">${rest.map(row).join('')}
+  return `${ag}<div class="card planning">${rest.map(row).join('')}
     <p class="note" style="margin:10px 0 0">${cp?'Pourcentage : chances de victoire de Lezay (V victoire, N nul, D défaite). ':''}Touchez un match pour le préparer.</p></div>`;
 }
 function viewPlanning(){
@@ -974,6 +1029,7 @@ function viewHome(){
   $('#ttl').textContent=eqTitre(); $('#subttl').textContent=compCourte(); $('#back').hidden=true;
   $('#app').innerHTML=`
   ${eqSwitch()}
+  <div id="esp-home">${window.PRES&&PRES.espaceHome?PRES.espaceHome():''}</div>
   <section><h2>Prochaine journée</h2>${matchCard(me.prochain,me.id,'Prochain match')}
     ${me.prochain?`${myPredOK()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
@@ -1413,7 +1469,8 @@ function poulePlayers(){
       if(h.num&&h.num[nm]) p.num=h.num[nm];
     }));
     const gkN=new Set((t.gardiens||[]).map(g=>g.nom));
-    Object.values(P).forEach(p=>{ if(!gkN.has(p.nom)&&!(p.arr>=Math.max(5,p.buts*2))) F.push(p) });
+    // Un gardien qui marque compte aussi chez les buteurs (jeunes qui jouent dans le champ et dans les buts, gardien senior buteur)
+    Object.values(P).forEach(p=>{ if(p.buts>0||!(gkN.has(p.nom)||p.arr>=Math.max(5,p.buts*2))) F.push(p) });
     (t.gardiens||[]).forEach(g=>{const p=P[g.nom]||{};G.push({nom:g.nom,t:t.id,num:p.num||null,mj:g.mj,mjF:p.mj||g.mj,arrets:g.arrets,a7:g.a7})});
   });
   // Rang général (ex æquo : même rang) ; 0 but ou 0 arrêt = non classé
@@ -2333,33 +2390,35 @@ function squad(){
     if(h.num&&h.num[nm]) p.num=h.num[nm];
     p.matchs.push({j:h.j,adv:h.adv,dom:h.dom,sf:h.sf,sc:h.sc,b,d});
   })});
-  const list=Object.values(P).map(p=>({...p,apresTM:(extra[p.nom]||{}).apresTM||0,gk:p.arrets>=Math.max(5,p.buts*2)}));
+  // gk : poste principal. fd / gb : présent dans la liste des joueurs de champ / des gardiens (un joueur peut être dans les deux)
+  const list=Object.values(P).map(p=>{const gk=p.arrets>=Math.max(5,p.buts*2);return {...p,apresTM:(extra[p.nom]||{}).apresTM||0,gk,fd:p.buts>0||!gk,gb:gk||p.arrets>=5}});
   return {list,hs,t};
 }
 function viewSquad(){
   const S=squad();
   $('#ttl').textContent='Mon équipe'; $('#subttl').textContent=`${eqTitre()} · ${S.hs.length} matchs joués`; $('#back').hidden=true;
-  const field=S.list.filter(p=>!p.gk).sort((a,b)=>b.buts-a.buts||b.mj-a.mj), gks=S.list.filter(p=>p.gk).sort((a,b)=>b.arrets-a.arrets);
+  const field=S.list.filter(p=>p.fd).sort((a,b)=>b.buts-a.buts||b.mj-a.mj), gks=S.list.filter(p=>p.gb).sort((a,b)=>b.arrets-a.arrets);
   const tot=field.reduce((s,p)=>s+p.buts,0);
-  const row=p=>{const eff=p.buts+p.tirs?Math.round(100*p.buts/(p.buts+p.tirs)):0;
+  const row=(p,g)=>{const eff=p.buts+p.tirs?Math.round(100*p.buts/(p.buts+p.tirs)):0;
     return `<a class="sq" href="#joueur-${slug(p.nom)}"><span class="sqn">${p.num??'–'}</span>
-      <span class="sqi"><span class="sqa">${esc(playerName(p.nom))}</span><span class="pd">${p.mj} match${p.mj>1?'s':''}${p.gk?` · ${fr1(p.arrets/p.mj)} arrêts/match`:` · ${fr1(p.buts/p.mj)} buts/match${p.buts+p.tirs?` · ${eff} % au tir`:''}`}</span></span>
-      <span class="sqv">${p.gk?p.arrets:p.buts}<small>${p.gk?'arrêts':'buts'}</small></span></a>`};
+      <span class="sqi"><span class="sqa">${esc(playerName(p.nom))}</span><span class="pd">${p.mj} match${p.mj>1?'s':''}${p.fd&&p.gb?` · ${g?'aussi dans le champ':'aussi gardien'}`:''}${g?` · ${fr1(p.arrets/p.mj)} arrêts/match`:` · ${fr1(p.buts/p.mj)} buts/match${p.buts+p.tirs?` · ${eff} % au tir`:''}`}</span></span>
+      <span class="sqv">${g?p.arrets:p.buts}<small>${g?'arrêts':'buts'}</small></span></a>`};
   $('#app').innerHTML=`
   <section><div class="sc">
-    ${kpi('Joueurs utilisés',S.list.length,`dont ${gks.length} gardien${gks.length>1?'s':''}`)}
+    ${kpi('Joueurs utilisés',S.list.length,`dont ${gks.length} ayant joué gardien`)}
     ${kpi('Buteurs différents',field.filter(p=>p.buts>0).length,`${tot} buts au total`)}
   </div></section>
   ${burnCard()}
-  <section><h2>Joueurs de champ</h2><div class="card squad">${field.map(row).join('')}</div></section>
-  <section><h2>Gardiens</h2><div class="card squad">${gks.length?gks.map(row).join(''):'<p class="empty">Aucun gardien repéré.</p>'}</div></section>
+  <section><h2>Joueurs de champ</h2><div class="card squad">${field.map(p=>row(p,false)).join('')}</div></section>
+  <section><h2>Gardiens</h2><div class="card squad">${gks.length?gks.map(p=>row(p,true)).join(''):'<p class="empty">Aucun gardien repéré.</p>'}</div></section>
   <p class="note">Touchez un joueur pour voir ses statistiques détaillées. Données tirées des feuilles de match de la saison.</p>`;
   window.scrollTo(0,0);
 }
 function viewPlayer(s){
   const S=squad(), p=S.list.find(x=>slug(x.nom)===s); if(!p){location.hash='mon-equipe';return}
-  $('#ttl').textContent=playerName(p.nom); $('#subttl').textContent=`${p.num?'N° '+p.num+' · ':''}${p.gk?'Gardien':'Joueur de champ'} · ${eqTitre()}`; $('#back').hidden=false;
-  const field=S.list.filter(x=>!x.gk).sort((a,b)=>b.buts-a.buts), rk=field.findIndex(x=>x.nom===p.nom)+1;
+  $('#ttl').textContent=playerName(p.nom); $('#subttl').textContent=`${p.num?'N° '+p.num+' · ':''}${p.fd&&p.gb?(p.gk?'Gardien et joueur de champ':'Joueur de champ et gardien'):p.gk?'Gardien':'Joueur de champ'} · ${eqTitre()}`; $('#back').hidden=false;
+  const field=S.list.filter(x=>x.buts>0).sort((a,b)=>b.buts-a.buts), rk=field.findIndex(x=>x.nom===p.nom)+1;
+  const role=p.fd&&p.gb?(p.gk?'Gardien et joueur de champ':'Joueur de champ et gardien'):p.gk?'Gardien':'Joueur de champ';
   const eff=p.buts+p.tirs?Math.round(100*p.buts/(p.buts+p.tirs)):null;
   const sv=p.arrets?Math.round(100*p.arrets/(p.arrets+p.arrEst)):null;
   const best=[...p.matchs].sort((a,b)=>(p.gk?b.d[2]-a.d[2]:b.b-a.b))[0];
@@ -2375,6 +2434,7 @@ function viewPlayer(s){
     ${kpi('Arrêts',p.arrets,`${fr1(p.arrets/p.mj)} par match`)}
     ${kpi('% d\'arrêts',sv!=null?`${sv}<small>%</small>`:'–','estimé sur les matchs où il a joué')}
     ${kpi('Meilleur match',best?best.d[2]:'–',best?`arrêts en J${best.j} ${best.dom?'contre':'à'} ${esc(advName(best.adv))}`:'')}
+    ${p.buts>0?kpi('Buts',p.buts,`dans le champ · ${rk===1?'1er':rk+'e'} buteur de l'équipe`):''}
     ${kpi('Discipline',`${p.deuxMin}<small> × 2 min</small>`,`${p.avert} avertissement${p.avert>1?'s':''}`)}`:`
     ${kpi('Buts',p.buts,`${fr1(p.buts/p.mj)} par match · ${rk===1?'1er':rk+'e'} buteur de l'équipe`)}
     ${kpi('Efficacité au tir',eff!=null?`${eff}<small>%</small>`:'–',`${p.buts} buts sur ${p.buts+p.tirs} tirs`)}
@@ -2383,9 +2443,10 @@ function viewPlayer(s){
     ${kpi('Fin de match',p.fin,'buts dans les 10 dernières minutes')}
     ${kpi('Après temps mort',p.apresTM,'buts dans les 5 min après un TM de Lezay')}
     ${kpi('Meilleur match',best?best.b:'–',best?`buts en J${best.j} ${best.dom?'contre':'à'} ${esc(advName(best.adv))}`:'')}
+    ${p.gb?kpi('Arrêts',p.arrets,`dans les buts${sv!=null?` · ${sv} % d'arrêts`:''}`):''}
     ${kpi('Discipline',`${p.deuxMin}<small> × 2 min</small>`,`${p.avert} avertissement${p.avert>1?'s':''}`)}`;
   $('#app').innerHTML=`
-  <section class="phero"><span class="pnum">${p.num??'–'}</span><div style="min-width:0"><div class="lbl">${p.gk?'Gardien':'Joueur de champ'}</div>
+  <section class="phero"><span class="pnum">${p.num??'–'}</span><div style="min-width:0"><div class="lbl">${role}</div>
     <div class="pname">${esc(playerName(p.nom))}</div><div class="pmeta">${p.mj} match${p.mj>1?'s':''} joué${p.mj>1?'s':''} sur ${S.hs.length}</div></div></section>
   <section><h2>La saison</h2><div class="sc">${kp}</div></section>
   <section><h2>${p.gk?'Arrêts':'Buts'} match par match</h2><div class="card"><div class="chart">${chart}</div><p class="note" style="margin:6px 0 0">« abs. » : pas sur la feuille de match.</p></div></section>
@@ -2545,7 +2606,7 @@ const eqSwitch=()=>`<section class="eqsw" role="group" aria-label="Choix de l'é
 function setTab(){
   const vt=document.querySelector('.tabbar [data-tab="videos"]'); if(vt) vt.hidden=!hasVideos();
   const pt=document.querySelector('.tabbar [data-tab="predictions"]'); if(pt) pt.hidden=!canPred();
-  const h=location.hash, cur=h==='#predictions'?'predictions':h==='#videos'?'videos':(h==='#mon-equipe'||/^#joueur-/.test(h))?'mon-equipe':h==='#resultats'?'resultats':/^#(presentiel|presence-)/.test(h)?'presentiel':(h==='#preparation'||/^#(adversaire|arbitres)-/.test(h))?'preparation':'accueil';
+  const h=location.hash, cur=h==='#predictions'?'predictions':h==='#videos'?'videos':(h==='#mon-equipe'||/^#joueur-/.test(h))?'mon-equipe':h==='#resultats'?'resultats':h==='#presence-espace'?'espace':/^#(presentiel|presence-)/.test(h)?'presentiel':'accueil';   // Préparation : depuis l'accueil (bouton « Préparer le match »)
   document.querySelectorAll('.tabbar a').forEach(a=>{const on=a.dataset.tab===cur;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
 }
 function route(){
