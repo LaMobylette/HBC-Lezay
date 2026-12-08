@@ -959,6 +959,8 @@ function viewHome(){
     ${me.prochain?`${myPredOK()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
   <section>${planCard(me)}</section>
+  ${seniorCtx()?`<section><a class="plancard" href="https://canva.link/n3v8wz9h4ixiofr" target="_blank" rel="noopener" aria-label="Notre projet de jeu (présentation Canva, s'ouvre dans un nouvel onglet)">
+    <span class="pcico" aria-hidden="true">🎯</span><span class="pctx"><b>Notre projet de jeu</b><span class="pcsub">Nos principes et notre identité de jeu · présentation Canva</span></span><span class="pcgo" aria-hidden="true">↗</span></a></section>`:''}
   ${seniorCtx()?`<div id="treve-home">${window.PRES&&PRES.treveHome?PRES.treveHome():''}</div>`:''}
   ${coachesOK()?(()=>{const L=coachList().filter(c=>c.R.length>=COACH_MIN),i=L.findIndex(c=>c.t===me.id),c=L[i];return `<section><a class="plancard" href="#coachs" aria-label="Voir l'évaluation des coachs">
     <span class="pcico" aria-hidden="true">🧑‍🏫</span><span class="pctx"><b>Évaluation des coachs</b><span class="pcsub">${c?`${esc(playerName(c.nom))} : <b>${c.S.note}/100</b> · ${i+1}${i?'e':'er'} sur ${L.length} dans la poule`:'Note sur 100 d’après les feuilles de match'}</span></span><span class="pcgo" aria-hidden="true">›</span></a></section>`})():''}
