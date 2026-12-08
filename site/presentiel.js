@@ -385,7 +385,7 @@ function viewDetail(id) {
   const q = o.adresse || o.lieu, maps = q ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}` : '';
   const row = (lb, vl) => vl ? `<div class="row"><span class="lb">${lb}</span><span class="vl">${vl}</span></div>` : '';
   const grp = (k, lab) => `<div class="pg s-${k}"><div class="pgh">${lab} <b>${groups[k].length}</b></div>${groups[k].length ? groups[k].map(({ j, v, renfort }) => `<div class="prow2">
-      <span class="prn">${j.num ? `<i>${esc(j.num)}</i>` : ''}<span>${esc(playerName(j.nom))}${j.id === moi() ? ' <b class="pyou">moi</b>' : ''}${audTeams(o.equipe).length > 1 || renfort ? ' ' + eqTags(j) : ''}${renfort ? ' <span class="note">renfort</span>' : ''}${v && v.c ? `<span class="note"> — ${esc(v.c)}</span>` : ''}</span></span>
+      <span class="prn">${j.num ? `<i>${esc(j.num)}</i>` : ''}<span>${esc(playerName(j.nom))}${j.id === moi() ? ' <b class="pyou">moi</b>' : ''}${SEN() || audTeams(o.equipe).length > 1 || renfort ? ' ' + eqTags(j) : ''}${renfort ? ' <span class="note">renfort</span>' : ''}${v && v.c ? `<span class="note"> — ${esc(v.c)}</span>` : ''}</span></span>
       ${coach && !o.annule ? respBtns(o.id, v && v.s, 'xs', j.id) : ''}</div>`).join('') : '<p class="note" style="margin:4px 0 0">Personne</p>'}</div>`;
   const e = o.ev, d = o.serie ? o.date : null;
   const actions = coach && e ? `<section><h2>Coach</h2><div class="card pacts">
@@ -500,7 +500,16 @@ function viewStats() {
   const E = occ.filter(o => o.type === 'entrainement'), M = occ.filter(o => o.type === 'match');
   // Pour chaque joueur, seules comptent les séances de son équipe (ou des deux) ; un renfort présent compte en plus
   // Seniors : un match ne compte pour un joueur que s'il a répondu ou s'il est sur la feuille (il ne peut pas jouer les deux équipes)
-  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = repsOf(o)[j.id], c = SEN() && o.type === 'match' ? !!v : inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
+  // Matchs seniors : comptés par week-end (un joueur des deux équipes n'a qu'un match possible par week-end)
+  const wk = d => Math.floor((Date.parse(d + 'T12:00:00Z') / 864e5 + 3) / 7);
+  const f = (list, j) => {
+    let p = 0, n = 0, t = 0; const W = {};
+    list.forEach(o => { const v = repsOf(o)[j.id];
+      if (SEN() && o.type === 'match') { const c = !!v || audTeams(o.equipe).some(q => (j.vrai || []).includes(q)); if (!c) return;
+        const w = W[wk(o.date)] || (W[wk(o.date)] = { p: 0, n: 0 }); if (v) { w.n = 1; if (v.s === 'p') w.p = 1; } return; }
+      const c = inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } });
+    Object.values(W).forEach(w => { t++; p += w.p; n += w.n; });
+    return { p, n, t }; };
   const rows = roster().map(j => ({ j, e: f(E, j), m: f(M, j) })).sort((a, b) => b.e.p - a.e.p || b.m.p - a.m.p || String(a.j.nom).localeCompare(String(b.j.nom), 'fr'));
   const moyE = E.length ? E.reduce((s, o) => s + counts(o).p, 0) / E.length : 0;
   const cell = x => x.t ? `<span class="pst"><b>${x.p}</b>/${x.t}<i style="--w:${(x.p / x.t * 100).toFixed(0)}%"></i></span>` : '<span class="note">–</span>';

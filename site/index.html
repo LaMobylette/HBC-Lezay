@@ -1,7 +1,10 @@
 <!doctype html>
 <html lang="fr"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<script>/* Pas de zoom à deux doigts (Safari iPhone ignore user-scalable=no) */
+['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
+document.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault();},{passive:false});</script>
 <meta name="theme-color" content="#2a5bd7">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -249,7 +252,7 @@ button.rank:focus-visible{outline:2px solid var(--court);outline-offset:2px}
 .prac .rl{font-size:12px;font-weight:800;color:var(--muted);padding-top:1px}
 .prac .rv{font-weight:800;overflow-wrap:anywhere}
 .prac .rv .note{font-weight:600}
-.plan .pv{font-size:12px;color:var(--fg);font-weight:700}
+.plan .pvn2{display:block;font-size:12px;color:var(--fg);font-weight:700}
 .dep{font-family:var(--f-display);font-weight:800;color:var(--court)}
 .prac .dep{font-size:18px}
 :root[data-theme="dark"] .dep{color:var(--accent)}
@@ -506,6 +509,7 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 html,body{-webkit-tap-highlight-color:transparent}
 body{overscroll-behavior-y:none}
 a,button{touch-action:manipulation}
+html,body{touch-action:pan-x pan-y}
 .tabbar a.on{color:var(--court)}
 :root[data-theme="dark"] .tabbar a.on{color:var(--accent)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .tabbar a.on{color:var(--accent)} }
@@ -704,7 +708,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(!
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cap=w=>w.toLowerCase().replace(/(^|[\s\-\/'(])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase());
-const teamName=n=>cap(n).replace(/\bHb\b/g,'HB').replace(/\bHbc\b/g,'HBC').replace(/\bSam\b/g,'SAM').replace(/\bAgja\b/g,'AGJA').replace(/\(Erm\)/,'').replace(/\bSt\b/g,'St').trim();
+const teamName=n=>cap(n).replace(/\bHb\b/g,'HB').replace(/\bHbc\b/g,'HBC').replace(/\bSam\b/g,'SAM').replace(/\bAgja\b/g,'AGJA').replace(/\bRt\b/g,'RT').replace(/\bU(\d+)m\b/g,'U$1M').replace(/\(Erm\)/,'').replace(/\bSt\b/g,'St').replace(/\b([A-Z])\.([a-z])\./g,(m,a,b)=>a+'.'+b.toUpperCase()+'.').trim();
 const shortName=n=>{const s=teamName(n).split(' - ')[0].replace(/\b(Union Sportive|Handball|Territoire)\b/g,'').replace(/\s+/g,' ').trim();return s||teamName(n)};
 const playerName=n=>{const p=String(n).split(' ');return p.length<2?n:p[0]+' '+p.slice(1).map(cap).join(' ')};
 const team=id=>D.equipes.find(t=>t.id===id);
@@ -719,6 +723,7 @@ const fmtDate=(iso,j)=>{if(!iso)return weekend(j)+' · horaire à venir';const d
 const shortDate=m=>{if(!m.date)return weekend(m.j)+' · horaire à venir';const d=new Date(m.date);return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+' · '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')};
 const sign=x=>(x>0?'+':'')+x;
 const r1=x=>Math.round(x*10)/10;
+const ord=n=>+n===1?'1er':n+'e';   // 1er, 2e, 3e…
 
 function logo(t,cls=''){
   const ini=t?teamName(t.nom).split(/\s+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join(''):'?';
@@ -792,7 +797,7 @@ function viewRefs(matchId){
       ${table(r)}
       <details class="rlist"><summary>Voir ses ${r.n} derniers matchs</summary>
         ${r.matchs.map(g=>`<a class="rm" href="${esc(g.pdf)}" target="_blank" rel="noopener"><span class="rmd">${new Date(g.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'2-digit'})}<br><span class="note">${esc(compLabel(g.comp))}</span></span>
-          <span class="rmt">${esc(teamName(g.dom))} <b>${g.sd}–${g.se}</b> ${esc(teamName(g.ext))}${g.binome?`<br><span class="note">avec ${esc(playerName(g.binome))}</span>`:''}</span>
+          <span class="rmt">${esc(shortName(g.dom))} <b>${g.sd}–${g.se}</b> ${esc(shortName(g.ext))}${g.binome?`<br><span class="note">avec ${esc(playerName(g.binome))}</span>`:''}</span>
           <span class="rms"><i class="y">${g.avert}</i><i class="t">${g.deuxMin}</i>${g.rouge?`<i class="r">${g.rouge}</i>`:''}${g.bleu?`<i class="b">${g.bleu}</i>`:''}</span></a>`).join('')}
         <p class="note" style="margin:8px 0 0">Jaune : cartons jaunes · Gris : 2 minutes · Rouge et bleu : disqualifications. Touchez un match pour ouvrir sa feuille.</p>
       </details></div>`};
@@ -880,10 +885,10 @@ function planning(me){
   const row=(m,i)=>{const p=P.match(m),home=m.dom===me.id,w=home?p.h:p.a,l=home?p.a:p.h,adv=team(home?m.ext:m.dom);
     return `<a class="plan" href="${i===0?'#preparation':'#adversaire-'+adv.id}">
       <span class="pj">J${m.j}</span>${logo(adv,'sm')}
-      <span class="pi"><span class="pa">${home?'vs':'à'} ${esc(teamName(adv.nom))}</span>
+      <span class="pi"><span class="pa">${home?'vs':'à'} ${esc(shortName(adv.nom))}</span>
         <span class="pd">${shortDate(m)} · ${home?'domicile':'extérieur'}</span>
         ${(()=>{const T=travel(m);if(!T)return '';return T.home?`<span class="pd"><b class="dep">RDV ${hhmm(T.arr)}</b> au gymnase</span>`:T.dep?`<span class="pd"><b class="dep">Départ ${hhmm(T.dep)}</b> de Lezay · ${T.km} km, ${dur(T.mins)}</span>`:''})()}
-        ${(()=>{const V=venue(m),A=V.arbitres||[];return `${V.salle?`<span class="pv">${esc(cap(V.salle))}${villeOf(V.adresse)?' · '+esc(villeOf(V.adresse)):''}${V.confirmed?'':' <span class="note">(habituelle)</span>'}</span>`:''}${A.length?`<span class="pd">Arbitres : ${refNames(m).map(x=>{const r=refOf(x.id);return esc(playerName(x.nom))+(r&&r.n&&refsOK()?' '+refCat(r.indice,r.n).emo:'')}).join(', ')}</span>`:''}`})()}
+        ${(()=>{const V=venue(m),A=V.arbitres||[];return `${V.salle?`<span class="pvn2">${esc(cap(V.salle))}${villeOf(V.adresse)?' · '+esc(villeOf(V.adresse)):''}${V.confirmed?'':' <span class="note">(habituelle)</span>'}</span>`:''}${A.length?`<span class="pd">Arbitres : ${refNames(m).map(x=>{const r=refOf(x.id);return esc(playerName(x.nom))+(r&&r.n&&refsOK()?' '+refCat(r.indice,r.n).emo:'')}).join(', ')}</span>`:''}`})()}
         ${cp?`<span class="pmini"><i style="flex:${Math.max(w,.001)};background:var(--win)"></i><i style="flex:${Math.max(p.n,.001)};background:var(--draw)"></i><i style="flex:${Math.max(l,.001)};background:var(--loss)"></i></span>
         <span class="pd">V ${pc(w)} · N ${pc(p.n)} · D ${pc(l)}</span>`:''}</span>
       ${cp?`<span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span>`:'<span></span>'}</a>`};
@@ -898,7 +903,7 @@ function viewPlanning(){
   $('#app').innerHTML=`
   <section><h2>À venir</h2>${planning(me)}</section>
   <section><h2>Nos résultats</h2><div class="card list">${done.map(m=>{const r=result(m,me.id);return `<a href="${esc(m.pdf||m.url)}" target="_blank" rel="noopener">
-    <span class="l ${m.dom===me.id?'me':''}">${esc(teamName(m.domNom))}</span><span class="s"><span class="res ${r}" style="font-size:10px;padding:1px 6px;margin-right:4px">${r}</span>${m.sd} - ${m.se}</span><span class="${m.ext===me.id?'me':''}">${esc(teamName(m.extNom))}</span></a>`}).join('')}</div>
+    <span class="l ${m.dom===me.id?'me':''}">${esc(shortName(m.domNom))}</span><span class="s"><span class="res ${r}" style="font-size:10px;padding:1px 6px;margin-right:4px">${r}</span>${m.sd} - ${m.se}</span><span class="${m.ext===me.id?'me':''}">${esc(shortName(m.extNom))}</span></a>`}).join('')}</div>
     <p class="note" style="margin-top:6px">Touchez un résultat pour ouvrir sa feuille de match.</p></section>`;
   window.scrollTo(0,0);
 }
@@ -926,9 +931,9 @@ function viewResults(){
         const vd=sc?videoOf(m):null;
         const an=sc&&!m.forfait&&matchStats(m);
         return `<a class="rmx ${vd?'hv':''}" href="${esc(sc?(m.pdf||m.url):m.url)}" target="_blank" rel="noopener" ${an?`data-an="${esc(m.id)}"`:''}>
-          <span class="rrow"><span class="l ${m.dom===me?'me':''} ${w==='d'?'win':''}">${esc(teamName(m.domNom))}</span>
+          <span class="rrow"><span class="l ${m.dom===me?'me':''} ${w==='d'?'win':''}">${esc(shortName(m.domNom))}</span>
           <span class="s ${sc?'':'prono'}">${sc?`${m.sd} - ${m.se}`:cp?`${p.sh} - ${p.sa}`:'–'}</span>
-          <span class="r ${m.ext===me?'me':''} ${w==='e'?'win':''}">${esc(teamName(m.extNom))}</span></span>
+          <span class="r ${m.ext===me?'me':''} ${w==='e'?'win':''}">${esc(shortName(m.extNom))}</span></span>
           ${!cp?(sc?'':`<span class="futd">${m.date?shortDate(m):weekend(m.j)+' · horaire à venir'}</span>`):sc?`<span class="ppx"><span class="pbx"><i style="flex:${Math.max(p.h,.001)}" class="ph"></i><i style="flex:${Math.max(p.n,.001)}" class="pn"></i><i style="flex:${Math.max(p.a,.001)}" class="pa"></i></span>
             <span class="ptx">Pronostic : <b>${esc(lab)}</b> ${pc(f==='h'?p.h:f==='a'?p.a:p.n)} · ${p.sh}-${p.sa}</span>
             ${hit===true?'<span class="hit ok">✓ Juste</span>':hit===false?'<span class="hit ko">✗ Raté</span>':first?'<span class="hit nd">1re journée</span>':''}</span>`
@@ -985,7 +990,7 @@ function viewHome(){
     <p class="note" style="margin:8px 0 0">Classement officiel FFHandball (victoire 3, nul 2, défaite 1). Flèches : places gagnées <b style="color:var(--win)">▲</b> ou perdues <b style="color:var(--loss)">▼</b> depuis la journée précédente${(()=>{const T=tableMoves();return T.lastJ?` (après la J${T.lastJ-1})`:''})()}, <b style="color:var(--muted)">=</b> si l'équipe n'a pas bougé. Touchez une équipe pour voir sa fiche.</p></div></section>
   ${myPredOK()?predTable(me):''}
   <section><h2>La poule</h2>
-    <div class="grid">${D.equipes.map(t=>`<button class="team ${t.id===me.id?'fav':''}" data-id="${t.id}" aria-label="${esc(teamName(t.nom))}, ${t.place}e">
+    <div class="grid">${D.equipes.map(t=>`<button class="team ${t.id===me.id?'fav':''}" data-id="${t.id}" aria-label="${esc(teamName(t.nom))}, ${ord(t.place)}">
       <span class="pl num">${t.place}</span>${logo(t)}<span class="tn">${esc(teamName(t.nom))}</span><span class="pts num">${t.pts} pts</span></button>`).join('')}</div>
   </section>
   <p class="foot">Données FFHandball · mise à jour le ${new Date(D.maj).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${new Date(D.maj).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}<br>Mise à jour automatique toutes les 20 min le week-end et tous les jours à 16h</p>`;
@@ -1002,7 +1007,7 @@ const finMin=()=>FM().periodes*FM().min-10;
 const fmtLabel=()=>`${FM().periodes} × ${FM().min} min`;
 const pauseLbl=()=>tiers()?'après le 1er tiers-temps':'à la pause';
 const trMin=i=>{const k=FM().tranche;return [i*k,i*k+k]};
-const trLbl=i=>{const [a,b]=trMin(i);return `${a}e-${b}e min`};
+const trLbl=i=>{const [a,b]=trMin(i);return a?`${a}e-${b}e min`:`${b} premières min`};
 function trancheChart(tr,n){
   const W=320,H=176,pad=14,mid=82,N=tr.length||1;
   const step=(W-pad*2)/N,bw=Math.min(34,step-6),fs=N>6?9:11;
@@ -1048,7 +1053,7 @@ const RANKS=[];
 function rankOf(t,fn,higherBetter=true,fmt=null){
   const vals=rankList(fn,higherBetter), me=vals.find(x=>x.id===t.id), r=me?me.r:vals.length;
   const k=RANKS.push({t:t.id,fn,hb:higherBetter,fmt})-1;
-  return `<button type="button" class="rank ${r<=3?'top':r>=vals.length-2?'bot':''}" data-rk="${k}" aria-label="${r}e sur ${vals.length} : voir le classement complet">${r}e/${vals.length}</button>`;
+  return `<button type="button" class="rank ${r<=3?'top':r>=vals.length-2?'bot':''}" data-rk="${k}" aria-label="${r}e sur ${vals.length} : voir le classement complet">${r===1?'1er':r+'e'}/${vals.length}</button>`;
 }
 function openRank(btn){
   const R=RANKS[+btn.dataset.rk]; if(!R) return;
@@ -1416,7 +1421,7 @@ function poulePlayers(){
   return PLC={D,F,G,LF:rank(F,'buts'),LG:rank(G,'arrets')};
 }
 const plKey=p=>p.t+'~'+p.nom;
-const rgBtn=(kind,p,n)=>p.rg?`<button type="button" class="rank prk ${p.rg<=3?'top':''}" data-prk="${kind}" data-pk="${esc(plKey(p))}" aria-label="${p.rg}e sur ${n} au classement général : voir les joueurs autour">${p.rg}e</button>`:'<span class="note">–</span>';
+const rgBtn=(kind,p,n)=>p.rg?`<button type="button" class="rank prk ${p.rg<=3?'top':''}" data-prk="${kind}" data-pk="${esc(plKey(p))}" aria-label="${p.rg}e sur ${n} au classement général : voir les joueurs autour">${p.rg===1?'1er':p.rg+'e'}</button>`:'<span class="note">–</span>';
 function openPlRank(kind,key){
   const C=poulePlayers(), L=kind==='g'?C.LG:C.LF, i=L.findIndex(p=>plKey(p)===key); if(i<0) return;
   const unit=kind==='g'?'arrêts':'buts', k=kind==='g'?'arrets':'buts', me=L[i];
@@ -1625,7 +1630,8 @@ function buildPred(){
   PRED={teams,match,parts,adj,sigma,H,mu,left,N,DECAY,ppm,slope,WCL};
   return PRED;
 }
-const pc=x=>Math.round(x*100)+'%';
+// Probabilité affichée : jamais « 100% » ni « 0% » (un match n'est jamais joué d'avance)
+const pc=x=>x>=.995?'>99%':x>0&&x<.005?'<1%':Math.round(x*100)+'%';
 
 /* ---------- Apprentissage sur les pronostics passés ----------
    Pour chaque journée déjà jouée, le modèle est recalculé uniquement avec les journées précédentes,
@@ -1866,7 +1872,8 @@ function decorateNames(){
   if(names.length){
     const re=new RegExp(names.map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
     const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:t=>{const p=t.parentElement;
-      if(!p||p.closest('script,style,textarea,select,option,title,.nb,.nb-skip,svg,.tabbar,header')) return NodeFilter.FILTER_REJECT;
+      // Pas de pastille dans l'analyse de match (phrases et fil des actions) : elle couperait la lecture
+      if(!p||p.closest('script,style,textarea,select,option,title,.nb,.nb-skip,svg,.tabbar,header,.rk-sh.ma')) return NodeFilter.FILTER_REJECT;
       return t.nodeValue&&re.test(t.nodeValue)?(re.lastIndex=0,NodeFilter.FILTER_ACCEPT):NodeFilter.FILTER_REJECT}});
     const todo=[]; while(W.nextNode()) todo.push(W.currentNode);
     todo.forEach(t=>{const s=t.nodeValue, frag=document.createDocumentFragment(); let i=0, m, changedNode=false; re.lastIndex=0;
@@ -1979,7 +1986,7 @@ function viewCoaches(){
 function viewCoach(k){
   const A=coachList(), c=A.find(x=>x.k===k); if(!c){location.hash='coachs';return}
   const L=A.filter(x=>x.R.length>=COACH_MIN), S=c.S, X=S.X, t=team(c.t), F=fiab(X.n,S.couv), rank=L.indexOf(c)+1;
-  $('#ttl').textContent=playerName(c.nom); $('#subttl').textContent=`${shortName(t.nom)}${rank?` · ${rank}e sur ${L.length}`:' · non classé'}`; $('#back').hidden=false;
+  $('#ttl').textContent=playerName(c.nom); $('#subttl').textContent=`${shortName(t.nom)}${rank?` · ${ord(rank)} sur ${L.length}`:' · non classé'}`; $('#back').hidden=false;
   const pc0=v=>v==null?'–':Math.round(100*v)+' %', f1=v=>v==null?'–':(Math.round(v*10)/10).toLocaleString('fr-FR'), sg=v=>v==null?'–':(v>0?'+':'')+f1(v);
   // Évolution : note après chaque match (toute la saison jusque-là) et moyenne glissante sur 5 matchs
   const evo=c.R.map((r,i)=>({j:r.j,s:coachScore(c.R.slice(0,i+1)).note,g:coachScore(c.R.slice(Math.max(0,i-4),i+1)).note}));
@@ -2193,7 +2200,7 @@ function bindCompo(m){
 }
 function probBar(m,meId){
   const cs=meId&&compoSaved(m)&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite)?compoProbs(m,compoSaved(m)):null;
-  const p=cs?cs.p:buildPred().match(m), hn=teamName(m.domNom), an=teamName(m.extNom);
+  const p=cs?cs.p:buildPred().match(m), hn=shortName(m.domNom), an=shortName(m.extNom);
   const cH=meId?(m.dom===meId?'var(--win)':'var(--loss)'):'var(--court)', cA=meId?(m.ext===meId?'var(--win)':'var(--loss)'):'var(--coral)';
   const seg=(v,c)=>`<span style="flex:${Math.max(v,.0001)};background:${c}">${v>=.12?pc(v):''}</span>`;
   return `<div class="pb">${seg(p.h,cH)}${seg(p.n,'var(--draw)')}${seg(p.a,cA)}</div>
@@ -2233,7 +2240,7 @@ function viewPred(){
   <section><h2>Pronostics · J${nextJ}</h2><div class="list-p">${nextMs.filter(m=>co||!isMine(m)).map(m=>`<div class="card">${probBar(m,(m.dom===me.id||m.ext===me.id)?me.id:null)}</div>`).join('')}</div></section>
   ${co?`<section><h2>Le calendrier de Lezay</h2><div class="card">
     ${mine.map((m,i)=>{const p=P.match(m),w=m.dom===me.id?p.h:p.a,adv=m.dom===me.id?m.extNom:m.domNom;
-      return `<a class="cal ${i===mine.length-1?'last':''}" href="#adversaire-${m.dom===me.id?m.ext:m.dom}"><span class="cj">J${m.j}</span><span class="cn">${m.dom===me.id?'vs':'à'} ${esc(teamName(adv))}</span><span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span></a>`}).join('')}
+      return `<a class="cal ${i===mine.length-1?'last':''}" href="#adversaire-${m.dom===me.id?m.ext:m.dom}"><span class="cj">J${m.j}</span><span class="cn">${m.dom===me.id?'vs':'à'} ${esc(shortName(adv))}</span><span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span></a>`}).join('')}
     <p class="note" style="margin:10px 0 0">Chances de victoire de Lezay. Sur ces ${mine.length} matchs, le modèle attend environ <b>${Math.round(expPts)} points</b>.</p></div></section>`:''}
   <section><h2>Comment c'est calculé</h2><div class="card"><p class="read" style="margin:0">Chaque équipe reçoit une force d'attaque et une force de défense calculées sur tous les résultats de la saison, en tenant compte du niveau des adversaires. ${P.DECAY>=0.999?'Tous les matchs de la saison comptent autant.':`La <b>forme récente</b> compte davantage : un match d'il y a 4 journées pèse ${Math.round(Math.pow(P.DECAY,4)*100)} % du dernier.`} Pour les 2 prochains matchs de chaque équipe, le modèle ajoute la <b>forme des principaux buteurs</b> (3 derniers matchs comparés à la saison), les <b>absences</b> d'un buteur important sur les dernières feuilles de match et la <b>forme des gardiens</b> (% d'arrêts récent). Le <b>classement</b> (points par match gagnés sur le terrain) compte aussi, à ${Math.round(P.WCL*100)} %, pour récompenser les équipes qui savent gagner les matchs serrés. L'avantage du terrain vaut environ <b>${sign(r1(2*P.H))} buts</b> pour l'équipe qui reçoit dans cette poule. Pour chaque match restant, le modèle estime le score, avec une marge d'incertitude d'environ ${Math.round(P.sigma)} buts, puis rejoue toute la fin de saison ${P.N.toLocaleString('fr-FR')} fois à partir des points officiels (victoire 3, nul 2, défaite 1).</p>
     ${calBox()}
@@ -2275,7 +2282,7 @@ function whyPred(m,meId){
   const gkLines=[gkLine(A,'de Lezay'),gkLine(Bj,'de '+an)].filter(Boolean);
   const nearNext=(P.parts(m,'h').joueurs!==0||P.parts(m,'a').joueurs!==0||U.absences!==0||V.absences!==0||U.gardiens!==0||V.gardiens!==0);
   const aller=h2h(me.id,adv.id).filter(x=>x.sd!=null);
-  const ctx=[`Au classement : Lezay ${me.place}e avec ${me.pts} pts, ${an} ${adv.place}e avec ${adv.pts} pts (${me.pts>=adv.pts?'+':''}${me.pts-adv.pts} pts d'écart).`];
+  const ctx=[`Au classement : Lezay ${ord(me.place)} avec ${me.pts} pts, ${an} ${ord(adv.place)} avec ${adv.pts} pts (${me.pts>=adv.pts?'+':''}${me.pts-adv.pts} pts d'écart).`];
   if(aller.length){const x=aller[aller.length-1],ms=x.dom===me.id?x.sd:x.se,os=x.dom===me.id?x.se:x.sd;ctx.push(`Match aller (J${x.j}) : <b>${ms>os?'victoire':ms<os?'défaite':'nul'} ${ms}–${os}</b> ${x.dom===me.id?'à domicile':'à l\'extérieur'}.`)}
   ctx.splice(0,1);
   ctx.push(`Les absences connues seulement du staff (blessures, indisponibilités) : le modèle ne voit que les feuilles de match déjà jouées.`);
@@ -2303,7 +2310,7 @@ function whyPred(m,meId){
       <li><span><b>La forme des buteurs.</b> ${plLines.length?plLines.join('. ')+'.':'Pas d\'écart marquant : les principaux buteurs des deux équipes tournent à leur niveau habituel.'}${nearNext?'':' Cet effet ne compte que pour les 2 prochains matchs de chaque équipe, il est donc nul ici.'}</span></li>
       ${absLines.length?`<li><span><b>Les absences.</b> ${absLines.join(' ')}</span></li>`:''}
       ${gkLines.length?`<li><span><b>Les gardiens.</b> ${gkLines.join(' ')} Effet : ${f(U.gardiens)} buts pour nous, ${f(V.gardiens)} pour ${an}.</span></li>`:''}
-      <li><span><b>Le classement.</b> Lezay est ${me.place}e et prend <b>${r1(P.ppm[me.id])} points par match</b> sur le terrain, ${an} est ${adv.place}e avec <b>${r1(P.ppm[adv.id])}</b>. Dans cette poule, 1 point par match de plus correspond à environ ${r1(P.slope)} buts d'écart par match. Le classement découle déjà en grande partie des buts marqués et encaissés, donc le modèle ne le compte qu'à ${Math.round(P.WCL*100)} % : il sert surtout à récompenser les équipes qui savent gagner les matchs serrés. Effet : ${f(U.classement)} buts pour nous, ${f(V.classement)} pour ${an}.${me.pts!==3*me.g+2*me.n+me.p?` Les points de pénalité de Lezay (${me.pts} pts officiels au lieu de ${3*me.g+2*me.n+me.p}) ne sont pas comptés ici : ils ne changent rien à notre niveau sur le terrain.`:''}</span></li>
+      <li><span><b>Le classement.</b> Lezay est ${ord(me.place)} et prend <b>${r1(P.ppm[me.id])} points par match</b> sur le terrain, ${an} est ${ord(adv.place)} avec <b>${r1(P.ppm[adv.id])}</b>. Dans cette poule, 1 point par match de plus correspond à environ ${r1(P.slope)} buts d'écart par match. Le classement découle déjà en grande partie des buts marqués et encaissés, donc le modèle ne le compte qu'à ${Math.round(P.WCL*100)} % : il sert surtout à récompenser les équipes qui savent gagner les matchs serrés. Effet : ${f(U.classement)} buts pour nous, ${f(V.classement)} pour ${an}.${me.pts!==3*me.g+2*me.n+me.p?` Les points de pénalité de Lezay (${me.pts} pts officiels au lieu de ${3*me.g+2*me.n+me.p}) ne sont pas comptés ici : ils ne changent rien à notre niveau sur le terrain.`:''}</span></li>
       <li><span><b>Le résultat.</b> Un écart attendu de ${f(diff)} buts, avec une marge d'incertitude d'environ ±${Math.round(P.sigma)} buts sur un match, donne <b>${pc(w)} de victoire</b>, ${pc(p.n)} de nul et ${pc(l)} de défaite. ${Math.abs(diff)<2?'Autrement dit, tout peut arriver : un bon match suffit à faire basculer le résultat.':diff>0?`On part devant, mais une défaite reste possible environ ${Math.max(1,Math.round(l*10))} fois sur 10.`:`On part derrière, mais un exploit arrive environ ${Math.max(1,Math.round(w*10))} fois sur 10.`}</span></li>
     </ul>
     <div class="sub-h" style="margin-top:16px">Ce que le modèle ne sait pas</div>
@@ -2369,7 +2376,7 @@ function viewPlayer(s){
     ${kpi('% d\'arrêts',sv!=null?`${sv}<small>%</small>`:'–','estimé sur les matchs où il a joué')}
     ${kpi('Meilleur match',best?best.d[2]:'–',best?`arrêts en J${best.j} ${best.dom?'contre':'à'} ${esc(advName(best.adv))}`:'')}
     ${kpi('Discipline',`${p.deuxMin}<small> × 2 min</small>`,`${p.avert} avertissement${p.avert>1?'s':''}`)}`:`
-    ${kpi('Buts',p.buts,`${fr1(p.buts/p.mj)} par match · ${rk}e buteur de l'équipe`)}
+    ${kpi('Buts',p.buts,`${fr1(p.buts/p.mj)} par match · ${rk===1?'1er':rk+'e'} buteur de l'équipe`)}
     ${kpi('Efficacité au tir',eff!=null?`${eff}<small>%</small>`:'–',`${p.buts} buts sur ${p.buts+p.tirs} tirs`)}
     ${kpi('Buts sur 7m',p.b7,p.buts?`${Math.round(100*p.b7/p.buts)} % de ses buts`:'')}
     ${tiers()?kpi('Par période',`${p.mt1}<small> – ${p.buts-p.mt1}</small>`,'buts au 1er tiers-temps – aux 2 suivants'):kpi('Par mi-temps',`${p.mt1}<small> – ${p.buts-p.mt1}</small>`,'buts en 1re – 2e mi-temps')}
@@ -2385,7 +2392,7 @@ function viewPlayer(s){
   <section><h2>Détail des matchs</h2><div class="card"><div class="pm">
     <div class="h">J</div><div class="h l">Match</div><div class="h">${p.gk?'Arr.':'Buts'}</div><div class="h">${p.gk?'2 min':'Tirs'}</div><div class="h">${p.gk?'Av.':'2 min'}</div>
     ${p.matchs.map(m=>{const r=m.sf>m.sc?'V':m.sf<m.sc?'D':'N';return `<div>J${m.j}</div><div class="l">${m.dom?'vs':'à'} ${esc(advName(m.adv))} <span class="res ${r}" style="font-size:10.5px;padding:1px 6px">${m.sf}-${m.sc}</span></div>
-      ${p.gk?`<div><b>${m.d[2]}</b></div><div>${m.d[3]}</div><div>${m.d[4]}</div>`:`<div><b>${m.b}</b>${m.d[0]?`<span class="note"> (${m.d[0]} 7m)</span>`:''}</div><div>${m.b+m.d[1]}</div><div>${m.d[3]}</div>`}`}).join('')}
+      ${p.gk?`<div><b>${m.d[2]}</b></div><div>${m.d[3]}</div><div>${m.d[4]}</div>`:`<div><b>${m.b}</b>${m.d[0]?`<span class="note" style="display:block;font-size:11px;white-space:nowrap">dont ${m.d[0]} sur 7 m</span>`:''}</div><div>${m.b+m.d[1]}</div><div>${m.d[3]}</div>`}`}).join('')}
   </div>${p.gk?'':'<p class="note" style="margin:8px 0 0">Tirs : buts + tirs ratés (non cadrés ou arrêtés), selon la saisie de la table de marque.</p>'}</div></section>`;
   window.scrollTo(0,0);
 }
@@ -2441,7 +2448,7 @@ function metrics(){
 function faceTable(a,b){
   const rows=metrics();
   return `<div class="card"><div class="ff">
-    <div class="a hd">${esc(teamName(a.nom))}</div><div class="lab"></div><div class="b hd" style="text-align:right">${esc(teamName(b.nom))}</div>
+    <div class="a hd">${esc(shortName(a.nom))}</div><div class="lab"></div><div class="b hd" style="text-align:right">${esc(shortName(b.nom))}</div>
     ${rows.map(([lab,fn,fmt,hb],i)=>{const va=fn(a),vb=fn(b),last=i===rows.length-1?' last':'';const ga=hb?va>vb:va<vb,gb=hb?vb>va:vb<va;
       return `<div class="a${ga?' good':''}${last}">${fmt(va)}</div><div class="lab${last}">${lab}</div><div class="b${gb?' good':''}${last}">${fmt(vb)}</div>`}).join('')}
   </div><p class="note" style="margin:10px 0 0">En vert : l'équipe la mieux placée sur la ligne.</p></div>`;
@@ -2455,7 +2462,7 @@ function keyPoints(adv,match){
   const pq=perArr(P).map((q,i)=>({i,v:(q.bp-q.bc)/n})),pb=[...pq].sort((a,b)=>b.v-a.v)[0],pw=[...pq].sort((a,b)=>a.v-b.v)[0];
   if(pb.v-pw.v>=1) out.push(`Bien meilleure <b>${perIn(pb.i)}</b> : écart moyen de ${sign(r1(pb.v))} contre ${sign(r1(pw.v))} ${perIn(pw.i)}. ${pb.i===pq.length-1?'Il faudra tenir jusqu\'au bout.':pb.i===0?'Ne pas rater l\'entame.':'Rester concentré au milieu du match.'}`);
   const tv=S.tranches.map((x,i)=>({i,v:(x.bp-x.bc)/n}));const best=[...tv].sort((a,b)=>b.v-a.v)[0],worst=[...tv].sort((a,b)=>a.v-b.v)[0];
-  out.push(`Leur temps fort : <b>${trLbl(best.i)}</b> (${sign(r1(best.v))}). Leur temps faible : <b>${trLbl(worst.i)}</b> (${sign(r1(worst.v))}).`);
+  out.push(`Leur temps fort : <b>${trLbl(best.i)}</b> (${sign(r1(best.v))} but d'écart en moyenne). Leur temps faible : <b>${trLbl(worst.i)}</b> (${sign(r1(worst.v))}).`);
   const J=[...(adv.joueurs||[])].sort((a,b)=>b.buts-a.buts);
   if(J.length&&P.partTop1>=24) out.push(`Très dépendants de <b>${esc(playerName(J[0].nom))}</b> : ${P.partTop1}% de leurs buts (${r1(J[0].buts/(J[0].mj||1))} par match).`);
   else if(J.length) out.push(`Attaque partagée : <b>${P.buteursParMatch} buteurs différents</b> par match, le meilleur (${esc(playerName(J[0].nom))}) ne pèse que ${P.partTop1}% des buts.`);
@@ -2512,7 +2519,7 @@ function viewVideos(){
     const v=(D.videos||[]).find(x=>x.j===j);
     if(!m) return `<div class="vday none"><span class="vj">J${j}</span><span class="vinfo"><b>Exempt</b></span></div>`;
     const home=m.dom===me, adv=team(home?m.ext:m.dom), played=m.sd!=null, R=played?result(m,me):null;
-    const head=`<span class="vj">J${j}</span>${logo(adv,'sm')}<span class="vinfo"><b>${home?'vs':'à'} ${esc(teamName(adv.nom))}</b><span class="note">${played?`${home?'Domicile':'Extérieur'} · ${new Date(m.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}`:shortDate(m)}</span></span>${played?`<span class="vsc"><span class="res ${R}">${R}</span>${home?m.sd:m.se}–${home?m.se:m.sd}</span>`:''}`;
+    const head=`<span class="vj">J${j}</span>${logo(adv,'sm')}<span class="vinfo"><b>${home?'vs':'à'} ${esc(shortName(adv.nom))}</b><span class="note">${played?`${home?'Domicile':'Extérieur'} · ${new Date(m.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}`:shortDate(m)}</span></span>${played?`<span class="vsc"><span class="res ${R}">${R}</span>${home?m.sd:m.se}–${home?m.se:m.sd}</span>`:''}`;
     if(v) return `<div class="vday has"><div class="vhead">${head}</div><a class="vid" href="${ytUrl(v)}" target="_blank" rel="noopener" aria-label="Voir la vidéo de la J${j}">${v.img?`<img src="${esc(v.img)}" alt="">`:''}<span class="play"><i>▶</i></span><span class="vt">🎬 ${esc(v.titre)}</span></a></div>`;
     return `<div class="vday"><div class="vhead">${head}</div><p class="vnone">${played?'📼 Vidéo pas encore en ligne':'⏳ Match à venir'}</p></div>`;
   }).join('');
@@ -2573,6 +2580,12 @@ $('#back').onclick=()=>{
   const h=location.hash; location.hash=/^#joueur-/.test(h)?'mon-equipe':/^#presence-/.test(h)?'presentiel':/^#(adversaire|arbitres)-/.test(h)?'preparation':'accueil';
 };
 window.addEventListener('hashchange',route);
+/* Nombres à la française dans tout le texte affiché : 32.9 → 32,9 (les champs de saisie ne sont pas touchés) */
+(()=>{const has=/\d\.\d/, re=/(\d)\.(?=\d)/g, skip=/^(SCRIPT|STYLE|TEXTAREA|INPUT|CODE)$/;
+  const fix=n=>{ if(n.nodeType===3){ const p=n.parentNode; if(has.test(n.data)&&p&&!skip.test(p.nodeName)) n.data=n.data.replace(re,'$1,'); return; }
+    if(n.nodeType===1&&!skip.test(n.nodeName)){ const w=document.createTreeWalker(n,NodeFilter.SHOW_TEXT); const L=[]; let t; while((t=w.nextNode())) L.push(t); L.forEach(fix); } };
+  new MutationObserver(ms=>ms.forEach(m=>m.type==='characterData'?fix(m.target):m.addedNodes.forEach(fix))).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
 loadTeam(EQ);
 watchNames();
 
