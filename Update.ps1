@@ -106,6 +106,49 @@ Write-Host "  $($matches_.Count) rencontres"
 # ---------- 2. Classement ----------
 $cl = (Get-FfhbBlock 'competitions---mini-classement-or-ads').classements
 
+# ---------- 2 bis. Score pas encore affiché sur le site FFHandball mais feuille de match déjà publiée ----------
+# Score final : en haut à droite de la feuille, ligne d'en-tête « RECEVANT / VISITEUR | 45 | 25 » (juste avant « Date | »).
+# Score à la pause (ou après le 1er tiers-temps) : 1re paire de la ligne « Détail score | REC | VIS | … ».
+# On remplit le match avec, et le classement est complété plus bas. Le score officiel le remplace dès qu'il est affiché.
+function Get-FdmScore([string[]]$lines){
+  $fin = $null; $prev = ''
+  foreach($l in $lines){
+    if($l -match '^##PAGE (\d+)' -and [int]$Matches[1] -gt 1){ break }
+    if($l -like 'Date |*' -and $prev -match ' / .+\| (\d{1,3}) \| (\d{1,3})\s*$'){ $fin = @([int]$Matches[1], [int]$Matches[2]); break }
+    $prev = $l
+  }
+  if(-not $fin -or ($fin[0] + $fin[1]) -eq 0){ return $null }   # feuille pas encore remplie
+  $s = @{ sd=$fin[0]; se=$fin[1]; sdMT=$null; seMT=$null }
+  $l = $lines | Where-Object { $_ -like 'Détail score*' } | Select-Object -First 1
+  if($l){
+    $n = @([regex]::Matches($l, '\b\d{1,3}\b') | ForEach-Object { [int]$_.Value })
+    if($n.Count -ge 2 -and $n[0] -le $s.sd -and $n[1] -le $s.se){ $s.sdMT = $n[0]; $s.seMT = $n[1] }
+  }
+  $s
+}
+$fromSheet = @{}
+$nowS = [DateTimeOffset]::Now
+foreach($r in $matches_){
+  if("$($r.equipe1Score)".Trim() -ne '' -or -not $r.fdmCode){ continue }
+  $d = [DateTimeOffset]::MinValue
+  if(-not [DateTimeOffset]::TryParse("$($r.date)", [ref]$d)){ continue }
+  # Match commencé depuis plus d'1 h 15 et joué dans les 21 derniers jours (inutile de chercher plus loin : match reporté)
+  if($d -gt $nowS.AddMinutes(-75) -or $d -lt $nowS.AddDays(-21)){ continue }
+  $code = $r.fdmCode; $pdf = Join-Path $cache "$code.pdf"
+  if(-not (Test-Path $pdf)){
+    Invoke-Http "https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf" $pdf; Start-Sleep -Milliseconds 1500
+  }
+  if(-not (Test-Path $pdf)){ continue }
+  if([Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($pdf)[0..3]) -ne '%PDF'){ Remove-Item $pdf; continue }   # feuille pas encore publiée
+  try { $s = Get-FdmScore (Get-PdfLines $pdf) } catch { Write-Warning "  $code : feuille illisible ($_)"; $s = $null }
+  if(-not $s){ Remove-Item $pdf -ErrorAction SilentlyContinue; continue }   # feuille vide (pas encore remplie) : on réessaiera
+  foreach($k in @{ equipe1Score=$s.sd; equipe2Score=$s.se; equipe1ScoreMT=$s.sdMT; equipe2ScoreMT=$s.seMT }.GetEnumerator()){
+    $r | Add-Member -NotePropertyName $k.Key -NotePropertyValue $(if($k.Value -ne $null){ "$($k.Value)" } else { '' }) -Force
+  }
+  $fromSheet["$($r.ext_rencontreId)"] = $true
+  Write-Host "  J$($r.journeeNumero) $($r.equipe1Libelle) - $($r.equipe2Libelle) : score pas encore sur le site FFHandball, tiré de la feuille ($($s.sd)-$($s.se))"
+}
+
 # ---------- 3. Feuilles de match ----------
 # Officiels de chaque équipe (page 1) : « Officiel Resp. A | NOM Prénom | licence » → A = responsable d'équipe (l'entraîneur du match)
 function Get-FdmOfficials([string[]]$lines){
@@ -237,6 +280,34 @@ $allMatches = foreach($r in $matches_){
     ent=$(if(-not $fo -and $r.fdmCode -and $parsed[$r.fdmCode] -and $parsed[$r.fdmCode].off){ $O=$parsed[$r.fdmCode].off
       [ordered]@{ d="$((@($O.h) | Where-Object { $_.r -eq 'A' } | Select-Object -First 1).n)"; e="$((@($O.a) | Where-Object { $_.r -eq 'A' } | Select-Object -First 1).n)" } } else { $null })
     url="$compUrl/rencontre-$($r.ext_rencontreId)/" }
+}
+# Scores tirés de la feuille : repérés pour l'appli, et ajoutés au classement s'il ne les compte pas encore
+# (FFHandball : victoire 3 pts, nul 2, défaite 1 ; une équipe a « joue » matchs comptés, on ne rajoute que ce qui manque)
+if($fromSheet.Count){
+  foreach($m in $allMatches){ if($fromSheet["$($m.id)"]){ $m.viaFdm = $true } }
+  $scored = @{}; foreach($m in $allMatches){ if($m.sd -ne $null){ foreach($t in $m.dom, $m.ext){ $scored[$t] = 1 + [int]$scored[$t] } } }
+  $retouche = $false
+  foreach($m in @($allMatches | Where-Object { $_.viaFdm })){
+    foreach($side in 'dom', 'ext'){
+      $T = $teams[$m[$side]]; if(-not $T -or $T.j -ge [int]$scored[$m[$side]]){ continue }
+      $bp = if($side -eq 'dom'){ $m.sd } else { $m.se }; $bc = if($side -eq 'dom'){ $m.se } else { $m.sd }
+      $T.j++; $T.bp += $bp; $T.bc += $bc; $T.diff = $T.bp - $T.bc
+      if($bp -gt $bc){ $T.g++; $T.pts += 3 } elseif($bp -eq $bc){ $T.n++; $T.pts += 2 } else { $T.p++; $T.pts += 1 }
+      $retouche = $true
+    }
+  }
+  if($retouche){
+    # Nouvel ordre : points, puis goal-average particulier (matchs entre équipes à égalité), puis points de ces matchs,
+    # puis différence de buts générale, puis ancien rang
+    $hd = @{}; $hp = @{}; foreach($T in $teams.Values){ $hd[$T.id] = 0; $hp[$T.id] = 0 }
+    foreach($m in $allMatches){
+      if($m.sd -eq $null -or -not $teams[$m.dom] -or -not $teams[$m.ext] -or $teams[$m.dom].pts -ne $teams[$m.ext].pts){ continue }
+      $d = $m.sd - $m.se; $hd[$m.dom] += $d; $hd[$m.ext] -= $d
+      if($d -gt 0){ $hp[$m.dom] += 3; $hp[$m.ext] += 1 } elseif($d -lt 0){ $hp[$m.dom] += 1; $hp[$m.ext] += 3 } else { $hp[$m.dom] += 2; $hp[$m.ext] += 2 }
+    }
+    $i = 0; foreach($T in @($teams.Values | Sort-Object @{e={$_.pts};Descending=$true}, @{e={$hd[$_.id]};Descending=$true}, @{e={$hp[$_.id]};Descending=$true}, @{e={$_.diff};Descending=$true}, @{e={$_.place}})){ $i++; $T.place = $i }
+    Write-Host "  classement complete avec les scores des feuilles de match"
+  }
 }
 
 # Reclassement des actions depuis le texte brut (corrige les cellules fusionnées et les tirs "Tir NOM")

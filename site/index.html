@@ -911,7 +911,7 @@ function matchCard(m,tid,label){
     <div class="meta"><span><b>${label}</b> · J${m.j}</span><span>${played&&R?`<span class="res ${R}">${R==='V'?'VICTOIRE':R==='D'?'DÉFAITE':'NUL'}</span>`:lieu}</span></div>
     <div class="board">
       <div class="side ${m.dom===tid?'me':''}">${logo(h)}<span class="nm">${esc(teamName(m.domNom))}</span></div>
-      ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`${tiers()?'1er tiers-temps':'mi-temps'} ${m.sdMT??'-'}–${m.seMT??'-'}`}</div></div>`:`<div class="score vs">VS</div>`}
+      ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`${tiers()?'1er tiers-temps':'mi-temps'} ${m.sdMT??'-'}–${m.seMT??'-'}`}</div>${m.viaFdm?'<div class="mt" title="Score lu sur la feuille de match, pas encore affiché sur le site FFHandball">📄 d\'après la feuille de match</div>':''}</div>`:`<div class="score vs">VS</div>`}
       <div class="side ${m.ext===tid?'me':''}">${logo(a)}<span class="nm">${esc(teamName(m.extNom))}</span></div>
     </div>
     <div class="where">${fmtDate(m.date,m.j)}</div>
@@ -1670,15 +1670,26 @@ function buildPred(){
   const N=10000, r=rng(20262027), cnt={}, ptsSum={}, base={};
   ids.forEach(i=>{cnt[i]=new Array(ids.length).fill(0); ptsSum[i]=0; const t=team(i); base[i]={p:t.pts,d:t.diff}});
   const L=left.map(m=>({m,d:expG(m)}));
-  const P={},G={};
+  const P={},G={},HD={},HP={}, Ds=new Array(L.length);
+  // Matchs déjà joués (écart de buts) pour les confrontations particulières
+  const PG=played.map(m=>({h:m.dom,a:m.ext,d:m.sd-m.se}));
   for(let s=0;s<N;s++){
-    ids.forEach(i=>{P[i]=base[i].p; G[i]=base[i].d});
-    for(const x of L){
-      const d=Math.round(x.d[0]-x.d[1]+sigma*gauss(r));
+    ids.forEach(i=>{P[i]=base[i].p; G[i]=base[i].d; HD[i]=0; HP[i]=0});
+    for(let k=0;k<L.length;k++){const x=L[k];
+      const d=Math.round(x.d[0]-x.d[1]+sigma*gauss(r)); Ds[k]=d;
       if(d>0){P[x.m.dom]+=3;P[x.m.ext]+=1}else if(d<0){P[x.m.dom]+=1;P[x.m.ext]+=3}else{P[x.m.dom]+=2;P[x.m.ext]+=2}
       G[x.m.dom]+=d; G[x.m.ext]-=d;
     }
-    const ord=[...ids].sort((a,b)=>P[b]-P[a]||G[b]-G[a]||r()-.5);
+    // Égalité de points : goal-average particulier d'abord (matchs entre les équipes à égalité), puis points de ces matchs,
+    // puis différence générale, puis tirage au sort
+    // (seuls comptent les matchs entre deux équipes au même total de points : une passe suffit pour tous les groupes)
+    const seen=new Set(); let tie=false; for(const i of ids){ if(seen.has(P[i])){tie=true;break} seen.add(P[i]) }
+    if(tie){
+      const add=(h,a,d)=>{if(P[h]!==P[a]) return; HD[h]+=d; HD[a]-=d; if(d>0){HP[h]+=3;HP[a]+=1}else if(d<0){HP[h]+=1;HP[a]+=3}else{HP[h]+=2;HP[a]+=2}};
+      for(const m of PG) add(m.h,m.a,m.d);
+      for(let k=0;k<L.length;k++) add(L[k].m.dom,L[k].m.ext,Ds[k]);
+    }
+    const ord=[...ids].sort((a,b)=>P[b]-P[a]||HD[b]-HD[a]||HP[b]-HP[a]||G[b]-G[a]||r()-.5);
     ord.forEach((id,k)=>{cnt[id][k]++; ptsSum[id]+=P[id]});
   }
   const teams={};
@@ -1822,12 +1833,13 @@ function rankTable(ms,extra){
 function orderOf(S,off,games){
   games=games||S._g;
   const L=Object.values(S).map(s=>({...s,pts:s.pts+(off[s.id]||0),diff:s.bp-s.bc}));
-  // Égalité de points : confrontations directes (points puis différence), puis différence générale, puis buts marqués
+  // Égalité de points : goal-average particulier (différence de buts dans les matchs entre équipes à égalité) d'abord,
+  // puis points de ces confrontations, puis différence générale, puis buts marqués
   const grp={};L.forEach(s=>(grp[s.pts]=grp[s.pts]||[]).push(s.id));
   L.forEach(s=>{s.hp=0;s.hd=0;const g=grp[s.pts];if(g.length<2||!games)return;
     games.filter(m=>g.includes(m.dom)&&g.includes(m.ext)).forEach(m=>{const me=m.dom===s.id?[m.sh,m.sa]:m.ext===s.id?[m.sa,m.sh]:null;if(!me)return;
       s.hp+=me[0]>me[1]?3:me[0]<me[1]?1:2;s.hd+=me[0]-me[1]})});
-  L.sort((a,b)=>b.pts-a.pts||b.hp-a.hp||b.hd-a.hd||b.diff-a.diff||b.bp-a.bp);
+  L.sort((a,b)=>b.pts-a.pts||b.hd-a.hd||b.hp-a.hp||b.diff-a.diff||b.bp-a.bp);
   const r={};L.forEach((s,i)=>r[s.id]=i+1);return {rank:r,list:L};
 }
 let _TM=null;
@@ -2301,7 +2313,7 @@ function viewPred(){
     <p class="note" style="margin:10px 0 0">Chances de victoire de Lezay. Sur ces ${mine.length} matchs, le modèle attend environ <b>${Math.round(expPts)} points</b>.</p></div></section>`:''}
   <section><h2>Comment c'est calculé</h2><div class="card"><p class="read" style="margin:0">Chaque équipe reçoit une force d'attaque et une force de défense calculées sur tous les résultats de la saison, en tenant compte du niveau des adversaires. ${P.DECAY>=0.999?'Tous les matchs de la saison comptent autant.':`La <b>forme récente</b> compte davantage : un match d'il y a 4 journées pèse ${Math.round(Math.pow(P.DECAY,4)*100)} % du dernier.`} Pour les 2 prochains matchs de chaque équipe, le modèle ajoute la <b>forme des principaux buteurs</b> (3 derniers matchs comparés à la saison), les <b>absences</b> d'un buteur important sur les dernières feuilles de match et la <b>forme des gardiens</b> (% d'arrêts récent). Le <b>classement</b> (points par match gagnés sur le terrain) compte aussi, à ${Math.round(P.WCL*100)} %, pour récompenser les équipes qui savent gagner les matchs serrés. L'avantage du terrain vaut environ <b>${sign(r1(2*P.H))} buts</b> pour l'équipe qui reçoit dans cette poule. Pour chaque match restant, le modèle estime le score, avec une marge d'incertitude d'environ ${Math.round(P.sigma)} buts, puis rejoue toute la fin de saison ${P.N.toLocaleString('fr-FR')} fois à partir des points officiels (victoire 3, nul 2, défaite 1).</p>
     ${calBox()}
-    <p class="note" style="margin:8px 0 0">Ce sont des probabilités, pas des certitudes : blessures, effectifs et forme du moment ne sont pas pris en compte. En cas d'égalité de points, le modèle départage à la différence de buts (le règlement regarde d'abord les confrontations directes). Les prédictions se recalculent à chaque mise à jour des données.</p></div></section>`;
+    <p class="note" style="margin:8px 0 0">Ce sont des probabilités, pas des certitudes : blessures, effectifs et forme du moment ne sont pas pris en compte. En cas d'égalité de points, le modèle départage d'abord au goal-average particulier (différence de buts dans les matchs entre les équipes à égalité), puis aux points de ces matchs, puis à la différence de buts générale. Les prédictions se recalculent à chaque mise à jour des données.</p></div></section>`;
   window.scrollTo(0,0);
 }
 
