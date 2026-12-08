@@ -124,6 +124,20 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 .tbl .rk{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--surface-2);color:var(--court);font-family:var(--f-display);font-weight:800;font-size:12px;margin-right:8px}
 .tbl tr:first-child .rk{background:var(--accent);color:var(--accent-ink)}
 .tbl .big{font-family:var(--f-display);font-weight:800;font-size:20px}
+.tblw{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.tblw .tbl th{white-space:nowrap}
+.tbl .prk{font-size:12px;padding:3px 8px;white-space:nowrap}
+.tbl.cmp{font-size:13px}.tbl.cmp td{padding:8px 3px}.tbl.cmp th{padding:4px 3px 8px;font-size:11px}
+.tbl.cmp td:first-child{width:100%}
+.tbl.cmp td.b{font-family:var(--f-display);font-weight:800;font-size:15.5px}
+.tbl.cmp .pnm{display:block;line-height:1.25;min-width:86px;font-weight:700}
+.tbl.cmp .pnm .nb{margin-left:0}
+.tbl.cmp .pnum{display:grid;place-items:center;width:22px;height:20px;border-radius:6px;background:var(--surface-2);color:var(--court);font-size:11px;font-weight:800;flex:none}
+.tbl.cmp .prk{padding:3px 6px}
+.srt{all:unset;cursor:pointer;font:inherit;color:inherit;white-space:nowrap}.srt.on{color:var(--court);font-weight:800}
+.srt:focus-visible{outline:2px solid var(--court)}
+.tm-all{margin-top:12px}
+.prk-t{display:block;font-size:11px;color:var(--muted);font-weight:700}
 .empty{color:var(--muted);font-size:13.5px}
 
 /* Scouting */
@@ -1379,6 +1393,72 @@ function moreScouting(t){
   };
 }
 
+/* ---------- Joueurs de toute la poule (feuilles de match) : classements généraux buteurs et gardiens ---------- */
+// Joueurs de champ : buts et matchs joués d'après les feuilles. Gardiens : arrêts de la FFHandball (7 m compris).
+let PLC=null;
+function poulePlayers(){
+  if(PLC&&PLC.D===D) return PLC;
+  const F=[], G=[];
+  D.equipes.forEach(t=>{
+    const P={};
+    (t.historique||[]).forEach(h=>Object.keys(h.detail||h.joueurs||{}).forEach(nm=>{
+      const p=P[nm]||(P[nm]={nom:nm,t:t.id,num:null,mj:0,buts:0,b7:0,arr:0,deuxMin:0,avert:0});
+      const d=(h.detail&&h.detail[nm])||[0,0,0,0,0,0,0];
+      p.mj++; p.buts+=(h.joueurs&&h.joueurs[nm])||0; p.b7+=d[0]; p.arr+=d[2]; p.deuxMin+=d[3]; p.avert+=d[4];
+      if(h.num&&h.num[nm]) p.num=h.num[nm];
+    }));
+    const gkN=new Set((t.gardiens||[]).map(g=>g.nom));
+    Object.values(P).forEach(p=>{ if(!gkN.has(p.nom)&&!(p.arr>=Math.max(5,p.buts*2))) F.push(p) });
+    (t.gardiens||[]).forEach(g=>{const p=P[g.nom]||{};G.push({nom:g.nom,t:t.id,num:p.num||null,mj:g.mj,mjF:p.mj||g.mj,arrets:g.arrets,a7:g.a7})});
+  });
+  // Rang général (ex æquo : même rang) ; 0 but ou 0 arrêt = non classé
+  const rank=(L,k)=>{const S=L.filter(p=>p[k]>0).sort((a,b)=>b[k]-a[k]||a.mj-b.mj);S.forEach((p,i)=>{p.rg=i&&S[i-1][k]===p[k]?S[i-1].rg:i+1});return S};
+  return PLC={D,F,G,LF:rank(F,'buts'),LG:rank(G,'arrets')};
+}
+const plKey=p=>p.t+'~'+p.nom;
+const rgBtn=(kind,p,n)=>p.rg?`<button type="button" class="rank prk ${p.rg<=3?'top':''}" data-prk="${kind}" data-pk="${esc(plKey(p))}" aria-label="${p.rg}e sur ${n} au classement général : voir les joueurs autour">${p.rg}e</button>`:'<span class="note">–</span>';
+function openPlRank(kind,key){
+  const C=poulePlayers(), L=kind==='g'?C.LG:C.LF, i=L.findIndex(p=>plKey(p)===key); if(i<0) return;
+  const unit=kind==='g'?'arrêts':'buts', k=kind==='g'?'arrets':'buts', me=L[i];
+  const ov=document.createElement('div'); ov.className='rk-ov';
+  const rows=(a,b)=>L.slice(a,b).map(p=>{const e=team(p.t);return `<a class="rk-row ${p.rg<=3?'rk-top':''} ${p===me?'cur':''} ${p.t===D.equipeFavorite?'fav':''}" href="#equipe-${p.t}">
+      <span class="p">${p.rg}</span>${logo(e)}<span class="n">${esc(playerName(p.nom))}<small class="prk-t">${esc(shortName(e.nom))} · ${p.mj} match${p.mj>1?'s':''}</small></span><span class="val">${p[k]}</span></a>`}).join('');
+  const a=Math.max(0,i-5), b=Math.min(L.length,i+6);
+  ov.innerHTML=`<div class="rk-sh" role="dialog" aria-modal="true" aria-labelledby="prk-t"><div class="rk-grab"></div>
+    <div class="rk-hd"><h3 id="prk-t">${kind==='g'?'Classement des gardiens':'Classement des buteurs'}</h3><button type="button" class="rk-x" aria-label="Fermer">×</button></div>
+    <p class="rk-sub"><b>${esc(playerName(me.nom))}</b> est ${me.rg}${me.rg===1?'er':'e'} sur ${L.length} ${kind==='g'?'gardiens':'buteurs'} de la poule (${me[k]} ${unit}). Les 5 devant et les 5 derrière :</p>
+    <div class="rk-list">${rows(a,b)}${L.length>b-a?`<button type="button" class="btn ghost wide prk-all" style="margin-top:8px">Voir tout le classement (${L.length})</button>`:''}</div></div>`;
+  const prevFocus=document.activeElement;
+  const close=()=>{ov.remove();document.removeEventListener('keydown',onKey);document.body.style.overflow='';prevFocus&&prevFocus.focus&&prevFocus.focus()};
+  const onKey=e=>{if(e.key==='Escape')close()};
+  ov.addEventListener('click',e=>{
+    if(e.target.closest('.prk-all')){const box=ov.querySelector('.rk-list');box.innerHTML=rows(0,L.length);const c=box.querySelector('.cur');c&&c.scrollIntoView({block:'center'});return}
+    if(e.target===ov||e.target.closest('.rk-x')||e.target.closest('.rk-row'))close()});
+  document.addEventListener('keydown',onKey); document.body.style.overflow='hidden';
+  document.body.appendChild(ov); ov.querySelector('.rk-x').focus();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-prk]');if(b){e.preventDefault();e.stopPropagation();openPlRank(b.dataset.prk,b.dataset.pk)}});
+// Tous les joueurs de champ (ou tous les gardiens) d'une équipe, triables en touchant un en-tête
+let plSort={k:null,d:-1};
+function viewTeamPlayers(id,kind){
+  const t=team(id); if(!t){ location.hash=''; return; }
+  const C=poulePlayers(), g=kind==='g';
+  if(plSort.pg!==id+kind) plSort={k:null,d:-1,pg:id+kind};   // nouveau tableau : tri par défaut
+  const L=(g?C.G:C.F).filter(p=>p.t===id);
+  const cols=g?[['nom','Gardien'],['mj','MJ'],['arrets','Arrêts'],['moy','Moy.'],['rg','Class.']]
+    :[['nom','Joueur'],['mj','MJ'],['buts','Buts'],['moy','Moy.'],['b7','7 m'],['deuxMin','2 min'],['rg','Class.']];
+  const val=(p,k)=>k==='moy'?(g?p.arrets:p.buts)/(p.mj||1):k==='rg'?(p.rg||9999):k==='nom'?playerName(p.nom):p[k];
+  const sk=plSort.k&&cols.some(c=>c[0]===plSort.k)?plSort.k:(g?'arrets':'buts'), sd=plSort.k===sk?plSort.d:(sk==='nom'||sk==='rg'?1:-1);
+  L.sort((a,b)=>{const x=val(a,sk),y=val(b,sk);return (typeof x==='string'?x.localeCompare(y,'fr'):x-y)*sd||b.mj-a.mj});
+  $('#ttl').textContent=g?'Gardiens':'Joueurs de champ'; $('#subttl').textContent=teamName(t.nom); $('#back').hidden=false;
+  const tot=L.reduce((s,p)=>s+(g?p.arrets:p.buts),0), n=(g?C.LG:C.LF).length;
+  $('#app').innerHTML=`<section><div class="card"><div class="tblw"><table class="tbl cmp"><thead><tr>${cols.map(([k,lab])=>`<th><button type="button" class="srt ${k===sk?'on':''}" data-srt="${k}">${lab}${k===sk?(sd<0?' ▾':' ▴'):''}</button></th>`).join('')}</tr></thead><tbody>
+    ${L.map(p=>`<tr><td><span class="pnm">${esc(playerName(p.nom))}</span></td><td>${p.mj}</td>
+      ${g?`<td class="b">${p.arrets}</td><td>${r1(p.arrets/(p.mj||1))}</td>`:`<td class="b">${p.buts}</td><td>${r1(p.buts/(p.mj||1))}</td><td>${p.b7}</td><td>${p.deuxMin}</td>`}<td>${rgBtn(g?'g':'f',p,n)}</td></tr>`).join('')||`<tr><td colspan="${cols.length}" class="empty">Pas encore de données.</td></tr>`}</tbody></table></div>
+    <p class="note" style="margin:10px 0 0">${L.length} ${g?'gardien':'joueur'}${L.length>1?'s':''} · ${tot} ${g?'arrêts':'buts'} au total. MJ : matchs ${g?'avec au moins un arrêt':'joués (présent sur la feuille)'}. Class. : rang parmi les ${n} ${g?'gardiens':'buteurs'} de la poule, touchez-le pour voir les joueurs autour. Touchez un en-tête pour trier.</p></div></section>
+    <a class="btn ghost wide" href="#${g?'effectif':'gardiens'}-${id}">${g?'Voir les joueurs de champ':'Voir les gardiens'}</a>`;
+  document.querySelectorAll('[data-srt]').forEach(b=>b.onclick=()=>{const k=b.dataset.srt;plSort={k,d:plSort.k===k?-plSort.d:(k==='nom'||k==='rg'?1:-1),pg:id+kind};viewTeamPlayers(id,kind)});
+}
 function viewTeam(id){
   const t=team(id); if(!t){ location.hash=''; return; }
   const isMe=id===D.equipeFavorite;
@@ -1397,10 +1477,15 @@ function viewTeam(id){
       <div class="stats"><span><b>${t.pts}</b>pts</span><span><b>${t.bp}</b>marqués</span><span><b>${t.bc}</b>encaissés</span></div>
       ${forme(t.forme)}
     </div></section>
-  <section><h2>Top 5 buteurs</h2><div class="card">${t.buteurs.length?`<table class="tbl"><thead><tr><th>Joueur</th><th>Buts</th><th>dont 7m</th><th>Moy.</th></tr></thead><tbody>
-    ${t.buteurs.map((b,i)=>`<tr><td><span class="rk">${i+1}</span>${esc(playerName(b.nom))}</td><td class="big">${b.buts}</td><td>${b.b7}</td><td>${r1(b.buts/b.mj)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">Pas encore de données.</p>'}</div></section>
-  <section><h2>Top 3 gardiens</h2><div class="card">${t.gardiens.length?`<table class="tbl"><thead><tr><th>Gardien</th><th>Arrêts</th><th>dont 7m</th><th>Matchs</th><th>Moy.</th></tr></thead><tbody>
-    ${t.gardiens.map((g,i)=>`<tr><td><span class="rk">${i+1}</span>${esc(playerName(g.nom))}</td><td class="big">${g.arrets}</td><td>${g.a7}</td><td>${g.mj}</td><td>${r1(g.arrets/g.mj)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">Pas encore de données.</p>'}</div></section>
+  ${(()=>{const C=poulePlayers(), B=C.F.filter(p=>p.t===id&&p.buts>0).sort((a,b)=>b.buts-a.buts||a.mj-b.mj).slice(0,5), G=C.G.filter(p=>p.t===id).sort((a,b)=>b.arrets-a.arrets).slice(0,3);
+    return `<section><h2>Top 5 buteurs</h2><div class="card">${B.length?`<div class="tblw"><table class="tbl"><thead><tr><th>Joueur</th><th>Buts</th><th>MJ</th><th>7 m</th><th>Moy.</th><th>Class.</th></tr></thead><tbody>
+    ${B.map((b,i)=>`<tr><td><span class="rk">${i+1}</span>${esc(playerName(b.nom))}</td><td class="big">${b.buts}</td><td>${b.mj}</td><td>${b.b7}</td><td>${r1(b.buts/b.mj)}</td><td>${rgBtn('f',b,C.LF.length)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">Pas encore de données.</p>'}
+    <a class="btn ghost wide tm-all" href="#effectif-${id}">📋 Stats de tous les joueurs de champ</a>
+    <p class="note" style="margin:8px 0 0">MJ : matchs joués. Class. : rang parmi les ${C.LF.length} buteurs de la poule, touchez-le pour voir les 5 devant et les 5 derrière.</p></div></section>
+  <section><h2>Top 3 gardiens</h2><div class="card">${G.length?`<div class="tblw"><table class="tbl"><thead><tr><th>Gardien</th><th>Arrêts</th><th>Matchs</th><th>Moy.</th><th>Class.</th></tr></thead><tbody>
+    ${G.map((g,i)=>`<tr><td><span class="rk">${i+1}</span>${esc(playerName(g.nom))}</td><td class="big">${g.arrets}</td><td>${g.mj}</td><td>${r1(g.arrets/g.mj)}</td><td>${rgBtn('g',g,C.LG.length)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">Pas encore de données.</p>'}
+    <a class="btn ghost wide tm-all" href="#gardiens-${id}">🧤 Stats de tous les gardiens</a>
+    <p class="note" style="margin:8px 0 0">Class. : rang parmi les ${C.LG.length} gardiens de la poule.</p></div></section>`})()}
   <section><h2>Joueurs à surveiller</h2>${watchList(t)}</section>
   ${M.profil||''}
   ${M.attaque||''}
@@ -2460,6 +2545,8 @@ function route(){
   if(!D) return;
   let m=location.hash.match(/^#equipe-(\d+)$/);
   if(m) return viewTeam(m[1]);
+  m=location.hash.match(/^#(effectif|gardiens)-(\d+)$/);
+  if(m) return viewTeamPlayers(m[2],m[1]==='gardiens'?'g':'f');
   m=location.hash.match(/^#adversaire-(\d+)$/);
   if(m) return viewDuel(m[1]);
   setTab();

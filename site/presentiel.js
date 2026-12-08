@@ -16,7 +16,9 @@ const JOURS = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];          // ind
 const ORDRE_JOURS = [1, 2, 3, 4, 5, 6, 0];
 const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '❔' }, a: { lab: 'Absent', ico: '❌' } };
 
-const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, treve: {}, blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+// Dernières séances de la trêve gardées sur le téléphone : l'encart de l'accueil s'affiche tout de suite, sans attendre Firebase
+const TR_CACHE = 'hbc-treve-cache';
+const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, treve: (() => { try { return JSON.parse(localStorage.getItem(TR_CACHE)) || {}; } catch (e) { return {}; } })(), blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
 // Bilan d'une séance d'entraînement (rempli par le coach) : présents réels et intensité, pour la fatigue des joueurs
 const INT = { 1: { lab: 'Légère', ico: '🟢' }, 2: { lab: 'Moyenne', ico: '🟠' }, 3: { lab: 'Intense', ico: '🔴' } };
 let api = null, filtre = 'tous', feq = 'auto', passes = false, horizon = 60, formType = 'entrainement', lastHash = '';
@@ -96,7 +98,7 @@ async function initFirebase() {
   F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; changed(true); }, e => console.warn('seances :', e.message));
   // Défi de la trêve : séances déclarées par les joueurs (classement en direct sur l'accueil)
   F.onSnapshot(F.collection(db, 'treve'), q => { const o = {}; q.forEach(d => { const x = d.data({ serverTimestamps: 'estimate' });
-    o[d.id] = { ...x, id: d.id, cree: x.cree && x.cree.toMillis ? x.cree.toMillis() : Date.now() }; }); st.treve = o; trChanged(); }, e => console.warn('treve :', e.message));
+    o[d.id] = { ...x, id: d.id, cree: x.cree && x.cree.toMillis ? x.cree.toMillis() : Date.now() }; }); st.treve = o; ls.set(TR_CACHE, o); trChanged(); }, e => console.warn('treve :', e.message));
   // Blessures : lisibles par le coach seulement (données de santé) → on ne s'abonne qu'une fois connecté
   let unBl = null;
   U.onAuthStateChanged(auth, u => {
@@ -190,7 +192,8 @@ function rosterAll() {
     mine.forEach(q => { if (!b.eqs.includes(q)) b.eqs.push(q); });
     if (!b.nom) b.nom = id;
   });
-  Object.values(base).forEach(b => b.eqs.sort());
+  // Seniors : un seul groupe, joueurs non rangés par équipe (chacun peut répondre pour n'importe quel match)
+  Object.values(base).forEach(b => { if (SEN()) b.eqs = [...grp().eqs]; b.eqs.sort(); });
   const v = Object.values(base).sort((a, b) => String(a.nom).localeCompare(String(b.nom), 'fr'));
   RC = { j: st.joueurs, g, v };
   return v;
@@ -198,10 +201,12 @@ function rosterAll() {
 const roster = () => rosterAll().filter(j => !j.masque);
 const nomDe = id => { const j = rosterAll().find(x => x.id === id); return j ? playerName(j.nom) : id; };
 const moiJ = () => (estJoueur() ? rosterAll().find(x => x.id === moi()) : null);
-const eqTags = j => j.eqs.map(q => `<span class="peq">${eqLab(q)}</span>`).join('');
-// Joueurs convoqués pour une séance : ceux de l'équipe visée (ou des deux)
+const SEN = () => grpKey() === 'seniors';
+const eqTags = j => (SEN() ? '' : j.eqs.map(q => `<span class="peq">${eqLab(q)}</span>`).join(''));
+// Joueurs convoqués pour une séance : ceux de l'équipe visée (ou des deux) ; chez les seniors, tout le groupe.
+// Match senior avec feuille de match : seuls comptent la feuille et ceux qui ont répondu (pas de liste « sans réponse »).
 const inAud = (j, o) => audTeams(o.equipe).some(q => j.eqs.includes(q));
-const concerned = o => roster().filter(j => inAud(j, o));
+const concerned = o => (SEN() && o.ffhb && sheetOf(o) ? [] : roster().filter(j => inAud(j, o)));
 const meConcerned = o => { const j = moiJ(); return !!j && inAud(j, o); };
 
 /* ---------- Occurrences : séances des séries, événements uniques, matchs FFHandball ---------- */
@@ -267,6 +272,7 @@ function repsOf(o) {
   // Le commentaire du joueur n'est gardé que s'il va dans le même sens que la feuille (ex. « blessé » pour un absent)
   const out = {}, mk = (id, s) => ({ s, c: (r[id] && r[id].s === s && r[id].c) || '', t: 0, fdm: 1 });
   concerned(o).forEach(j => { out[j.id] = mk(j.id, S.has(j.id) ? 'p' : 'a'); });
+  if (SEN()) Object.keys(r).forEach(id => { out[id] = mk(id, S.has(id) ? 'p' : 'a'); });   // a répondu mais pas sur la feuille : absent
   S.forEach(id => { out[id] = mk(id, 'p'); });
   return out;
 }
@@ -339,7 +345,7 @@ function viewList() {
   if (lastGrp !== grpKey()) { lastGrp = grpKey(); feq = 'auto'; }
   const multi = grp().eqs.length > 1;                    // filtres d'équipe seulement chez les seniors
   // Filtre d'équipe : par défaut, un joueur voit ce qui le concerne ; sinon tout le présentiel
-  const fe = !multi ? 'tout' : feq === 'auto' ? (moiJ() ? 'moi' : 'tout') : feq;
+  const fe = !multi || feq === 'auto' || feq === 'moi' ? 'tout' : feq;   // filtre sur l'équipe du match, pas sur le joueur
   const okEq = o => fe === 'tout' || (fe === 'moi' ? meConcerned(o) : audTeams(o.equipe).includes(fe));
   const occ = (passes ? occurrences(addDays(t, -365), addDays(t, -1)).reverse() : occurrences(t, addDays(t, horizon))).filter(o => (filtre === 'tous' || o.type === filtre) && okEq(o));
   const months = []; occ.forEach(o => { const k = o.date.slice(0, 7); let g = months.find(x => x.k === k); if (!g) months.push(g = { k, l: [] }); g.l.push(o); });
@@ -348,7 +354,7 @@ function viewList() {
   $('#app').innerHTML = `
   <section class="pbar">
     <a class="pme" href="#presence-moi"><span class="pmei">👤</span><span>${estJoueur() ? `Je suis <b>${esc(nomDe(moi()))}</b> ${moiJ() ? eqTags(moiJ()) : ''}` : moi() === '-' ? 'Je consulte sans répondre' : '<b>Qui es-tu ?</b> Choisis ton nom pour répondre'}</span><span class="pmeg">Changer ›</span></a>
-    ${multi ? `<div class="pchips">${moiJ() ? echip('moi', 'Pour moi') : ''}${echip('tout', 'Seniors')}${grp().eqs.map(q => echip(q, EQNOM[q][1])).join('')}</div>` : ''}
+    ${multi ? `<div class="pchips">${echip('tout', 'Toutes équipes')}${grp().eqs.map(q => echip(q, EQNOM[q][1])).join('')}</div>` : ''}
     <div class="pchips">${chip('tous', 'Tout')}${chip('entrainement', 'Entraînements')}${chip('match', 'Matchs')}${chip('evenement', 'Événements')}</div>
     <div class="pseg"><button type="button" class="${passes ? '' : 'on'}" data-passes="0">À venir</button><button type="button" class="${passes ? 'on' : ''}" data-passes="1">Passés</button></div>
   </section>
@@ -368,7 +374,7 @@ function viewDetail(id) {
   // Convoqués (équipe visée) + renforts d'une autre équipe qui ont répondu
   const groups = { p: [], i: [], a: [], n: [] }, conc = concerned(o), cids = new Set(conc.map(j => j.id));
   const people = [...conc, ...roster().filter(j => !cids.has(j.id) && R[j.id])];
-  people.forEach(j => { const v = R[j.id]; (v && groups[v.s] ? groups[v.s] : groups.n).push({ j, v, renfort: !cids.has(j.id) }); });
+  people.forEach(j => { const v = R[j.id]; (v && groups[v.s] ? groups[v.s] : groups.n).push({ j, v, renfort: !SEN() && !cids.has(j.id) }); });
   const q = o.adresse || o.lieu, maps = q ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}` : '';
   const row = (lb, vl) => vl ? `<div class="row"><span class="lb">${lb}</span><span class="vl">${vl}</span></div>` : '';
   const grp = (k, lab) => `<div class="pg s-${k}"><div class="pgh">${lab} <b>${groups[k].length}</b></div>${groups[k].length ? groups[k].map(({ j, v, renfort }) => `<div class="prow2">
@@ -433,12 +439,12 @@ function viewJoueurs() {
   const R = rosterAll();
   $('#app').innerHTML = `<section><form class="card pform" id="pjform">
       <div class="p2"><label style="flex:2">Nom<input class="pinput" name="nom" placeholder="NOM Prénom" required></label><label style="flex:1">N°<input class="pinput" name="num" inputmode="numeric" maxlength="3"></label></div>
-      ${grp().eqs.length > 1 ? `<label>Équipe<select class="pinput" name="equipe">${['1', '2', 'seniors'].map(q => `<option value="${q}">${EQNOM[q][1]}</option>`).join('')}</select></label>` : `<input type="hidden" name="equipe" value="${grpKey()}">`}
+      <input type="hidden" name="equipe" value="${grpKey()}">
       <button class="btn court wide" type="submit">Ajouter le joueur</button></form></section>
     <section><h2>Effectif (${R.filter(j => !j.masque).length})</h2><div class="card plist2">${R.map(j => `<div class="pmrow ${j.masque ? 'masked' : ''}"><span class="sqn">${esc(j.num ?? '–')}</span>
       <span>${esc(playerName(j.nom))} ${eqTags(j)}<span class="note"> · ${j.fdm ? 'feuilles de match' : 'ajouté'}${j.masque ? ' · masqué' : ''}</span></span>
       <button type="button" class="btn ghost psm" data-mask="${esc(j.id)}" data-v="${j.masque ? 0 : 1}">${j.masque ? 'Afficher' : 'Masquer'}</button></div>`).join('')}</div>
-    <p class="note" style="margin-top:8px">Les joueurs vus sur les feuilles de match de l'équipe 1 ou 2 apparaissent automatiquement, avec leur(s) équipe(s). Masque ceux qui ne sont plus dans le groupe.</p></section>`;
+    <p class="note" style="margin-top:8px">${SEN() ? 'Les joueurs vus sur les feuilles de match de l’équipe 1 ou 2 apparaissent automatiquement, sans distinction d’équipe : chacun peut répondre pour tous les matchs. Masque' : 'Les joueurs vus sur les feuilles de match apparaissent automatiquement. Masque'} ceux qui ne sont plus dans le groupe.</p></section>`;
 }
 function viewForm(eid) {
   if (!isCoach()) { location.hash = 'presence-coach'; return; }
@@ -485,7 +491,8 @@ function viewStats() {
   const t = today(), occ = occurrences(addDays(t, -400), addDays(t, -1)).filter(o => !o.annule);
   const E = occ.filter(o => o.type === 'entrainement'), M = occ.filter(o => o.type === 'match');
   // Pour chaque joueur, seules comptent les séances de son équipe (ou des deux) ; un renfort présent compte en plus
-  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = repsOf(o)[j.id], c = inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
+  // Seniors : un match ne compte pour un joueur que s'il a répondu ou s'il est sur la feuille (il ne peut pas jouer les deux équipes)
+  const f = (list, j) => { let p = 0, n = 0, t = 0; list.forEach(o => { const v = repsOf(o)[j.id], c = SEN() && o.type === 'match' ? !!v : inAud(j, o); if (c) t++; if (v) { n++; if (v.s === 'p') { p++; if (!c) t++; } } }); return { p, n, t }; };
   const rows = roster().map(j => ({ j, e: f(E, j), m: f(M, j) })).sort((a, b) => b.e.p - a.e.p || b.m.p - a.m.p || String(a.j.nom).localeCompare(String(b.j.nom), 'fr'));
   const moyE = E.length ? E.reduce((s, o) => s + counts(o).p, 0) / E.length : 0;
   const cell = x => x.t ? `<span class="pst"><b>${x.p}</b>/${x.t}<i style="--w:${(x.p / x.t * 100).toFixed(0)}%"></i></span>` : '<span class="note">–</span>';
@@ -651,7 +658,7 @@ addEventListener('hashchange', () => document.querySelectorAll('.trc-ov').forEac
 const trPeriode = () => `du ${fmtLong(TREVE.debut).replace(/^\w+ /, '')} au ${fmtLong(TREVE.fin).replace(/^\w+ /, '')}`;
 // Encart de l'accueil (index.html l'affiche pour les équipes 1 et 2)
 function treveHome() {
-  if (!api || !trOn() || !isReady()) return '';
+  if (!trOn()) return '';
   const t = today(), L = trList(), R = trRank(), me = estJoueur() ? R.find(p => p.pid === moi()) || { s: 0, r: 0, ok: false } : null;
   const avant = t < TREVE.debut, apres = t > TREVE.fin;
   const etat = avant ? `Début lundi ${fmtLong(TREVE.debut).replace(/^\w+ /, '')} · dans ${dJ(t, TREVE.debut)} jour${dJ(t, TREVE.debut) > 1 ? 's' : ''}`
@@ -930,15 +937,19 @@ window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.e
   blessures: () => blAll(), data1: () => DATA['1'] || null,
   // Encart du défi de la trêve sur l'accueil (seniors)
   treveHome: () => { try { return treveHome(); } catch (e) { console.warn('treve :', e); return ''; } } };
+trRefreshHome();   // encart de la trêve affiché dès le chargement (séances mémorisées), sans attendre le reste
 (async () => {
-  // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
-  await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
-    .then(r => (r.ok ? r.json() : null)).then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })));
-  RC = null; LM = {};
-  try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {}
-  try {
-    if (firebaseConfig) api = await initFirebase();
-    else if (ls.get('hbc-pres-demo-on')) api = initDemo();
-  } catch (e) { st.err = 'Connexion à Firebase impossible : ' + (e.message || e); }
+  // Données FFHandball des équipes (matchs et joueurs des feuilles de match) et connexion Firebase en parallèle
+  const data = Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
+    .then(r => (r.ok ? r.json() : null)).then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })))
+    .then(() => { RC = null; LM = {}; try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {} });
+  const conn = (async () => {
+    try {
+      if (firebaseConfig) api = await initFirebase();
+      else if (ls.get('hbc-pres-demo-on')) api = initDemo();
+    } catch (e) { st.err = 'Connexion à Firebase impossible : ' + (e.message || e); }
+    if (!inPres()) trRefreshHome();
+  })();
+  await Promise.all([data, conn]);
   if (inPres()) render(); else trRefreshHome();
 })();
