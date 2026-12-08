@@ -38,7 +38,8 @@ service cloud.firestore {
     // Un joueur peut supprimer sa séance pendant 30 min après l'avoir déclarée ; le coach à tout moment.
     match /treve/{id} {
       allow read: if true;
-      allow create: if request.resource.data.keys().hasOnly(['pid', 'nom', 'cat', 'sport', 'duree', 'dist', 'lien', 'date', 'cree'])
+      allow create: if request.resource.data.keys().hasOnly(['pid', 'nom', 'cat', 'sport', 'duree', 'dist', 'lien', 'date', 'cree', 'circuit'])
+                    && (!('circuit' in request.resource.data) || request.resource.data.circuit in [1, 2, 3])
                     && request.resource.data.pid is string && request.resource.data.pid.size() > 0 && request.resource.data.pid.size() < 80
                     && request.resource.data.nom is string && request.resource.data.nom.size() < 80
                     && request.resource.data.cat in ['sortie', 'renfo']

@@ -370,6 +370,9 @@ function viewList() {
   <p class="pfoot"><a href="#presence-stats">📊 Statistiques de présence</a><span>·</span><a href="#presence-coach">${coach ? 'Espace coach ✓' : 'Espace coach'}</a></p>
   ${st.mode === 'demo' ? '<p class="note" style="text-align:center">Mode démo : les données restent sur cet appareil.</p>' : ''}`;
 }
+// Équipe 1 : séance où le joueur a touché ❌ sans raison (coché en attente jusqu'à « Valider »)
+let absAttente = null;
+addEventListener('hashchange', () => { if (absAttente && location.hash !== '#presence-' + absAttente) absAttente = null; });
 function viewDetail(id) {
   const o = occById(id);
   if (!o) { setHead('Présentiel', '', true); $('#app').innerHTML = '<div class="card"><p class="empty">Cet événement n’existe plus (supprimé ou modifié).</p><a class="btn ghost" href="#presentiel">Retour au présentiel</a></div>'; return; }
@@ -407,9 +410,9 @@ function viewDetail(id) {
   </section>
   ${fdm ? `<section><div class="card"><p class="read" style="margin:0">📋 Présences remplies automatiquement d’après la <b>feuille de match</b> : sur la feuille = présent, sinon absent.</p>${o.ffhb.pdf ? `<a class="btn ghost" style="margin-top:8px" href="${esc(o.ffhb.pdf)}" target="_blank" rel="noopener">Voir la feuille de match</a>` : ''}</div></section>`
   : o.annule ? '' : `<section><h2>Ma réponse</h2><div class="card">${estJoueur()
-    ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, mine && mine.s, 'lg')}
-       ${raisonOblig(moi()) ? '<p class="note" style="margin:10px 0 0">❌ Absent : indique la raison ci-dessous (obligatoire).</p>' : ''}
-       <div class="pcomr"><input id="pcom" maxlength="120" placeholder="${raisonOblig(moi()) ? 'Raison de l’absence, blessé, en retard…' : 'Commentaire : blessé, en retard…'}" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ghost" data-act="com" data-occ="${esc(o.id)}">OK</button></div>`
+    ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, absAttente === o.id ? 'a' : mine && mine.s, 'lg')}
+       ${absAttente === o.id ? '<p class="pattente">❌ Absent : écris la raison de ton absence puis touche <b>Valider</b> pour l’enregistrer.</p>' : raisonOblig(moi()) ? '<p class="note" style="margin:10px 0 0">❌ Absent : indique la raison ci-dessous (obligatoire).</p>' : ''}
+       <div class="pcomr"><input id="pcom" maxlength="120" placeholder="${raisonOblig(moi()) ? 'Raison de l’absence, blessé, en retard…' : 'Commentaire : blessé, en retard…'}" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ${absAttente === o.id ? 'court' : 'ghost'}" data-act="com" data-occ="${esc(o.id)}">${absAttente === o.id ? 'Valider' : 'OK'}</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
   ${bilanSection(o, people)}
   <section><h2>Réponses</h2><div class="card plists">${grp('p', '✅ Présents')}${grp('i', '❔ Incertains')}${grp('a', '❌ Absents')}${grp('n', '⏳ Sans réponse')}</div></section>
@@ -614,11 +617,11 @@ function trRank() {
     .sort((a, b) => b.pts - a.pts || (b.s + b.r) - (a.s + a.r) || b.min - a.min || a.last - b.last);
 }
 const ilya = t => { const m = Math.round((Date.now() - t) / 6e4); return m < 1 ? 'à l’instant' : m < 60 ? `il y a ${m} min` : m < 24 * 60 ? `il y a ${Math.round(m / 60)} h` : `le ${fmtLong(new Date(t).toLocaleDateString('sv-SE', { timeZone: TZ })).replace(/^\w+ /, '')}`; };
-const trDesc = x => `${SPORTS[x.sport] ? SPORTS[x.sport][1] : 'Sortie'} · ${x.duree} min${x.dist ? ` · ${String(x.dist).replace('.', ',')} km` : ''}`;
+const trDesc = x => `${x.circuit ? `Full Body ${x.circuit}` :SPORTS[x.sport] ? SPORTS[x.sport][1] : 'Sortie'} ·${x.duree} min${x.dist ? ` · ${String(x.dist).replace('.', ',')} km` : ''}`;
 const trCanDel = x => isCoach() || (x.pid === moi() && Date.now() - x.cree < TREVE.annulMin * 6e4);
 function trFeed(L, n) {
   return `<ul class="trfeed">${L.slice(0, n).map(x => `<li class="${Date.now() - x.cree < 2 * 36e5 ? 'live' : ''}"><i>${(SPORTS[x.sport] || SPORTS.autre)[0]}</i>
-    <span><b>${esc(playerName(x.nom))}</b> ${x.cat === 'renfo' ? 'a fait un circuit renfo' : 'a fait une sortie'}<small>${esc(trDesc(x))} · ${ilya(x.cree)}${x.lien ? ` · <a href="${esc(x.lien)}" target="_blank" rel="noopener">Strava ↗</a>` : ''}</small></span>
+    <span><b>${esc(playerName(x.nom))}</b> ${x.cat === 'renfo' ? (x.circuit ? `a fait le circuit ${x.circuit}` : 'a fait un circuit renfo') : 'a fait une sortie'}<small>${esc(trDesc(x))} · ${ilya(x.cree)}${x.lien ? ` · <a href="${esc(x.lien)}" target="_blank" rel="noopener">Strava ↗</a>` : ''}</small></span>
     ${trCanDel(x) && inPres() ? `<button type="button" class="trdel" data-act="tr-del" data-id="${esc(x.id)}" aria-label="Supprimer cette séance">✕</button>` : ''}</li>`).join('') || '<li class="trnone">Personne n’a encore déclaré de séance. À toi d’ouvrir le bal !</li>'}</ul>`;
 }
 const trBar = (v, lab, ico) => `<div class="trp"><span>${ico} ${lab}</span><span class="trpb">${[...Array(TREVE.obj)].map((_, i) => `<i class="${i < v ? 'on' : ''}"></i>`).join('')}</span><b>${v}/${TREVE.obj}</b></div>`;
@@ -704,7 +707,9 @@ function viewTreveForm() {
   $('#app').innerHTML = `<section><form id="ptform" class="card pform" autocomplete="off">
     <p class="note" style="margin:0">Séance de <b>${esc(nomDe(moi()))}</b></p>
     <div class="trcat"><label><input type="radio" name="cat" value="sortie" checked><span>🏃 Sortie</span></label><label><input type="radio" name="cat" value="renfo"><span>💪 Circuit renfo</span></label></div>
-    <div class="tr-renfo" hidden>${trCircBtn()}</div>
+    <div class="tr-renfo" hidden><span class="pgh" style="margin:0">Quel circuit as-tu fait ?</span>
+      <div class="trcat trc3">${CIRCUITS.map(c => `<label><input type="radio" name="circuit" value="${c.n}"><span>Circuit ${c.n}<small>${c.titre}</small></span></label>`).join('')}</div>
+      ${trCircBtn()}</div>
     <label class="tr-sortie">Sport<select class="pinput" name="sport">${Object.entries(SPORTS).filter(([k]) => k !== 'renfo').map(([k, v]) => `<option value="${k}">${v[0]} ${v[1]}</option>`).join('')}</select></label>
     <div class="p2"><label style="flex:1">Date<input class="pinput" type="date" name="date" value="${d}" min="${TREVE.debut}" max="${TREVE.fin < t ? TREVE.fin : t}" required></label>
       <label style="flex:1">Durée (min)<input class="pinput" type="number" name="duree" inputmode="numeric" min="5" max="600" step="1" placeholder="ex. 40" required></label></div>
@@ -715,7 +720,10 @@ function viewTreveForm() {
     <a class="btn ghost wide" href="#presence-treve">Annuler</a></form></section>`;
 }
 document.addEventListener('change', ev => {
-  const f = ev.target.closest('#ptform'); if (!f || ev.target.name !== 'cat') return;
+  const f = ev.target.closest('#ptform'); if (!f) return;
+  // Circuit choisi : durée pré-remplie (≈ 24 min) si le joueur ne l'a pas encore saisie
+  if (ev.target.name === 'circuit') { const d = f.querySelector('[name=duree]'); if (!d.value) d.value = 24; return; }
+  if (ev.target.name !== 'cat') return;
   f.querySelectorAll('.tr-sortie').forEach(x => { x.hidden = ev.target.value === 'renfo'; });
   f.querySelectorAll('.tr-renfo').forEach(x => { x.hidden = ev.target.value !== 'renfo'; });
 });
@@ -780,15 +788,20 @@ document.addEventListener('click', async ev => {
       const pid = ds.pid || moi(), occ = ds.occ;
       if (!pid || pid === '-') { location.hash = 'presence-moi'; return; }
       const cur = (st.reps[occ] || {})[pid];
-      if (cur && cur.s === ds.resp && !ds.pid) return void await api.clearResp(occ, pid);
+      // Re-toucher le choix déjà fait le retire (joueur pour lui-même, coach pour n'importe quel joueur) : retour « sans réponse »
+      if (!ds.pid && absAttente === occ && ds.resp === 'a') { absAttente = null; return render(); }
+      if (cur && cur.s === ds.resp && !(ds.resp === 'a' && absAttente === occ)) { if (!ds.pid) absAttente = null; return void await api.clearResp(occ, pid); }
       const box = document.getElementById('pcom');
       const c = !ds.pid && box ? box.value.trim() : (cur && cur.c) || '';
-      // Équipe 1 : pas d'absence sans raison (le coach qui répond à la place d'un joueur n'est pas bloqué)
+      // Équipe 1 : pas d'absence sans raison. ❌ reste coché en attente, le joueur n'a plus qu'à écrire et valider sa raison
+      // (le coach qui répond à la place d'un joueur n'est pas bloqué)
       if (ds.resp === 'a' && !ds.pid && raisonOblig(pid) && !raisonOk(c)) {
-        if (!box) { location.hash = 'presence-' + occ; setTimeout(() => { const x = document.getElementById('pcom'); if (x) x.focus(); }, 300); }
-        else box.focus();
-        toast('Indique la raison de ton absence (avec des mots), puis touche ❌ Absent.'); return;
+        absAttente = occ;
+        if (!box) location.hash = 'presence-' + occ; else render();
+        setTimeout(() => { const x = document.getElementById('pcom'); if (x) x.focus(); }, 200);
+        toast('Écris la raison de ton absence puis touche Valider.'); return;
       }
+      if (!ds.pid) absAttente = null;
       return void await api.setResp(occ, pid, { s: ds.resp, c, t: Date.now() });
     }
     if (ds.moi) { ls.set(moiKey(), ds.moi); location.hash = 'presentiel'; return; }
@@ -844,10 +857,11 @@ document.addEventListener('click', async ev => {
         await api.saveBlessure(x.id, { ...x, suivi, maj: Date.now() }); f.remove(); viewBlessureForm(x.id); return;
       }
       case 'com': {
-        const occ = ds.occ, cur = (st.reps[occ] || {})[moi()], c = document.getElementById('pcom').value.trim();
+        const occ = ds.occ, att = absAttente === occ, cur = att ? { s: 'a' } : (st.reps[occ] || {})[moi()], c = document.getElementById('pcom').value.trim();
         if (!cur) { toast('Choisis d’abord Présent, Incertain ou Absent.'); return; }
-        if (cur.s === 'a' && raisonOblig(moi()) && !raisonOk(c)) { toast('La raison de l’absence doit contenir des mots.'); return; }
-        await api.setResp(occ, moi(), { ...cur, c, t: Date.now() }); document.activeElement.blur(); toast('Commentaire enregistré'); render(); return;
+        if (cur.s === 'a' && raisonOblig(moi()) && !raisonOk(c)) { toast('La raison de l’absence doit contenir des mots.'); document.getElementById('pcom').focus(); return; }
+        absAttente = null;
+        await api.setResp(occ, moi(), { ...cur, c, t: Date.now() }); if (att) { document.activeElement.blur(); toast('Absence enregistrée'); render(); return; } document.activeElement.blur(); toast('Commentaire enregistré'); render(); return;
       }
       case 'annuler': {
         const e = st.events[ds.eid], ex = { ...(e.exceptions || {}) }, x = { ...(ex[ds.date] || {}) };
@@ -892,9 +906,14 @@ document.addEventListener('submit', async ev => {
       if (!(duree >= 5 && duree <= 600)) { toast('Indique une durée entre 5 et 600 minutes.'); return; }
       if (!(dist >= 0 && dist <= 300)) { toast('Distance trop grande.'); return; }
       if (lien && !/^https:\/\/([\w-]+\.)?strava\.(com|app\.link)\//i.test(lien)) { toast('Le lien doit être un lien Strava (https://www.strava.com/…).'); return; }
+      const circuit = +(f.querySelector('[name=circuit]:checked') || {}).value || 0;
+      if (cat === 'renfo' && !circuit) { toast('Choisis le circuit que tu as fait (1, 2 ou 3).'); return; }
       const sport = cat === 'renfo' ? 'renfo' : (SPORTS[g('sport')] ? g('sport') : 'autre');
-      await api.addTreve({ pid: j.id, nom: j.nom, cat, sport, duree, dist, lien: lien.slice(0, 290), date });
-      f.remove(); toast(cat === 'renfo' ? '💪 Circuit renfo enregistré, bravo !' : `${SPORTS[sport][0]} Sortie enregistrée, bravo !`);
+      const x = { pid: j.id, nom: j.nom, cat, sport, duree, dist, lien: lien.slice(0, 290), date };
+      if (circuit) x.circuit = circuit;
+      // Règles Firebase pas encore mises à jour (champ « circuit » refusé) : la séance est enregistrée sans le numéro
+      try { await api.addTreve(x); } catch (err) { if (!circuit || !/permission/i.test(String(err && (err.code || err.message)))) throw err; delete x.circuit; await api.addTreve(x); }
+      f.remove(); toast(cat === 'renfo' ? `💪 Circuit ${circuit} enregistré, bravo !` : `${SPORTS[sport][0]} Sortie enregistrée, bravo !`);
       location.hash = 'accueil'; return;
     }
     if (f.id === 'plogin') { await api.login(g('email'), String(F.get('pass') || '')); location.hash = 'presentiel'; return; }

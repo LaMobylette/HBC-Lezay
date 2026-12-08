@@ -182,6 +182,12 @@ div.pmrow{cursor:default}
 .trcat input:checked+span{border-color:var(--court);background:color-mix(in srgb,var(--court) 12%,var(--surface))}
 .trcat input:focus-visible+span{outline:2px solid var(--court)}
 .pform label[hidden],.pform div[hidden]{display:none}
+.pattente{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--loss,#d33) 12%,var(--surface));font-size:13.5px;font-weight:600}
+.trcat.trc3{grid-template-columns:1fr 1fr 1fr}
+.trcat.trc3 span{padding:10px 4px;font-size:14px}
+.trcat.trc3 small{display:block;font-size:11px;font-weight:700;color:var(--muted)}
+.tr-renfo{display:flex;flex-direction:column;gap:8px}
+.tr-renfo[hidden]{display:none}
 .trcirc{display:flex;flex-direction:column;align-items:center;gap:1px;line-height:1.2}
 .trcirc small{font-size:11.5px;font-weight:700;color:var(--muted)}
 .trc-sh{max-width:640px;max-height:94vh}
