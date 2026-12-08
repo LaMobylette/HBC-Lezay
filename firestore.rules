@@ -34,5 +34,22 @@ service cloud.firestore {
                             && request.resource.data.r.size() <= 150;
       allow delete: if estCoach();
     }
+    // Défi de la trêve : séances déclarées par les joueurs (lecture pour tous, classement en direct).
+    // Un joueur peut supprimer sa séance pendant 30 min après l'avoir déclarée ; le coach à tout moment.
+    match /treve/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['pid', 'nom', 'cat', 'sport', 'duree', 'dist', 'lien', 'date', 'cree'])
+                    && request.resource.data.pid is string && request.resource.data.pid.size() > 0 && request.resource.data.pid.size() < 80
+                    && request.resource.data.nom is string && request.resource.data.nom.size() < 80
+                    && request.resource.data.cat in ['sortie', 'renfo']
+                    && request.resource.data.sport in ['course', 'velo', 'natation', 'marche', 'autre', 'renfo']
+                    && request.resource.data.duree is number && request.resource.data.duree >= 5 && request.resource.data.duree <= 600
+                    && request.resource.data.dist is number && request.resource.data.dist >= 0 && request.resource.data.dist <= 300
+                    && request.resource.data.lien is string && request.resource.data.lien.size() < 300
+                    && request.resource.data.date is string && request.resource.data.date >= '2026-12-14' && request.resource.data.date <= '2027-01-03'
+                    && request.resource.data.cree == request.time;
+      allow delete: if estCoach() || request.time < resource.data.cree + duration.value(30, 'm');
+      allow update: if false;
+    }
   }
 }

@@ -16,7 +16,7 @@ const JOURS = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];          // ind
 const ORDRE_JOURS = [1, 2, 3, 4, 5, 6, 0];
 const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '❔' }, a: { lab: 'Absent', ico: '❌' } };
 
-const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, treve: {}, blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
 // Bilan d'une séance d'entraînement (rempli par le coach) : présents réels et intensité, pour la fatigue des joueurs
 const INT = { 1: { lab: 'Légère', ico: '🟢' }, 2: { lab: 'Moyenne', ico: '🟠' }, 3: { lab: 'Intense', ico: '🔴' } };
 let api = null, filtre = 'tous', feq = 'auto', passes = false, horizon = 60, formType = 'entrainement', lastHash = '';
@@ -94,6 +94,9 @@ async function initFirebase() {
   F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; changed(); }, fail);
   // Bilans de séance : une erreur ici (règles pas encore mises à jour) ne bloque pas le présentiel
   F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; changed(true); }, e => console.warn('seances :', e.message));
+  // Défi de la trêve : séances déclarées par les joueurs (classement en direct sur l'accueil)
+  F.onSnapshot(F.collection(db, 'treve'), q => { const o = {}; q.forEach(d => { const x = d.data({ serverTimestamps: 'estimate' });
+    o[d.id] = { ...x, id: d.id, cree: x.cree && x.cree.toMillis ? x.cree.toMillis() : Date.now() }; }); st.treve = o; trChanged(); }, e => console.warn('treve :', e.message));
   // Blessures : lisibles par le coach seulement (données de santé) → on ne s'abonne qu'une fois connecté
   let unBl = null;
   U.onAuthStateChanged(auth, u => {
@@ -130,15 +133,17 @@ async function initFirebase() {
       return (await F.addDoc(F.collection(db, 'blessures'), data)).id;
     },
     deleteBlessure: id => F.deleteDoc(F.doc(db, 'blessures', id)),
+    addTreve: data => F.addDoc(F.collection(db, 'treve'), { ...clean(data), cree: F.serverTimestamp() }),
+    deleteTreve: id => F.deleteDoc(F.doc(db, 'treve', id)),
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
     logout: () => U.signOut(auth)
   };
 }
 function initDemo() {
   st.mode = 'demo';
-  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {}; db.blessures = db.blessures || {};
+  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {}; db.blessures = db.blessures || {}; db.treve = db.treve || {};
   const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.seances = JSON.parse(JSON.stringify(db.seances));
-    st.blessures = st.user ? JSON.parse(JSON.stringify(db.blessures)) : {}; st.ready = { e: true, j: true, r: true }; changed(true); blChanged(); };
+    st.blessures = st.user ? JSON.parse(JSON.stringify(db.blessures)) : {}; st.treve = JSON.parse(JSON.stringify(db.treve)); st.ready = { e: true, j: true, r: true }; changed(true); blChanged(); trChanged(); };
   const save = () => { ls.set('hbc-pres-demo', db); sync(); };
   st.user = ls.get('hbc-pres-demo-coach') ? { email: 'coach (démo)' } : null;
   sync();
@@ -153,6 +158,8 @@ function initDemo() {
     deleteSeance: async occ => { delete db.seances[occ]; save(); },
     saveBlessure: async (id, data) => { id = id || 'b' + Date.now().toString(36); db.blessures[id] = { ...JSON.parse(JSON.stringify(data)), id }; save(); return id; },
     deleteBlessure: async id => { delete db.blessures[id]; save(); },
+    addTreve: async data => { const id = 't' + Date.now().toString(36); db.treve[id] = { ...JSON.parse(JSON.stringify(data)), id, cree: Date.now() }; save(); return id; },
+    deleteTreve: async id => { delete db.treve[id]; save(); },
     login: async () => { ls.set('hbc-pres-demo-coach', 1); st.user = { email: 'coach (démo)' }; sync(); changed(); },
     logout: async () => { ls.set('hbc-pres-demo-coach', 0); st.user = null; sync(); changed(); }
   };
@@ -576,6 +583,94 @@ function viewBlessureForm(id) {
 }
 
 /* ---------- Routeur et rafraîchissement ---------- */
+/* ---------- Défi « Course / Renfo » de la trêve de fin d'année (seniors) ----------
+   Chaque joueur déclare ses séances (sortie cardio ou circuit de renfo) ; classement en direct pour tous.
+   Objectif : 3 sorties (course, vélo, natation…) et 3 circuits de renfo pendant la trêve. */
+const TREVE = { debut: '2026-12-14', fin: '2027-01-03', affDebut: '2026-12-01', affFin: '2027-01-17', obj: 3, annulMin: 30 };
+const SPORTS = { course: ['🏃', 'Course'], velo: ['🚴', 'Vélo'], natation: ['🏊', 'Natation'], marche: ['🥾', 'Marche / rando'], autre: ['⚡', 'Autre cardio'], renfo: ['💪', 'Circuit renfo'] };
+const trOn = () => grpKey() === 'seniors' && today() >= TREVE.affDebut && today() <= TREVE.affFin;
+const trList = () => Object.values(st.treve).filter(x => x.date >= TREVE.debut && x.date <= TREVE.fin).sort((a, b) => b.cree - a.cree);
+const trJours = (a, b) => dJ(a, b) + 1;
+function trRank() {
+  const P = {};
+  trList().forEach(x => {
+    const p = P[x.pid] || (P[x.pid] = { pid: x.pid, nom: x.nom, s: 0, r: 0, min: 0, km: 0, last: 0 });
+    if (x.cat === 'renfo') p.r++; else p.s++;
+    p.min += +x.duree || 0; p.km += +x.dist || 0; p.last = Math.max(p.last, x.cree || 0);
+  });
+  return Object.values(P).map(p => ({ ...p, pts: Math.min(p.s, TREVE.obj) + Math.min(p.r, TREVE.obj), ok: p.s >= TREVE.obj && p.r >= TREVE.obj }))
+    .sort((a, b) => b.pts - a.pts || (b.s + b.r) - (a.s + a.r) || b.min - a.min || a.last - b.last);
+}
+const ilya = t => { const m = Math.round((Date.now() - t) / 6e4); return m < 1 ? 'à l’instant' : m < 60 ? `il y a ${m} min` : m < 24 * 60 ? `il y a ${Math.round(m / 60)} h` : `le ${fmtLong(new Date(t).toLocaleDateString('sv-SE', { timeZone: TZ })).replace(/^\w+ /, '')}`; };
+const trDesc = x => `${SPORTS[x.sport] ? SPORTS[x.sport][1] : 'Sortie'} · ${x.duree} min${x.dist ? ` · ${String(x.dist).replace('.', ',')} km` : ''}`;
+const trCanDel = x => isCoach() || (x.pid === moi() && Date.now() - x.cree < TREVE.annulMin * 6e4);
+function trFeed(L, n) {
+  return `<ul class="trfeed">${L.slice(0, n).map(x => `<li class="${Date.now() - x.cree < 2 * 36e5 ? 'live' : ''}"><i>${(SPORTS[x.sport] || SPORTS.autre)[0]}</i>
+    <span><b>${esc(playerName(x.nom))}</b> ${x.cat === 'renfo' ? 'a fait un circuit renfo' : 'a fait une sortie'}<small>${esc(trDesc(x))} · ${ilya(x.cree)}${x.lien ? ` · <a href="${esc(x.lien)}" target="_blank" rel="noopener">Strava ↗</a>` : ''}</small></span>
+    ${trCanDel(x) && inPres() ? `<button type="button" class="trdel" data-act="tr-del" data-id="${esc(x.id)}" aria-label="Supprimer cette séance">✕</button>` : ''}</li>`).join('') || '<li class="trnone">Personne n’a encore déclaré de séance. À toi d’ouvrir le bal !</li>'}</ul>`;
+}
+const trBar = (v, lab, ico) => `<div class="trp"><span>${ico} ${lab}</span><span class="trpb">${[...Array(TREVE.obj)].map((_, i) => `<i class="${i < v ? 'on' : ''}"></i>`).join('')}</span><b>${v}/${TREVE.obj}</b></div>`;
+function trRows(R, n) {
+  return `<ol class="trrank">${R.slice(0, n).map((p, i) => `<li class="${p.pid === moi() ? 'me' : ''} ${p.ok ? 'ok' : ''}"><span class="trr">${i < 3 ? ['🥇', '🥈', '🥉'][i] : i + 1}</span>
+    <span class="trn"><b>${esc(playerName(p.nom))}</b><small>🏃 ${p.s} · 💪 ${p.r} · ${p.min} min${p.km ? ` · ${Math.round(p.km)} km` : ''}</small></span>
+    <span class="trs">${p.ok ? '✅' : `${p.pts}/${2 * TREVE.obj}`}</span></li>`).join('')}</ol>`;
+}
+const trPeriode = () => `du ${fmtLong(TREVE.debut).replace(/^\w+ /, '')} au ${fmtLong(TREVE.fin).replace(/^\w+ /, '')}`;
+// Encart de l'accueil (index.html l'affiche pour les équipes 1 et 2)
+function treveHome() {
+  if (!api || !trOn() || !isReady()) return '';
+  const t = today(), L = trList(), R = trRank(), me = estJoueur() ? R.find(p => p.pid === moi()) || { s: 0, r: 0, ok: false } : null;
+  const avant = t < TREVE.debut, apres = t > TREVE.fin;
+  const etat = avant ? `Début lundi ${fmtLong(TREVE.debut).replace(/^\w+ /, '')} · dans ${dJ(t, TREVE.debut)} jour${dJ(t, TREVE.debut) > 1 ? 's' : ''}`
+    : apres ? 'Défi terminé : classement final' : `Jour ${trJours(TREVE.debut, t)} sur ${trJours(TREVE.debut, TREVE.fin)} · encore ${dJ(t, TREVE.fin) + 1} jour${dJ(t, TREVE.fin) ? 's' : ''}`;
+  const nbOk = R.filter(p => p.ok).length;
+  return `<section class="trcard"><div class="trhd"><span class="trico">🏃‍♂️</span><div><h2>Course / Renfo trêve fin d'année</h2>
+      <p>${etat}</p></div></div>
+    <p class="trobj">Objectif : <b>${TREVE.obj} sorties</b> (course, vélo, natation…) et <b>${TREVE.obj} circuits de renfo</b> ${trPeriode()}.</p>
+    ${me ? `<div class="trme">${trBar(me.s, 'Sorties', '🏃')}${trBar(me.r, 'Renfo', '💪')}${me.ok ? '<p class="trbravo">✅ Objectif atteint, bravo ! Chaque séance en plus compte pour le classement.</p>' : ''}</div>
+      ${apres ? '' : `<a class="btn court wide" href="#presence-treve-new">＋ J'ai fait ma séance</a>`}`
+      : `<a class="btn ghost wide" href="#presence-moi">Qui es-tu ? Choisis ton nom pour déclarer tes séances</a>`}
+    ${L.length ? `<h3>⚡ En direct</h3>${trFeed(L, 4)}<h3>🏆 Classement${nbOk ? ` · ${nbOk} objectif${nbOk > 1 ? 's' : ''} atteint${nbOk > 1 ? 's' : ''}` : ''}</h3>${trRows(R, 5)}` : avant ? '' : trFeed(L, 1)}
+    <a class="trall" href="#presence-treve">Tout le classement et les séances ›</a></section>`;
+}
+function trRefreshHome() {
+  const box = document.getElementById('treve-home'); if (!box) return;
+  box.innerHTML = treveHome();
+}
+function viewTreve() {
+  setHead('Défi trêve', trPeriode(), true);
+  const L = trList(), R = trRank(), mine = L.filter(x => x.pid === moi());
+  const tot = L.reduce((a, x) => ({ min: a.min + (+x.duree || 0), km: a.km + (+x.dist || 0) }), { min: 0, km: 0 });
+  const sans = roster().filter(j => !R.some(p => p.pid === j.id));
+  $('#app').innerHTML = `<section class="trcard"><p class="trobj" style="margin-top:0">Objectif : <b>${TREVE.obj} sorties</b> et <b>${TREVE.obj} circuits de renfo</b>. Classement : objectif d'abord (sur ${2 * TREVE.obj}), puis nombre de séances, puis minutes.</p>
+      <div class="sc" style="margin-top:12px">${kpi('Séances', L.length, 'déclarées')}${kpi('Joueurs', R.length, `dont ${R.filter(p => p.ok).length} objectif atteint`)}${kpi('Minutes', tot.min, 'd’effort cumulées')}${kpi('Kilomètres', Math.round(tot.km), 'en sorties')}</div>
+      ${today() <= TREVE.fin ? `<a class="btn court wide" href="#presence-treve-new" style="margin-top:12px">＋ J'ai fait ma séance</a>` : ''}</section>
+    <section><h2>🏆 Classement</h2><div class="card">${R.length ? trRows(R, 99) : '<p class="empty">Aucune séance pour l’instant.</p>'}
+      ${sans.length ? `<p class="note" style="margin:10px 0 0">Pas encore de séance : ${sans.map(j => esc(playerName(j.nom))).join(', ')}.</p>` : ''}</div></section>
+    ${mine.length ? `<section><h2>Mes séances</h2><div class="card">${trFeed(mine, 99)}<p class="note" style="margin:8px 0 0">Une erreur ? Tu peux supprimer une séance pendant ${TREVE.annulMin} minutes après l’avoir déclarée${isCoach() ? '' : ' ; ensuite, demande au coach'}.</p></div></section>` : ''}
+    <section><h2>⚡ Toutes les séances</h2><div class="card">${trFeed(L, 200)}</div></section>`;
+}
+function viewTreveForm() {
+  setHead('Ma séance', 'Défi trêve', true);
+  if (!estJoueur()) { location.hash = 'presence-moi'; return; }
+  const t = today(), d = t < TREVE.debut ? TREVE.debut : t > TREVE.fin ? TREVE.fin : t;
+  $('#app').innerHTML = `<section><form id="ptform" class="card pform" autocomplete="off">
+    <p class="note" style="margin:0">Séance de <b>${esc(nomDe(moi()))}</b></p>
+    <div class="trcat"><label><input type="radio" name="cat" value="sortie" checked><span>🏃 Sortie</span></label><label><input type="radio" name="cat" value="renfo"><span>💪 Circuit renfo</span></label></div>
+    <label class="tr-sortie">Sport<select class="pinput" name="sport">${Object.entries(SPORTS).filter(([k]) => k !== 'renfo').map(([k, v]) => `<option value="${k}">${v[0]} ${v[1]}</option>`).join('')}</select></label>
+    <div class="p2"><label style="flex:1">Date<input class="pinput" type="date" name="date" value="${d}" min="${TREVE.debut}" max="${TREVE.fin < t ? TREVE.fin : t}" required></label>
+      <label style="flex:1">Durée (min)<input class="pinput" type="number" name="duree" inputmode="numeric" min="5" max="600" step="1" placeholder="ex. 40" required></label></div>
+    <label class="tr-sortie">Distance (km, facultatif)<input class="pinput" type="text" name="dist" inputmode="decimal" pattern="[0-9]+([.,][0-9]+)?" maxlength="6" placeholder="ex. 7,5"></label>
+    <label>Lien Strava (facultatif)<input class="pinput" type="url" name="lien" placeholder="https://www.strava.com/activities/…"></label>
+    <p class="note" style="margin:0">Le lien permet aux autres de voir ta séance sur Strava. Ta séance apparaît tout de suite dans le classement de l’accueil.</p>
+    <button type="submit" class="btn court wide">Valider ma séance</button>
+    <a class="btn ghost wide" href="#presence-treve">Annuler</a></form></section>`;
+}
+document.addEventListener('change', ev => {
+  const f = ev.target.closest('#ptform'); if (!f || ev.target.name !== 'cat') return;
+  f.querySelectorAll('.tr-sortie').forEach(x => { x.hidden = ev.target.value === 'renfo'; });
+});
+
 function render() {
   const h = location.hash;
   if (h !== lastHash) { lastHash = h; window.scrollTo(0, 0); }
@@ -590,6 +685,8 @@ function render() {
   if (h === '#presence-stats') return viewStats();
   if (h === '#presence-joueurs') return viewJoueurs();
   if (h === '#presence-blessures') return viewBlessures();
+  if (h === '#presence-treve') return viewTreve();
+  if (h === '#presence-treve-new') return viewTreveForm();
   if (h === '#presence-blessure-new') return viewBlessureForm(null);
   if ((m = h.match(/^#presence-blessure-(.+)$/))) return viewBlessureForm(decodeURIComponent(m[1]));
   if (h === '#presence-nouveau') return viewForm(null);
@@ -603,6 +700,9 @@ function blChanged() {
   try { if (!inPres() && window.onSeances) window.onSeances(); } catch (e) {}   // Ma compo : liste des blessés à jour
   if (inPres()) changed();
 }
+// Séances de la trêve reçues : encart de l'accueil et pages du défi à jour en direct
+function trChanged() { if (inPres()) changed(); else trRefreshHome(); }
+setInterval(() => { if (!inPres()) trRefreshHome(); }, 60000);   // « il y a 5 min » reste juste
 // Données reçues : on redessine, sauf pendant une saisie (pour ne pas effacer ce qui est tapé)
 let lastUser = null;
 function changed(seances) {
@@ -614,10 +714,10 @@ function changed(seances) {
     lastUser = u;
     try { if (typeof setTab === 'function') setTab(); if (!inPres() && typeof route === 'function') route(); } catch (e) {}
   }
-  if (!inPres()) return;
+  if (!inPres()) { trRefreshHome(); return; }
   const a = document.activeElement;
   if (a && a.closest && a.closest('#app') && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
-  if (document.querySelector('#pform') || document.querySelector('#pbform') || document.querySelector('#pbilan.dirty')) return;
+  if (document.querySelector('#pform') || document.querySelector('#pbform') || document.querySelector('#ptform') || document.querySelector('#pbilan.dirty')) return;
   render();
 }
 
@@ -668,6 +768,12 @@ document.addEventListener('click', async ev => {
         if (!confirm('Effacer le bilan de cette séance ?')) return;
         await api.deleteSeance(b.closest('#pbilan').dataset.occ); render(); return;
       }
+      case 'tr-del': {
+        const x = st.treve[ds.id]; if (!x) return;
+        if (!trCanDel(x)) { toast(`Plus de ${TREVE.annulMin} minutes : demande au coach de la supprimer.`); return; }
+        if (!confirm(`Supprimer la séance « ${trDesc(x)} » de ${playerName(x.nom)} ?`)) return;
+        await api.deleteTreve(x.id); toast('Séance supprimée'); return;
+      }
       case 'bl-fin': {
         const x = st.blessures[ds.id]; if (!x) return;
         await api.saveBlessure(x.id, { ...x, fin: today(), maj: Date.now() }); toast(`${playerName(x.nom)} est de retour`); return;
@@ -716,11 +822,25 @@ document.addEventListener('input', ev => {
   document.querySelectorAll('.pmrow[data-q]').forEach(r => { r.hidden = q && !r.dataset.q.includes(q); });
 });
 document.addEventListener('submit', async ev => {
-  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform'].includes(f.id)) return;
+  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform', 'ptform'].includes(f.id)) return;
   ev.preventDefault();
   const F = new FormData(f), g = k => String(F.get(k) || '').trim(), btn = f.querySelector('[type=submit]');
   btn.disabled = true;
   try {
+    if (f.id === 'ptform') {
+      const j = moiJ(); if (!j) { location.hash = 'presence-moi'; return; }
+      const cat = g('cat') === 'renfo' ? 'renfo' : 'sortie', date = g('date'), duree = Math.round(+g('duree').replace(',', '.'));
+      const dist = cat === 'renfo' ? 0 : Math.round((+g('dist').replace(',', '.') || 0) * 10) / 10, lien = g('lien');
+      if (!date || date < TREVE.debut || date > TREVE.fin) { toast(`La date doit être comprise ${trPeriode()}.`); return; }
+      if (date > today()) { toast('Cette date est dans le futur.'); return; }
+      if (!(duree >= 5 && duree <= 600)) { toast('Indique une durée entre 5 et 600 minutes.'); return; }
+      if (!(dist >= 0 && dist <= 300)) { toast('Distance trop grande.'); return; }
+      if (lien && !/^https:\/\/([\w-]+\.)?strava\.(com|app\.link)\//i.test(lien)) { toast('Le lien doit être un lien Strava (https://www.strava.com/…).'); return; }
+      const sport = cat === 'renfo' ? 'renfo' : (SPORTS[g('sport')] ? g('sport') : 'autre');
+      await api.addTreve({ pid: j.id, nom: j.nom, cat, sport, duree, dist, lien: lien.slice(0, 290), date });
+      f.remove(); toast(cat === 'renfo' ? '💪 Circuit renfo enregistré, bravo !' : `${SPORTS[sport][0]} Sortie enregistrée, bravo !`);
+      location.hash = 'accueil'; return;
+    }
     if (f.id === 'plogin') { await api.login(g('email'), String(F.get('pass') || '')); location.hash = 'presentiel'; return; }
     if (f.id === 'pbform') {
       const id = f.dataset.id || null, old = id ? st.blessures[id] : null, pid = g('pid');
@@ -770,7 +890,9 @@ document.addEventListener('submit', async ev => {
 // Bilans de séance lus par index.html pour la fatigue : [{ date:'AAAA-MM-JJ', equipe, int:1|2|3, pres:{ idJoueur:1 } }]
 window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.entries(seancesAll()).map(([id, s]) => ({ id, ...s })),
   // Blessures (vide si le coach n'est pas connecté) et données de l'équipe 1 (brûlage) pour index.html
-  blessures: () => blAll(), data1: () => DATA['1'] || null };
+  blessures: () => blAll(), data1: () => DATA['1'] || null,
+  // Encart du défi de la trêve sur l'accueil (seniors)
+  treveHome: () => { try { return treveHome(); } catch (e) { console.warn('treve :', e); return ''; } } };
 (async () => {
   // Données FFHandball des deux équipes (matchs et joueurs des feuilles de match)
   await Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
@@ -781,5 +903,5 @@ window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.e
     if (firebaseConfig) api = await initFirebase();
     else if (ls.get('hbc-pres-demo-on')) api = initDemo();
   } catch (e) { st.err = 'Connexion à Firebase impossible : ' + (e.message || e); }
-  if (inPres()) render();
+  if (inPres()) render(); else trRefreshHome();
 })();

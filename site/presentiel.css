@@ -138,5 +138,49 @@ div.pmrow{cursor:default}
 .blf-s{position:absolute;top:2px;bottom:2px;border-radius:4px;background:var(--muted);opacity:.55}
 .blf-s.on{background:var(--loss);opacity:1}
 .blf-today{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--fg);border-radius:2px}
+/* Défi trêve : encart de l'accueil, classement, fil en direct */
+#treve-home:empty{display:none}
+.trcard{background:var(--surface);border-radius:var(--r);padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+#treve-home .trcard{background:linear-gradient(160deg,color-mix(in srgb,var(--coral) 12%,var(--surface)),var(--surface) 55%)}
+.trhd{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;align-items:center}
+.trhd h2{margin:0;font-size:17px;line-height:1.2}
+.trhd p{margin:2px 0 0;font-size:12px;font-weight:800;color:var(--muted)}
+.trico{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--coral),var(--accent));display:grid;place-items:center;font-size:24px}
+.trobj{margin:0;font-size:13px;line-height:1.45}
+.trcard h3{margin:4px 0 0;font-family:var(--f-display);font-size:14px;font-weight:800}
+.trme{display:flex;flex-direction:column;gap:6px;background:var(--surface-2);border-radius:14px;padding:10px 12px}
+.trp{display:grid;grid-template-columns:92px 1fr 34px;gap:8px;align-items:center;font-size:13px;font-weight:800}
+.trp b{text-align:right;font-variant-numeric:tabular-nums}
+.trpb{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.trpb i{height:10px;border-radius:5px;background:var(--line)}
+.trpb i.on{background:linear-gradient(90deg,var(--win),color-mix(in srgb,var(--win) 70%,var(--accent)))}
+.trbravo{margin:2px 0 0;font-size:12.5px;font-weight:800;color:var(--win)}
+.trfeed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.trfeed li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--surface-2);border-radius:12px;padding:7px 10px;font-size:13px;line-height:1.35}
+.trfeed li>i{font-style:normal;font-size:20px;text-align:center}
+.trfeed small{display:block;color:var(--muted);font-weight:700;font-size:11.5px}
+.trfeed small a{color:var(--coral);font-weight:800}
+.trfeed li.live{box-shadow:inset 3px 0 0 var(--win)}
+.trfeed li.live>i{animation:trpulse 1.6s ease-in-out infinite}
+@keyframes trpulse{50%{transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){.trfeed li.live>i{animation:none}}
+.trfeed li.trnone{display:block;color:var(--muted);font-weight:700;text-align:center}
+.trdel{border:0;background:none;color:var(--muted);font-size:16px;padding:4px 6px;cursor:pointer}
+.trrank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.trrank li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 8px;border-radius:10px;font-size:13.5px}
+.trrank li:nth-child(odd){background:var(--surface-2)}
+.trrank li.me{outline:2px solid var(--court);outline-offset:-2px}
+.trr{text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+.trn{min-width:0}.trn b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trn small{color:var(--muted);font-weight:700;font-size:11.5px}
+.trs{font-family:var(--f-display);font-weight:800;font-variant-numeric:tabular-nums}
+.trall{align-self:flex-end;font-size:13px;font-weight:800;color:var(--court);text-decoration:none}
+.trcat{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.trcat label{display:block!important}
+.trcat input{position:absolute;opacity:0;pointer-events:none}
+.trcat span{display:block;text-align:center;padding:12px 8px;border-radius:14px;background:var(--surface-2);font-size:15px;font-weight:800;color:var(--fg);border:2px solid transparent;cursor:pointer}
+.trcat input:checked+span{border-color:var(--court);background:color-mix(in srgb,var(--court) 12%,var(--surface))}
+.trcat input:focus-visible+span{outline:2px solid var(--court)}
+.pform label[hidden]{display:none}
 :root[data-theme="dark"] .pmeg,:root[data-theme="dark"] .pfoot a,:root[data-theme="dark"] .pmrow.on{color:var(--accent)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pmeg,:root:not([data-theme="light"]) .pfoot a,:root:not([data-theme="light"]) .pmrow.on{color:var(--accent)} }
