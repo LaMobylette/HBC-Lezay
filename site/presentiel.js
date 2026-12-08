@@ -193,7 +193,8 @@ function rosterAll() {
     if (!b.nom) b.nom = id;
   });
   // Seniors : un seul groupe, joueurs non rangés par équipe (chacun peut répondre pour n'importe quel match)
-  Object.values(base).forEach(b => { if (SEN()) b.eqs = [...grp().eqs]; b.eqs.sort(); });
+  // (b.vrai garde l'équipe réelle : étiquette vue par le coach seul, raison d'absence obligatoire en équipe 1)
+  Object.values(base).forEach(b => { b.eqs.sort(); b.vrai = [...b.eqs]; if (SEN()) b.eqs = [...grp().eqs]; });
   const v = Object.values(base).sort((a, b) => String(a.nom).localeCompare(String(b.nom), 'fr'));
   RC = { j: st.joueurs, g, v };
   return v;
@@ -202,7 +203,10 @@ const roster = () => rosterAll().filter(j => !j.masque);
 const nomDe = id => { const j = rosterAll().find(x => x.id === id); return j ? playerName(j.nom) : id; };
 const moiJ = () => (estJoueur() ? rosterAll().find(x => x.id === moi()) : null);
 const SEN = () => grpKey() === 'seniors';
-const eqTags = j => (SEN() ? '' : j.eqs.map(q => `<span class="peq">${eqLab(q)}</span>`).join(''));
+const eqTags = j => (SEN() ? (isCoach() ? (j.vrai || []) : []) : j.eqs).map(q => `<span class="peq">${eqLab(q)}</span>`).join('');
+// Joueurs de l'équipe 1 : une absence doit être justifiée par une vraie raison (des mots, pas juste des chiffres ou des symboles)
+const raisonOblig = id => { const j = rosterAll().find(x => x.id === id); return SEN() && !!j && (j.vrai || []).includes('1'); };
+const raisonOk = c => { const s = String(c || ''); return (s.match(/\p{L}/gu) || []).length >= 3 && /\p{L}{2,}/u.test(s); };
 // Joueurs convoqués pour une séance : ceux de l'équipe visée (ou des deux) ; chez les seniors, tout le groupe.
 // Match senior avec feuille de match : seuls comptent la feuille et ceux qui ont répondu (pas de liste « sans réponse »).
 const inAud = (j, o) => audTeams(o.equipe).some(q => j.eqs.includes(q));
@@ -404,7 +408,8 @@ function viewDetail(id) {
   ${fdm ? `<section><div class="card"><p class="read" style="margin:0">📋 Présences remplies automatiquement d’après la <b>feuille de match</b> : sur la feuille = présent, sinon absent.</p>${o.ffhb.pdf ? `<a class="btn ghost" style="margin-top:8px" href="${esc(o.ffhb.pdf)}" target="_blank" rel="noopener">Voir la feuille de match</a>` : ''}</div></section>`
   : o.annule ? '' : `<section><h2>Ma réponse</h2><div class="card">${estJoueur()
     ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, mine && mine.s, 'lg')}
-       <div class="pcomr"><input id="pcom" maxlength="120" placeholder="Commentaire : blessé, en retard…" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ghost" data-act="com" data-occ="${esc(o.id)}">OK</button></div>`
+       ${raisonOblig(moi()) ? '<p class="note" style="margin:10px 0 0">❌ Absent : indique la raison ci-dessous (obligatoire).</p>' : ''}
+       <div class="pcomr"><input id="pcom" maxlength="120" placeholder="${raisonOblig(moi()) ? 'Raison de l’absence, blessé, en retard…' : 'Commentaire : blessé, en retard…'}" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ghost" data-act="com" data-occ="${esc(o.id)}">OK</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
   ${bilanSection(o, people)}
   <section><h2>Réponses</h2><div class="card plists">${grp('p', '✅ Présents')}${grp('i', '❔ Incertains')}${grp('a', '❌ Absents')}${grp('n', '⏳ Sans réponse')}</div></section>
@@ -778,6 +783,12 @@ document.addEventListener('click', async ev => {
       if (cur && cur.s === ds.resp && !ds.pid) return void await api.clearResp(occ, pid);
       const box = document.getElementById('pcom');
       const c = !ds.pid && box ? box.value.trim() : (cur && cur.c) || '';
+      // Équipe 1 : pas d'absence sans raison (le coach qui répond à la place d'un joueur n'est pas bloqué)
+      if (ds.resp === 'a' && !ds.pid && raisonOblig(pid) && !raisonOk(c)) {
+        if (!box) { location.hash = 'presence-' + occ; setTimeout(() => { const x = document.getElementById('pcom'); if (x) x.focus(); }, 300); }
+        else box.focus();
+        toast('Indique la raison de ton absence (avec des mots), puis touche ❌ Absent.'); return;
+      }
       return void await api.setResp(occ, pid, { s: ds.resp, c, t: Date.now() });
     }
     if (ds.moi) { ls.set(moiKey(), ds.moi); location.hash = 'presentiel'; return; }
@@ -835,6 +846,7 @@ document.addEventListener('click', async ev => {
       case 'com': {
         const occ = ds.occ, cur = (st.reps[occ] || {})[moi()], c = document.getElementById('pcom').value.trim();
         if (!cur) { toast('Choisis d’abord Présent, Incertain ou Absent.'); return; }
+        if (cur.s === 'a' && raisonOblig(moi()) && !raisonOk(c)) { toast('La raison de l’absence doit contenir des mots.'); return; }
         await api.setResp(occ, moi(), { ...cur, c, t: Date.now() }); document.activeElement.blur(); toast('Commentaire enregistré'); render(); return;
       }
       case 'annuler': {
