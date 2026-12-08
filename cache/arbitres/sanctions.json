@@ -821,6 +821,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGYWFB":  {
+                    "avert":  1,
+                    "deuxMin":  6,
+                    "bleu":  0,
+                    "rouge":  0
+                },
     "WAGRYCT":  {
                     "avert":  3,
                     "deuxMin":  12,
@@ -1049,9 +1055,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGYWFB":  {
-                    "avert":  1,
-                    "deuxMin":  6,
+    "WAGRXVY":  {
+                    "avert":  4,
+                    "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1658,12 +1664,6 @@
     "WAGTSBM":  {
                     "avert":  3,
                     "deuxMin":  4,
-                    "bleu":  0,
-                    "rouge":  0
-                },
-    "WAGRXVY":  {
-                    "avert":  4,
-                    "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  0
                 },
