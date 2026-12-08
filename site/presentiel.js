@@ -615,6 +615,39 @@ function trRows(R, n) {
     <span class="trn"><b>${esc(playerName(p.nom))}</b><small>🏃 ${p.s} · 💪 ${p.r} · ${p.min} min${p.km ? ` · ${Math.round(p.km)} km` : ''}</small></span>
     <span class="trs">${p.ok ? '✅' : `${p.pts}/${2 * TREVE.obj}`}</span></li>`).join('')}</ol>`;
 }
+/* Circuits training de la trêve (images dans site/circuits) : visionneuse avec onglets Circuit 1, 2, 3 */
+const CIRCUITS = [1, 2, 3].map(n => ({ n, src: `circuits/full-body-${n}.png`, titre: `Full Body ${n}` }));
+const trCircBtn = () => `<button type="button" class="btn ghost wide trcirc" data-circuits="1">📋 Circuits training <small>Full Body 1 · 2 · 3</small></button>`;
+function openCircuits(n) {
+  document.querySelectorAll('.trc-ov').forEach(o => o.remove());
+  const ov = document.createElement('div'); ov.className = 'rk-ov trc-ov';
+  ov.innerHTML = `<div class="rk-sh trc-sh" role="dialog" aria-modal="true" aria-labelledby="trc-t"><div class="rk-grab"></div>
+    <div class="rk-hd"><h3 id="trc-t">Circuits training</h3><button type="button" class="rk-x" aria-label="Fermer">×</button></div>
+    <div class="trc-tabs" role="tablist">${CIRCUITS.map(c => `<button type="button" role="tab" data-c="${c.n}">Circuit ${c.n}</button>`).join('')}</div>
+    <p class="trc-info">4 tours · 40" effort / 20" récup · ≈ 24 min. Fais les 3 circuits pendant la trêve !</p>
+    <div class="trc-img"><img alt="" decoding="async"></div>
+    <div class="trc-nav"><button type="button" class="btn ghost" data-step="-1">‹ Précédent</button><a class="btn ghost" target="_blank" rel="noopener">Plein écran ↗</a><button type="button" class="btn ghost" data-step="1">Suivant ›</button></div></div>`;
+  let cur = n || 1;
+  const img = ov.querySelector('.trc-img img'), full = ov.querySelector('.trc-nav a');
+  const show = k => { cur = (k + 2) % 3 + 1; const c = CIRCUITS[cur - 1];
+    img.src = c.src; img.alt = `${c.titre} : circuit training, 6 exercices`; full.href = c.src;
+    ov.querySelectorAll('[data-c]').forEach(b => { const on = +b.dataset.c === cur; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); }); };
+  const prevFocus = document.activeElement;
+  const close = () => { ov.remove(); document.removeEventListener('keydown', onKey); document.body.style.overflow = ''; prevFocus && prevFocus.focus && prevFocus.focus(); };
+  const onKey = e => { if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') show(cur + 1); else if (e.key === 'ArrowLeft') show(cur - 1); };
+  ov.addEventListener('click', e => { const t = e.target;
+    if (t === ov || t.closest('.rk-x')) return close();
+    const c = t.closest('[data-c]'); if (c) return show(+c.dataset.c);
+    const s = t.closest('[data-step]'); if (s) return show(cur + +s.dataset.step); });
+  // Glisser l'image vers la gauche / la droite pour changer de circuit
+  let x0 = null; const box = ov.querySelector('.trc-img');
+  box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); });
+  document.addEventListener('keydown', onKey); document.body.style.overflow = 'hidden';
+  document.body.appendChild(ov); show(cur); ov.querySelector('.rk-x').focus();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-circuits]'); if (b) { e.preventDefault(); openCircuits(+b.dataset.circuits); } });
+addEventListener('hashchange', () => document.querySelectorAll('.trc-ov').forEach(o => o.remove()));
 const trPeriode = () => `du ${fmtLong(TREVE.debut).replace(/^\w+ /, '')} au ${fmtLong(TREVE.fin).replace(/^\w+ /, '')}`;
 // Encart de l'accueil (index.html l'affiche pour les équipes 1 et 2)
 function treveHome() {
@@ -630,6 +663,7 @@ function treveHome() {
     ${me ? `<div class="trme">${trBar(me.s, 'Sorties', '🏃')}${trBar(me.r, 'Renfo', '💪')}${me.ok ? '<p class="trbravo">✅ Objectif atteint, bravo ! Chaque séance en plus compte pour le classement.</p>' : ''}</div>
       ${apres ? '' : `<a class="btn court wide" href="#presence-treve-new">＋ J'ai fait ma séance</a>`}`
       : `<a class="btn ghost wide" href="#presence-moi">Qui es-tu ? Choisis ton nom pour déclarer tes séances</a>`}
+    ${trCircBtn()}
     ${L.length ? `<h3>⚡ En direct</h3>${trFeed(L, 4)}<h3>🏆 Classement${nbOk ? ` · ${nbOk} objectif${nbOk > 1 ? 's' : ''} atteint${nbOk > 1 ? 's' : ''}` : ''}</h3>${trRows(R, 5)}` : avant ? '' : trFeed(L, 1)}
     <a class="trall" href="#presence-treve">Tout le classement et les séances ›</a></section>`;
 }
@@ -644,7 +678,8 @@ function viewTreve() {
   const sans = roster().filter(j => !R.some(p => p.pid === j.id));
   $('#app').innerHTML = `<section class="trcard"><p class="trobj" style="margin-top:0">Objectif : <b>${TREVE.obj} sorties</b> et <b>${TREVE.obj} circuits de renfo</b>. Classement : objectif d'abord (sur ${2 * TREVE.obj}), puis nombre de séances, puis minutes.</p>
       <div class="sc" style="margin-top:12px">${kpi('Séances', L.length, 'déclarées')}${kpi('Joueurs', R.length, `dont ${R.filter(p => p.ok).length} objectif atteint`)}${kpi('Minutes', tot.min, 'd’effort cumulées')}${kpi('Kilomètres', Math.round(tot.km), 'en sorties')}</div>
-      ${today() <= TREVE.fin ? `<a class="btn court wide" href="#presence-treve-new" style="margin-top:12px">＋ J'ai fait ma séance</a>` : ''}</section>
+      ${today() <= TREVE.fin ? `<a class="btn court wide" href="#presence-treve-new" style="margin-top:12px">＋ J'ai fait ma séance</a>` : ''}
+      ${trCircBtn()}</section>
     <section><h2>🏆 Classement</h2><div class="card">${R.length ? trRows(R, 99) : '<p class="empty">Aucune séance pour l’instant.</p>'}
       ${sans.length ? `<p class="note" style="margin:10px 0 0">Pas encore de séance : ${sans.map(j => esc(playerName(j.nom))).join(', ')}.</p>` : ''}</div></section>
     ${mine.length ? `<section><h2>Mes séances</h2><div class="card">${trFeed(mine, 99)}<p class="note" style="margin:8px 0 0">Une erreur ? Tu peux supprimer une séance pendant ${TREVE.annulMin} minutes après l’avoir déclarée${isCoach() ? '' : ' ; ensuite, demande au coach'}.</p></div></section>` : ''}
@@ -657,6 +692,7 @@ function viewTreveForm() {
   $('#app').innerHTML = `<section><form id="ptform" class="card pform" autocomplete="off">
     <p class="note" style="margin:0">Séance de <b>${esc(nomDe(moi()))}</b></p>
     <div class="trcat"><label><input type="radio" name="cat" value="sortie" checked><span>🏃 Sortie</span></label><label><input type="radio" name="cat" value="renfo"><span>💪 Circuit renfo</span></label></div>
+    <div class="tr-renfo" hidden>${trCircBtn()}</div>
     <label class="tr-sortie">Sport<select class="pinput" name="sport">${Object.entries(SPORTS).filter(([k]) => k !== 'renfo').map(([k, v]) => `<option value="${k}">${v[0]} ${v[1]}</option>`).join('')}</select></label>
     <div class="p2"><label style="flex:1">Date<input class="pinput" type="date" name="date" value="${d}" min="${TREVE.debut}" max="${TREVE.fin < t ? TREVE.fin : t}" required></label>
       <label style="flex:1">Durée (min)<input class="pinput" type="number" name="duree" inputmode="numeric" min="5" max="600" step="1" placeholder="ex. 40" required></label></div>
@@ -669,6 +705,7 @@ function viewTreveForm() {
 document.addEventListener('change', ev => {
   const f = ev.target.closest('#ptform'); if (!f || ev.target.name !== 'cat') return;
   f.querySelectorAll('.tr-sortie').forEach(x => { x.hidden = ev.target.value === 'renfo'; });
+  f.querySelectorAll('.tr-renfo').forEach(x => { x.hidden = ev.target.value !== 'renfo'; });
 });
 
 function render() {
