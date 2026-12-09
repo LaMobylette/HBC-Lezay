@@ -22,9 +22,31 @@ service cloud.firestore {
       allow read: if true;
       allow write: if estCoach();
     }
-    // Blessures (données de santé) : seul le coach lit et écrit
+    // Blessures (données de santé) : le coach lit et écrit tout.
+    // Un joueur peut déclarer et suivre SA blessure depuis Mon espace : document à identifiant secret « jb_ » + 20 caractères,
+    // créé et gardé sur son téléphone. Il peut lire ce document précis (il connaît l'identifiant) mais jamais la liste des blessures.
+    function blJoueur(id) {
+      return id.matches('^jb_[A-Za-z0-9]{20}$');
+    }
+    function blJoueurOk() {
+      return request.resource.data.keys().hasOnly(['pid', 'nom', 'equipe', 'nature', 'debut', 'retour', 'fin', 'notes', 'suivi', 'maj', 'par'])
+        && request.resource.data.par == 'joueur'
+        && request.resource.data.pid is string && request.resource.data.pid.size() > 0 && request.resource.data.pid.size() < 80
+        && request.resource.data.nom is string && request.resource.data.nom.size() < 80
+        && request.resource.data.equipe is string && request.resource.data.equipe.size() < 20
+        && request.resource.data.nature is string && request.resource.data.nature.size() > 0 && request.resource.data.nature.size() <= 80
+        && request.resource.data.debut is string && request.resource.data.debut.size() == 10
+        && request.resource.data.retour is string && request.resource.data.retour.size() <= 10
+        && request.resource.data.fin is string && request.resource.data.fin.size() <= 10
+        && request.resource.data.notes is string && request.resource.data.notes.size() <= 500
+        && request.resource.data.suivi is list && request.resource.data.suivi.size() <= 80
+        && request.resource.data.maj is number;
+    }
     match /blessures/{id} {
       allow read, write: if estCoach();
+      allow get: if blJoueur(id);
+      allow create: if blJoueur(id) && blJoueurOk();
+      allow update: if blJoueur(id) && blJoueurOk() && request.resource.data.pid == resource.data.pid;
     }
     // Réponses des joueurs : un document par séance, contenant seulement la liste des réponses
     match /reponses/{id} {
