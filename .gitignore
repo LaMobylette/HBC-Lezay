@@ -2,3 +2,6 @@
 cache/*.pdf
 update.log
 .claude/
+
+# Règles Firebase avec l'e-mail du coach : ne jamais publier (dépôt public)
+firestore-coach.rules
