@@ -322,7 +322,10 @@ button.rank:focus-visible{outline:2px solid var(--court);outline-offset:2px}
 /* Barre d'onglets */
 main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(20,33,61,.08);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
-.tabs{max-width:560px;margin:0 auto;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.tabs{max-width:560px;margin:0 auto;display:flex}
+/* 6 cases de même largeur, quelle que soit la longueur du libellé ou la taille du texte réglée sur le téléphone */
+.tabs>a{flex:1 1 0;min-width:0;width:0}
+.tabbar .tl{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;text-align:center;font-size:clamp(8.5px,2.55vw,10.5px)}
 /* Choix de l'équipe (accueil) */
 .eqsw{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface);border-radius:22px;padding:5px;box-shadow:var(--shadow)}
 .eqsw button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;cursor:pointer;border-radius:17px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;line-height:1.15;transition:background .2s,color .2s}
@@ -677,12 +680,12 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 </div></header>
 <main class="wrap" id="app"><p class="empty">Chargement des données…</p></main>
 <nav class="tabbar" aria-label="Navigation principale"><div class="tabs">
-  <a href="#accueil" data-tab="accueil"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Accueil</a>
-  <a href="#presentiel" data-tab="presentiel"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8m0 10c3.9 0 7 1.8 7 4v2H2v-2c0-2.2 3.1-4 7-4m7.6-3.6 1.4-1.4 1.6 1.6 3-3 1.4 1.4-4.4 4.4z"/></svg></span>Présentiel</a>
-  <a href="#presence-espace" data-tab="espace"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20m0 3.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7m0 9c-2.6 0-4.9 1.2-6.2 3.1A8 8 0 0 0 12 20a8 8 0 0 0 6.2-2.4c-1.3-1.9-3.6-3.1-6.2-3.1"/></svg></span>Mon espace</a>
-  <a href="#resultats" data-tab="resultats"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg></span>Résultats</a>
-  <a href="#videos" data-tab="videos"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2m6 3.5v7l6-3.5z"/></svg></span>Vidéos</a>
-  <a href="#predictions" data-tab="predictions"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h3.5v10zM10.25 20V4h3.5v16zM16.5 20v-7H20v7z"/></svg></span>Prédictions</a>
+  <a href="#accueil" data-tab="accueil"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="tl">Accueil</span></a>
+  <a href="#presentiel" data-tab="presentiel"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8m0 10c3.9 0 7 1.8 7 4v2H2v-2c0-2.2 3.1-4 7-4m7.6-3.6 1.4-1.4 1.6 1.6 3-3 1.4 1.4-4.4 4.4z"/></svg></span><span class="tl">Présentiel</span></a>
+  <a href="#presence-espace" data-tab="espace"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20m0 3.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7m0 9c-2.6 0-4.9 1.2-6.2 3.1A8 8 0 0 0 12 20a8 8 0 0 0 6.2-2.4c-1.3-1.9-3.6-3.1-6.2-3.1"/></svg></span><span class="tl">Mon espace</span></a>
+  <a href="#resultats" data-tab="resultats"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg></span><span class="tl">Résultats</span></a>
+  <a href="#videos" data-tab="videos"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2m6 3.5v7l6-3.5z"/></svg></span><span class="tl">Vidéos</span></a>
+  <a href="#predictions" data-tab="predictions"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h3.5v10zM10.25 20V4h3.5v16zM16.5 20v-7H20v7z"/></svg></span><span class="tl">Prédictions</span></a>
 </div></nav>
 
 <script>
