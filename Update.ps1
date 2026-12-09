@@ -52,7 +52,8 @@ $oldData=$null; $oldFile=Join-Path $Root "site\$($CFG.out)"
 if(Test-Path $oldFile){ try { $oldData=Get-Content $oldFile -Raw -Encoding utf8 | ConvertFrom-Json } catch { $oldData=$null } }
 if($Rapide -and $oldData){
   $now=[DateTimeOffset]::Now; $attente=0
-  foreach($m in @($oldData.matchs)){
+  # Matchs de coupe compris : leur score doit aussi remonter le week-end
+  foreach($m in @($oldData.matchs) + @($oldData.coupe.matchs | Where-Object { $_ })){
     $d=[DateTimeOffset]::MinValue
     if(-not [DateTimeOffset]::TryParse("$($m.date)",[ref]$d)){ continue }
     if($d -gt $now -or $d -lt $now.AddHours(-48) -or $m.forfait){ continue }
@@ -591,6 +592,124 @@ foreach($tid in @($teams.Keys)){
 }
 ($salles | ConvertTo-Json -Depth 4) | Out-File $sallesFile -Encoding utf8
 
+# ---------- Coupe / challenge des Deux-Sèvres ----------
+# Le comité 79 crée ses coupes en cours de saison (« COUPE DEUX-SEVRES U13 MASCULINS », « CHALLENGE DEUX-SEVRES SENIORS MASCULINS »…).
+# À chaque passage on regarde la liste des compétitions du comité : dès que la coupe de l'équipe existe et qu'un match de Lezay
+# y est programmé, il part dans data.coupe (à part du championnat : ni classement, ni prédictions).
+$COUPES = @{
+  '1' = @{ re='COUPE.*(DEUX|79).*SENIORS? MASC'; nom='Coupe des Deux-Sèvres'; lez='LEZAY(?!.*\b2\s*$)' }
+  '2' = @{ re='CHALLENGE.*(DEUX|79).*SENIORS? MASC'; nom='Challenge des Deux-Sèvres'; lez='LEZAY' }
+  '3' = @{ re='COUPE.*(DEUX|79).*U ?15 MASC'; nom='Coupe des Deux-Sèvres'; lez='LEZAY|BRIOUX' }
+  '4' = @{ re='COUPE.*(DEUX|79).*U ?13 MASC'; nom='Coupe des Deux-Sèvres'; lez='LEZAY|BRIOUX' }
+}
+function Get-Slug([string]$s){
+  $n = $s.Normalize([Text.NormalizationForm]::FormD) -replace '\p{Mn}',''
+  (($n.ToLowerInvariant() -replace '[^a-z0-9]+','-').Trim('-'))
+}
+function Get-TourNom([string]$lib, [int]$k, [bool]$apresQuart){
+  $u = ($lib -replace '\s+',' ').Trim().ToUpperInvariant()
+  if($u -match '^1/2') { return 'Demi-finale' }
+  if($u -match '^1/4') { return 'Quart de finale' }
+  if($u -match '^1/(\d+)') { return "$($Matches[1])e de finale" }
+  if($u -match '^FINALE') { return 'Finale' }
+  if($u -match 'PRELIMINAIRE') { return 'Tour préliminaire' }
+  if($u -match '^(\d+)\D*TOUR') { return $(if($Matches[1] -eq '1'){ '1er tour' } else { "$($Matches[1])e tour" }) }
+  if($u -match 'POULE') { if($apresQuart){ return 'Phase finale' }; return $(if($k -eq 1){ '1er tour' } else { "$($k)e tour" }) }
+  (Get-Culture).TextInfo.ToTitleCase($lib.ToLowerInvariant())
+}
+$coupe = $null; $coupeEquipes = [ordered]@{}
+$CC = $COUPES[$Equipe]
+if($CC){
+  $savedComp = $script:FfhbComp.Clone()
+  try {
+    $q = "block=competitions---competition-main-menu&ext_saison_id=$($savedComp.saison)&url_competition_type=departemental&url_structure=comite-des-deux-sevres-109&url_competition=&ext_poule_id="
+    $tmp = [IO.Path]::GetTempFileName(); Invoke-Http "$($script:FfhbBase)/wp-json/competitions/v1/computeBlockAttributes?$q" $tmp
+    $raw = [IO.File]::ReadAllText($tmp) | ConvertFrom-Json; Remove-Item $tmp
+    if($raw -is [string]){ $k=[Text.Encoding]::UTF8.GetBytes((Get-FfhbKey)); $b=[Convert]::FromBase64String($raw); for($i=0;$i -lt $b.Length;$i++){ $b[$i]=$b[$i] -bxor $k[$i % $k.Length] }; $raw=[Text.Encoding]::UTF8.GetString($b) | ConvertFrom-Json }
+    $comp = @($raw.competitions) | Where-Object { "$($_.libelle)".ToUpperInvariant() -match $CC.re } | Select-Object -First 1
+    if(-not $comp){ Write-Host "  $($CC.nom) : pas encore publiée par le comité" }
+    else {
+      $slug = "$(Get-Slug $comp.libelle)-$($comp.ext_competitionId)"
+      Write-Host "  $($CC.nom) : $($comp.libelle) ($slug)"
+      $script:FfhbComp = @{ saison=$savedComp.saison; type='departemental'; comp=$slug; poule='' }
+      $sel = @(Get-FfhbBlock 'competitions---poule-selector') | Where-Object { $_.poules } | Select-Object -First 1
+      # Tours dans l'ordre chronologique
+      $tours = @(foreach($p in @($sel.poules)){
+        $js = @(($p.journees | ConvertFrom-Json) | ForEach-Object { $_ })
+        [pscustomobject]@{ id="$($p.ext_pouleId)"; libelle="$($p.libelle)"; js=$js; debut=(@($js | ForEach-Object { "$($_.date_debut)" } | Sort-Object) | Select-Object -First 1) }
+      }) | Sort-Object debut
+      $cm = New-Object System.Collections.Generic.List[object]; $k = 0; $vuQuart = $false
+      foreach($t in $tours){
+        $k++; $script:FfhbComp.poule = $t.id; $tourNom = Get-TourNom $t.libelle $k $vuQuart; if($t.libelle -match '^\s*1/'){ $vuQuart = $true }
+        foreach($jj in $t.js){
+          $blk = Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee="$($jj.journee_numero)" }
+          foreach($r in @($blk.rencontres)){
+            $l1 = "$($r.equipe1Libelle)".ToUpperInvariant() -match $CC.lez; $l2 = "$($r.equipe2Libelle)".ToUpperInvariant() -match $CC.lez
+            if(-not ($l1 -or $l2)){ continue }
+            # L'équipe de Lezay garde l'identifiant du championnat : l'appli la reconnaît partout (domicile, trajets, agenda)
+            $d1 = if($l1){ $favId } else { "c$($r.equipe1Id)" }; $d2 = if($l2 -and -not $l1){ $favId } else { "c$($r.equipe2Id)" }
+            foreach($x in @(@($d1,$r.equipe1Libelle,$r.structure1Logo), @($d2,$r.equipe2Libelle,$r.structure2Logo))){
+              if($x[0] -ne $favId -and -not $coupeEquipes.Contains($x[0])){
+                $coupeEquipes[$x[0]] = [ordered]@{ id=$x[0]; nom="$($x[1])"; logo= if($x[2]){ "https://media-logos-clubs.ffhandball.fr/128/$([IO.Path]::GetFileNameWithoutExtension($x[2])).webp" } else { '' } }
+              }
+            }
+            $fo = Test-Forfait $r
+            $cm.Add([ordered]@{ id="$($r.ext_rencontreId)"; coupe=$true; tour=$tourNom; jour="$($jj.date_debut)".Substring(0,[Math]::Min(10,"$($jj.date_debut)".Length))
+              date= if("$($r.date)"){ $r.date } else { $null }; dom=$d1; ext=$d2; domNom=$r.equipe1Libelle; extNom=$r.equipe2Libelle
+              sd=(To-Score $r.equipe1Score); se=(To-Score $r.equipe2Score); sdMT=(To-Score $r.equipe1ScoreMT); seMT=(To-Score $r.equipe2ScoreMT); forfait=$fo
+              pdf= if($fo -or -not $r.fdmCode){ '' } else { (Get-PdfUrl $r.fdmCode) }; code= if($fo){ $null } else { $r.fdmCode }
+              url="https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/$slug/poule-$($t.id)/rencontre-$($r.ext_rencontreId)/" })
+          }
+          Start-Sleep -Milliseconds 300
+        }
+      }
+      # Salle et arbitres des matchs à venir
+      foreach($m in @($cm | Where-Object { $_.sd -eq $null })){
+        try {
+          $h = Invoke-Http $m.url
+          $get={ param($n) $mm=[regex]::Match($h,"name='competitions---$n' attributes=`"([^`"]*)`""); if($mm.Success){ [Web.HttpUtility]::HtmlDecode($mm.Groups[1].Value) | ConvertFrom-Json } }
+          $s=& $get 'rencontre-salle'; $a=& $get 'rencontre-arbitres'; $eq=$s.equipement
+          $infos[$m.id]=[ordered]@{
+            salle= if($eq){ (($eq.libelle) -replace '\s+',' ').Trim() } else { '' }
+            adresse= if($eq){ ((("$($eq.rue), $($eq.codePostal) $($eq.ville)") -replace '\s+',' ').Trim(' ',',')) } else { '' }
+            lat= if($eq){ $eq.latitude } else { '' }; lng= if($eq){ $eq.longitude } else { '' }
+            arbitres=@($a.arbitres | Where-Object { $_ })
+          }
+          Start-Sleep -Milliseconds 800
+        } catch { Write-Warning "  infos coupe $($m.id) : $_" }
+      }
+      $coupe = [ordered]@{ nom=$CC.nom; libelle="$($comp.libelle)"; url="https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/$slug/"; matchs=@($cm | Sort-Object { "$($_.date)$($_.jour)" }) }
+      Write-Host "  $($CC.nom) : $($cm.Count) match(s) de Lezay"
+    }
+  } catch { Write-Warning "  $($CC.nom) : $_" }
+  $script:FfhbComp = $savedComp
+}
+# Matchs de coupe connus avant leur publication par le comité (donnés par le coach).
+# Dès que la FFHandball publie un match de Lezay le même jour, c'est lui qui est gardé (score, feuille, arbitres).
+# Salle : laisser vide pour la salle habituelle de l'équipe. Tour : laisser vide s'il n'est pas connu.
+$COUPE_MANUELLE = @{
+  '4' = @(
+    @{ id='man-u13-20261212'; tour=''; date='2026-12-12T11:30:00+01:00'; domicile=$true; adv='CELLES SUR BELLE'
+       salle='GYMNASE DE LEZAY'; adresse='ROUTE DE MELLE, 79120 LEZAY'; lat='46.26256'; lng='-0.01275' }
+  )
+}
+foreach($mm in @($COUPE_MANUELLE[$Equipe] | Where-Object { $_ })){
+  $jour = $mm.date.Substring(0,10)
+  if($coupe -and @($coupe.matchs | Where-Object { "$($_.date)$($_.jour)".Contains($jour) }).Count){ Write-Host "  coupe ($jour) : publiée par la FFHandball, saisie manuelle ignorée"; continue }
+  # Adversaire : équipe de la poule si son nom correspond (logo et fiche), sinon équipe de coupe simple
+  $advT = $teams.Values | Where-Object { (Normalize $_.nom) -like "*$($mm.adv)*" } | Select-Object -First 1
+  if($advT){ $advId = $advT.id; $advNom = $advT.nom }
+  else { $advId = "c$($mm.id)"; $advNom = $mm.adv; if(-not $coupeEquipes.Contains($advId)){ $coupeEquipes[$advId] = [ordered]@{ id=$advId; nom=$advNom; logo='' } } }
+  $favNom = $teams[$favId].nom
+  if(-not $coupe){ $coupe = [ordered]@{ nom=$CC.nom; libelle=''; url=''; matchs=@() } }
+  $coupe.matchs = @(@($coupe.matchs) + [ordered]@{ id=$mm.id; coupe=$true; manuel=$true; tour=$mm.tour; jour=$jour; date=$mm.date
+    dom= if($mm.domicile){ $favId } else { $advId }; ext= if($mm.domicile){ $advId } else { $favId }
+    domNom= if($mm.domicile){ $favNom } else { $advNom }; extNom= if($mm.domicile){ $advNom } else { $favNom }
+    sd=$null; se=$null; sdMT=$null; seMT=$null; forfait=$false; pdf=''; code=$null; url='' } | Sort-Object { "$($_.date)$($_.jour)" })
+  if($mm.salle){ $infos[$mm.id] = [ordered]@{ salle=$mm.salle; adresse=$mm.adresse; lat=$mm.lat; lng=$mm.lng; arbitres=@() } }
+  Write-Host "  coupe ($jour) : match saisi par le coach ajouté ($(if($mm.tour){$mm.tour}else{'tour ?'}), $(if($mm.domicile){'vs'}else{'à'}) $advNom)"
+}
+
 # Évaluation des arbitres désignés sur les matchs de Lezay
 # En mode rapide, arbitres et vidéos sont repris du dernier passage (le passage de 16h les recalcule)
 $refData=$null; $videos=@()
@@ -620,10 +739,12 @@ $data=[ordered]@{
   equipeFavorite=($teams.Values | Where-Object { $_.nom -like '*LEZAY*' } | Select-Object -First 1).id
   equipes=@($teams.Values | Sort-Object { $_.place })
   matchs=@($allMatches)
+  coupe=$coupe
+  coupeEquipes=@($coupeEquipes.Values)
 }
 # Logos : téléchargés localement (l'appli publiée ne peut pas charger d'images externes)
 $site=Join-Path $Root 'site'; $logoDir=Join-Path $site 'logos'; New-Item -ItemType Directory -Force $logoDir | Out-Null
-foreach($T in $data.equipes){
+foreach($T in @($data.equipes) + @($data.coupeEquipes)){
   if($T.logo){
     $fn=Split-Path $T.logo -Leaf; $dst=Join-Path $logoDir $fn
     if(-not (Test-Path $dst)){ Invoke-Http $T.logo $dst; Start-Sleep -Milliseconds 500 }

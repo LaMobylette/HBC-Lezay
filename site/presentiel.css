@@ -7,7 +7,7 @@
 .esp-fh{display:flex;align-items:center;gap:12px}
 .esp-fh b{display:block;font-size:16px}
 .esp-fi{font-size:30px;line-height:1}
-.home-esp{margin-top:12px}
+.home-esp{margin-top:0}
 .mbl-add{display:flex;gap:8px;align-items:center;margin-top:6px}
 .mbl-add .pinput{flex:1;min-width:0;margin:0}
 .pmei{width:32px;height:32px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;flex:none}
