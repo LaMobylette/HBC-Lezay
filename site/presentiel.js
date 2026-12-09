@@ -238,6 +238,11 @@ const raisonOk = c => { const s = String(c || ''); return (s.match(/\p{L}/gu) ||
 const inAud = (j, o) => audTeams(o.equipe).some(q => j.eqs.includes(q));
 const concerned = o => (SEN() && o.ffhb && sheetOf(o) ? [] : roster().filter(j => inAud(j, o)));
 const meConcerned = o => { const j = moiJ(); return !!j && inAud(j, o); };
+// Ce que le joueur doit vraiment voir comme « à répondre » : chez les seniors, les matchs de SON équipe (pas ceux de l'autre),
+// tous les entraînements et événements du groupe
+const meVise = o => { const j = moiJ(); if (!j) return false;
+  if (SEN() && o.type === 'match') return audTeams(o.equipe).some(q => (j.vrai && j.vrai.length ? j.vrai : j.eqs).includes(q));
+  return inAud(j, o); };
 
 /* ---------- Occurrences : séances des séries, événements uniques, matchs FFHandball ---------- */
 function lezayMatches() {
@@ -250,14 +255,17 @@ function lezayMatches() {
 }
 function teamMatches(q) {
   const me = D.equipeFavorite;
-  return D.matchs.filter(m => m.dom === me || m.ext === me).map(m => {
+  // Championnat + coupe / challenge des Deux-Sèvres
+  const cup = (D.coupe && D.coupe.matchs) || [], cupMot = D.coupe ? String(D.coupe.nom).split(' ')[0] : '';
+  return [...D.matchs.filter(m => m.dom === me || m.ext === me), ...cup].map(m => {
     const home = m.dom === me, adv = team(home ? m.ext : m.dom);
     let date, heure = '';
     if (m.date) { const x = new Date(m.date); date = x.toLocaleDateString('sv-SE', { timeZone: TZ }); heure = x.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: TZ }); }
+    else if (m.coupe) { if (!m.jour) return null; date = m.jour; }
     else { const J = (D.journees || []).find(j => j.j === m.j); if (!J) return null; date = J.debut; }
     const V = venue(m), T = travel(m);
     const rdv = T ? (T.home ? `RDV ${hhmm(T.arr)} au gymnase` : T.dep ? `Départ ${hhmm(T.dep)} du gymnase de Lezay` : '') : '';
-    return { id: 'ffhb-' + m.id, type: 'match', equipe: q, ffhb: m, date, heure, titre: `J${m.j} · ${home ? 'vs' : 'à'} ${shortName(adv.nom)}`,
+    return { id: 'ffhb-' + m.id, type: 'match', equipe: q, ffhb: m, date, heure, titre: `${m.coupe ? (m.tour ? cupMot + ' · ' + m.tour : D.coupe.nom) : 'J' + m.j} · ${home ? 'vs' : 'à'} ${shortName(adv ? adv.nom : (home ? m.extNom : m.domNom))}`,
       lieu: V.salle ? cap(V.salle) : '', adresse: V.adresse ? cap(V.adresse) : '', rdv, note: '', annule: false, serie: false };
   }).filter(Boolean);
 }
@@ -287,7 +295,7 @@ function occById(id) {
    Sur la feuille = présent, joueur de l'équipe absent de la feuille = absent (commentaires des joueurs conservés). */
 const FDM = {};
 function sheetOf(o) {
-  if (!o || !o.ffhb || o.ffhb.sd == null) return null;
+  if (!o || !o.ffhb || o.ffhb.sd == null || o.ffhb.coupe) return null;   // coupe : pas de feuille dans l'historique du championnat
   if (o.id in FDM) return FDM[o.id];
   let ids = null;
   try { withData(o.equipe, () => {
@@ -476,7 +484,7 @@ function viewDetail(id) {
       ${row('Lieu', o.lieu || o.adresse ? `${esc(o.lieu || '')}${o.adresse ? `<br><span class="note">${esc(o.adresse)}</span>` : ''}` : '')}
       ${row('Note', o.note ? esc(o.note) : '')}
     </div>
-    <div class="actions">${maps ? `<a class="btn" href="${maps}" target="_blank" rel="noopener">Itinéraire</a>` : ''}${o.ffhb ? `<a class="btn ghost" href="${esc(o.ffhb.url)}" target="_blank" rel="noopener">Détail FFHandball</a>` : ''}</div>
+    <div class="actions">${maps ? `<a class="btn" href="${maps}" target="_blank" rel="noopener">Itinéraire</a>` : ''}${o.ffhb && o.ffhb.url ? `<a class="btn ghost" href="${esc(o.ffhb.url)}" target="_blank" rel="noopener">Détail FFHandball</a>` : ''}</div>
     ${!o.annule && !past && window.agendaBtn ? `<div class="actions">${agendaBtn('o' + o.id, [occEvent(o)], 'hbc-' + o.date)}</div>` : ''}
   </section>
   ${fdm ? `<section><div class="card"><p class="read" style="margin:0">📋 Présences remplies automatiquement d’après la <b>feuille de match</b> : sur la feuille = présent, sinon absent.</p>${o.ffhb.pdf ? `<a class="btn ghost" style="margin-top:8px" href="${esc(o.ffhb.pdf)}" target="_blank" rel="noopener">Voir la feuille de match</a>` : ''}</div></section>`
@@ -635,11 +643,11 @@ function viewEspace() {
       ${allAgendaCard()}`;
     return;
   }
-  setHead('Mon espace', playerName(j.nom), true);
+  setHead('Mon espace', playerName(j.nom), false);
   const t = today(), pid = moi();
   // Prochains rendez-vous (30 jours), avec réponse rapide
-  const next = occurrences(t, addDays(t, 30)).filter(o => !o.annule && (meConcerned(o) || repsOf(o)[pid])).slice(0, 4);
-  const sansRep = next.filter(o => !repsOf(o)[pid]).length;
+  const next = occurrences(t, addDays(t, 30)).filter(o => !o.annule && (meVise(o) || repsOf(o)[pid])).slice(0, 4);
+  const sansRep = enAttente();
   // Présences, comparées au reste du groupe (assiduité aux entraînements)
   const { E, M } = presPassees(), pe = presOf(E, j), pm = presOf(M, j);
   const pc = x => (x.t ? Math.round(100 * x.p / x.t) : null);
@@ -673,7 +681,7 @@ function viewEspace() {
   <section class="phero"><span class="pnum">${esc(j.num ?? (ent && ent.num) ?? '–')}</span><div style="min-width:0"><div class="lbl">${ent ? (ent.fd && ent.gb ? 'Joueur de champ et gardien' : ent.gk ? 'Gardien' : 'Joueur de champ') : 'Joueur'}</div>
     <div class="pname">${esc(playerName(j.nom))}</div><div class="pmeta">${esc(grp().nom.split(' · ')[0])}</div></div></section>
   <section><h2>📅 Mes prochains rendez-vous</h2>
-    ${sansRep ? `<p class="pattente" style="margin:0 0 10px">⏳ ${sansRep} réponse${sansRep > 1 ? 's' : ''} en attente : dis au coach si tu viens.</p>` : ''}
+    ${sansRep ? `<p class="pattente" style="margin:0 0 10px">⏳ ${sansRep} réponse${sansRep > 1 ? 's' : ''} en attente sur les 2 prochaines semaines : dis au coach si tu viens.</p>` : ''}
     ${next.length ? `<div class="plist">${next.map(o => card(o, false)).join('')}</div>` : '<div class="card"><p class="empty">Rien de prévu dans les 30 prochains jours.</p></div>'}
     <a class="btn ghost wide" style="margin-top:10px" href="#presentiel">Tout le présentiel ›</a>
     <div style="margin-top:12px">${allAgendaCard()}</div></section>
@@ -895,11 +903,16 @@ function trRefreshHome() {
   const box = document.getElementById('treve-home'); if (!box) return;
   box.innerHTML = treveHome();
 }
+// Réponses que le joueur doit encore donner (14 prochains jours) : même compte sur l'accueil et dans Mon espace
+function enAttente() {
+  const t = today(), pid = moi(); if (!pid) return 0;
+  return occurrences(t, addDays(t, 14)).filter(o => !o.annule && meVise(o) && !repsOf(o)[pid] && !(SEN() && o.ffhb && sheetOf(o))).length;
+}
 // Accueil : raccourci vers Mon espace pour un joueur identifié (réponses en attente signalées)
 function espaceHome() {
   if (!moiJ() || !isReady()) return '';
   // (Mon espace a son onglet : l'encart n'apparaît que s'il reste des réponses à donner)
-  const t = today(), att = occurrences(t, addDays(t, 14)).filter(o => !o.annule && meConcerned(o) && !repsOf(o)[moi()] && !(SEN() && o.ffhb && sheetOf(o))).length;
+  const att = enAttente();
   if (!att) return '';
   return `<a class="plancard home-esp" href="#presence-espace"><span class="pcico" aria-hidden="true">⏳</span><span class="pctx"><b>${att} réponse${att > 1 ? 's' : ''} en attente</b>
     <span class="pcsub">Dis au coach si tu viens · Mon espace</span></span><span class="pcgo" aria-hidden="true">›</span></a>`;

@@ -327,6 +327,8 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .tabs>a{flex:1 1 0;min-width:0;width:0}
 .tabbar .tl{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;text-align:center;font-size:clamp(8.5px,2.55vw,10.5px)}
 /* Choix de l'équipe (accueil) */
+/* Encarts de l'accueil remplis après coup : vides, ils ne doivent pas créer de trou */
+#esp-home:empty,#treve-home:empty{display:none}
 .eqsw{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface);border-radius:22px;padding:5px;box-shadow:var(--shadow)}
 .eqsw button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;cursor:pointer;border-radius:17px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;line-height:1.15;transition:background .2s,color .2s}
 .eqsw button b{font-family:var(--f-display);font-weight:800;font-size:15.5px}
@@ -643,7 +645,7 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .fx-bar i{display:block;height:100%;background:var(--court);border-radius:6px}
 .ft-rouge~.fx-bar i,.fx-r:has(.ft-rouge) .fx-bar i{background:var(--loss)} .fx-r:has(.ft-orange) .fx-bar i{background:#f0a020}
 .pscore b{font-family:var(--f-display);font-size:17px;color:var(--fg)}
-.hist{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;height:150px;align-items:end}
+.hist{display:grid;grid-template-columns:repeat(var(--n,12),minmax(0,1fr));gap:4px;height:150px;align-items:end}
 .hb{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
 .hb i{display:block;width:100%;background:var(--court);border-radius:6px 6px 3px 3px}
 .hb .hv{font-size:9.5px;font-weight:800;color:var(--muted);margin-bottom:3px;white-space:nowrap}
@@ -658,7 +660,7 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .prow .pk{font-family:var(--f-display);font-weight:800;color:var(--muted)}
 .prow .pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .prow .pp{font-family:var(--f-display);font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
-.heat{display:grid;grid-template-columns:repeat(12,1fr);gap:2px}
+.heat{display:grid;grid-template-columns:repeat(var(--n,12),1fr);gap:2px}
 .heat i{display:block;height:16px;border-radius:3px;background:var(--surface-2);position:relative;overflow:hidden;font-style:normal}
 .heat i::after{content:"";position:absolute;inset:0;background:var(--court);opacity:var(--a,0)}
 .prow.hd .heat i{background:none;height:auto;font-size:9px;text-align:center}
@@ -719,7 +721,17 @@ const cap=w=>w.toLowerCase().replace(/(^|[\s\-\/'(])([a-zà-ÿ])/g,(m,a,b)=>a+b.
 const teamName=n=>cap(n).replace(/\bHb\b/g,'HB').replace(/\bHbc\b/g,'HBC').replace(/\bSam\b/g,'SAM').replace(/\bAgja\b/g,'AGJA').replace(/\bRt\b/g,'RT').replace(/\bU(\d+)m\b/g,'U$1M').replace(/\(Erm\)/,'').replace(/\bSt\b/g,'St').replace(/\b([A-Z])\.([a-z])\./g,(m,a,b)=>a+'.'+b.toUpperCase()+'.').trim();
 const shortName=n=>{const s=teamName(n).split(' - ')[0].replace(/\b(Union Sportive|Handball|Territoire)\b/g,'').replace(/\s+/g,' ').trim();return s||teamName(n)};
 const playerName=n=>{const p=String(n).split(' ');return p.length<2?n:p[0]+' '+p.slice(1).map(cap).join(' ')};
-const team=id=>D.equipes.find(t=>t.id===id);
+const team=id=>D.equipes.find(t=>t.id===id)||(D.coupeEquipes||[]).find(t=>t.id===id);
+/* Coupe / challenge des Deux-Sèvres : matchs à part du championnat (ni classement, ni prédictions) */
+const cupMs=()=>(D.coupe&&D.coupe.matchs)||[];
+const cupNom=()=>(D.coupe&&D.coupe.nom)||'Coupe';
+const cupKey=m=>m.date||m.jour||'';
+// Match passé depuis plus de 3 h sans score (saisi à la main, pas encore publié) : plus « à venir »
+const cupPasse=m=>m.sd==null&&!!m.date&&Date.now()-new Date(m.date)>3*36e5;
+const cupNext=()=>cupMs().filter(m=>m.sd==null&&!cupPasse(m)).sort((a,b)=>cupKey(a).localeCompare(cupKey(b)))[0]||null;
+const cupTour=m=>m.tour||cupNom();
+const mLabel=m=>m.coupe?`🏆 ${esc(cupTour(m))}`:`J${m.j}`;
+const cupWeek=m=>m.jour?'week-end du '+new Date(m.jour+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'}):'date à venir';
 /* Vidéos des matchs de Lezay (playlist YouTube, titre "J8 ...") */
 const videoOf=m=>m&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite)?(D.videos||[]).find(v=>v.j===m.j):null;
 const ytUrl=v=>'https://www.youtube.com/watch?v='+encodeURIComponent(v.id);
@@ -728,7 +740,7 @@ const videoCard=m=>{const v=videoOf(m);return v?`<a class="vid" href="${ytUrl(v)
 function weekend(j){const J=(D.journees||[]).find(x=>x.j===j);if(!J)return 'date à venir';const a=new Date(J.debut+'T12:00:00'),b=new Date(J.fin+'T12:00:00');
   return a.getMonth()===b.getMonth()?`week-end du ${a.getDate()}-${b.getDate()} ${b.toLocaleDateString('fr-FR',{month:'short'})}`:`week-end du ${a.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})} au ${b.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}`}
 const fmtDate=(iso,j)=>{if(!iso)return weekend(j)+' · horaire à venir';const d=new Date(iso);return d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})+' · '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')};
-const shortDate=m=>{if(!m.date)return weekend(m.j)+' · horaire à venir';const d=new Date(m.date);return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+' · '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')};
+const shortDate=m=>{if(!m.date)return (m.coupe?cupWeek(m):weekend(m.j))+' · horaire à venir';const d=new Date(m.date);return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+' · '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')};
 const sign=x=>(x>0?'+':'')+x;
 const r1=x=>Math.round(x*10)/10;
 const ord=n=>+n===1?'1er':n+'e';   // 1er, 2e, 3e…
@@ -849,7 +861,7 @@ function travelRow(m){
 function practical(m){
   const V=venue(m), A=V.arbitres||[];
   const has=V.lat&&V.lng, ll=has?`${V.lat},${V.lng}`:'';
-  const O=D.salles&&D.salles[D.equipeFavorite], org=O&&O.lat?`&origin=${O.lat},${O.lng}`:'';
+  const O=D.salles&&D.salles[D.equipeFavorite], org=O&&O.lat&&m.dom!==D.equipeFavorite?`&origin=${O.lat},${O.lng}`:'';   // à domicile : pas de départ imposé (chacun part de chez lui)
   const gm=has?`https://www.google.com/maps/dir/?api=1${org}&destination=${ll}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(V.adresse)}`;
   const wz=has?`https://waze.com/ul?ll=${ll}&navigate=yes`:`https://waze.com/ul?q=${encodeURIComponent(V.adresse)}`;
   const isLezay=m.dom===D.equipeFavorite||m.ext===D.equipeFavorite;
@@ -900,10 +912,10 @@ function matchEvent(m){
   if(!m||!m.date||m.sd!=null) return null;
   const me=D.equipeFavorite, home=m.dom===me, adv=team(home?m.ext:m.dom), V=venue(m), T=travel(m), ko=new Date(m.date);
   const debut=T&&T.dep?T.dep:T&&T.arr?T.arr:ko;
-  const desc=[`Championnat · J${m.j} · ${home?'à domicile':'à l\'extérieur'}`,`Coup d'envoi ${hhmm(ko)}`,
+  const desc=[`${m.coupe?(m.tour?cupNom()+' · '+m.tour:cupNom()):'Championnat · J'+m.j} · ${home?'à domicile':'à l\'extérieur'}`,`Coup d'envoi ${hhmm(ko)}`,
     T?(T.home?`Rendez-vous ${hhmm(T.arr)} au gymnase`:T.dep?`Départ ${hhmm(T.dep)} du gymnase de Lezay (${T.km} km)`:`Arrivée ${hhmm(T.arr)} sur place`):'',
     V.confirmed?'':'Salle habituelle, à confirmer',m.url?'Détail : '+m.url:''].filter(Boolean).join('\n');
-  return {uid:`hbc-${EQ}-m${m.id}@hbc-lezay`,titre:`🤾 ${shortName(team(me).nom)} ${home?'vs':'à'} ${shortName(adv.nom)} (J${m.j})`,debut,fin:new Date(ko.getTime()+90*60000),
+  return {uid:`hbc-${EQ}-m${m.id}@hbc-lezay`,titre:`${m.coupe?'🏆':'🤾'} ${shortName(team(me).nom)} ${home?'vs':'à'} ${shortName(adv.nom)} (${m.coupe?(m.tour?cupNom().split(' ')[0]+' · '+m.tour:cupNom()):'J'+m.j})`,debut,fin:new Date(ko.getTime()+90*60000),
     lieu:[V.salle&&cap(V.salle),V.adresse&&cap(V.adresse)].filter(Boolean).join(', '),desc};
 }
 function matchCard(m,tid,label){
@@ -911,19 +923,19 @@ function matchCard(m,tid,label){
   const h=team(m.dom),a=team(m.ext),played=m.sd!=null,R=result(m,tid);
   const lieu=m.dom===tid?'À domicile':'À l\'extérieur';
   return `<div class="card match">
-    <div class="meta"><span><b>${label}</b> · J${m.j}</span><span>${played&&R?`<span class="res ${R}">${R==='V'?'VICTOIRE':R==='D'?'DÉFAITE':'NUL'}</span>`:lieu}</span></div>
+    <div class="meta"><span><b>${label}</b> · ${mLabel(m)}</span><span>${played&&R?`<span class="res ${R}">${R==='V'?'VICTOIRE':R==='D'?'DÉFAITE':'NUL'}</span>`:lieu}</span></div>
     <div class="board">
       <div class="side ${m.dom===tid?'me':''}">${logo(h)}<span class="nm">${esc(teamName(m.domNom))}</span></div>
       ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`${tiers()?'1er tiers-temps':'mi-temps'} ${m.sdMT??'-'}–${m.seMT??'-'}`}</div>${m.viaFdm?'<div class="mt" title="Score lu sur la feuille de match, pas encore affiché sur le site FFHandball">📄 d\'après la feuille de match</div>':''}</div>`:`<div class="score vs">VS</div>`}
       <div class="side ${m.ext===tid?'me':''}">${logo(a)}<span class="nm">${esc(teamName(m.extNom))}</span></div>
     </div>
-    <div class="where">${fmtDate(m.date,m.j)}</div>
+    <div class="where">${m.coupe&&!m.date?cupWeek(m)+' · horaire à venir':fmtDate(m.date,m.j)}</div>
     ${!played?practical(m):''}
     ${played?videoCard(m):''}
-    ${!played&&m.date&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite)?`<div class="actions">${agendaBtn('m'+m.id,[matchEvent(m)],'hbc-j'+m.j)}</div>`:''}
+    ${!played&&m.date&&(m.dom===D.equipeFavorite||m.ext===D.equipeFavorite)?`<div class="actions">${agendaBtn('m'+m.id,[matchEvent(m)],m.coupe?'hbc-coupe-'+m.id:'hbc-j'+m.j)}</div>`:''}
     <div class="actions">
       ${played&&m.pdf?`<a class="btn" href="${esc(m.pdf)}" target="_blank" rel="noopener">Feuille de match (PDF)</a>`:''}
-      <a class="btn ghost" href="${esc(m.url)}" target="_blank" rel="noopener">Détail FFHandball</a>
+      ${m.url?`<a class="btn ghost" href="${esc(m.url)}" target="_blank" rel="noopener">Détail FFHandball</a>`:''}
     </div></div>`;
 }
 function forme(f){
@@ -934,7 +946,7 @@ function forme(f){
 /* Planning : matchs à venir après la prochaine journée, avec probabilités */
 function planning(me){
   const rest=D.matchs.filter(m=>m.sd==null&&(m.dom===me.id||m.ext===me.id)).sort((a,b)=>a.j-b.j);
-  if(!rest.length) return '<div class="card"><p class="empty">Plus aucun match à jouer cette saison.</p></div>';
+  if(!rest.length) return '<div class="card"><p class="empty">Aucun match de championnat programmé pour l’instant.</p></div>';
   const P=buildPred(), cp=myPredOK();
   // Tous les matchs à venir dont l'horaire est fixé, en un seul fichier d'agenda
   const E=rest.map(matchEvent).filter(Boolean), sans=rest.length-E.length;
@@ -953,6 +965,19 @@ function planning(me){
   return `${ag}<div class="card planning">${rest.map(row).join('')}
     <p class="note" style="margin:10px 0 0">${cp?'Pourcentage : chances de victoire de Lezay (V victoire, N nul, D défaite). ':''}Touchez un match pour le préparer.</p></div>`;
 }
+/* Planning : parcours en coupe / challenge (matchs à venir en grand, résultats en liste) */
+function cupPlanning(me){
+  const L=cupMs(); if(!D.coupe) return '';
+  const up=L.filter(m=>m.sd==null&&!cupPasse(m)), done=L.filter(m=>m.sd!=null||cupPasse(m));
+  const nom=esc(cupNom());
+  if(!L.length) return `<section><h2>${nom}</h2><div class="card"><p class="empty" style="margin:0">Pas encore de match de Lezay programmé.</p></div></section>`;
+  return `<section><h2>${nom}</h2>
+    ${up.map((m,i)=>`<div style="margin-bottom:12px">${matchCard(m,me.id,i?'À venir':'Prochain match')}</div>`).join('')}
+    ${done.length?`<div class="card list">${done.map(m=>{const r=result(m,me.id),lk=m.pdf||m.url;return `<a ${lk?`href="${esc(lk)}" target="_blank" rel="noopener"`:''}>
+      <span class="l ${m.dom===me.id?'me':''}">${esc(shortName(m.domNom))}</span><span class="s">${m.sd!=null?`<span class="res ${r}" style="font-size:10px;padding:1px 6px;margin-right:4px">${r}</span>${m.sd} - ${m.se}`:'<span class="note">score non communiqué</span>'}</span><span class="${m.ext===me.id?'me':''}">${esc(shortName(m.extNom))}</span></a>
+      <p class="note" style="margin:-4px 0 6px">${esc(cupTour(m))} · ${m.date?new Date(m.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</p>`}).join('')}</div>`:''}
+    <p class="note" style="margin-top:6px">${D.coupe.url?`<a href="${esc(D.coupe.url)}" target="_blank" rel="noopener">Tableau complet sur FFHandball</a> · `:''}Les matchs de coupe ne comptent pas dans le classement.</p></section>`;
+}
 function viewPlanning(){
   const me=team(D.equipeFavorite);
   const done=D.matchs.filter(m=>m.sd!=null&&(m.dom===me.id||m.ext===me.id)).sort((a,b)=>b.j-a.j);
@@ -960,6 +985,7 @@ function viewPlanning(){
   $('#ttl').textContent='Planning'; $('#subttl').textContent=`${left} match${left>1?'s':''} à jouer · ${done.length} joué${done.length>1?'s':''}`; $('#back').hidden=false;
   $('#app').innerHTML=`
   <section><h2>À venir</h2>${planning(me)}</section>
+  ${cupPlanning(me)}
   <section><h2>Nos résultats</h2><div class="card list">${done.map(m=>{const r=result(m,me.id);return `<a href="${esc(m.pdf||m.url)}" target="_blank" rel="noopener">
     <span class="l ${m.dom===me.id?'me':''}">${esc(shortName(m.domNom))}</span><span class="s"><span class="res ${r}" style="font-size:10px;padding:1px 6px;margin-right:4px">${r}</span>${m.sd} - ${m.se}</span><span class="${m.ext===me.id?'me':''}">${esc(shortName(m.extNom))}</span></a>`}).join('')}</div>
     <p class="note" style="margin-top:6px">Touchez un résultat pour ouvrir sa feuille de match.</p></section>`;
@@ -1009,8 +1035,19 @@ function viewResults(){
 }
 function viewPrep(){
   const me=team(D.equipeFavorite), n=me.prochain;
-  if(!n){ $('#ttl').textContent='Préparation'; $('#subttl').textContent=''; $('#back').hidden=true; $('#app').innerHTML='<div class="card"><p class="empty">Plus aucun match à préparer cette saison.</p></div>'; return; }
+  if(!n){ $('#ttl').textContent='Préparation'; $('#subttl').textContent=''; $('#back').hidden=false; $('#app').innerHTML='<div class="card"><p class="empty">Plus aucun match à préparer cette saison.</p></div>'; return; }
   viewDuel(n.dom===me.id?n.ext:n.dom,true);
+}
+/* Encart cliquable vers Mon équipe (effectif, buteurs, gardiens, brûlage) */
+function squadCard(){
+  let S; try{ S=squad(); }catch(e){ return ''; }
+  if(!S.list.length) return '';
+  const top=S.list.filter(p=>p.buts>0).sort((a,b)=>b.buts-a.buts)[0];
+  return `<a class="plancard" href="#mon-equipe" aria-label="Voir l'effectif et les statistiques des joueurs">
+    <span class="pcico" aria-hidden="true">👥</span>
+    <span class="pctx"><b>Mon équipe</b>
+      <span class="pcsub nb-skip">${S.list.length} joueurs utilisés${top?` · meilleur buteur : ${esc(playerName(top.nom))} (${top.buts})`:''}${EQ==='1'?' · suivi du brûlage':''}</span></span>
+    <span class="pcgo" aria-hidden="true">›</span></a>`;
 }
 /* Encart cliquable vers la page Planning */
 function planCard(me){
@@ -1029,14 +1066,21 @@ function viewHome(){
   const me=team(D.equipeFavorite);
   const lastJ=Math.max(...D.matchs.filter(m=>m.sd!=null).map(m=>m.j));
   const others=D.matchs.filter(m=>m.j===lastJ).sort((a,b)=>new Date(a.date)-new Date(b.date));
+  // Coupe : prochain match (ou résultat des 5 derniers jours), en tête s'il passe avant le championnat
+  const cn=cupNext(), cl=cupMs().filter(m=>m.sd!=null&&m.date&&Date.now()-new Date(m.date)<5*864e5).pop();
+  const cm=cn||cl, cupFirst=!!cm&&(!me.prochain||!me.prochain.date||cupKey(cm)<me.prochain.date);
+  const cupSec=cm?`<section><h2>${esc(cupNom())}</h2>${matchCard(cm,me.id,cn?'Prochain match':'Dernier match')}<a class="btn ghost wide" style="margin-top:10px" href="#planning">Tout le parcours en ${esc(cupNom().split(' ')[0].toLowerCase())}</a></section>`:'';
   $('#ttl').textContent=eqTitre(); $('#subttl').textContent=compCourte(); $('#back').hidden=true;
   $('#app').innerHTML=`
   ${eqSwitch()}
   <div id="esp-home">${window.PRES&&PRES.espaceHome?PRES.espaceHome():''}</div>
-  <section><h2>Prochaine journée</h2>${matchCard(me.prochain,me.id,'Prochain match')}
+  ${cupFirst?cupSec:''}
+  <section><h2>${cupFirst?'Championnat':'Prochaine journée'}</h2>${matchCard(me.prochain,me.id,'Prochain match')}
     ${me.prochain?`${myPredOK()?`<div class="card" style="margin-top:12px"><div class="k" style="font-size:12.5px;color:var(--muted);font-weight:800;margin-bottom:10px">Pronostic</div>${probBar(me.prochain,me.id)}</div>`:''}
     <a class="btn wide court" href="#preparation">Préparer le match</a>`:''}</section>
+  ${cupFirst?'':cupSec}
   <section>${planCard(me)}</section>
+  <section>${squadCard()}</section>
   ${seniorCtx()?`<section><a class="plancard" href="https://canva.link/yu463w0f3an6vgt" target="_blank" rel="noopener" aria-label="Notre projet de jeu (présentation Canva, s'ouvre dans un nouvel onglet)">
     <span class="pcico" aria-hidden="true">🎯</span><span class="pctx"><b>Notre projet de jeu</b><span class="pcsub">Nos principes et notre identité de jeu · présentation Canva</span></span><span class="pcgo" aria-hidden="true">↗</span></a></section>`:''}
   ${seniorCtx()?`<div id="treve-home">${window.PRES&&PRES.treveHome?PRES.treveHome():''}</div>`:''}
@@ -1453,7 +1497,7 @@ function moreScouting(t){
     ${kpi('Pire série subie',P.serieMaxAdv,`buts encaissés d'affilée · ${P.serieMoyAdv} en moyenne`,rankOf(t,e=>X(e).serieMoyAdv,false,v=>r1(v).toLocaleString('fr-FR')+' en moy.'),'neg')}
     ${kpi('Passage à vide',`${P.disetteMoy}<small> min</small>`,`plus longue période sans marquer, en moyenne · record ${P.disetteMax} min`,rankOf(t,e=>X(e).disetteMoy,false))}
   </div>`),
-  note:`<p class="note">Rang (ex. 2e/12) : 1er = meilleur de la poule sur l'indicateur (vert = top 3, rouge = 3 derniers) ; touchez-le pour voir le classement complet. Les tirs et arrêts dépendent de la saisie de la table de marque.</p>`
+  note:`<p class="note">Rang (ex. 2e/${D.equipes.length}) : 1er = meilleur de la poule sur l'indicateur (vert = top 3, rouge = 3 derniers) ; touchez-le pour voir le classement complet. Les tirs et arrêts dépendent de la saisie de la table de marque.</p>`
   };
 }
 
@@ -1668,7 +1712,7 @@ function buildPred(){
   // Incertitude d'un match : écart-type des résidus du modèle pondéré
   let ss=0,sw=0; played.forEach(m=>{const w=Math.pow(DECAY,lastJ-m.j);const eh=F.mu+B.H+F.att[m.dom]+F.dfn[m.ext],ea=F.mu-B.H+F.att[m.ext]+F.dfn[m.dom];ss+=w*((m.sd-m.se)-(eh-ea))**2;sw+=w});
   const sigma=CP.sigma;
-  const match=m=>{const [eh,ea]=expG(m),d=eh-ea;const pd=ncdf((0.5-d)/sigma)-ncdf((-0.5-d)/sigma),ph=1-ncdf((0.5-d)/sigma);return {h:ph,n:pd,a:1-ph-pd,sh:Math.round(eh),sa:Math.round(ea),diff:d}};
+  const match=m=>{const [eh,ea]=expG(m);return {...probsFrom(eh,ea,sigma),diff:eh-ea}};
   // Simulation de la fin de saison
   const N=10000, r=rng(20262027), cnt={}, ptsSum={}, base={};
   ids.forEach(i=>{cnt[i]=new Array(ids.length).fill(0); ptsSum[i]=0; const t=team(i); base[i]={p:t.pts,d:t.diff}});
@@ -1732,7 +1776,11 @@ function ppmOf(ms){
   const mp=ids.reduce((s,i)=>s+ppm[i],0)/ids.length; let sxy=0,sxx=0; ids.forEach(i=>{sxy+=(ppm[i]-mp)*g[i];sxx+=(ppm[i]-mp)**2});
   return {ppm,slope:sxx?sxy/sxx:0};
 }
-function probsFrom(eh,ea,sigma){const d=eh-ea,pd=ncdf((0.5-d)/sigma)-ncdf((-0.5-d)/sigma),ph=1-ncdf((0.5-d)/sigma);return {h:ph,n:pd,a:1-ph-pd,sh:Math.round(eh),sa:Math.round(ea)}}
+// Score affiché cohérent avec l'issue annoncée (l'arrondi pouvait donner « favori : Rochefort · 34-34 »)
+function probsFrom(eh,ea,sigma){const d=eh-ea,pd=ncdf((0.5-d)/sigma)-ncdf((-0.5-d)/sigma),ph=1-ncdf((0.5-d)/sigma),pa=1-ph-pd;
+  let sh=Math.round(eh),sa=Math.round(ea);const f=ph>=pa&&ph>=pd?'h':pa>=pd?'a':'n';
+  if(f==='h'&&sh<=sa) sh=sa+1; else if(f==='a'&&sa<=sh) sa=sh+1; else if(f==='n') sh=sa=Math.round((eh+ea)/2);
+  return {h:ph,n:pd,a:pa,sh,sa}}
 function predictBefore(P,before,m){
   const T=fitTeams(before,P.decay,P.lam), C=ppmOf(before), H=T.H*P.hs;
   const cl=P.wcl*C.slope*(C.ppm[m.dom]-C.ppm[m.ext])/2;
@@ -2281,7 +2329,7 @@ function probBar(m,meId){
 }
 function rankHist(id){
   const t=buildPred().teams[id], mx=Math.max(...t.dist);
-  return `<div class="hist" role="img" aria-label="Probabilité de chaque place finale">${t.dist.map((p,k)=>`<div class="hb"><span class="hv">${p>=.03?pc(p):''}</span><i style="height:${Math.max(2,p/mx*100)}%;${k+1===t.mode?'background:var(--accent)':''}"></i><span class="hk">${k+1}</span></div>`).join('')}</div>`;
+  return `<div class="hist" style="--n:${t.dist.length}" role="img" aria-label="Probabilité de chaque place finale">${t.dist.map((p,k)=>`<div class="hb"><span class="hv">${p>=.03?pc(p):''}</span><i style="height:${Math.max(2,p/mx*100)}%;${k+1===t.mode?'background:var(--accent)':''}"></i><span class="hk">${k+1}</span></div>`).join('')}</div>`;
 }
 function predSummary(id){
   const t=buildPred().teams[id], top3=t.dist.slice(0,3).reduce((a,b)=>a+b,0), bot=t.dist.slice(-2).reduce((a,b)=>a+b,0);
@@ -2294,7 +2342,7 @@ function predSummary(id){
 }
 function viewPred(){
   const P=buildPred(), me=team(D.equipeFavorite);
-  $('#ttl').textContent='Prédictions'; $('#subttl').textContent='Fin de saison simulée '+P.N.toLocaleString('fr-FR')+' fois'; $('#back').hidden=false;
+  $('#ttl').textContent='Prédictions'; $('#subttl').textContent=P.left.length?'Fin de saison simulée '+P.N.toLocaleString('fr-FR')+' fois':'Phase terminée'; $('#back').hidden=false;
   const nextJ=Math.min(...P.left.map(m=>m.j));
   const nextMs=P.left.filter(m=>m.j===nextJ).sort((a,b)=>new Date(a.date)-new Date(b.date));
   const mine=P.left.filter(m=>m.dom===me.id||m.ext===me.id).sort((a,b)=>a.j-b.j);
@@ -2305,12 +2353,12 @@ function viewPred(){
   ${co?`<section><h2>Lezay en fin de saison</h2><div class="card">${rankHist(me.id)}
     <p class="note" style="margin:8px 0 0">Probabilité de terminer à chaque place (en jaune : la plus probable).</p></div>
     ${predSummary(me.id)}</section>`:`<section><h2>Lezay et classement final</h2><div class="card"><p class="empty" style="margin:0">🔒 Les pronostics de Lezay et le classement final projeté sont réservés au coach (Présentiel › Espace coach).</p></div></section>`}
-  ${co?`<section><h2>Classement final projeté</h2><div class="card proj">
-    <div class="prow hd"><span>#</span><span>Équipe</span><span class="pp">Pts</span><span class="heat">${Array.from({length:12},(_,k)=>`<i>${k+1}</i>`).join('')}</span></div>
+  ${co?`<section><h2>Classement final projeté</h2><div class="card proj" style="--n:${D.equipes.length}">
+    <div class="prow hd"><span>#</span><span>Équipe</span><span class="pp">Pts</span><span class="heat">${D.equipes.map((_,k)=>`<i>${k+1}</i>`).join('')}</span></div>
     ${rows.map((x,k)=>`<a class="prow ${x.t.id===me.id?'me':''}" href="#equipe-${x.t.id}"><span class="pk">${k+1}</span><span class="pn">${esc(teamName(x.t.nom))}</span><span class="pp">${Math.round(x.p.pts)}</span><span class="heat">${x.p.dist.map(p=>`<i style="--a:${Math.min(1,p*2.2).toFixed(2)}" title="${pc(p)}"></i>`).join('')}</span></a>`).join('')}
   </div><p class="note" style="margin-top:8px">Pts = points projetés en fin de saison. Plus la case est foncée, plus la place est probable.</p></section>`:''}
-  <section><h2>Pronostics · J${nextJ}</h2><div class="list-p">${nextMs.filter(m=>co||!isMine(m)).map(m=>`<div class="card">${probBar(m,(m.dom===me.id||m.ext===me.id)?me.id:null)}</div>`).join('')}</div></section>
-  ${co?`<section><h2>Le calendrier de Lezay</h2><div class="card">
+  ${P.left.length?`<section><h2>Pronostics · J${nextJ}</h2><div class="list-p">${nextMs.filter(m=>co||!isMine(m)).map(m=>`<div class="card">${probBar(m,(m.dom===me.id||m.ext===me.id)?me.id:null)}</div>`).join('')}</div></section>`:`<section><div class="card"><p class="empty" style="margin:0">Tous les matchs de cette phase sont joués : le classement est définitif. Les pronostics reprendront avec la prochaine phase.</p></div></section>`}
+  ${co&&mine.length?`<section><h2>Le calendrier de Lezay</h2><div class="card">
     ${mine.map((m,i)=>{const p=P.match(m),w=m.dom===me.id?p.h:p.a,adv=m.dom===me.id?m.extNom:m.domNom;
       return `<a class="cal ${i===mine.length-1?'last':''}" href="#adversaire-${m.dom===me.id?m.ext:m.dom}"><span class="cj">J${m.j}</span><span class="cn">${m.dom===me.id?'vs':'à'} ${esc(shortName(adv))}</span><span class="chip" style="--w:${w.toFixed(2)}">${pc(w)}</span></a>`}).join('')}
     <p class="note" style="margin:10px 0 0">Chances de victoire de Lezay. Sur ces ${mine.length} matchs, le modèle attend environ <b>${Math.round(expPts)} points</b>.</p></div></section>`:''}
@@ -2411,7 +2459,7 @@ function squad(){
 }
 function viewSquad(){
   const S=squad();
-  $('#ttl').textContent='Mon équipe'; $('#subttl').textContent=`${eqTitre()} · ${S.hs.length} matchs joués`; $('#back').hidden=true;
+  $('#ttl').textContent='Mon équipe'; $('#subttl').textContent=`${eqTitre()} · ${S.hs.length} matchs joués`; $('#back').hidden=false;
   const field=S.list.filter(p=>p.fd).sort((a,b)=>b.buts-a.buts||b.mj-a.mj), gks=S.list.filter(p=>p.gb).sort((a,b)=>b.arrets-a.arrets);
   const tot=field.reduce((s,p)=>s+p.buts,0);
   const row=(p,g)=>{const eff=p.buts+p.tirs?Math.round(100*p.buts/(p.buts+p.tirs)):0;
@@ -2559,7 +2607,7 @@ function viewDuel(advId,asTab){
   const ms=h2h(me.id,adv.id), next=ms.find(m=>m.sd==null), played=ms.filter(m=>m.sd!=null);
   const isNext=me.prochain&&me.prochain.id===(next&&next.id);
   const home=next?next.dom===me.id:null;
-  if(asTab){ $('#ttl').textContent='Préparation'; $('#subttl').textContent=`J${next.j} · ${home?'vs':'à'} ${shortName(adv.nom)}`; $('#back').hidden=true; }
+  if(asTab){ $('#ttl').textContent='Préparation'; $('#subttl').textContent=`J${next.j} · ${home?'vs':'à'} ${shortName(adv.nom)}`; $('#back').hidden=false; }
   else { $('#ttl').textContent=isNext?'Prochain adversaire':'Face-à-face'; $('#subttl').textContent=teamName(adv.nom); $('#back').hidden=false; }
   $('#app').innerHTML=`
   <section class="duel">
@@ -2621,7 +2669,7 @@ const eqSwitch=()=>`<section class="eqsw" role="group" aria-label="Choix de l'é
 function setTab(){
   const vt=document.querySelector('.tabbar [data-tab="videos"]'); if(vt) vt.hidden=!hasVideos();
   const pt=document.querySelector('.tabbar [data-tab="predictions"]'); if(pt) pt.hidden=!canPred();
-  const h=location.hash, cur=h==='#predictions'?'predictions':h==='#videos'?'videos':(h==='#mon-equipe'||/^#joueur-/.test(h))?'mon-equipe':h==='#resultats'?'resultats':h==='#presence-espace'?'espace':/^#(presentiel|presence-)/.test(h)?'presentiel':'accueil';   // Préparation : depuis l'accueil (bouton « Préparer le match »)
+  const h=location.hash, cur=h==='#predictions'?'predictions':h==='#videos'?'videos':(h==='#mon-equipe'||/^#joueur-/.test(h))?'accueil':h==='#resultats'?'resultats':h==='#presence-espace'?'espace':/^#(presentiel|presence-)/.test(h)?'presentiel':'accueil';   // Préparation : depuis l'accueil (bouton « Préparer le match »)
   document.querySelectorAll('.tabbar a').forEach(a=>{const on=a.dataset.tab===cur;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
 }
 function route(){
