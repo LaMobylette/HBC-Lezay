@@ -3,8 +3,8 @@
 //   la copie gardée en mémoire ne sert que sans connexion.
 // - Logos, icônes, vignettes vidéo et polices : mémoire d'abord (ils ne changent pas).
 // Firebase (présences) n'est jamais intercepté : il gère lui-même sa connexion.
-const VERSION = 'hbc-v2';
-const CORE = ['./', 'index.html', 'presentiel.js', 'presentiel.css', 'exercices.js', 'firebase-config.js', 'manifest.webmanifest',
+const VERSION = 'hbc-v1';
+const CORE = ['./', 'index.html', 'presentiel.js', 'presentiel.css', 'firebase-config.js', 'manifest.webmanifest',
   'data.json', 'data-2.json', 'data-3.json', 'data-4.json', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
