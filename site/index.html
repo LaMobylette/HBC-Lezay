@@ -139,6 +139,16 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 .tbl.cmp .pnm .nb{margin-left:0}
 .tbl.cmp .pnum{display:grid;place-items:center;width:22px;height:20px;border-radius:6px;background:var(--surface-2);color:var(--court);font-size:11px;font-weight:800;flex:none}
 .tbl.cmp .prk{padding:3px 6px}
+/* Numéro d'ordre devant le nom : combien de joueurs l'équipe a utilisés */
+.pidx-w{display:flex;align-items:center;gap:8px}
+.pidx{display:grid;place-items:center;min-width:24px;height:22px;padding:0 4px;border-radius:7px;background:var(--surface-2);color:var(--muted);font-family:var(--f-display);font-size:11.5px;font-weight:800;flex:none;font-variant-numeric:tabular-nums}
+/* Adversaire cliquable dans les cartes de match */
+.side-link{text-decoration:none;color:inherit;border-radius:14px;padding:4px;margin:-4px;transition:background .15s}
+.side-link .logo{transition:transform .15s,box-shadow .15s}
+.side-link:hover .logo{transform:scale(1.06);box-shadow:0 0 0 3px var(--accent),0 2px 8px rgba(20,33,61,.12)}
+.side-link:active .logo{transform:scale(.95)}
+.side-link .nm::after{content:" ›";opacity:.6}
+@media (prefers-reduced-motion: reduce){.side-link .logo{transition:none}}
 .srt{all:unset;cursor:pointer;font:inherit;color:inherit;white-space:nowrap}.srt.on{color:var(--court);font-weight:800}
 .srt:focus-visible{outline:2px solid var(--court)}
 .tm-all{margin-top:12px}
@@ -937,12 +947,17 @@ function matchCard(m,tid,label){
   if(!m) return `<div class="card match"><div class="meta"><span>${label}</span></div><p class="empty">Aucun match.</p></div>`;
   const h=team(m.dom),a=team(m.ext),played=m.sd!=null,R=result(m,tid);
   const lieu=m.dom===tid?'À domicile':'À l\'extérieur';
+  // Côté adversaire : logo et nom ouvrent sa fiche (équipes du championnat seulement, les équipes de coupe n'en ont pas)
+  const side=(id,t,nom)=>{const inner=`${logo(t)}<span class="nm">${esc(teamName(nom))}</span>`;
+    return id===tid?`<div class="side me">${inner}</div>`
+      :D.equipes.some(e=>e.id===id)?`<a class="side side-link" href="#equipe-${id}" aria-label="Voir la fiche de ${esc(teamName(nom))}">${inner}</a>`
+      :`<div class="side">${inner}</div>`};
   return `<div class="card match">
     <div class="meta"><span><b>${label}</b> · ${mLabel(m)}</span><span>${played&&R?`<span class="res ${R}">${R==='V'?'VICTOIRE':R==='D'?'DÉFAITE':'NUL'}</span>`:lieu}</span></div>
     <div class="board">
-      <div class="side ${m.dom===tid?'me':''}">${logo(h)}<span class="nm">${esc(teamName(m.domNom))}</span></div>
+      ${side(m.dom,h,m.domNom)}
       ${played?`<div><div class="score"><span>${m.sd}</span><span class="dash">–</span><span>${m.se}</span></div><div class="mt num">${m.forfait?'victoire par forfait':`${tiers()?'1er tiers-temps':'mi-temps'} ${m.sdMT??'-'}–${m.seMT??'-'}`}</div>${m.viaFdm?'<div class="mt" title="Score lu sur la feuille de match, pas encore affiché sur le site FFHandball">📄 d\'après la feuille de match</div>':''}</div>`:`<div class="score vs">VS</div>`}
-      <div class="side ${m.ext===tid?'me':''}">${logo(a)}<span class="nm">${esc(teamName(m.extNom))}</span></div>
+      ${side(m.ext,a,m.extNom)}
     </div>
     <div class="where">${m.coupe&&!m.date?cupWeek(m)+' · horaire à venir':fmtDate(m.date,m.j)}</div>
     ${!played?practical(m):''}
@@ -1577,7 +1592,7 @@ function viewTeamPlayers(id,kind){
   $('#ttl').textContent=g?'Gardiens':'Joueurs de champ'; $('#subttl').textContent=teamName(t.nom); $('#back').hidden=false;
   const tot=L.reduce((s,p)=>s+(g?p.arrets:p.buts),0), n=(g?C.LG:C.LF).length;
   $('#app').innerHTML=`<section><div class="card"><div class="tblw"><table class="tbl cmp"><thead><tr>${cols.map(([k,lab])=>`<th><button type="button" class="srt ${k===sk?'on':''}" data-srt="${k}">${lab}${k===sk?(sd<0?' ▾':' ▴'):''}</button></th>`).join('')}</tr></thead><tbody>
-    ${L.map(p=>`<tr><td><span class="pnm">${esc(playerName(p.nom))}</span></td><td>${p.mj}</td>
+    ${L.map((p,i)=>`<tr><td><span class="pidx-w"><span class="pidx">${i+1}</span><span class="pnm">${esc(playerName(p.nom))}</span></span></td><td>${p.mj}</td>
       ${g?`<td class="b">${p.arrets}</td><td>${r1(p.arrets/(p.mj||1))}</td>`:`<td class="b">${p.buts}</td><td>${r1(p.buts/(p.mj||1))}</td><td>${p.b7}</td><td>${p.deuxMin}</td>`}<td>${rgBtn(g?'g':'f',p,n)}</td></tr>`).join('')||`<tr><td colspan="${cols.length}" class="empty">Pas encore de données.</td></tr>`}</tbody></table></div>
     <p class="note" style="margin:10px 0 0">${L.length} ${g?'gardien':'joueur'}${L.length>1?'s':''} · ${tot} ${g?'arrêts':'buts'} au total. MJ : matchs ${g?'avec au moins un arrêt':'joués (présent sur la feuille)'}. Class. : rang parmi les ${n} ${g?'gardiens':'buteurs'} de la poule, touchez-le pour voir les joueurs autour. Touchez un en-tête pour trier.</p></div></section>
     <a class="btn ghost wide" href="#${g?'effectif':'gardiens'}-${id}">${g?'Voir les joueurs de champ':'Voir les gardiens'}</a>`;
