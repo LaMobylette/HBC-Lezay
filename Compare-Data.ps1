@@ -3,6 +3,13 @@
 # Usage : powershell -File Compare-Data.ps1 ancien.json nouveau.json   -> écrit "identique" ou "different"
 param([string]$Old, [string]$New)
 
+# Python présent (cas de GitHub Actions) : même comparaison, beaucoup plus rapide (Compare-Data.py)
+$py = Get-Command python -ErrorAction SilentlyContinue
+if($py -and $py.Source -notlike '*WindowsApps*'){   # WindowsApps = raccourci vers le Store, pas un vrai Python
+  $r = & $py.Source -I (Join-Path $PSScriptRoot 'Compare-Data.py') $Old $New
+  if($LASTEXITCODE -eq 0 -and ($r -eq 'identique' -or $r -eq 'different')){ $r; exit 0 }
+}
+
 function ConvertTo-Canon($v){
   if($null -eq $v){ return 'null' }
   if($v -is [string]){ return '"' + $v + '"' }

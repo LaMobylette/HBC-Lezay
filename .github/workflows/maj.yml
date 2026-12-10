@@ -1,22 +1,25 @@
 # Mise à jour automatique de l'appli HBC Lezay et publication sur GitHub Pages
-# - toutes les 20 min du samedi 18h au dimanche soir (heure de Paris), pour attraper les feuilles de match (mode rapide)
-# - tous les jours vers 16h10 : mise à jour complète (désignations d'arbitres, horaires, vidéos)
+# - tous les jours à 10h et à 20h (heure de Paris, été comme hiver) : mise à jour complète
+#   (désignations d'arbitres, horaires, vidéos, stats)
+# - toutes les 10 min le samedi et le dimanche (heure de Paris) : mode rapide, pour les scores et feuilles de match
+#   presque en direct (une équipe sans match en attente est sautée en quelques secondes)
 # - à la demande (onglet Actions > "Mise à jour appli" > Run workflow) et à chaque envoi des scripts de mise à jour
-# Une modification du site seul (pages, styles, js) est publiée en moins d'une minute par publier-site.yml,
-# sans relancer ce long recalcul des données (environ 12 min).
-# Les horaires cron sont en UTC : Paris = UTC+1 en hiver, UTC+2 en été. GitHub peut retarder un passage de quelques minutes.
+# Une modification du site seul (pages, styles, js) est publiée en moins d'une minute par publier-site.yml.
+# Les horaires cron de GitHub sont en UTC (Paris = UTC+1 en hiver, UTC+2 en été) : on programme les deux possibilités
+# et le job "quand" ne garde que le bon passage (10h et 20h à Paris, week-end à Paris). GitHub peut retarder un passage
+# de quelques minutes.
 name: Mise à jour appli
 
 on:
   schedule:
-    # Minutes décalées (pas :00/:20/:40) : GitHub saute moins de passages en dehors des heures rondes, très chargées
-    - cron: '10 15 * * *'           # tous les jours, 16h10 à Paris (17h10 en été) : mise à jour complète
-    - cron: '7,27,47 17-23 * * 6'   # samedi 18h -> minuit : mode rapide
-    - cron: '7,27,47 0-22 * * 0'    # dimanche 1h -> 23h47 : mode rapide
+    # Minutes décalées (pas :00) : GitHub saute moins de passages en dehors des heures rondes, très chargées
+    - cron: '2 8,9,18,19 * * *'           # 10h et 20h à Paris (hiver : 9h et 19h UTC ; été : 8h et 18h UTC)
+    - cron: '4-59/10 * * * 6,0'           # samedi et dimanche (UTC), toutes les 10 min
+    - cron: '4-59/10 22,23 * * 5'         # vendredi 22h-minuit UTC = déjà samedi à Paris (été / hiver)
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', 'Compare-Data.ps1', '.github/workflows/maj.yml']
+    paths: ['Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', 'Compare-Data.ps1', 'Compare-Data.py', '.github/workflows/maj.yml']
 
 permissions:
   contents: write
@@ -28,7 +31,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Quelques secondes sur Linux : décide du mode selon l'heure de Paris (complet, rapide, ou rien)
+  quand:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.m.outputs.mode }}
+    steps:
+      - id: m
+        run: |
+          H=$(TZ=Europe/Paris date +%H); D=$(TZ=Europe/Paris date +%u)   # D : 6 = samedi, 7 = dimanche
+          if [ "${{ github.event_name }}" != "schedule" ]; then MODE=complet
+          elif [ "${{ github.event.schedule }}" = "2 8,9,18,19 * * *" ]; then
+            if [ "$H" = "10" ] || [ "$H" = "20" ]; then MODE=complet; else MODE=rien; fi
+          elif [ "$D" -ge 6 ]; then MODE=rapide
+          else MODE=rien; fi
+          echo "Paris : jour $D, $H h -> $MODE"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+
   maj:
+    needs: quand
+    if: needs.quand.outputs.mode != 'rien'
     runs-on: windows-latest
     timeout-minutes: 60
     outputs:
@@ -46,17 +68,22 @@ jobs:
           $fails = @()
           # Début du passage : les équipes suivantes réutilisent ce qu'une équipe précédente a déjà téléchargé (arbitres)
           $env:MAJ_DEBUT = (Get-Date).ToString('s')
-          # Passages du week-end : mode rapide (équipe sautée si aucun match n'attend son score ou sa feuille, arbitres et vidéos repris)
-          $rapide = '${{ github.event_name }}' -eq 'schedule' -and '${{ github.event.schedule }}' -ne '10 15 * * *'
+          # Mode rapide (week-end) : équipe sautée si aucun match n'attend son score ou sa feuille, arbitres et vidéos repris
+          $rapide = '${{ needs.quand.outputs.mode }}' -eq 'rapide'
           if ($rapide) { Write-Host "Mode rapide" }
           foreach ($eq in $equipes) {
             $ok = $false
-            for ($try = 1; $try -le 2 -and -not $ok; $try++) {
+            # Mode complet : un 2e essai 5 min plus tard si le site FFHandball ne répond pas.
+            # Mode rapide : pas d'attente, le passage suivant a lieu 10 min après.
+            $essais = if ($rapide) { 1 } else { 2 }
+            for ($try = 1; $try -le $essais -and -not $ok; $try++) {
               $opt = @('-Equipe', $eq); if ($rapide) { $opt += '-Rapide' }
+              $t0 = Get-Date
               $out = powershell -NoProfile -ExecutionPolicy Bypass -File .\Update.ps1 @opt | Out-String
               Write-Host $out
+              Write-Host ("Equipe {0} : {1:N0} s" -f $eq, ((Get-Date) - $t0).TotalSeconds)
               $ok = ($LASTEXITCODE -eq 0) -and ($out -match '(?m)^OK : ')
-              if (-not $ok -and $try -eq 1) { Write-Host "Equipe $eq : echec, nouvel essai dans 5 minutes..."; Start-Sleep -Seconds 300 }
+              if (-not $ok -and $try -lt $essais) { Write-Host "Equipe $eq : echec, nouvel essai dans 5 minutes..."; Start-Sleep -Seconds 300 }
             }
             if (-not $ok) { $fails += $eq; $f = if ($eq -eq '1') { 'data.json' } else { "data-$eq.json" }; cmd /c "git checkout -- site/$f 2>nul" }
           }
@@ -69,9 +96,12 @@ jobs:
         id: diff
         shell: powershell
         run: |
-          # Comparaison sur le fond (sans la date "maj" ni l'ordre des clés) : sinon chaque passage créerait une modification
+          # Comparaison sur le fond (sans la date "maj" ni l'ordre des clés) : sinon chaque passage créerait une modification.
+          # Un fichier que Git voit inchangé (équipe sautée en mode rapide) n'a pas besoin d'être comparé.
           $same = $true
           foreach ($f in 'data.json', 'data-2.json', 'data-3.json', 'data-4.json') {
+            git diff --quiet -- "site/$f"
+            if ($LASTEXITCODE -eq 0) { Write-Host "$f : inchange"; continue }
             cmd /c "git show HEAD:site/$f > ""%RUNNER_TEMP%\old-$f"" 2>nul"
             $res = powershell -NoProfile -ExecutionPolicy Bypass -File .\Compare-Data.ps1 "$env:RUNNER_TEMP\old-$f" "site\$f"
             Write-Host "$f : $res"
