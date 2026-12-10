@@ -64,6 +64,7 @@ main{padding-top:18px;display:flex;flex-direction:column;gap:26px}
 main>*{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
 main>*:nth-child(2){animation-delay:.05s} main>*:nth-child(3){animation-delay:.1s} main>*:nth-child(4){animation-delay:.15s} main>*:nth-child(n+5){animation-delay:.2s}
 @keyframes rise{from{transform:translateY(10px)}to{transform:none}}
+.no-rise main>*{animation:none!important}
 h2{font-family:var(--f-display);font-weight:800;font-size:20px;letter-spacing:-.01em;color:var(--fg);margin:0 0 12px;display:flex;align-items:center;gap:9px;text-wrap:balance}
 h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:inset -2px -2px 0 rgba(0,0,0,.12);flex:none}
 .card{background:var(--surface);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
@@ -729,17 +730,27 @@ const compCourte=()=>(D&&D.competitionCourte)||EQUIPES[EQ].court;
 const eqTitre=()=>EQUIPES[EQ].titre;
 function loadTeam(eq){
   EQ=eq; try{localStorage.setItem('hbc-equipe',eq)}catch(e){}
+  // Affichage immédiat avec la copie gardée par le téléphone (service worker), puis la version en ligne
+  // remplace l'écran seulement si elle a changé : les encarts n'attendent jamais le réseau
+  let shown=null;
+  // 2e affichage (données en ligne plus récentes) : même position dans la page, sans rejouer l'animation d'entrée
+  const show=(j,maj)=>{ D=j; PRED=null; CAL=null; _TM=null; selJ=null; for(const k in BT) delete BT[k];
+    const y=scrollY, h=document.documentElement; if(maj) h.classList.add('no-rise');
+    route(); if(maj){ window.scrollTo(0,y); setTimeout(()=>h.classList.remove('no-rise'),50); } };
+  const copie=('caches' in window)?caches.match(new URL(EQUIPES[eq].file,location.href).href).then(r=>r?r.json():null)
+    .then(j=>{ if(j&&!shown&&EQ===eq){ shown=JSON.stringify(j.maj||''); show(j); } }).catch(()=>{}):Promise.resolve();
   return fetch(EQUIPES[eq].file+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
-    D=j; PRED=null; CAL=null; _TM=null; selJ=null; for(const k in BT) delete BT[k];
-    route();
+    if(EQ!==eq) return;
+    const v=JSON.stringify(j.maj||'');
+    if(shown!==v){ const avant=shown; shown=v; show(j,avant!==null); }
     setTimeout(loadClub,300);   // autres équipes du club, pour la fatigue des joueurs
-  }).catch(()=>{
+  }).catch(()=>copie.then(()=>{ if(shown) return;   // hors connexion : la copie reste affichée
     // Équipe ajoutée récemment : son fichier n'existe qu'après la première mise à jour automatique
     $('#ttl').textContent=eqTitre(); $('#subttl').textContent=compCourte(); $('#back').hidden=true;
     $('#app').innerHTML=`${eqSwitch()}<div class="card"><p class="empty">Les données de l'équipe « ${EQUIPES[eq].nom} » ne sont pas encore disponibles. Elles arriveront avec la prochaine mise à jour automatique (quelques minutes après l'envoi sur GitHub). Rechargez la page plus tard.</p></div>`;
-  });
+  }));
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(!b||b.dataset.eq===EQ)return;$('#app').innerHTML='<p class="empty">Chargement de l\'équipe '+b.dataset.eq+'…</p>';loadTeam(b.dataset.eq).then(()=>window.scrollTo(0,0))});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(!b||b.dataset.eq===EQ)return;$('#app').innerHTML='<p class="empty">Chargement de l\'équipe '+b.dataset.eq+'…</p>';window.scrollTo(0,0);loadTeam(b.dataset.eq)});
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cap=w=>w.toLowerCase().replace(/(^|[\s\-\/'(])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase());

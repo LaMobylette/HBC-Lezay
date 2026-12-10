@@ -19,6 +19,14 @@ const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '�
 // Dernières séances de la trêve gardées sur le téléphone : l'encart de l'accueil s'affiche tout de suite, sans attendre Firebase
 const TR_CACHE = 'hbc-treve-cache';
 const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, mesBl: {},treve: (() => { try { return JSON.parse(localStorage.getItem(TR_CACHE)) || {}; } catch (e) { return {}; } })(), blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+// Dernière copie du présentiel gardée sur le téléphone : les encarts s'affichent tout de suite au démarrage,
+// puis Firebase les remplace dès qu'il répond (les blessures, données de santé, ne sont jamais gardées)
+const PRES_CACHE = 'hbc-pres-cache';
+(() => { try { const c = JSON.parse(localStorage.getItem(PRES_CACHE)); if (c && c.events && c.joueurs && c.reps) {
+  Object.assign(st, { events: c.events, joueurs: c.joueurs, reps: c.reps, seances: c.seances || {} }); st.ready = { e: true, j: true, r: true }; } } catch (e) {} })();
+let presSaveT = null;
+const presSave = () => { clearTimeout(presSaveT); presSaveT = setTimeout(() => { try {
+  localStorage.setItem(PRES_CACHE, JSON.stringify({ events: st.events, joueurs: st.joueurs, reps: st.reps, seances: st.seances })); } catch (e) {} }, 500); };
 // Bilan d'une séance d'entraînement (rempli par le coach) : présents réels et intensité, pour la fatigue des joueurs
 const INT = { 1: { lab: 'Légère', ico: '🟢' }, 2: { lab: 'Moyenne', ico: '🟠' }, 3: { lab: 'Intense', ico: '🔴' } };
 // Blessures déclarées par le joueur depuis ce téléphone : leurs identifiants secrets sont gardés ici
@@ -93,6 +101,7 @@ function toast(m) {
   else if (/invalid-credential|wrong-password|user-not-found|invalid-email/i.test(txt)) txt = 'E-mail ou mot de passe incorrect.';
   else if (/too-many-requests/i.test(txt)) txt = 'Trop d’essais, réessaie dans quelques minutes.';
   else if (/network|unavailable/i.test(txt)) txt = 'Pas de connexion internet.';
+  else if (!api && firebaseConfig) txt = 'Connexion en cours, réessaie dans un instant.';   // copie du téléphone affichée, Firebase pas encore prêt
   const el = document.createElement('div'); el.className = 'ptoast'; el.setAttribute('role', 'status'); el.textContent = txt;
   document.body.appendChild(el); setTimeout(() => el.remove(), 3500);
 }
@@ -103,11 +112,11 @@ async function initFirebase() {
   const [A, F, U] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-firestore.js'), import(SDK + 'firebase-auth.js')]);
   const app = A.initializeApp(firebaseConfig), db = F.getFirestore(app), auth = U.getAuth(app);
   const fail = e => { st.err = e.message || String(e); changed(); };
-  F.onSnapshot(F.collection(db, 'events'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.events = o; st.ready.e = true; changed(true); }, fail);
-  F.onSnapshot(F.collection(db, 'joueurs'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.joueurs = o; st.ready.j = true; changed(); }, fail);
-  F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; changed(); }, fail);
+  F.onSnapshot(F.collection(db, 'events'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.events = o; st.ready.e = true; presSave(); changed(true); }, fail);
+  F.onSnapshot(F.collection(db, 'joueurs'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.joueurs = o; st.ready.j = true; presSave(); changed(); }, fail);
+  F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; presSave(); changed(); }, fail);
   // Bilans de séance : une erreur ici (règles pas encore mises à jour) ne bloque pas le présentiel
-  F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; changed(true); }, e => console.warn('seances :', e.message));
+  F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; presSave(); changed(true); }, e => console.warn('seances :', e.message));
   // Défi de la trêve : séances déclarées par les joueurs (classement en direct sur l'accueil)
   F.onSnapshot(F.collection(db, 'treve'), q => { const o = {}; q.forEach(d => { const x = d.data({ serverTimestamps: 'estimate' });
     o[d.id] = { ...x, id: d.id, cree: x.cree && x.cree.toMillis ? x.cree.toMillis() : Date.now() }; }); st.treve = o; ls.set(TR_CACHE, o); trChanged(); }, e => console.warn('treve :', e.message));
@@ -967,7 +976,9 @@ function render() {
   const h = location.hash;
   if (h !== lastHash) { lastHash = h; window.scrollTo(0, 0); }
   if (!dataOk()) { $('#app').innerHTML = '<p class="empty">Chargement…</p>'; return; }
-  if (!api) { if (st.err) { setHead('Présentiel', '', false); $('#app').innerHTML = `<div class="card"><p class="empty">${esc(st.err)}</p></div>`; } else viewSetup(); return; }
+  // Firebase pas encore connecté : la copie gardée sur le téléphone est affichée en attendant (sinon « Connexion… »)
+  if (!api && firebaseConfig && !st.err) { if (!isReady()) { setHead('Présentiel', 'Connexion…', false); $('#app').innerHTML = '<p class="empty">Chargement du présentiel…</p>'; return; } }
+  else if (!api) { if (st.err) { setHead('Présentiel', '', false); $('#app').innerHTML = `<div class="card"><p class="empty">${esc(st.err)}</p></div>`; } else viewSetup(); return; }
   if (st.err) { setHead('Présentiel', 'Erreur', false); $('#app').innerHTML = `<div class="card"><p class="empty">Impossible de lire les données du présentiel : ${esc(st.err)}</p></div>`; return; }
   if (!isReady()) { setHead('Présentiel', 'Connexion…', false); $('#app').innerHTML = '<p class="empty">Chargement du présentiel…</p>'; return; }
   let m;
@@ -1238,8 +1249,12 @@ window.PRES = { route: render, isCoach: () => isCoach(), seances: () => Object.e
   espaceHome: () => { try { return espaceHome(); } catch (e) { return ''; } } };
 trRefreshHome();   // encart de la trêve affiché dès le chargement (séances mémorisées), sans attendre le reste
 (async () => {
+  // Copie des données des équipes gardée par le téléphone (service worker) : encarts affichés sans attendre le réseau
+  if ('caches' in window) await Promise.all(Object.entries(EQS).map(([q, f]) => caches.match(new URL(f, location.href).href)
+    .then(r => (r ? r.json() : null)).then(j => { if (j && DATA[q] === undefined) DATA[q] = j; }).catch(() => {})))
+    .then(() => { if (inPres()) render(); else trRefreshHome(); }).catch(() => {});
   // Données FFHandball des équipes (matchs et joueurs des feuilles de match) et connexion Firebase en parallèle
-  const data = Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
+  const data =Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
     .then(r => (r.ok ? r.json() : null)).then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })))
     .then(() => { RC = null; LM = {}; try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {} });
   const conn = (async () => {
