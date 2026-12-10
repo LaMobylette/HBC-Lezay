@@ -1,4 +1,4 @@
-# Évaluation des arbitres désignés sur les matchs de Lezay
+﻿# Évaluation des arbitres désignés sur les matchs de Lezay
 # Dot-sourcé par Update.ps1 après le calcul de $allMatches et $favId. Produit $refData.
 # - Retrouve les matchs de chaque arbitre dans les compétitions régionales de la Ligue Nouvelle-Aquitaine
 # - Compte cartons jaunes, 2 min, rouges et bleus sur ses 10 derniers matchs (feuilles de match)
@@ -27,7 +27,9 @@ function Get-RefPoules([string]$saison,[string]$type,[string]$comp){
 }
 
 # 1. Base des matchs arbitrés (avec identifiants des arbitres)
+# Étape a : liste des journées à lire (cache) ou à télécharger ; étape b : téléchargements en parallèle ; étape c : lecture.
 $refMatches = New-Object System.Collections.Generic.List[object]
+$todo = New-Object System.Collections.Generic.List[object]
 foreach($rc in $refComps){
   $saison=$rc[0]; $ctype=$rc[1]; $comp=$rc[2]
   try { $poules = @(Get-RefPoules $saison $ctype $comp) } catch { Write-Warning "  poules $comp : $_"; continue }
@@ -42,19 +44,28 @@ foreach($rc in $refComps){
       $frozen = $fin -lt $today.AddDays(-10)        # journée ancienne : on garde le cache
       # Déjà téléchargée pendant ce passage par une autre équipe (MAJ_DEBUT fixé par le workflow) : on la réutilise
       $fresh = $runStart -and (Test-Path $f) -and ((Get-Item $f).LastWriteTime -ge $runStart)
-      if((Test-Path $f) -and ($frozen -or $fresh)){ $rl = Get-Content $f -Raw -Encoding utf8 | ConvertFrom-Json }
-      else {
-        try {
-          $script:FfhbComp.saison=$saison; $script:FfhbComp.type=$ctype; $script:FfhbComp.comp=$comp; $script:FfhbComp.poule=$p.id
-          $blk = Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee="$($j.journee_numero)" }
-          $rl = @($blk.rencontres | ForEach-Object { [ordered]@{ id=$_.ext_rencontreId; date=$_.date; code=$_.fdmCode; dom=$_.equipe1Libelle; ext=$_.equipe2Libelle; sd=$_.equipe1Score; se=$_.equipe2Score; a1=$_.arbitre1Id; a2=$_.arbitre2Id; n1=$_.arbitre1; n2=$_.arbitre2 } })
-          ($rl | ConvertTo-Json -Depth 4) | Out-File $f -Encoding utf8
-          Start-Sleep -Milliseconds 300
-        } catch { Write-Warning "  $comp $($p.id) J$($j.journee_numero) : $_"; continue }
-      }
-      foreach($r in @($rl)){ if($r){ $refMatches.Add([pscustomobject]@{ id=$r.id; date=$r.date; code=$r.code; dom=$r.dom; ext=$r.ext; sd=$r.sd; se=$r.se; a1=$r.a1; a2=$r.a2; n1=$r.n1; n2=$r.n2; comp=$comp; poule=$p.libelle }) } }
+      $todo.Add([pscustomobject]@{ f=$f; dl=-not ((Test-Path $f) -and ($frozen -or $fresh)); ko=$false; comp=$comp; plib=$p.libelle; poule=$p.id; jn=$j.journee_numero
+        c=@{ saison=$saison; type=$ctype; comp=$comp; poule="$($p.id)" } })
     }
   }
+}
+$dl = @($todo | Where-Object { $_.dl })
+if($dl.Count){
+  Write-Host "  arbitres : $($dl.Count) journée(s) récente(s) à relire"
+  $blks = Get-FfhbBlocks @($dl | ForEach-Object { @{ block='competitions---rencontre-list'; extra=@{ numero_journee="$($_.jn)" }; comp=$_.c } })
+  for($i=0; $i -lt $dl.Count; $i++){
+    try {
+      if($blks[$i] -eq $null){ throw 'bloc illisible' }   # comme avant : journée ignorée, l'ancienne copie n'est pas utilisée
+      $rl = @($blks[$i].rencontres | ForEach-Object { [ordered]@{ id=$_.ext_rencontreId; date=$_.date; code=$_.fdmCode; dom=$_.equipe1Libelle; ext=$_.equipe2Libelle; sd=$_.equipe1Score; se=$_.equipe2Score; a1=$_.arbitre1Id; a2=$_.arbitre2Id; n1=$_.arbitre1; n2=$_.arbitre2 } })
+      ($rl | ConvertTo-Json -Depth 4) | Out-File $dl[$i].f -Encoding utf8
+    } catch { Write-Warning "  $($dl[$i].comp) $($dl[$i].poule) J$($dl[$i].jn) : $_"; $dl[$i].ko = $true }
+  }
+}
+foreach($t in $todo){
+  if($t.ko -or -not (Test-Path $t.f)){ continue }
+  # Lecture directe du fichier (bien plus rapide que Get-Content sur un millier de fichiers)
+  $rl = [IO.File]::ReadAllText($t.f, [Text.Encoding]::UTF8) | ConvertFrom-Json
+  foreach($r in @($rl)){ if($r){ $refMatches.Add([pscustomobject]@{ id=$r.id; date=$r.date; code=$r.code; dom=$r.dom; ext=$r.ext; sd=$r.sd; se=$r.se; a1=$r.a1; a2=$r.a2; n1=$r.n1; n2=$r.n2; comp=$t.comp; poule=$t.plib }) } }
 }
 $script:FfhbComp = $saveComp
 Write-Host "  arbitres : $($refMatches.Count) rencontres régionales indexées"
@@ -69,11 +80,10 @@ function Get-Sanctions([string]$code){
   if($counts.ContainsKey($code)){ return $counts[$code] }
   $pdf = Join-Path $cache "$code.pdf"
   if(-not (Test-Path $pdf)){
-    $url="https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf"
     for($t=1;$t -le 4;$t++){
-      Invoke-Http $url $pdf; Start-Sleep -Milliseconds 2500
-      if((Test-Path $pdf) -and [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($pdf)[0..3]) -eq '%PDF'){ break }
-      Remove-Item $pdf -ErrorAction SilentlyContinue; Start-Sleep -Seconds (15*$t)
+      $st=Save-FdmPdf $code $pdf; if($st -ne 'absent'){ Start-Sleep -Milliseconds 2500 }
+      if($st -ne 'erreur'){ break }   # 'absent' (404) : feuille pas publiée, inutile d'insister (revérifiée au passage suivant)
+      Start-Sleep -Seconds (15*$t)
     }
     if(-not (Test-Path $pdf)){ return $null }
   }

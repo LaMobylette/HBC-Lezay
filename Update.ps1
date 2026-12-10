@@ -47,7 +47,7 @@ $FORMATS = @{ '1'=@(2,30,10); '2'=@(2,30,10); '3'=@(2,25,5); '4'=@(3,15,5) }
 $NPER=$FORMATS[$Equipe][0]; $PERS=$FORMATS[$Equipe][1]*60; $DUREE=$NPER*$PERS
 $TRS=$FORMATS[$Equipe][2]*60; $NTR=[int]($DUREE/$TRS); $FIN=$DUREE-600   # 10 dernières minutes
 # Mode rapide (passages du week-end) : rien à faire si aucun match de la poule des 48 dernières heures
-# n'attend encore son score ou sa feuille de match. Le passage quotidien de 16h refait tout.
+# n'attend encore son score ou sa feuille de match. Les passages complets de 10h et 20h refont tout.
 $oldData=$null; $oldFile=Join-Path $Root "site\$($CFG.out)"
 if(Test-Path $oldFile){ try { $oldData=Get-Content $oldFile -Raw -Encoding utf8 | ConvertFrom-Json } catch { $oldData=$null } }
 if($Rapide -and $oldData){
@@ -98,8 +98,14 @@ Write-Host "Calendrier..."
 $first = Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee='1' }
 $journees = $first.poule.journees | ConvertFrom-Json
 $matches_ = New-Object System.Collections.Generic.List[object]
+# Les autres journées sont téléchargées en parallèle (un bloc raté est repris seul, comme avant)
+$autres = @($journees | Where-Object { $_.journee_numero -ne 1 })
+$blks = Get-FfhbBlocks @($autres | ForEach-Object { @{ block='competitions---rencontre-list'; extra=@{ numero_journee="$($_.journee_numero)" } } })
+$parJ = @{}; for($i=0; $i -lt $autres.Count; $i++){
+  if($blks[$i] -eq $null){ throw "Journee $($autres[$i].journee_numero) illisible sur le site FFHandball" }   # calendrier incomplet : on ne publie rien
+  $parJ["$($autres[$i].journee_numero)"] = $blks[$i] }
 foreach($j in $journees){
-  $blk = if($j.journee_numero -eq 1){ $first } else { Get-FfhbBlock 'competitions---rencontre-list' @{ numero_journee="$($j.journee_numero)" } }
+  $blk = if($j.journee_numero -eq 1){ $first } else { $parJ["$($j.journee_numero)"] }
   foreach($r in $blk.rencontres){ $matches_.Add($r) }
 }
 Write-Host "  $($matches_.Count) rencontres"
@@ -242,14 +248,13 @@ foreach($r in $played){
     $parsed[$code]=$P; continue
   }
   Write-Host "  FDM $n/$($played.Count) $code"
-  $url="https://fdm.fdme.ffhandball.fr/$($code[0])/$($code[1])/$($code[2])/$($code[3])/$code.pdf"
   for($try=1; $try -le 5; $try++){
-    if(-not (Test-Path $pdf)){ Invoke-Http $url $pdf; Start-Sleep -Milliseconds 2500 }
-    $hd=[Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($pdf)[0..3])
-    if($hd -eq '%PDF'){ break }
-    Remove-Item $pdf; Write-Host "    serveur occupé, nouvel essai dans $(15*$try) s"; Start-Sleep -Seconds (15*$try)
+    if(Test-Path $pdf){ break }
+    $st=Save-FdmPdf $code $pdf; if($st -ne 'absent'){ Start-Sleep -Milliseconds 2500 }
+    if($st -ne 'erreur'){ break }   # 'ok', ou 'absent' : pas encore publiée, le passage suivant revérifiera
+    Write-Host "    serveur occupé, nouvel essai dans $(15*$try) s"; Start-Sleep -Seconds (15*$try)
   }
-  if(-not (Test-Path $pdf)){ Write-Warning "  $code : feuille indisponible"; continue }
+  if(-not (Test-Path $pdf)){ Write-Warning "  $code : feuille pas encore disponible"; continue }
   try {
     $head=[IO.File]::ReadAllBytes($pdf)[0..3]; if([Text.Encoding]::ASCII.GetString($head) -ne '%PDF'){ throw 'pas un PDF' }
     $res=Parse-Fdm (Get-PdfLines $pdf)
@@ -556,9 +561,13 @@ $infos=[ordered]@{}
 $favId=($teams.Values | Where-Object { $_.nom -like '*LEZAY*' } | Select-Object -First 1).id
 $lezayLeft=@($allMatches | Where-Object { $_.sd -eq $null -and ($_.dom -eq $favId -or $_.ext -eq $favId) } | ForEach-Object { $_.id })
 $nextIds=@(@($teams.Values | ForEach-Object { $_.prochain } | Where-Object { $_ } | ForEach-Object { $_.id }) + $lezayLeft | Select-Object -Unique)
+# Pages des matchs téléchargées en parallèle ; une page ratée est reprise seule (méthode d'avant)
+$pgDir=Join-Path ([IO.Path]::GetTempPath()) ("hbc-r-"+[guid]::NewGuid().ToString('N')); New-Item -ItemType Directory -Force $pgDir | Out-Null
+Invoke-HttpMany @($nextIds | ForEach-Object { @{ url="$compUrl/rencontre-$_/"; out=(Join-Path $pgDir "$_.html") } })
 foreach($rid in $nextIds){
   try {
-    $h=Invoke-Http "$compUrl/rencontre-$rid/"
+    $pf=Join-Path $pgDir "$rid.html"; $h= if(Test-Path $pf){ [IO.File]::ReadAllText($pf,[Text.Encoding]::UTF8) } else { '' }
+    if($h -notmatch "name='competitions---rencontre-salle'"){ Start-Sleep -Milliseconds 800; $h=Invoke-Http "$compUrl/rencontre-$rid/" }
     $get={ param($n) $mm=[regex]::Match($h,"name='competitions---$n' attributes=`"([^`"]*)`""); if($mm.Success){ [Web.HttpUtility]::HtmlDecode($mm.Groups[1].Value) | ConvertFrom-Json } }
     $s=& $get 'rencontre-salle'; $a=& $get 'rencontre-arbitres'
     $eq=$s.equipement
@@ -568,9 +577,9 @@ foreach($rid in $nextIds){
       lat= if($eq){ $eq.latitude } else { '' }; lng= if($eq){ $eq.longitude } else { '' }
       arbitres=@($a.arbitres | Where-Object { $_ })
     }
-    Start-Sleep -Milliseconds 800
   } catch { Write-Warning "  infos $rid : $_" }
 }
+Remove-Item -Recurse -Force $pgDir -ErrorAction SilentlyContinue
 
 # Salle habituelle de chaque équipe (lue sur son dernier match à domicile joué), mise en cache
 $sallesFile=Join-Path $cache 'salles.json'
@@ -711,7 +720,7 @@ foreach($mm in @($COUPE_MANUELLE[$Equipe] | Where-Object { $_ })){
 }
 
 # Évaluation des arbitres désignés sur les matchs de Lezay
-# En mode rapide, arbitres et vidéos sont repris du dernier passage (le passage de 16h les recalcule)
+# En mode rapide, arbitres et vidéos sont repris du dernier passage (les passages de 10h et 20h les recalculent)
 $refData=$null; $videos=@()
 if($Rapide -and $oldData){
   $refData=$oldData.arbitres; $videos=@($oldData.videos | Where-Object { $_ })
