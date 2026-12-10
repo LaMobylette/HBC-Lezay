@@ -210,15 +210,3 @@ div.pmrow{cursor:default}
 .trc-nav .btn{padding-left:8px;padding-right:8px;font-size:13.5px;text-align:center}
 :root[data-theme="dark"] .pmeg,:root[data-theme="dark"] .pfoot a,:root[data-theme="dark"] .pmrow.on{color:var(--accent)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pmeg,:root:not([data-theme="light"]) .pfoot a,:root:not([data-theme="light"]) .pmrow.on{color:var(--accent)} }
-/* Séances : contenu, préparation et bibliothèque d'exercices */
-.pchips.wrap{flex-wrap:wrap;overflow:visible}
-.plx-l{display:flex;flex-direction:column;gap:6px}
-.plx{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:12px;background:var(--surface-2);text-decoration:none;color:inherit}
-.plx.ed{flex-wrap:wrap;gap:8px}
-.plm{font-family:var(--f-display);font-weight:800;font-size:16px;min-width:34px;text-align:center;color:var(--court)}
-.plt{flex:1;min-width:0;font-weight:800;font-size:14px;line-height:1.3;text-decoration:none;color:inherit;overflow-wrap:anywhere}
-.plt .note{display:block;font-weight:700;font-size:11.5px}
-.plmm,.plb{display:flex;align-items:center;gap:4px;flex:none}
-.plx.ed .plb{margin-left:auto}
-.pxi{width:32px;height:32px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;flex:none;font-size:16px}
-.pxul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.45}

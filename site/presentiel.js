@@ -8,7 +8,6 @@
 // Les données des équipes sont chargées ici (data.json, data-2.json…) ; withData() prête temporairement l'une
 // d'elles aux fonctions globales qui lisent D.
 import { firebaseConfig } from './firebase-config.js';
-import { EXOS, CATS, THEMES, AGES } from './exercices.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
 const TZ = 'Europe/Paris';
@@ -19,15 +18,15 @@ const ST = { p: { lab: 'Présent', ico: '✅' }, i: { lab: 'Incertain', ico: '�
 
 // Dernières séances de la trêve gardées sur le téléphone : l'encart de l'accueil s'affiche tout de suite, sans attendre Firebase
 const TR_CACHE = 'hbc-treve-cache';
-const st = { events: {}, joueurs: {}, reps: {}, seances: {}, exos: {}, blessures: {}, mesBl: {},treve: (() => { try { return JSON.parse(localStorage.getItem(TR_CACHE)) || {}; } catch (e) { return {}; } })(), blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
+const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, mesBl: {},treve: (() => { try { return JSON.parse(localStorage.getItem(TR_CACHE)) || {}; } catch (e) { return {}; } })(), blErr: null, user: null, ready: { e: false, j: false, r: false }, mode: null, err: null };
 // Dernière copie du présentiel gardée sur le téléphone : les encarts s'affichent tout de suite au démarrage,
 // puis Firebase les remplace dès qu'il répond (les blessures, données de santé, ne sont jamais gardées)
 const PRES_CACHE = 'hbc-pres-cache';
 (() => { try { const c = JSON.parse(localStorage.getItem(PRES_CACHE)); if (c && c.events && c.joueurs && c.reps) {
-  Object.assign(st, { events: c.events, joueurs: c.joueurs, reps: c.reps, seances: c.seances || {}, exos: c.exos || {} }); st.ready = { e: true, j: true, r: true }; } } catch (e) {} })();
+  Object.assign(st, { events: c.events, joueurs: c.joueurs, reps: c.reps, seances: c.seances || {} }); st.ready = { e: true, j: true, r: true }; } } catch (e) {} })();
 let presSaveT = null;
 const presSave = () => { clearTimeout(presSaveT); presSaveT = setTimeout(() => { try {
-  localStorage.setItem(PRES_CACHE, JSON.stringify({ events: st.events, joueurs: st.joueurs, reps: st.reps, seances: st.seances, exos: st.exos })); } catch (e) {} }, 500); };
+  localStorage.setItem(PRES_CACHE, JSON.stringify({ events: st.events, joueurs: st.joueurs, reps: st.reps, seances: st.seances })); } catch (e) {} }, 500); };
 // Bilan d'une séance d'entraînement (rempli par le coach) : présents réels et intensité, pour la fatigue des joueurs
 const INT = { 1: { lab: 'Légère', ico: '🟢' }, 2: { lab: 'Moyenne', ico: '🟠' }, 3: { lab: 'Intense', ico: '🔴' } };
 // Blessures déclarées par le joueur depuis ce téléphone : leurs identifiants secrets sont gardés ici
@@ -118,8 +117,6 @@ async function initFirebase() {
   F.onSnapshot(F.collection(db, 'reponses'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data().r || {}; }); st.reps = o; st.ready.r = true; presSave(); changed(); }, fail);
   // Bilans de séance : une erreur ici (règles pas encore mises à jour) ne bloque pas le présentiel
   F.onSnapshot(F.collection(db, 'seances'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.seances = o; presSave(); changed(true); }, e => console.warn('seances :', e.message));
-  // Exercices créés par le coach (bibliothèque) : une erreur ici (règles pas encore publiées) ne bloque rien
-  F.onSnapshot(F.collection(db, 'exercices'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.exos = o; presSave(); changed(); }, e => console.warn('exercices :', e.message));
   // Défi de la trêve : séances déclarées par les joueurs (classement en direct sur l'accueil)
   F.onSnapshot(F.collection(db, 'treve'), q => { const o = {}; q.forEach(d => { const x = d.data({ serverTimestamps: 'estimate' });
     o[d.id] = { ...x, id: d.id, cree: x.cree && x.cree.toMillis ? x.cree.toMillis() : Date.now() }; }); st.treve = o; ls.set(TR_CACHE, o); trChanged(); }, e => console.warn('treve :', e.message));
@@ -164,11 +161,6 @@ async function initFirebase() {
     watchBl: id => { if (MBL_UN[id]) return; MBL_UN[id] = F.onSnapshot(F.doc(db, 'blessures', id),
       d => { if (d.exists()) st.mesBl[id] = { ...d.data(), id }; else { delete st.mesBl[id]; mblForget(id); } mblChanged(); },
       e => console.warn('ma blessure :', e.message)); },
-    // Contenu d'une séance : rangé dans l'événement (champ plans.<date>), comme les bilans
-    savePlan: (eid, d, data) => F.updateDoc(F.doc(db, 'events', eid), new F.FieldPath('plans', d), clean(data)),
-    deletePlan: (eid, d) => F.updateDoc(F.doc(db, 'events', eid), new F.FieldPath('plans', d), F.deleteField()),
-    saveExo: (id, data) => { data = clean(data); delete data.id; delete data.perso; return F.setDoc(F.doc(db, 'exercices', id), data); },
-    deleteExo: id => F.deleteDoc(F.doc(db, 'exercices', id)),
     addTreve: data => F.addDoc(F.collection(db, 'treve'), { ...clean(data), cree: F.serverTimestamp() }),
     deleteTreve: id => F.deleteDoc(F.doc(db, 'treve', id)),
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
@@ -177,8 +169,8 @@ async function initFirebase() {
 }
 function initDemo() {
   st.mode = 'demo';
-  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {}; db.blessures = db.blessures || {}; db.treve = db.treve || {}; db.exos = db.exos || {};
-  const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.seances = JSON.parse(JSON.stringify(db.seances)); st.exos = JSON.parse(JSON.stringify(db.exos));
+  const db = ls.get('hbc-pres-demo', { events: {}, joueurs: {}, reps: {} }); db.seances = db.seances || {}; db.blessures = db.blessures || {}; db.treve = db.treve || {};
+  const sync = () => { st.events = JSON.parse(JSON.stringify(db.events)); st.joueurs = JSON.parse(JSON.stringify(db.joueurs)); st.reps = JSON.parse(JSON.stringify(db.reps)); st.seances = JSON.parse(JSON.stringify(db.seances));
     st.blessures = st.user ? JSON.parse(JSON.stringify(db.blessures)) : {};
     st.mesBl = {}; mblIds().forEach(id => { if (db.blessures[id]) st.mesBl[id] = JSON.parse(JSON.stringify(db.blessures[id])); });
     st.treve = JSON.parse(JSON.stringify(db.treve)); st.ready = { e: true, j: true, r: true }; changed(true); blChanged(); trChanged(); };
@@ -198,10 +190,6 @@ function initDemo() {
     deleteBlessure: async id => { delete db.blessures[id]; save(); },
     saveMaBlessure: async (id, data) => { db.blessures[id] = { ...JSON.parse(JSON.stringify(data)), id }; save(); },
     watchBl: () => {},
-    savePlan: async (eid, d, data) => { const e = db.events[eid]; if (!e) return; (e.plans = e.plans || {})[d] = JSON.parse(JSON.stringify(data)); save(); },
-    deletePlan: async (eid, d) => { const e = db.events[eid]; if (e && e.plans) delete e.plans[d]; save(); },
-    saveExo: async (id, data) => { const x = JSON.parse(JSON.stringify(data)); delete x.perso; db.exos[id] = { ...x, id }; save(); },
-    deleteExo: async id => { delete db.exos[id]; save(); },
     addTreve: async data => { const id = 't' + Date.now().toString(36); db.treve[id] = { ...JSON.parse(JSON.stringify(data)), id, cree: Date.now() }; save(); return id; },
     deleteTreve: async id => { delete db.treve[id]; save(); },
     login: async () => { ls.set('hbc-pres-demo-coach', 1); st.user = { email: 'coach (démo)' }; sync(); changed(); },
@@ -371,7 +359,7 @@ function bilanSection(o, people) {
     return `<section><h2>Bilan de la séance</h2><div class="card"><p class="read" style="margin:0">${INT[B.int].ico} Intensité <b>${INT[B.int].lab.toLowerCase()}</b> · <b>${P.length}</b> présent${P.length > 1 ? 's' : ''}</p>
       <p class="note" style="margin:6px 0 0">${P.map(j => esc(playerName(j.nom))).join(', ') || 'Personne'}</p></div></section>`;
   }
-  const P = planOf(o), cur = B ? B.int : P && P.int ? P.int : 2;   // sans bilan : l'intensité prévue dans le contenu de la séance
+  const cur = B ? B.int : 2;
   // Assiduité : présences sur les 12 derniers bilans de ce groupe (hors cette séance) → les habitués en haut de la liste
   const aud = audOf(o.equipe), past = Object.entries(seancesAll())
     .filter(([id, s]) => id !== o.id && s && s.date && audOf(s.equipe) === aud && s.date <= today())
@@ -417,12 +405,12 @@ function viewList() {
     <div class="pchips">${chip('tous', 'Tout')}${chip('entrainement', 'Entraînements')}${chip('match', 'Matchs')}${chip('evenement', 'Événements')}</div>
     <div class="pseg"><button type="button" class="${passes ? '' : 'on'}" data-passes="0">À venir</button><button type="button" class="${passes ? 'on' : ''}" data-passes="1">Passés</button></div>
   </section>
-  ${coach ? `<section class="pcoach"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures${blGrp().filter(b => b.enCours).length ? ` (${blGrp().filter(b => b.enCours).length})` : ''}</a><a class="btn ghost" href="#presence-exercices">📋 Exercices</a></section>` : ''}
+  ${coach ? `<section class="pcoach"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures${blGrp().filter(b => b.enCours).length ? ` (${blGrp().filter(b => b.enCours).length})` : ''}</a></section>` : ''}
   ${months.length ? months.map(g => `<section><h3 class="pmonth">${new Date(g.k + '-15T12:00:00Z').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h3>
     <div class="plist">${g.l.map(o => card(o, passes)).join('')}</div></section>`).join('')
     : `<div class="card"><p class="empty">${passes ? 'Aucun événement passé.' : `Rien de prévu dans les ${horizon} prochains jours.`}${coach && !passes ? ' Crée un entraînement récurrent avec « Nouvel événement ».' : ''}</p></div>`}
   ${passes ? '' : `<button type="button" class="btn ghost wide" data-act="plus">Afficher plus loin</button><div style="margin-top:12px">${allAgendaCard()}</div>`}
-  <p class="pfoot"><a href="#presence-stats">📊 Statistiques de présence</a><span>·</span><a href="#presence-exercices">📋 Exercices</a><span>·</span><a href="#presence-coach">${coach ? 'Espace coach ✓' : 'Espace coach'}</a></p>
+  <p class="pfoot"><a href="#presence-stats">📊 Statistiques de présence</a><span>·</span><a href="#presence-coach">${coach ? 'Espace coach ✓' : 'Espace coach'}</a></p>
   ${st.mode === 'demo' ? '<p class="note" style="text-align:center">Mode démo : les données restent sur cet appareil.</p>' : ''}`;
 }
 // « Ajouter à mon agenda » : séance, match ou événement (1 h 30, événement 2 h ; sans horaire = journée entière)
@@ -514,7 +502,6 @@ function viewDetail(id) {
        ${absAttente === o.id ? '<p class="pattente">❌ Absent : écris la raison de ton absence puis touche <b>Valider</b> pour l’enregistrer.</p>' : raisonOblig(moi()) ? '<p class="note" style="margin:10px 0 0">❌ Absent : indique la raison ci-dessous (obligatoire).</p>' : ''}
        <div class="pcomr"><input id="pcom" maxlength="120" placeholder="${raisonOblig(moi()) ? 'Raison de l’absence, blessé, en retard…' : 'Commentaire : blessé, en retard…'}" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ${absAttente === o.id ? 'court' : 'ghost'}" data-act="com" data-occ="${esc(o.id)}">${absAttente === o.id ? 'Valider' : 'OK'}</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
-  ${planSection(o)}
   ${bilanSection(o, people)}
   <section><h2>Réponses</h2><div class="card plists">${grp('p', '✅ Présents')}${grp('i', '❔ Incertains')}${grp('a', '❌ Absents')}${grp('n', '⏳ Sans réponse')}</div></section>
   ${actions}`;
@@ -533,7 +520,7 @@ function viewCoach() {
   if (st.user) {
     $('#app').innerHTML = `<section><div class="card"><p class="read" style="margin:0">Connecté avec <b>${esc(st.user.email)}</b>.</p>
       <p class="note">Tu peux créer, modifier et supprimer des événements, gérer la liste des joueurs et répondre à la place d'un joueur.</p>
-      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><a class="btn ghost" href="#presence-exercices">📋 Exercices</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>`;
+      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>`;
     return;
   }
   $('#app').innerHTML = `<section><form class="card pform" id="plogin">
@@ -985,183 +972,6 @@ document.addEventListener('change', ev => {
   f.querySelectorAll('.tr-renfo').forEach(x => { x.hidden = ev.target.value !== 'renfo'; });
 });
 
-/* ---------- Séances : bibliothèque d'exercices, générateur et contenu des entraînements ---------- */
-// Contenu d'une séance : { duree, themes:[cat], int:1..3, joueurs, items:[{ id, min }], note, visible, maj }
-const planOf = o => (o && o.ev && o.ev.plans && o.ev.plans[o.date]) || null;
-const ageGrp = () => ({ '3': 'u15', '4': 'u13' }[grpKey()] || 'sen');
-const allExos = () => [...EXOS, ...Object.values(st.exos).map(x => ({ ...x, perso: true }))];
-const exoById = id => allExos().find(x => x.id === id) || null;
-const exoIco = x => (CATS[x && x.cat] || CATS.jeu).ico;
-const exoAges = x => (x.ages || []).map(a => AGES[a]).filter(Boolean).join(' · ');
-const exoMeta = x => `${x.d[0] === x.d[1] ? x.d[0] : x.d[0] + '-' + x.d[1]} min · ${x.j > 1 ? `dès ${x.j} joueurs` : 'individuel'} · ${INT[x.int || 2].ico} ${INT[x.int || 2].lab.toLowerCase()}`;
-// Exercices des 3 dernières séances préparées de ce groupe : le générateur les évite pour varier
-function recentExoIds(avant) {
-  const L = [];
-  Object.values(st.events).forEach(e => { if (!inGrp(e.equipe)) return; Object.entries(e.plans || {}).forEach(([d, p]) => { if (d < avant) L.push([d, p]); }); });
-  return new Set(L.sort((a, b) => b[0].localeCompare(a[0])).slice(0, 3).flatMap(([, p]) => (p.items || []).map(i => i.id)));
-}
-// Tirage au sort pondéré : intensité proche de celle voulue, exercices récents évités s'il y a le choix
-function pickExo(cands, used, p) {
-  let c = cands.filter(x => !used.has(x.id)); if (!c.length) return null;
-  const neuf = c.filter(x => !p.avoid.has(x.id)); if (neuf.length) c = neuf;
-  const w = c.map(x => 1 / (1 + 2 * Math.abs((x.int || 2) - p.int)));
-  let r = Math.random() * w.reduce((s, v) => s + v, 0);
-  for (let i = 0; i < c.length; i++) { r -= w[i]; if (r <= 0) return c[i]; }
-  return c[c.length - 1];
-}
-// Générateur : échauffement, corps de séance sur les thèmes choisis (du plus analytique au plus proche du match),
-// jeu à thème, retour au calme ; durées ajustées pour tomber pile sur la durée voulue
-function genPlan(p) {
-  const pool = allExos().filter(x => (x.ages || []).includes(p.age) && (x.j || 1) <= Math.max(1, p.joueurs));
-  const of = cat => pool.filter(x => x.cat === cat), used = new Set(), r5 = v => Math.max(5, Math.round(v / 5) * 5);
-  const D = p.duree, warm = Math.max(10, r5(D * 0.17)), calme = D <= 75 ? 5 : 10, jeu = D >= 60 ? r5(D * 0.22) : 0, corps = D - warm - calme - jeu;
-  const themes = p.themes.length ? p.themes : ['manip', 'tir'];
-  const n = corps <= 20 ? 1 : corps <= 35 ? 2 : corps <= 50 ? 3 : 4;
-  const blocs = [];
-  const add = (cat, min, bloc) => { const x = pickExo(of(cat), used, p); if (x) { used.add(x.id); blocs.push({ x, min, bloc }); return true; } return false; };
-  add('echauffement', warm, 0);
-  const corpsL = [];
-  for (let i = 0; i < n; i++) { const cat = themes[i % themes.length], x = pickExo(of(cat), used, p) || pickExo(pool.filter(y => THEMES.includes(y.cat)), used, p); if (x) { used.add(x.id); corpsL.push(x); } }
-  corpsL.sort((a, b) => (a.niv || 1) - (b.niv || 1));
-  // Minutes du corps de séance : au prorata de la durée habituelle de chaque exercice
-  const mid = x => (x.d[0] + x.d[1]) / 2, tot = corpsL.reduce((s, x) => s + mid(x), 0) || 1;
-  corpsL.forEach(x => blocs.push({ x, min: r5(corps * mid(x) / tot), bloc: 1 }));
-  if (jeu) add('jeu', jeu, 2);
-  add('calme', calme, 3);
-  // Arrondis : l'écart restant va sur le plus long exercice du corps de séance
-  const ecart = D - blocs.reduce((s, b) => s + b.min, 0), big = blocs.filter(b => b.bloc === 1).sort((a, b) => b.min - a.min)[0] || blocs[0];
-  if (big) big.min = Math.max(5, big.min + ecart);
-  return blocs.map(b => ({ id: b.x.id, min: b.min }));
-}
-const planTotal = P => (P.items || []).reduce((s, i) => s + (+i.min || 0), 0);
-function planText(o, P) {
-  const L = [`📋 *Séance du ${fmtLong(o.date)}*${o.heure ? ' · ' + fmtH(o.heure) : ''}`, `${eqLong(o.equipe)} · ${planTotal(P)} min · ${INT[P.int || 2].ico} ${INT[P.int || 2].lab.toLowerCase()}`, ''];
-  (P.items || []).forEach(i => { const x = exoById(i.id); L.push(`• ${i.min}' ${x ? exoIco(x) + ' ' + x.t : 'Exercice supprimé'}`); });
-  if (P.note) L.push('', '📝 ' + P.note);
-  L.push('', `Détail des exercices : ${location.origin}${location.pathname}#presence-${o.id}`);
-  return L.join('\n');
-}
-// Encart « Contenu de la séance » dans le détail d'un entraînement
-function planSection(o) {
-  if (!o.ev || o.type !== 'entrainement') return '';
-  const P = planOf(o), coach = isCoach();
-  if (!P) return coach && !o.annule ? `<section><h2>📋 Contenu de la séance</h2><div class="card">
-      <p class="note" style="margin:0 0 10px">Pas encore de contenu. Le générateur propose une séance complète selon la durée, les thèmes et le nombre de joueurs ; tu ajustes ensuite chaque exercice.</p>
-      <div class="actions" style="margin:0"><a class="btn court" href="#presence-plan-${esc(o.id)}">🎲 Préparer la séance</a><a class="btn ghost" href="#presence-exercices">📋 Exercices</a></div></div></section>` : '';
-  if (!coach && P.visible === false) return '';
-  return `<section><h2>📋 Contenu de la séance${coach && P.visible === false ? ' <span class="note">(caché aux joueurs)</span>' : ''}</h2><div class="card">
-    <p class="note" style="margin:0 0 8px">${planTotal(P)} min · ${INT[P.int || 2].ico} intensité ${INT[P.int || 2].lab.toLowerCase()}${(P.themes || []).length ? ' · ' + P.themes.map(c => CATS[c] ? CATS[c].lab.toLowerCase() : c).join(', ') : ''}</p>
-    <div class="plx-l">${(P.items || []).map(i => { const x = exoById(i.id);
-      return x ? `<a class="plx" href="#presence-exo-${esc(x.id)}"><b class="plm">${i.min}'</b><span class="plt">${exoIco(x)} ${esc(x.t)}</span><span class="pmeg">›</span></a>` : `<div class="plx"><b class="plm">${i.min}'</b><span class="plt note">Exercice supprimé</span></div>`; }).join('')}</div>
-    ${P.note ? `<p class="read" style="margin:10px 0 0">📝 ${esc(P.note)}</p>` : ''}
-    ${coach ? `<div class="actions"><a class="btn ghost" href="#presence-plan-${esc(o.id)}">Modifier</a><button type="button" class="btn ghost" data-act="plan-share" data-occ="${esc(o.id)}">📲 Partager</button></div>` : ''}
-  </div></section>`;
-}
-// Brouillon de séance en cours d'édition (gardé en mémoire tant qu'on n'a pas enregistré)
-let draft = null;
-function draftFor(o) {
-  if (draft && draft.occ === o.id) return draft;
-  const P = planOf(o), c = counts(o);
-  draft = P ? { occ: o.id, ...JSON.parse(JSON.stringify(P)), visible: P.visible !== false }
-    : { occ: o.id, duree: { u13: 75, u15: 90, sen: 90 }[ageGrp()], themes: [], int: 2, joueurs: c.p || concerned(o).length || 12, items: [], note: '', visible: true };
-  draft.themes = draft.themes || []; draft.items = draft.items || [];
-  return draft;
-}
-function viewPlan(occId) {
-  if (!isCoach()) { location.hash = 'presence-coach'; return; }
-  const o = occById(occId);
-  if (!o || !o.ev || o.type !== 'entrainement') { setHead('Séance', '', true); $('#app').innerHTML = '<div class="card"><p class="empty">Séance introuvable.</p><a class="btn ghost" href="#presentiel">Retour au présentiel</a></div>'; return; }
-  const P = draftFor(o), saved = !!planOf(o), tot = planTotal(P);
-  setHead('Préparer la séance', fmtLong(o.date) + (o.heure ? ' · ' + fmtH(o.heure) : ''), true);
-  const chip = (attr, v, on, lab) => `<button type="button" class="pchip eq ${on ? 'on' : ''}" ${attr}="${v}" aria-pressed="${on}">${lab}</button>`;
-  const opts = Object.entries(CATS).map(([k, c]) => `<optgroup label="${c.ico} ${esc(c.lab)}">${allExos().filter(x => x.cat === k).map(x => `<option value="${esc(x.id)}">${esc(x.t)}${(x.ages || []).includes(ageGrp()) ? '' : ' (autre catégorie d\'âge)'}</option>`).join('')}</optgroup>`).join('');
-  $('#app').innerHTML = `
-  <section><div class="card pform" id="pplan">
-    <div class="pgh">Durée</div><div class="pchips wrap">${[45, 60, 75, 90, 105, 120].map(d => chip('data-pl-duree', d, P.duree === d, d + ' min')).join('')}</div>
-    <div class="pgh">Thèmes <span class="note">(1 à 3)</span></div><div class="pchips wrap">${THEMES.map(k => chip('data-pl-theme', k, P.themes.includes(k), CATS[k].ico + ' ' + CATS[k].lab)).join('')}</div>
-    <div class="pgh">Intensité</div><div class="pint">${[1, 2, 3].map(k => `<button type="button" class="${k === P.int ? 'on' : ''}" data-pl-int="${k}" aria-pressed="${k === P.int}">${INT[k].ico} ${INT[k].lab}</button>`).join('')}</div>
-    <label>Joueurs attendus<input class="pinput" id="pl-joueurs" type="number" min="1" max="40" inputmode="numeric" value="${P.joueurs || ''}"></label>
-    <p class="note" style="margin:0">D'après les réponses au présentiel. Les exercices qui demandent plus de joueurs sont écartés.</p>
-    <button type="button" class="btn court wide" data-act="plan-gen">🎲 ${P.items.length ? 'Autre proposition' : 'Générer la séance'}</button>
-  </div></section>
-  ${P.items.length ? `<section><h2>Déroulé <span class="note">${tot} / ${P.duree} min</span></h2><div class="card">
-    <div class="plx-l">${P.items.map((i, k) => { const x = exoById(i.id);
-      return `<div class="plx ed"><span class="plmm"><button type="button" class="btn ghost psm" data-pl-min="${k}" data-v="-5" aria-label="Moins 5 minutes">−</button><b class="plm">${i.min}'</b><button type="button" class="btn ghost psm" data-pl-min="${k}" data-v="5" aria-label="Plus 5 minutes">+</button></span>
-        <a class="plt" href="#presence-exo-${esc(i.id)}">${x ? `${exoIco(x)} ${esc(x.t)}<span class="note">${esc(CATS[x.cat].lab)}</span>` : '<span class="note">Exercice supprimé</span>'}</a>
-        <span class="plb">${k ? `<button type="button" class="btn ghost psm" data-pl-up="${k}" aria-label="Monter">↑</button>` : ''}<button type="button" class="btn ghost psm" data-pl-swap="${k}" aria-label="Autre exercice du même type" title="Autre exercice du même type">🔁</button><button type="button" class="btn ghost psm pdanger" data-pl-del="${k}" aria-label="Retirer">✕</button></span></div>`; }).join('')}</div>
-    ${tot !== P.duree ? `<p class="note" style="margin:8px 0 0">${tot > P.duree ? `⚠️ ${tot - P.duree} min de trop` : `${P.duree - tot} min encore libres`} par rapport à la durée choisie.</p>` : ''}
-    <div class="p2" style="margin-top:10px"><select class="pinput" id="pl-add" aria-label="Exercice à ajouter"><option value="">＋ Ajouter un exercice…</option>${opts}</select></div>
-  </div></section>
-  <section><div class="card pform">
-    <label>Note pour la séance <span class="note">(facultatif)</span><textarea class="pinput" id="pl-note" rows="2" maxlength="300" placeholder="ex. Travail sur la relance du gardien">${esc(P.note || '')}</textarea></label>
-    <label class="pchk"><input type="checkbox" id="pl-vis" ${P.visible ? 'checked' : ''}> Visible par les joueurs</label>
-    <button type="button" class="btn court wide" data-act="plan-save">${saved ? 'Enregistrer les modifications' : 'Enregistrer la séance'}</button>
-    ${saved ? '<button type="button" class="btn ghost wide pdanger" data-act="plan-del">Effacer le contenu de la séance</button>' : ''}
-    <a class="btn ghost wide" href="#presence-${esc(o.id)}" data-act="plan-cancel">Annuler</a>
-  </div></section>` : `<div class="card"><p class="empty">Choisis la durée et les thèmes, puis touche « Générer la séance ».</p></div>`}`;
-}
-// Bibliothèque : filtres par famille et par catégorie d'âge
-let exoCat = 'tous', exoAge = null;
-function viewExos() {
-  if (exoAge === null) exoAge = ageGrp();
-  setHead('Exercices', `${allExos().length} exercices`, true);
-  const L = allExos().filter(x => (exoCat === 'tous' || x.cat === exoCat) && (exoAge === 'tous' || (x.ages || []).includes(exoAge)));
-  const chip = (attr, v, cur, lab) => `<button type="button" class="pchip eq ${cur === v ? 'on' : ''}" ${attr}="${v}">${lab}</button>`;
-  $('#app').innerHTML = `
-  <section class="pbar">
-    <div class="pchips">${chip('data-xage', 'tous', exoAge, 'Tous âges')}${Object.entries(AGES).map(([k, l]) => chip('data-xage', k, exoAge, l)).join('')}</div>
-    <div class="pchips">${chip('data-xcat', 'tous', exoCat, 'Tout')}${Object.entries(CATS).map(([k, c]) => chip('data-xcat', k, exoCat, c.ico + ' ' + c.lab)).join('')}</div>
-    <input id="pxsearch" class="pinput" placeholder="Rechercher un exercice…" autocomplete="off">
-  </section>
-  ${isCoach() ? '<section class="pcoach"><a class="btn court" href="#presence-exo-new">＋ Créer un exercice</a></section>' : ''}
-  <section><div class="card plist2">${L.length ? L.map(x => `<a class="pmrow" href="#presence-exo-${esc(x.id)}" data-q="${esc((x.t + ' ' + x.but + ' ' + (CATS[x.cat] || {}).lab).toLowerCase())}">
-      <span class="pxi">${exoIco(x)}</span><span><b>${esc(x.t)}</b>${x.perso ? ' <span class="peq">perso</span>' : ''}<br><span class="note">${exoMeta(x)}</span></span><span class="pmeg">›</span></a>`).join('') : '<p class="empty">Aucun exercice avec ces filtres.</p>'}</div></section>`;
-}
-function viewExo(id) {
-  const x = exoById(id);
-  if (!x) { setHead('Exercice', '', true); $('#app').innerHTML = '<div class="card"><p class="empty">Exercice introuvable.</p><a class="btn ghost" href="#presence-exercices">Tous les exercices</a></div>'; return; }
-  setHead('Exercice', (CATS[x.cat] || CATS.jeu).lab, true);
-  const li = a => (a || []).filter(Boolean).map(s => `<li>${esc(s)}</li>`).join('');
-  $('#app').innerHTML = `<section class="card pdet">
-    <span class="pvb">${exoIco(x)} ${esc((CATS[x.cat] || CATS.jeu).lab)}</span>${x.perso ? ' <span class="peq">créé par le coach</span>' : ''}
-    <h3 class="pdt">${esc(x.t)}</h3>
-    <div class="infos">
-      <div class="row"><span class="lb">Durée</span><span class="vl">${x.d[0] === x.d[1] ? x.d[0] : x.d[0] + ' à ' + x.d[1]} min</span></div>
-      <div class="row"><span class="lb">Joueurs</span><span class="vl">${x.j > 1 ? `${x.j} minimum` : 'Individuel ou à plusieurs'}</span></div>
-      <div class="row"><span class="lb">Intensité</span><span class="vl">${INT[x.int || 2].ico} ${INT[x.int || 2].lab}</span></div>
-      <div class="row"><span class="lb">Pour</span><span class="vl">${esc(exoAges(x))}</span></div>
-      ${x.mat ? `<div class="row"><span class="lb">Matériel</span><span class="vl">${esc(x.mat)}</span></div>` : ''}
-    </div></section>
-  ${x.but ? `<section><h2>Objectif</h2><div class="card"><p class="read" style="margin:0">${esc(x.but)}</p></div></section>` : ''}
-  ${x.desc ? `<section><h2>Organisation</h2><div class="card"><p class="read" style="margin:0">${esc(x.desc)}</p></div></section>` : ''}
-  ${(x.cons || []).length ? `<section><h2>Consignes</h2><div class="card"><ul class="pxul">${li(x.cons)}</ul></div></section>` : ''}
-  ${(x.var || []).length ? `<section><h2>Évolutions</h2><div class="card"><ul class="pxul">${li(x.var)}</ul></div></section>` : ''}
-  ${isCoach() && x.perso ? `<section class="pcoach"><a class="btn ghost" href="#presence-exo-edit-${esc(x.id)}">Modifier</a><button type="button" class="btn ghost pdanger" data-act="exo-del" data-id="${esc(x.id)}">Supprimer</button></section>` : ''}
-  <a class="btn ghost wide" href="#presence-exercices">Tous les exercices</a>`;
-}
-function viewExoForm(id) {
-  if (!isCoach()) { location.hash = 'presence-coach'; return; }
-  const x = id ? st.exos[id] : null;
-  if (id && !x) { location.hash = 'presence-exercices'; return; }
-  setHead(x ? 'Modifier l’exercice' : 'Nouvel exercice', '', true);
-  const v = k => esc((x && x[k]) || ''), ages = (x && x.ages) || [ageGrp()];
-  $('#app').innerHTML = `<section><form class="card pform" id="pxform" data-id="${esc(id || '')}">
-    <label>Titre<input class="pinput" name="t" value="${v('t')}" maxlength="80" required></label>
-    <label>Famille<select class="pinput" name="cat">${Object.entries(CATS).map(([k, c]) => `<option value="${k}" ${(x ? x.cat : 'manip') === k ? 'selected' : ''}>${c.ico} ${esc(c.lab)}</option>`).join('')}</select></label>
-    <div class="pgh">Pour</div><div class="pjours">${Object.entries(AGES).map(([k, l]) => `<label><input type="checkbox" name="ages" value="${k}" ${ages.includes(k) ? 'checked' : ''}><span>${l}</span></label>`).join('')}</div>
-    <div class="p2"><label>Durée mini<input class="pinput" name="dmin" type="number" min="3" max="60" value="${x ? x.d[0] : 10}"></label><label>Durée maxi<input class="pinput" name="dmax" type="number" min="3" max="60" value="${x ? x.d[1] : 15}"></label></div>
-    <div class="p2"><label>Joueurs minimum<input class="pinput" name="j" type="number" min="1" max="20" value="${x ? x.j : 4}"></label>
-      <label>Intensité<select class="pinput" name="int">${[1, 2, 3].map(k => `<option value="${k}" ${(x ? x.int : 2) === k ? 'selected' : ''}>${INT[k].ico} ${INT[k].lab}</option>`).join('')}</select></label></div>
-    <label>Niveau<select class="pinput" name="niv">${[[1, 'Analytique (geste isolé)'], [2, 'Situation (opposition réduite)'], [3, 'Jeu (proche du match)']].map(([k, l]) => `<option value="${k}" ${(x ? x.niv : 2) === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
-    <label>Matériel<input class="pinput" name="mat" value="${v('mat')}" maxlength="120"></label>
-    <label>Objectif<textarea class="pinput" name="but" rows="2" maxlength="300">${v('but')}</textarea></label>
-    <label>Organisation<textarea class="pinput" name="desc" rows="4" maxlength="1000" required>${v('desc')}</textarea></label>
-    <label>Consignes <span class="note">(une par ligne)</span><textarea class="pinput" name="cons" rows="3" maxlength="600">${esc(((x && x.cons) || []).join('\n'))}</textarea></label>
-    <label>Évolutions <span class="note">(une par ligne)</span><textarea class="pinput" name="var" rows="3" maxlength="600">${esc(((x && x.var) || []).join('\n'))}</textarea></label>
-    <button class="btn court wide" type="submit">${x ? 'Enregistrer' : 'Créer l’exercice'}</button>
-    <a class="btn ghost wide" href="${x ? '#presence-exo-' + esc(id) : '#presence-exercices'}">Annuler</a></form></section>`;
-}
-
 function render() {
   const h = location.hash;
   if (h !== lastHash) { lastHash = h; window.scrollTo(0, 0); }
@@ -1185,11 +995,6 @@ function render() {
   if (h === '#presence-treve-new') return viewTreveForm();
   if (h === '#presence-blessure-new') return viewBlessureForm(null);
   if ((m = h.match(/^#presence-blessure-(.+)$/))) return viewBlessureForm(decodeURIComponent(m[1]));
-  if (h === '#presence-exercices') return viewExos();
-  if (h === '#presence-exo-new') return viewExoForm(null);
-  if ((m = h.match(/^#presence-exo-edit-(.+)$/))) return viewExoForm(decodeURIComponent(m[1]));
-  if ((m = h.match(/^#presence-exo-(.+)$/))) return viewExo(decodeURIComponent(m[1]));
-  if ((m = h.match(/^#presence-plan-(.+)$/))) return viewPlan(decodeURIComponent(m[1]));
   if (h === '#presence-nouveau') return viewForm(null);
   if ((m = h.match(/^#presence-edit-(.+)$/))) return viewForm(decodeURIComponent(m[1]));
   if ((m = h.match(/^#presence-exc-(.+)$/))) return viewExc(decodeURIComponent(m[1]));
@@ -1218,7 +1023,7 @@ function changed(seances) {
   if (!inPres()) { trRefreshHome(); return; }
   const a = document.activeElement;
   if (a && a.closest && a.closest('#app') && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
-  if (document.querySelector('#pform') || document.querySelector('#pbform') || document.querySelector('#ptform') || document.querySelector('#pxform') || document.querySelector('#pbilan.dirty')) return;
+  if (document.querySelector('#pform') || document.querySelector('#pbform') || document.querySelector('#ptform') || document.querySelector('#pbilan.dirty')) return;
   render();
 }
 
@@ -1261,27 +1066,6 @@ document.addEventListener('click', async ev => {
     if (ds.blw) { const f = b.closest('#pbform, #pmbform'), d = f.querySelector('[name=debut]').value || today(); f.querySelector('[name=retour]').value = addDays(d, 7 * +ds.blw); return; }
     // Bilan de séance : choix locaux jusqu'à « Enregistrer » (la carte est marquée « dirty » pour ne pas être redessinée)
     if (ds.int) { const box = b.closest('#pbilan'); box.classList.add('dirty'); box.querySelectorAll('[data-int]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); return; }
-    // Bibliothèque d'exercices : filtres
-    if (ds.xcat) { exoCat = ds.xcat; return viewExos(); }
-    if (ds.xage) { exoAge = ds.xage; return viewExos(); }
-    // Préparation de séance : réglages et déroulé (brouillon en mémoire, redessiné sur place)
-    if (draft && (ds.plDuree || ds.plTheme || ds.plInt || ds.plMin || ds.plUp || ds.plSwap || ds.plDel)) {
-      const P = draft, y = scrollY;
-      if (ds.plDuree) P.duree = +ds.plDuree;
-      else if (ds.plTheme) { const t = ds.plTheme; if (P.themes.includes(t)) P.themes = P.themes.filter(x => x !== t); else if (P.themes.length < 3) P.themes.push(t); else { toast('3 thèmes au maximum.'); return; } }
-      else if (ds.plInt) P.int = +ds.plInt;
-      else if (ds.plMin) { const i = P.items[+ds.plMin]; i.min = Math.max(5, Math.min(60, i.min + +ds.v)); }
-      else if (ds.plUp) { const k = +ds.plUp; [P.items[k - 1], P.items[k]] = [P.items[k], P.items[k - 1]]; }
-      else if (ds.plDel) P.items.splice(+ds.plDel, 1);
-      else if (ds.plSwap) {
-        const k = +ds.plSwap, cur = exoById(P.items[k].id); if (!cur) return;
-        const cands = allExos().filter(x => x.cat === cur.cat && (x.ages || []).includes(ageGrp()) && !P.items.some(i => i.id === x.id) && (x.j || 1) <= Math.max(1, P.joueurs || 1));
-        const x = pickExo(cands, new Set(), { int: P.int, avoid: new Set() });
-        if (!x) { toast('Pas d’autre exercice de ce type pour ce groupe.'); return; }
-        P.items[k] = { id: x.id, min: P.items[k].min };
-      }
-      viewPlan(P.occ); window.scrollTo(0, y); return;
-    }
     if (ds.bp) { const on = !b.classList.contains('on'); b.closest('#pbilan').classList.add('dirty'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.querySelector('.pblc').textContent = on ? '✅' : '⬜'; return; }
     switch (ds.act) {
       case 'demo': ls.set('hbc-pres-demo-on', 1); api = initDemo(); return render();
@@ -1299,34 +1083,6 @@ document.addEventListener('click', async ev => {
         if (Object.keys(map).length) await api.setResps(occ, map);
         const nP = Object.keys(pres).length, nA = box.querySelectorAll('[data-bp]').length - nP;
         box.classList.remove('dirty'); toast(`Bilan enregistré : ${nP} présent${nP > 1 ? 's' : ''}, ${nA} absent${nA > 1 ? 's' : ''}, séance ${INT[int].lab.toLowerCase()}`); render(); return;
-      }
-      case 'plan-gen': {
-        const P = draft; if (!P) return;
-        const o = occById(P.occ); if (!o) return;
-        P.items = genPlan({ duree: P.duree, themes: P.themes, int: P.int, joueurs: P.joueurs || 12, age: ageGrp(), avoid: recentExoIds(o.date) });
-        viewPlan(P.occ); setTimeout(() => { const s = document.querySelector('.plx-l'); s && s.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 50); return;
-      }
-      case 'plan-save': {
-        const P = draft; if (!P) return;
-        const o = occById(P.occ); if (!o || !o.ev) return;
-        const data = { duree: P.duree, themes: P.themes, int: P.int, joueurs: +P.joueurs || 0, items: P.items.map(i => ({ id: i.id, min: i.min })), note: (P.note || '').trim(), visible: !!P.visible, maj: Date.now() };
-        await api.savePlan(o.ev.id, o.date, data);
-        draft = null; toast('📋 Séance enregistrée'); location.hash = 'presence-' + o.id; return;
-      }
-      case 'plan-del': {
-        const P = draft; if (!P) return;
-        const o = occById(P.occ); if (!o || !o.ev) return;
-        if (!confirm('Effacer le contenu de cette séance ?')) return;
-        await api.deletePlan(o.ev.id, o.date); draft = null; toast('Contenu effacé'); location.hash = 'presence-' + o.id; return;
-      }
-      case 'plan-share': {
-        const o = occById(ds.occ), P = planOf(o); if (!P) return;
-        window.open('https://wa.me/?text=' + encodeURIComponent(planText(o, P)), '_blank', 'noopener'); return;
-      }
-      case 'exo-del': {
-        const x = st.exos[ds.id]; if (!x) return;
-        if (!confirm(`Supprimer l’exercice « ${x.t} » ? Les séances qui l’utilisent afficheront « Exercice supprimé ».`)) return;
-        await api.deleteExo(x.id); toast('Exercice supprimé'); location.hash = 'presence-exercices'; return;
       }
       case 'bilan-del': {
         if (!confirm('Effacer le bilan de cette séance ?')) return;
@@ -1391,28 +1147,13 @@ document.addEventListener('change', ev => {
   const f = ev.target.closest('#pform'); if (!f || ev.target.name !== 'recur') return;
   f.querySelector('.pf-one').hidden = ev.target.checked; f.querySelector('.pf-rec').hidden = !ev.target.checked;
 });
-// Préparation de séance : champs gardés dans le brouillon sans redessiner (la saisie n'est pas interrompue)
-document.addEventListener('input', ev => {
-  const t = ev.target;
-  if (draft && t.id === 'pl-joueurs') draft.joueurs = Math.max(0, Math.min(40, +t.value || 0));
-  else if (draft && t.id === 'pl-note') draft.note = t.value;
-  else if (t.id === 'pxsearch') { const q = t.value.trim().toLowerCase(); document.querySelectorAll('.pmrow[data-q]').forEach(r => { r.hidden = q && !r.dataset.q.includes(q); }); }
-});
-document.addEventListener('change', ev => {
-  const t = ev.target; if (!draft) return;
-  if (t.id === 'pl-vis') draft.visible = t.checked;
-  else if (t.id === 'pl-add' && t.value) { const x = exoById(t.value); if (!x) return; const y = scrollY;
-    draft.items.push({ id: x.id, min: Math.round((x.d[0] + x.d[1]) / 2 / 5) * 5 || 5 }); viewPlan(draft.occ); window.scrollTo(0, y); }
-});
-// En quittant la préparation (ailleurs que vers le détail d'un exercice), le brouillon non enregistré est abandonné
-addEventListener('hashchange', () => { if (draft && !/^#presence-(plan|exo)-/.test(location.hash)) draft = null; });
 document.addEventListener('input', ev => {
   if (ev.target.id !== 'psearch') return;
   const q = ev.target.value.trim().toLowerCase();
   document.querySelectorAll('.pmrow[data-q]').forEach(r => { r.hidden = q && !r.dataset.q.includes(q); });
 });
 document.addEventListener('submit', async ev => {
-  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform', 'ptform', 'pmbform', 'pxform'].includes(f.id) && !f.dataset.mbl) return;
+  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform', 'ptform', 'pmbform'].includes(f.id) && !f.dataset.mbl) return;
   ev.preventDefault();
   const F = new FormData(f), g = k => String(F.get(k) || '').trim(), btn = f.querySelector('[type=submit]');
   btn.disabled = true;
@@ -1435,19 +1176,6 @@ document.addEventListener('submit', async ev => {
       try { await api.addTreve(x); } catch (err) { if (!circuit || !/permission/i.test(String(err && (err.code || err.message)))) throw err; delete x.circuit; await api.addTreve(x); }
       f.remove(); toast(cat === 'renfo' ? `💪 Circuit ${circuit} enregistré, bravo !` : `${SPORTS[sport][0]} Sortie enregistrée, bravo !`);
       location.hash = 'accueil'; return;
-    }
-    // Coach : exercice de la bibliothèque créé ou modifié
-    if (f.id === 'pxform') {
-      const ages = F.getAll('ages').filter(a => AGES[a]);
-      if (!ages.length) { toast('Coche au moins une catégorie d’âge.'); return; }
-      let d0 = Math.round(+g('dmin') || 10), d1 = Math.round(+g('dmax') || d0); if (d1 < d0) [d0, d1] = [d1, d0];
-      const lines = k => g(k).split(/\r?\n/).map(s => s.trim()).filter(Boolean).slice(0, 12);
-      const id = f.dataset.id || 'x' + Date.now().toString(36);
-      const data = { t: g('t'), cat: CATS[g('cat')] ? g('cat') : 'manip', niv: [1, 2, 3].includes(+g('niv')) ? +g('niv') : 2, ages,
-        d: [Math.max(3, d0), Math.min(60, d1)], j: Math.max(1, Math.min(20, Math.round(+g('j') || 1))), int: [1, 2, 3].includes(+g('int')) ? +g('int') : 2,
-        mat: g('mat'), but: g('but'), desc: g('desc'), cons: lines('cons'), var: lines('var'), maj: Date.now() };
-      await api.saveExo(id, data);
-      f.remove(); toast(f.dataset.id ? 'Exercice modifié' : 'Exercice ajouté à la bibliothèque'); location.hash = 'presence-exo-' + id; return;
     }
     if (f.id === 'plogin') { await api.login(g('email'), String(F.get('pass') || '')); location.hash = 'presentiel'; return; }
     // Joueur : nouveau point d'évolution de sa blessure (depuis Mon espace)
@@ -1504,7 +1232,6 @@ document.addEventListener('submit', async ev => {
       data.date = g('date'); if (!data.date) { toast('Choisis une date.'); return; }
     }
     if (old && old.bilans) data.bilans = old.bilans;   // ne pas perdre les bilans de séance en modifiant l'événement
-    if (old && old.plans) data.plans = old.plans;      // ni le contenu des séances préparées
     const id = await api.saveEvent(eid, data);
     f.remove(); toast(eid ? 'Modifications enregistrées' : 'Événement créé');
     location.hash = data.recur ? 'presentiel' : 'presence-' + id;
