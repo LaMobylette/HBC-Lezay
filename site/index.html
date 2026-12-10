@@ -639,6 +639,12 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .cp-add{display:flex;gap:8px;margin-top:12px}
 .cp-add input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .cp-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px} .cp-act .btn{flex:1 1 160px;justify-content:center}
+.cv{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.cv-box{margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.cv-l{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:800}
+.cv-l textarea{font:inherit;font-weight:600;font-size:16px;line-height:1.4;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--fg);resize:vertical}
+.cv-act{display:flex;gap:8px;flex-wrap:wrap}
+.cv-act .btn{flex:1 1 140px;justify-content:center}
 /* Fatigue et calendrier */
 .ft{font-size:11px;vertical-align:1px}
 .fx-s{margin:0 0 12px;font-size:13px;line-height:1.45} .fx-s a{font-weight:800;color:var(--court)}
@@ -2323,7 +2329,39 @@ function compoSection(m){
     <form class="cp-add" id="cp-add"><input type="text" placeholder="Ajouter un joueur (nouveau, sans stats)" aria-label="Nom du joueur à ajouter" maxlength="40"><button type="submit" class="btn ghost sm">Ajouter</button></form>
     <div class="cp-act"><button type="button" class="btn court" data-cp="save">Valider ma compo</button>${saved?'<button type="button" class="btn ghost" data-cp="reset">Revenir au pronostic sans compo</button>':''}</div>
     ${saved?'<p class="note" style="margin:8px 0 0">✅ Compo validée : le pronostic de ce match en tient compte dans toute l\'appli.</p>':''}
+    <div class="cv">
+      <button type="button" class="btn court wide" data-cp="convoc">📲 Convocation WhatsApp</button>
+      <div class="cv-box" id="cv-box" hidden>
+        <label class="cv-l">Mot du coach <span class="note">(facultatif, gardé pour les prochaines convocations)</span>
+          <textarea id="cv-note" rows="2" maxlength="300" placeholder="ex. Maillots blancs, gourde, on compte sur vous !">${esc(convocNote())}</textarea></label>
+        <label class="cv-l">Message <span class="note">(modifiable avant l'envoi)</span><textarea id="cv-txt" rows="12"></textarea></label>
+        <div class="cv-act"><button type="button" class="btn court" data-cp="cv-wa">Envoyer sur WhatsApp</button><button type="button" class="btn ghost" data-cp="cv-copy">Copier</button></div>
+        <p class="note" style="margin:6px 0 0">Les joueurs cochés ci-dessus sont convoqués. Le message reprend le rendez-vous, le gymnase et le lien pour répondre dans le présentiel.</p>
+      </div>
+    </div>
   </div></section>`;
+}
+/* ---------- Convocation : message WhatsApp prêt à envoyer, d'après la compo cochée et le rendez-vous ---------- */
+function toast(t){const el=document.createElement('div');el.className='ptoast';el.setAttribute('role','status');el.textContent=t;document.body.appendChild(el);setTimeout(()=>el.remove(),3500)}
+const convocNoteKey=()=>`hbc-convoc-note-${EQ}`;
+function convocNote(){try{return localStorage.getItem(convocNoteKey())||''}catch(e){return ''}}
+function convocText(m,sel,note){
+  const C=compoModel(), me=D.equipeFavorite, home=m.dom===me, adv=team(home?m.ext:m.dom), V=venue(m), T=travel(m);
+  const by=nm=>C.L.find(p=>p.nom===nm)||{nom:nm,gk:false,num:null};
+  const L=sel.map(by), num=p=>p.num?`${p.num}. `:'', I=injuredMap();
+  const gks=L.filter(p=>p.gk), field=L.filter(p=>!p.gk).sort((a,b)=>(+a.num||99)-(+b.num||99)||playerName(a.nom).localeCompare(playerName(b.nom),'fr'));
+  const comp=m.coupe?(m.tour?cupNom()+' · '+m.tour:cupNom()):'J'+m.j;
+  const lignes=[`🤾 *Convocation ${eqTitre()}*`,`*${comp} · ${home?'vs':'à'} ${shortName(adv?adv.nom:(home?m.extNom:m.domNom))}*`,`📅 ${(d=>d.charAt(0).toUpperCase()+d.slice(1))(fmtDate(m.date,m.j))}`];
+  if(T&&!T.unknown) lignes.push(T.home?`📍 Rendez-vous *${hhmm(T.arr)}* au gymnase`:`🚗 Départ *${hhmm(T.dep)}* du gymnase de Lezay (≈ ${T.km} km)`);
+  else if(T) lignes.push(`📍 Arrivée *${hhmm(T.arr)}* sur place`);
+  if(V.salle) lignes.push(`🏟️ ${cap(V.salle)}${V.adresse?', '+cap(V.adresse):''}${V.confirmed?'':' (salle habituelle, à confirmer)'}`);
+  if(V.lat&&V.lng) lignes.push(`🗺️ https://www.google.com/maps/dir/?api=1&destination=${V.lat},${V.lng}`);
+  lignes.push('',`👥 *Convoqués (${L.length})*`);
+  gks.forEach(p=>lignes.push(`🧤 ${num(p)}${playerName(p.nom)}${I[slug(p.nom)]?' 🩹':''}`));
+  field.forEach(p=>lignes.push(`• ${num(p)}${playerName(p.nom)}${I[slug(p.nom)]?' 🩹':''}`));
+  if(note&&note.trim()) lignes.push('',`📝 ${note.trim()}`);
+  lignes.push('',`✅ Confirme ta présence : ${location.origin}${location.pathname}#presence-ffhb-${m.id}`);
+  return lignes.join('\n');
 }
 function compoLive(m){
   const box=document.getElementById('cp-live'); if(!box) return;
@@ -2349,14 +2387,25 @@ function bindCompo(m){
   const sec=document.getElementById('compo'); if(!sec) return;
   const C=compoModel();
   const set=list=>sec.querySelectorAll('input[type=checkbox]').forEach(i=>{i.checked=list.includes(i.value)});
-  sec.addEventListener('change',()=>compoLive(m));
+  // Convocation : le message suit les joueurs cochés et le mot du coach (sauf s'il a été retouché à la main)
+  const cvSel=()=>[...sec.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);
+  let cvEdit=false;
+  const cvFill=()=>{const box=sec.querySelector('#cv-box'); if(!box||box.hidden||cvEdit) return; sec.querySelector('#cv-txt').value=convocText(m,cvSel(),sec.querySelector('#cv-note').value)};
+  sec.addEventListener('change',e=>{if(e.target.matches('input[type=checkbox]')){compoLive(m);cvFill()}});
+  sec.addEventListener('input',e=>{
+    if(e.target.id==='cv-note'){try{localStorage.setItem(convocNoteKey(),e.target.value)}catch(x){};cvFill()}
+    else if(e.target.id==='cv-txt') cvEdit=true});
   sec.addEventListener('click',e=>{const b=e.target.closest('[data-cp]'); if(!b) return; const a=b.dataset.cp;
-    if(a==='last'){set(C.last);compoLive(m)} else if(a==='none'){set([]);compoLive(m)}
+    if(a==='convoc'){const box=sec.querySelector('#cv-box');box.hidden=!box.hidden;cvEdit=false;cvFill();if(!box.hidden){if(!cvSel().length)toast('Coche d\'abord les joueurs convoqués.');box.scrollIntoView({block:'nearest',behavior:'smooth'})}return}
+    if(a==='cv-wa'||a==='cv-copy'){const txt=sec.querySelector('#cv-txt').value;
+      if(a==='cv-wa'){window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank','noopener');return}
+      (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Message copié : colle-le dans le groupe WhatsApp'),()=>{const t=sec.querySelector('#cv-txt');t.select();document.execCommand('copy');toast('Message copié')});return}
+    if(a==='last'){set(C.last);compoLive(m);cvFill()} else if(a==='none'){set([]);compoLive(m);cvFill()}
     else if(a==='save'){const sel=[...sec.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);try{localStorage.setItem(compoKey(m),JSON.stringify(sel))}catch(e){};route();setTimeout(()=>{const s=document.getElementById('compo');s&&s.scrollIntoView({block:'start'})},50)}
     else if(a==='reset'){try{localStorage.removeItem(compoKey(m))}catch(e){};route()}});
   sec.querySelector('#cp-add').addEventListener('submit',e=>{e.preventDefault();const inp=e.target.querySelector('input'),nm=inp.value.trim().toUpperCase().replace(/\s+/g,' ');if(!nm) return;
     if(![...sec.querySelectorAll('input[type=checkbox]')].some(i=>i.value===nm)){const l=document.createElement('label');l.className='cp-r';l.innerHTML=`<input type="checkbox" value="${esc(nm)}" checked><span class="cp-n"><i>–</i>${esc(playerName(nm))}</span><span class="cp-s">nouveau · 1 b/m estimé</span>`;sec.querySelectorAll('.cp-list')[1].appendChild(l)}
-    inp.value='';compoLive(m)});
+    inp.value='';compoLive(m);cvFill()});
   compoLive(m);
 }
 function probBar(m,meId){
