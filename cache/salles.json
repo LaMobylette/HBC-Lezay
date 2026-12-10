@@ -29,12 +29,6 @@
                     "lat":  "46.26782",
                     "lng":  "-0.48487"
                 },
-    "1821052":  {
-                    "salle":  "GYMNASE DU COI",
-                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
-                    "lat":  "45.94787",
-                    "lng":  "-0.52592"
-                },
     "1819186":  {
                     "salle":  "GYMNASE DE LEZAY",
                     "adresse":  "ROUTE DE MELLE, 79120 LEZAY",
@@ -76,6 +70,12 @@
                     "adresse":  "AVENUE GERARD GIRAULT, 86130 JAUNAY CLAN",
                     "lat":  "46.68151",
                     "lng":  "0.37482"
+                },
+    "1821058":  {
+                    "salle":  "SALLE 2 LA CHENAIE",
+                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
+                    "lat":  "46.72188",
+                    "lng":  "-0.58976"
                 },
     "1821055":  {
                     "salle":  "HALLE DES SPORTS",
@@ -155,11 +155,11 @@
                     "lat":  "46.35948",
                     "lng":  "-0.30237"
                 },
-    "1821058":  {
-                    "salle":  "SALLE 2 LA CHENAIE",
-                    "adresse":  "32 avenue du pre byre, 79320 MONCOUTANT",
-                    "lat":  "46.72188",
-                    "lng":  "-0.58976"
+    "1821052":  {
+                    "salle":  "GYMNASE DU COI",
+                    "adresse":  "47 RUE DU COI, 17400 ST JEAN D ANGELY",
+                    "lat":  "45.94787",
+                    "lng":  "-0.52592"
                 },
     "1819192":  {
                     "salle":  "COMPLEXE ROBERT BOBIN",
