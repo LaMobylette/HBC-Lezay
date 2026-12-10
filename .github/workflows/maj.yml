@@ -1,7 +1,9 @@
 # Mise à jour automatique de l'appli HBC Lezay et publication sur GitHub Pages
 # - toutes les 20 min du samedi 18h au dimanche soir (heure de Paris), pour attraper les feuilles de match (mode rapide)
 # - tous les jours vers 16h10 : mise à jour complète (désignations d'arbitres, horaires, vidéos)
-# - à la demande (onglet Actions > "Mise à jour appli" > Run workflow) et à chaque envoi de modifications
+# - à la demande (onglet Actions > "Mise à jour appli" > Run workflow) et à chaque envoi des scripts de mise à jour
+# Une modification du site seul (pages, styles, js) est publiée en moins d'une minute par publier-site.yml,
+# sans relancer ce long recalcul des données (environ 12 min).
 # Les horaires cron sont en UTC : Paris = UTC+1 en hiver, UTC+2 en été. GitHub peut retarder un passage de quelques minutes.
 name: Mise à jour appli
 
@@ -14,7 +16,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['site/*.html', 'site/*.js', 'site/*.css','Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', '.github/workflows/**']
+    paths: ['Update.ps1', 'Ffhb.ps1', 'PdfText.ps1', 'Referees.ps1', 'Videos.ps1', 'Compare-Data.ps1', '.github/workflows/maj.yml']
 
 permissions:
   contents: write
@@ -111,6 +113,10 @@ jobs:
     needs: maj
     if: needs.maj.outputs.changed == 'true'
     runs-on: ubuntu-latest
+    # Même file que publier-site.yml : deux mises en ligne ne se chevauchent jamais
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}

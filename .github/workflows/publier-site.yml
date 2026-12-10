@@ -1,0 +1,40 @@
+# Publication rapide de l'appli (moins d'une minute) quand on envoie une modification du site
+# (pages, scripts, styles, icônes...). Les données ne sont PAS recalculées ici : on publie celles
+# déjà enregistrées dans le dépôt par le dernier passage de "Mise à jour appli" (maj.yml),
+# qui continue de tourner à ses horaires et à chaque modification des scripts de mise à jour.
+name: Publication rapide du site
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Plusieurs envois rapprochés : seul le dernier est publié (les intermédiaires en attente sont annulés)
+concurrency:
+  group: publier-site
+  cancel-in-progress: true
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Même file que la publication de maj.yml : deux mises en ligne ne se chevauchent jamais
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
