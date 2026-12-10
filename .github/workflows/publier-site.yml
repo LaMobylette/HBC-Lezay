@@ -7,7 +7,7 @@ name: Publication rapide du site
 on:
   push:
     branches: [main]
-    paths: ['site/**']
+    paths: ['site/**', '.github/workflows/publier-site.yml']
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Préparation et mise en ligne dans deux jobs séparés (comme maj.yml) : dans un seul job,
+  # la mise en ligne ne trouvait parfois pas le paquet du site ("No artifacts named github-pages")
+  preparer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
   publier:
+    needs: preparer
     runs-on: ubuntu-latest
     timeout-minutes: 10
     # Même file que la publication de maj.yml : deux mises en ligne ne se chevauchent jamais
@@ -32,9 +44,5 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
       - id: deploy
         uses: actions/deploy-pages@v4
