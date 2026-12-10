@@ -17,6 +17,11 @@ service cloud.firestore {
       allow read: if true;
       allow write: if estCoach();
     }
+    // Exercices créés par le coach (bibliothèque du générateur de séances) : tout le monde lit, seul le coach écrit
+    match /exercices/{id} {
+      allow read: if true;
+      allow write: if estCoach();
+    }
     // Bilans de séance (présents réels + intensité 1 à 3) : tout le monde lit, seul le coach écrit
     match /seances/{id} {
       allow read: if true;
