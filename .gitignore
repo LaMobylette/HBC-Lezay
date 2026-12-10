@@ -5,3 +5,4 @@ update.log
 
 # Règles Firebase avec l'e-mail du coach : ne jamais publier (dépôt public)
 firestore-coach.rules
+CLAUDE.local.md
