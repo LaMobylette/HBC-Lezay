@@ -48,6 +48,8 @@ Répondre en français.
 - Le coach se connecte par Firebase Auth. Son e-mail est en liste blanche dans les règles, mais jamais dans le dépôt : `firestore.rules` garde `TON-EMAIL@exemple.fr`.
 - À chaque changement de `firestore.rules`, régénérer `firestore-coach.rules` (local) avec l'e-mail (voir `CLAUDE.local.md`) et donner le contenu prêt à coller.
 - Les blessures (données de santé) sont lisibles par le coach seulement et ne sont jamais gardées en cache local.
+- Rappels push : abonnements dans `abonnements/ab_…` (identifiant secret gardé sur le téléphone), envoi chaque soir vers 18h par `.github/workflows/rappels.yml` → `rappels/envoi.mjs` (firebase-admin, secret GitHub `FIREBASE_SA`). L'option n'apparaît que si `vapidKey` est rempli dans `site/firebase-config.js`. Notifications affichées par `site/sw.js` (événement `push`).
+- Pas de générateur de séances ni de bibliothèque d'exercices : retirés le 2026-12-11 à la demande de l'utilisateur, ne pas les reproposer.
 
 ## Mise à jour des données et publication
 

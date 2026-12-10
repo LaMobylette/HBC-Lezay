@@ -59,4 +59,25 @@ Avant d'activer, tu peux essayer l'onglet en **mode démo** : les données reste
 
 - Les joueurs n'ont pas de compte : n'importe qui ayant le lien peut répondre, comme sur un tableau partagé. Seuls les coachs connectés peuvent créer, modifier ou supprimer des événements.
 - Les réponses s'affichent en temps réel chez tout le monde.
-- Pas encore de notifications ni de rappels sur téléphone.
+- Rappels sur téléphone : voir ci-dessous (à activer une fois).
+
+---
+
+## Activer les rappels push (une seule fois, environ 10 minutes)
+
+Chaque soir vers 18h, les joueurs abonnés reçoivent une notification :
+- la veille d'un match de leur équipe : coup d'envoi et heure de départ ou de rendez-vous ;
+- pour les entraînements, matchs et événements des 2 prochains jours auxquels ils n'ont pas encore répondu.
+
+Ils reçoivent un seul message par jour au maximum. Le coach abonné reçoit le point des réponses pour le lendemain. Les envois sont faits par GitHub Actions (`.github/workflows/rappels.yml`, script `rappels/envoi.mjs`).
+
+1. **Clé Web Push** : dans la console Firebase, ⚙️ > **Paramètres du projet** > onglet **Cloud Messaging**. Dans « Certificats Web Push », clique sur **Générer une paire de clés**. Copie la clé affichée et envoie-la à Claude. Tu peux aussi la coller toi-même dans `site/firebase-config.js`, à la place de `null` dans `export const vapidKey = null;`, entre guillemets. Cette clé n'est pas secrète.
+2. **Clé du compte de service** (secrète, ne jamais l'envoyer à personne) :
+   1. Toujours dans les paramètres du projet, onglet **Comptes de service**, clique sur **Générer une nouvelle clé privée**. Un fichier `.json` est téléchargé.
+   2. Sur GitHub, dans le dépôt : **Settings** > **Secrets and variables** > **Actions** > **New repository secret**.
+   3. Nom : `FIREBASE_SA`. Valeur : tout le contenu du fichier `.json`. Clique sur **Add secret**.
+   4. Supprime ensuite le fichier `.json` de ton ordinateur.
+3. **Règles** : colle les nouvelles règles Firestore (Firestore Database > Règles > Publier).
+4. **Essai** : sur GitHub, onglet **Actions** > **Rappels push** > **Run workflow**. Coche « Simulation » pour voir les messages dans le journal sans rien envoyer.
+
+Côté joueurs : **Mon espace** > **🔔 Activer les rappels**. Côté coach : **Espace coach** > **🔔 Activer les rappels**. Sur iPhone, l'appli doit d'abord être ajoutée à l'écran d'accueil (Partager > Sur l'écran d'accueil), puis ouverte depuis l'écran d'accueil.

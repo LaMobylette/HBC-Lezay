@@ -7,7 +7,7 @@
 // Utilise les fonctions globales de index.html : D, EQ, $, esc, cap, team, shortName, playerName, slug, squad, venue, travel, hhmm, kpi.
 // Les données des équipes sont chargées ici (data.json, data-2.json…) ; withData() prête temporairement l'une
 // d'elles aux fonctions globales qui lisent D.
-import { firebaseConfig } from './firebase-config.js';
+import { firebaseConfig, vapidKey } from './firebase-config.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
 const TZ = 'Europe/Paris';
@@ -35,8 +35,9 @@ function mblIds() { const v = ls.get(MBL_KEY, []); return Array.isArray(v) ? v :
 function mblAdd(id) { const L = mblIds(); if (!L.includes(id)) { L.push(id); ls.set(MBL_KEY, L); } }
 function mblForget(id) { ls.set(MBL_KEY, mblIds().filter(x => x !== id)); }
 function mblChanged() { if (inPres()) changed(); }
-function newBlId() { const c = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789', r = crypto.getRandomValues(new Uint8Array(20));
-  return 'jb_' + Array.from(r, x => c[x % 62]).join(''); }
+function newBlId(pre = 'jb_') { const c = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789', r = crypto.getRandomValues(new Uint8Array(20));
+  return pre + Array.from(r, x => c[x % 62]).join(''); }
+let fbApp = null;   // application Firebase (pour les rappels push)
 // Mes blessures (joueur identifié) : celles déclarées ici, plus celles que le coach voit s'il est connecté
 function mesBlessures() { const pid = moi(), o = { ...st.mesBl };
   if (isCoach()) Object.values(st.blessures).forEach(b => { if (b.par === 'joueur') o[b.id] = b; });
@@ -111,6 +112,7 @@ async function initFirebase() {
   st.mode = 'firebase';
   const [A, F, U] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-firestore.js'), import(SDK + 'firebase-auth.js')]);
   const app = A.initializeApp(firebaseConfig), db = F.getFirestore(app), auth = U.getAuth(app);
+  fbApp = app;
   const fail = e => { st.err = e.message || String(e); changed(); };
   F.onSnapshot(F.collection(db, 'events'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.events = o; st.ready.e = true; presSave(); changed(true); }, fail);
   F.onSnapshot(F.collection(db, 'joueurs'), q => { const o = {}; q.forEach(d => { o[d.id] = d.data(); }); st.joueurs = o; st.ready.j = true; presSave(); changed(); }, fail);
@@ -161,6 +163,9 @@ async function initFirebase() {
     watchBl: id => { if (MBL_UN[id]) return; MBL_UN[id] = F.onSnapshot(F.doc(db, 'blessures', id),
       d => { if (d.exists()) st.mesBl[id] = { ...d.data(), id }; else { delete st.mesBl[id]; mblForget(id); } mblChanged(); },
       e => console.warn('ma blessure :', e.message)); },
+    // Rappels push : abonnement de ce téléphone (document à identifiant secret « ab_ », lisible par le coach seulement)
+    savePush: (id, data) => F.setDoc(F.doc(db, 'abonnements', id), clean(data)),
+    deletePush: id => F.deleteDoc(F.doc(db, 'abonnements', id)),
     addTreve: data => F.addDoc(F.collection(db, 'treve'), { ...clean(data), cree: F.serverTimestamp() }),
     deleteTreve: id => F.deleteDoc(F.doc(db, 'treve', id)),
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
@@ -520,7 +525,8 @@ function viewCoach() {
   if (st.user) {
     $('#app').innerHTML = `<section><div class="card"><p class="read" style="margin:0">Connecté avec <b>${esc(st.user.email)}</b>.</p>
       <p class="note">Tu peux créer, modifier et supprimer des événements, gérer la liste des joueurs et répondre à la place d'un joueur.</p>
-      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>`;
+      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>
+      ${pushSection('coach')}`;
     return;
   }
   $('#app').innerHTML = `<section><form class="card pform" id="plogin">
@@ -643,6 +649,57 @@ function viewMaBlessureForm(id) {
     <a class="btn ghost wide" href="#presence-espace">Annuler</a>
     <p class="note" style="margin:0">🔒 Seuls toi et le coach la voyez.</p></form></section>`;
 }
+/* ---------- Rappels push (Firebase Cloud Messaging), envoyés chaque soir vers 18h par GitHub Actions ---------- */
+// Un abonnement par téléphone, par présentiel et par rôle (joueur ou coach) : identifiant secret gardé ici
+const pushKey = role => `hbc-push-${grpKey()}-${role}`;
+const pushId = role => ls.get(pushKey(role));
+const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const pushOk = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const pushOffert = () => !!(firebaseConfig && vapidKey && st.mode === 'firebase');
+async function pushToken() {
+  const reg = await navigator.serviceWorker.ready, M = await import(SDK + 'firebase-messaging.js');
+  return M.getToken(M.getMessaging(fbApp), { vapidKey, serviceWorkerRegistration: reg });
+}
+function pushData(role, token) {
+  const j = moiJ();
+  return role === 'coach' ? { token, grp: grpKey(), role, pid: '', nom: '', eqs: grp().eqs, maj: Date.now() }
+    : { token, grp: grpKey(), role, pid: j.id, nom: j.nom, eqs: (j.vrai && j.vrai.length ? j.vrai : j.eqs), maj: Date.now() };
+}
+async function pushOn(role) {
+  if (!api || !fbApp) throw new Error('Connexion en cours, réessaie dans un instant.');
+  if (role === 'joueur' && !moiJ()) { location.hash = 'presence-moi'; return; }
+  const perm = await Notification.requestPermission();
+  if (perm !== 'granted') throw new Error('Notifications refusées : autorise-les pour cette appli dans les réglages du téléphone.');
+  const token = await pushToken(), id = pushId(role) || newBlId('ab_');
+  await api.savePush(id, pushData(role, token));
+  ls.set(pushKey(role), id); ls.set(pushKey(role) + '-t', Date.now());
+}
+async function pushOff(role) {
+  const id = pushId(role); if (!id) return;
+  try { await api.deletePush(id); } finally { localStorage.removeItem(pushKey(role)); localStorage.removeItem(pushKey(role) + '-t'); }
+}
+// Le jeton d'un téléphone peut changer : on le renvoie au plus une fois par jour (et le joueur choisi peut avoir changé)
+async function pushRefresh() {
+  if (!pushOffert() || !pushOk() || Notification.permission !== 'granted') return;
+  for (const role of ['joueur', 'coach']) {
+    const id = pushId(role); if (!id || Date.now() - (ls.get(pushKey(role) + '-t') || 0) < 864e5) continue;
+    if (role === 'joueur' && !moiJ()) continue;
+    try { await api.savePush(id, pushData(role, await pushToken())); ls.set(pushKey(role) + '-t', Date.now()); } catch (e) { console.warn('rappels :', e.message); }
+  }
+}
+function pushSection(role) {
+  if (!pushOffert()) return '';
+  const on = !!pushId(role) && pushOk() && Notification.permission === 'granted';
+  const quoi = role === 'coach' ? 'Chaque soir vers 18h, le point des réponses (✅ ❔ ❌) pour les rendez-vous du lendemain.'
+    : 'Vers 18h : la veille d’un match (heure de départ ou de rendez-vous), et pour les entraînements et matchs des 2 prochains jours si tu n’as pas encore répondu. Un message par jour au maximum.';
+  let body;
+  if (!pushOk() && isIOS() && !isStandalone()) body = `<p class="note" style="margin:0">Sur iPhone, les rappels marchent seulement depuis l’appli installée : touche <b>Partager</b> puis <b>Sur l’écran d’accueil</b>, ouvre l’appli depuis l’écran d’accueil et reviens ici.</p>`;
+  else if (!pushOk()) body = '<p class="note" style="margin:0">Ce navigateur ne gère pas les notifications. Essaie avec Chrome, Edge ou Safari à jour.</p>';
+  else if (on) body = `<p class="read" style="margin:0 0 10px">✅ Rappels activés sur ce téléphone.</p><p class="note" style="margin:0 0 10px">${quoi}</p><button type="button" class="btn ghost" data-act="push-off" data-role="${role}">Désactiver les rappels</button>`;
+  else body = `<p class="note" style="margin:0 0 10px">${quoi}</p><button type="button" class="btn court" data-act="push-on" data-role="${role}">🔔 Activer les rappels</button>${Notification.permission === 'denied' ? '<p class="note" style="margin:8px 0 0">Les notifications sont bloquées pour cette appli : autorise-les dans les réglages du téléphone ou du navigateur.</p>' : ''}`;
+  return `<section><h2>🔔 Rappels${role === 'coach' ? ' coach' : ''}</h2><div class="card">${body}</div></section>`;
+}
 function viewEspace() {
   const j = estJoueur() ? moiJ() : null;
   if (!j) {
@@ -694,6 +751,7 @@ function viewEspace() {
     ${next.length ? `<div class="plist">${next.map(o => card(o, false)).join('')}</div>` : '<div class="card"><p class="empty">Rien de prévu dans les 30 prochains jours.</p></div>'}
     <a class="btn ghost wide" style="margin-top:10px" href="#presentiel">Tout le présentiel ›</a>
     <div style="margin-top:12px">${allAgendaCard()}</div></section>
+  ${pushSection('joueur')}
   <section><h2>✅ Mes présences</h2><div class="sc">
     ${kpi('Entraînements', pe.t ? `${pc(pe)}<small> %</small>` : '–', pe.t ? `${pe.p} sur ${pe.t}${moyE != null ? ` · moyenne du groupe ${moyE} %` : ''}` : 'aucun entraînement passé')}
     ${kpi('Matchs', pm.t ? `${pm.p}<small> / ${pm.t}</small>` : '–', pm.t ? `${pc(pm)} % de présence` : 'aucun match passé')}
@@ -1071,6 +1129,12 @@ document.addEventListener('click', async ev => {
       case 'demo': ls.set('hbc-pres-demo-on', 1); api = initDemo(); return render();
       case 'plus': horizon += 60; return viewList();
       case 'logout': await api.logout(); return;
+      case 'push-on': {
+        b.disabled = true;
+        try { await pushOn(ds.role); toast('🔔 Rappels activés sur ce téléphone'); } finally { b.disabled = false; }
+        return render();
+      }
+      case 'push-off': await pushOff(ds.role); toast('Rappels désactivés'); return render();
       case 'bilan': {
         const box = b.closest('#pbilan'), occ = box.dataset.occ, o = occById(occ); if (!o) return;
         const pres = {}; box.querySelectorAll('.pblr.on').forEach(x => { pres[x.dataset.bp] = 1; });
@@ -1267,4 +1331,5 @@ trRefreshHome();   // encart de la trêve affiché dès le chargement (séances 
   })();
   await Promise.all([data, conn]);
   if (inPres()) render(); else trRefreshHome();
+  setTimeout(() => { pushRefresh(); }, 4000);   // rappels push : jeton du téléphone tenu à jour, sans ralentir l'ouverture
 })();

@@ -3,7 +3,7 @@
 //   la copie gardée en mémoire ne sert que sans connexion.
 // - Logos, icônes, vignettes vidéo et polices : mémoire d'abord (ils ne changent pas).
 // Firebase (présences) n'est jamais intercepté : il gère lui-même sa connexion.
-const VERSION = 'hbc-v1';
+const VERSION = 'hbc-v3';
 const CORE = ['./', 'index.html', 'presentiel.js', 'presentiel.css', 'firebase-config.js', 'manifest.webmanifest',
   'data.json', 'data-2.json', 'data-3.json', 'data-4.json', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
@@ -40,4 +40,24 @@ self.addEventListener('fetch', e => {
   }).catch(() => caches.match(key).then(hit => hit
     || (req.mode === 'navigate' ? caches.match(new URL('index.html', self.registration.scope).href) : undefined)
     || Response.error())));
+});
+
+// Rappels push (envoyés par GitHub Actions via Firebase Cloud Messaging, voir rappels/envoi.mjs) :
+// message { data: { title, body, url, tag } } affiché en notification ; un appui ouvre la page du rendez-vous.
+self.addEventListener('push', e => {
+  let p = {};
+  try { p = e.data ? e.data.json() : {}; } catch (x) { p = { data: { body: e.data ? e.data.text() : '' } }; }
+  const d = p.data || p.notification || p;
+  e.waitUntil(self.registration.showNotification(d.title || 'HBC Lezay', {
+    body: d.body || '', icon: 'icons/icon-192.png', badge: 'icons/favicon-32.png', tag: d.tag || 'hbc', data: { url: d.url || './' }
+  }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(L => {
+    const c = L.find(w => w.url.startsWith(self.registration.scope));
+    if (c) return c.focus().then(w => (w && 'navigate' in w ? w.navigate(url) : null)).catch(() => self.clients.openWindow(url));
+    return self.clients.openWindow(url);
+  }));
 });

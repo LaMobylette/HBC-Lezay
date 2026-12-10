@@ -1,0 +1,9 @@
+{
+  "name": "hbc-rappels",
+  "private": true,
+  "type": "module",
+  "description": "Rappels push du présentiel (envoyés par GitHub Actions)",
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
