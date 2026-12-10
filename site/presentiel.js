@@ -93,7 +93,7 @@ function toast(m) {
   else if (/invalid-credential|wrong-password|user-not-found|invalid-email/i.test(txt)) txt = 'E-mail ou mot de passe incorrect.';
   else if (/too-many-requests/i.test(txt)) txt = 'Trop d’essais, réessaie dans quelques minutes.';
   else if (/network|unavailable/i.test(txt)) txt = 'Pas de connexion internet.';
-  const el = document.createElement('div'); el.className = 'ptoast'; el.textContent = txt;
+  const el = document.createElement('div'); el.className = 'ptoast'; el.setAttribute('role', 'status'); el.textContent = txt;
   document.body.appendChild(el); setTimeout(() => el.remove(), 3500);
 }
 

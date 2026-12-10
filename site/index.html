@@ -5,7 +5,8 @@
 <script>/* Pas de zoom à deux doigts (Safari iPhone ignore user-scalable=no) */
 ['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
 document.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault();},{passive:false});</script>
-<meta name="theme-color" content="#2a5bd7">
+<meta name="theme-color" content="#2a5bd7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#3366ee" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="HBC Lezay">
@@ -23,9 +24,10 @@ document.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault
 <style>
 /* Layout : une colonne façon appli mobile (max 560px), en-tête collant en dégradé "parquet bleu", cartes douces flottantes ; vues par ancre (#accueil / #equipe-ID) */
 :root{
-  --bg:#f4f7fd; --surface:#ffffff; --surface-2:#eaf0fb; --fg:#14213d; --muted:#66728a; --line:#e3e9f4;
-  --court:#2a5bd7; --court-2:#36a3ff; --court-ink:#ffffff; --accent:#ffc531; --accent-ink:#2a1d00; --coral:#ff6b57;
-  --win:#21a35d; --loss:#ee4f4f; --draw:#9aa3b2;
+  /* Couleurs claires réglées pour un contraste lisible (WCAG AA : 4,5 pour 1 sur fond blanc) */
+  --bg:#f4f7fd; --surface:#ffffff; --surface-2:#eaf0fb; --fg:#14213d; --muted:#56627b; --line:#e3e9f4;
+  --court:#2a5bd7; --court-2:#36a3ff; --court-ink:#ffffff; --accent:#ffc531; --accent-ink:#2a1d00; --coral:#c73b27;
+  --win:#15803d; --loss:#d63636; --draw:#6b7487;
   --shadow:0 6px 22px rgba(42,91,215,.10), 0 1px 3px rgba(20,33,61,.06);
   --f-display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
   --f-body:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -674,6 +676,19 @@ button.btn{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .chip::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--loss);opacity:calc(1 - var(--w)*1.6)}
 .chip::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--win);opacity:calc(var(--w)*1.6 - .6)}
 @media (prefers-reduced-motion: reduce){ main>*{animation:none} .team,.btn{transition:none} }
+/* Lisibilité et confort */
+.rk-list{overscroll-behavior:contain}
+.agd-g,.trall{display:inline-block;padding-block:6px}
+a:focus-visible,summary:focus-visible,.jchip:focus-visible,.rk-x:focus-visible,.inst-x:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h2,h3,[id]{scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
+/* Thème sombre : le bleu terrain est trop sombre comme couleur de texte, on passe au jaune */
+:root[data-theme="dark"] :is(.score.vs,.team:not(.fav) .pl,.list .me,.rrow .me,.me.win,.vj,.sub-h,.pfoot a,.trall,.pmeg,.fx-s a){color:var(--accent)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.score.vs,.team:not(.fav) .pl,.list .me,.rrow .me,.me.win,.vj,.sub-h,.pfoot a,.trall,.pmeg,.fx-s a){color:var(--accent)} }
+/* Thème sombre : texte foncé sur les pastilles vert/rouge/gris/corail (le blanc y était illisible) */
+:root[data-theme="dark"] :is(.res,.rank.top,.rank.bot,.verdict.pos,.verdict.neg,.rchip.calme,.rchip.neutre,.rchip.cowboy,.rbig.calme,.rbig.neutre,.rbig.cowboy,.hit.ok,.hit.ko,.vday.has .vj,.vid .play i,.vbtn i,.rms .t,.rms .r,.chip,.pvx,.prb button.on.s-p,.prb button.on.s-a,.prb button.on.s-i){color:#0d1426}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.res,.rank.top,.rank.bot,.verdict.pos,.verdict.neg,.rchip.calme,.rchip.neutre,.rchip.cowboy,.rbig.calme,.rbig.neutre,.rbig.cowboy,.hit.ok,.hit.ko,.vday.has .vj,.vid .play i,.vbtn i,.rms .t,.rms .r,.chip,.pvx,.prb button.on.s-p,.prb button.on.s-a,.prb button.on.s-i){color:#0d1426} }
+:root[data-theme="dark"] .pb span,:root[data-theme="dark"] .pvb{filter:brightness(.68)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pb span,:root:not([data-theme="light"]) .pvb{filter:brightness(.68)} }
 </style>
 
 <header class="top"><div class="wrap">
