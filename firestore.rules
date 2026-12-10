@@ -48,6 +48,27 @@ service cloud.firestore {
       allow create: if blJoueur(id) && blJoueurOk();
       allow update: if blJoueur(id) && blJoueurOk() && request.resource.data.pid == resource.data.pid;
     }
+    // Rappels push : un abonnement par téléphone, document à identifiant secret « ab_ » + 20 caractères gardé sur le téléphone.
+    // Le téléphone crée, met à jour ou supprime SON abonnement ; seul le coach peut lister les abonnements.
+    // Les envois (GitHub Actions, compte de service) passent outre ces règles. La collection « rappels » (journal des envois) reste fermée.
+    function abId(id) {
+      return id.matches('^ab_[A-Za-z0-9]{20}$');
+    }
+    function abOk() {
+      return request.resource.data.keys().hasOnly(['token', 'grp', 'role', 'pid', 'nom', 'eqs', 'maj'])
+        && request.resource.data.token is string && request.resource.data.token.size() > 10 && request.resource.data.token.size() < 600
+        && request.resource.data.grp in ['seniors', '3', '4']
+        && request.resource.data.role in ['joueur', 'coach']
+        && request.resource.data.pid is string && request.resource.data.pid.size() < 80
+        && request.resource.data.nom is string && request.resource.data.nom.size() < 80
+        && request.resource.data.eqs is list && request.resource.data.eqs.size() <= 4
+        && request.resource.data.maj is number;
+    }
+    match /abonnements/{id} {
+      allow read: if estCoach();
+      allow get, delete: if abId(id);
+      allow create, update: if abId(id) && abOk();
+    }
     // Réponses des joueurs : un document par séance, contenant seulement la liste des réponses
     match /reponses/{id} {
       allow read: if true;
