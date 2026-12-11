@@ -79,7 +79,7 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 :root[data-theme="dark"] .side.me .nm{color:var(--accent)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .side.me .nm{color:var(--accent)} }
 .score{font-family:var(--f-display);font-weight:800;font-size:44px;line-height:1;display:flex;gap:8px;align-items:center;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.score .dash{opacity:.3}
+.score .dash{opacity:.55}
 .score.vs{font-size:20px;color:var(--court);background:var(--surface-2);border-radius:999px;padding:8px 14px;letter-spacing:.04em}
 .mt{font-size:12px;color:var(--muted);text-align:center;margin-top:6px;font-weight:600}
 .res{display:inline-block;font-family:var(--f-display);font-weight:800;font-size:12.5px;letter-spacing:.04em;padding:4px 11px;border-radius:999px;color:#fff}
@@ -150,7 +150,7 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 .side-link:active .logo{transform:scale(.95)}
 .side-link .nm::after{content:" ›";opacity:.6}
 @media (prefers-reduced-motion: reduce){.side-link .logo{transition:none}}
-.srt{all:unset;cursor:pointer;font:inherit;color:inherit;white-space:nowrap}.srt.on{color:var(--court);font-weight:800}
+.srt{all:unset;cursor:pointer;font:inherit;color:inherit;white-space:nowrap;padding:8px 4px;margin:0 -4px}   /* zone tactile plus haute, même mise en page */.srt.on{color:var(--court);font-weight:800}
 .srt:focus-visible{outline:2px solid var(--court)}
 .tm-all{margin-top:12px}
 .prk-t{display:block;font-size:11px;color:var(--muted);font-weight:700}
@@ -180,7 +180,8 @@ h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--
 .list .me{font-weight:800;color:var(--court)}
 .rank{display:inline-block;font-family:var(--f-body);font-size:11px;font-weight:800;padding:1px 8px;border-radius:999px;background:var(--surface-2);color:var(--muted);vertical-align:middle;margin-left:5px}
 .rank.top{background:var(--win);color:#fff} .rank.bot{background:var(--loss);color:#fff}
-button.rank{appearance:none;border:0;cursor:pointer;line-height:inherit;-webkit-tap-highlight-color:transparent}
+button.rank{appearance:none;border:0;cursor:pointer;line-height:inherit;-webkit-tap-highlight-color:transparent;position:relative}
+button.rank::before{content:"";position:absolute;inset:-6px -3px}   /* zone tactile agrandie (24 px mini) sans changer le dessin */
 button.rank::after{content:"›";margin-left:3px;opacity:.75}
 button.rank:focus-visible{outline:2px solid var(--court);outline-offset:2px}
 /* Pop-up classement d'une stat */
@@ -338,7 +339,7 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .tabs{max-width:560px;margin:0 auto;display:flex}
 /* 6 cases de même largeur, quelle que soit la longueur du libellé ou la taille du texte réglée sur le téléphone */
 .tabs>a{flex:1 1 0;min-width:0;width:0}
-.tabbar .tl{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;text-align:center;font-size:clamp(8.5px,2.55vw,10.5px)}
+.tabbar .tl{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;text-align:center;font-size:clamp(9px,2.9vw,11px)}
 /* Choix de l'équipe (accueil) */
 /* Encarts de l'accueil remplis après coup : vides, ils ne doivent pas créer de trou */
 #esp-home:empty,#treve-home:empty{display:none}
@@ -704,8 +705,14 @@ h2,h3,[id]{scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
 /* Thème sombre : texte foncé sur les pastilles vert/rouge/gris/corail (le blanc y était illisible) */
 :root[data-theme="dark"] :is(.res,.rank.top,.rank.bot,.verdict.pos,.verdict.neg,.rchip.calme,.rchip.neutre,.rchip.cowboy,.rbig.calme,.rbig.neutre,.rbig.cowboy,.hit.ok,.hit.ko,.vday.has .vj,.vid .play i,.vbtn i,.rms .t,.rms .r,.chip,.pvx,.prb button.on.s-p,.prb button.on.s-a,.prb button.on.s-i){color:#0d1426}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.res,.rank.top,.rank.bot,.verdict.pos,.verdict.neg,.rchip.calme,.rchip.neutre,.rchip.cowboy,.rbig.calme,.rbig.neutre,.rbig.cowboy,.hit.ok,.hit.ko,.vday.has .vj,.vid .play i,.vbtn i,.rms .t,.rms .r,.chip,.pvx,.prb button.on.s-p,.prb button.on.s-a,.prb button.on.s-i){color:#0d1426} }
-:root[data-theme="dark"] .pb span,:root[data-theme="dark"] .pvb{filter:brightness(.68)}
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pb span,:root:not([data-theme="light"]) .pvb{filter:brightness(.68)} }
+/* Thème sombre : pourcentages des pronostics et étiquettes du présentiel. Blanc sur le bleu, texte foncé sur les couleurs vives (contraste AA) */
+:root[data-theme="dark"]{--t-evt:#a78bfa}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--t-evt:#a78bfa} }
+:root[data-theme="dark"] :is(.pb span:not([style*="--court"]),.t-match .pvb,.t-evenement .pvb){color:#0d1426}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.pb span:not([style*="--court"]),.t-match .pvb,.t-evenement .pvb){color:#0d1426} }
+/* Thème sombre : numéros de classement, tri actif, initiales des logos en bleu clair lisible sur fond sombre */
+:root[data-theme="dark"] :is(.tbl tr:not(:first-child) .rk,.srt.on,.tbl.cmp .pnum,.logo .ini){color:#9db8ff}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.tbl tr:not(:first-child) .rk,.srt.on,.tbl.cmp .pnum,.logo .ini){color:#9db8ff} }
 </style>
 
 <header class="top"><div class="wrap">
@@ -910,7 +917,7 @@ function practical(m){
   return `<div class="prac">
     ${isLezay?travelRow(m):''}
     <div class="pr"><span class="rl">Gymnase</span><span class="rv">${V.salle?`${esc(cap(V.salle))}${V.confirmed?'':' <span class="note">(salle habituelle, à confirmer)</span>'}<br><span class="note">${esc(cap(V.adresse))}</span>`:'Pas encore connu'}</span></div>
-    <div class="pr"><span class="rl">${A.length>1?'Arbitres':'Arbitre'}</span><span class="rv">${A.length?refNames(m).map(x=>`<span class="rref">${esc(playerName(x.nom))} ${refsOK()?refChip(x.id)+refAvg(x.id):''}</span>`).join(''):'Pas encore désigné'}${(()=>{const P=A.length>1&&refsOK()?pairStats(refNames(m).map(x=>x.id)):null;if(!P)return '';const c=refCat(P.indice,P.n);return `<span class="note" style="display:inline-block;margin-top:2px">Binôme :</span> <span class="rchip ${c.cls}">${c.emo} ${c.lab}</span>`})()}</span></div>
+    ${!A.length&&!D.matchs.some(x=>x.a1)?'':`<div class="pr"><span class="rl">${A.length>1?'Arbitres':'Arbitre'}</span><span class="rv">${A.length?refNames(m).map(x=>`<span class="rref">${esc(playerName(x.nom))} ${refsOK()?refChip(x.id)+refAvg(x.id):''}</span>`).join(''):'Pas encore désigné'}${(()=>{const P=A.length>1&&refsOK()?pairStats(refNames(m).map(x=>x.id)):null;if(!P)return '';const c=refCat(P.indice,P.n);return `<span class="note" style="display:inline-block;margin-top:2px">Binôme :</span> <span class="rchip ${c.cls}">${c.emo} ${c.lab}</span>`})()}</span></div>`}
     ${refsOK()&&A.length&&refNames(m).some(x=>refOf(x.id))?`<a class="btn court" style="align-self:flex-start" href="#arbitres-${m.id}">Voir l'évaluation des arbitres</a>`:''}
     ${V.adresse?`<div class="actions" style="margin-top:4px"><a class="btn" href="${gm}" target="_blank" rel="noopener">Itinéraire Google Maps</a><a class="btn ghost" href="${wz}" target="_blank" rel="noopener">Waze</a></div>`:''}
   </div>`;
@@ -2634,7 +2641,7 @@ function infosCard(m){
   return `<div class="card infos">
     <div class="row"><span class="lb">Rendez-vous</span><span class="vl">${fmtDate(m.date,m.j)}</span></div>
     <div class="row"><span class="lb">Salle</span><span class="vl">${esc(cap(I.salle))}<br><span class="note">${esc(cap(I.adresse))}</span></span></div>
-    <div class="row"><span class="lb">Arbitres</span><span class="vl">${I.arbitres&&I.arbitres.length?I.arbitres.map(a=>esc(playerName(a))).join('<br>'):'Pas encore désignés'}</span></div>
+    ${I.arbitres&&I.arbitres.length?`<div class="row"><span class="lb">Arbitres</span><span class="vl">${I.arbitres.map(a=>esc(playerName(a))).join('<br>')}</span></div>`:D.matchs.some(x=>x.a1)?'<div class="row"><span class="lb">Arbitres</span><span class="vl">Pas encore désignés</span></div>':''}
     <div class="actions"><a class="btn" href="${gm}" target="_blank" rel="noopener">Itinéraire Google Maps</a><a class="btn ghost" href="${wz}" target="_blank" rel="noopener">Waze</a></div></div>`;
 }
 

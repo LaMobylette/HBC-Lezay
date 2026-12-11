@@ -505,7 +505,7 @@ function viewDetail(id) {
   : o.annule ? '' : `<section><h2>Ma réponse</h2><div class="card">${estJoueur()
     ? `<p class="note" style="margin:0 0 10px">Je réponds pour <b>${esc(nomDe(moi()))}</b>${past ? ' (événement passé)' : ''}${meConcerned(o) ? '' : ` · cet événement est pour : ${eqLong(o.equipe).toLowerCase()}. Tu peux quand même répondre si tu viens en renfort`}</p>${respBtns(o.id, absAttente === o.id ? 'a' : mine && mine.s, 'lg')}
        ${absAttente === o.id ? '<p class="pattente">❌ Absent : écris la raison de ton absence puis touche <b>Valider</b> pour l’enregistrer.</p>' : raisonOblig(moi()) ? '<p class="note" style="margin:10px 0 0">❌ Absent : indique la raison ci-dessous (obligatoire).</p>' : ''}
-       <div class="pcomr"><input id="pcom" maxlength="120" placeholder="${raisonOblig(moi()) ? 'Raison de l’absence, blessé, en retard…' : 'Commentaire : blessé, en retard…'}" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ${absAttente === o.id ? 'court' : 'ghost'}" data-act="com" data-occ="${esc(o.id)}">${absAttente === o.id ? 'Valider' : 'OK'}</button></div>`
+       <div class="pcomr"><input id="pcom" maxlength="120" aria-label="Commentaire ou raison de l’absence" placeholder="${raisonOblig(moi()) ? 'Raison de l’absence, blessé, en retard…' : 'Commentaire : blessé, en retard…'}" value="${esc((mine && mine.c) || '')}"><button type="button" class="btn ${absAttente === o.id ? 'court' : 'ghost'}" data-act="com" data-occ="${esc(o.id)}">${absAttente === o.id ? 'Valider' : 'OK'}</button></div>`
     : `<a class="btn court" href="#presence-moi">Choisir mon nom pour répondre</a>`}</div></section>`}
   ${bilanSection(o, people)}
   <section><h2>Réponses</h2><div class="card plists">${grp('p', '✅ Présents')}${grp('i', '❔ Incertains')}${grp('a', '❌ Absents')}${grp('n', '⏳ Sans réponse')}</div></section>
@@ -515,7 +515,7 @@ function viewMoi() {
   setHead('Qui es-tu ?', grp().nom, true);
   const R = roster();
   $('#app').innerHTML = `<section>
-    <input id="psearch" class="pinput" placeholder="Rechercher un nom…" autocomplete="off">
+    <input id="psearch" class="pinput" type="search" aria-label="Rechercher un nom" placeholder="Rechercher un nom…" autocomplete="off">
     <div class="card plist2">${R.length ? R.map(j => `<button type="button" class="pmrow ${j.id === moi() ? 'on' : ''}" data-moi="${esc(j.id)}" data-q="${esc(String(j.nom).toLowerCase())}"><span class="sqn">${esc(j.num ?? '–')}</span><span>${esc(playerName(j.nom))} ${eqTags(j)}</span>${j.id === moi() ? '<b class="pyou">moi</b>' : ''}</button>`).join('') : '<p class="empty">Aucun joueur pour l’instant.</p>'}</div>
     <button type="button" class="btn ghost wide" data-moi="-">Je ne suis pas joueur (je consulte seulement)</button>
     <p class="note" style="margin-top:10px">Tu n'es pas dans la liste ? Demande au coach de t'ajouter (Espace coach > Joueurs). Ton choix est retenu sur ce téléphone.</p></section>`;
@@ -904,7 +904,7 @@ const trDesc = x => `${x.circuit ? `Full Body ${x.circuit}` :SPORTS[x.sport] ? S
 const trCanDel = x => isCoach() || (x.pid === moi() && Date.now() - x.cree < TREVE.annulMin * 6e4);
 function trFeed(L, n) {
   return `<ul class="trfeed">${L.slice(0, n).map(x => `<li class="${Date.now() - x.cree < 2 * 36e5 ? 'live' : ''}"><i>${(SPORTS[x.sport] || SPORTS.autre)[0]}</i>
-    <span><b>${esc(playerName(x.nom))}</b> ${x.cat === 'renfo' ? (x.circuit ? `a fait le circuit ${x.circuit}` : 'a fait un circuit renfo') : 'a fait une sortie'}<small>${esc(trDesc(x))} · ${ilya(x.cree)}${x.lien ? ` · <a href="${esc(x.lien)}" target="_blank" rel="noopener">Strava ↗</a>` : ''}</small></span>
+    <span><b>${esc(playerName(x.nom))}</b> ${x.cat === 'renfo' ? (x.circuit ? `a fait le circuit ${x.circuit}` : 'a fait un circuit renfo') : 'a fait une sortie'}<small>${esc(trDesc(x))} · ${ilya(x.cree)}${/^https?:\/\//i.test(x.lien || '') ? ` · <a href="${esc(x.lien)}" target="_blank" rel="noopener">Strava ↗</a>` : ''}</small></span>
     ${trCanDel(x) && inPres() ? `<button type="button" class="trdel" data-act="tr-del" data-id="${esc(x.id)}" aria-label="Supprimer cette séance">✕</button>` : ''}</li>`).join('') || '<li class="trnone">Personne n’a encore déclaré de séance. À toi d’ouvrir le bal !</li>'}</ul>`;
 }
 const trBar = (v, lab, ico) => `<div class="trp"><span>${ico} ${lab}</span><span class="trpb">${[...Array(TREVE.obj)].map((_, i) => `<i class="${i < v ? 'on' : ''}"></i>`).join('')}</span><b>${v}/${TREVE.obj}</b></div>`;
