@@ -24,6 +24,11 @@ const st = { events: {}, joueurs: {}, reps: {}, seances: {}, blessures: {}, mesB
 const PRES_CACHE = 'hbc-pres-cache';
 (() => { try { const c = JSON.parse(localStorage.getItem(PRES_CACHE)); if (c && c.events && c.joueurs && c.reps) {
   Object.assign(st, { events: c.events, joueurs: c.joueurs, reps: c.reps, seances: c.seances || {} }); st.ready = { e: true, j: true, r: true }; } } catch (e) {} })();
+// Notifications du coach (messages à l'équipe, textes des rappels, nombre d'abonnés) : copie sur le téléphone du coach,
+// affichée tout de suite à l'ouverture de la page, puis remplacée par Firebase
+const NOTIF_CACHE = 'hbc-notifs-cache';
+st.notifs = (() => { try { const c = JSON.parse(localStorage.getItem(NOTIF_CACHE)); if (c && c.annonces && c.cfg && c.abos) return c; } catch (e) {} return { annonces: {}, cfg: {}, abos: {} }; })();
+const notifSave = () => { try { localStorage.setItem(NOTIF_CACHE, JSON.stringify(st.notifs)); } catch (e) {} };
 let presSaveT = null;
 const presSave = () => { clearTimeout(presSaveT); presSaveT = setTimeout(() => { try {
   localStorage.setItem(PRES_CACHE, JSON.stringify({ events: st.events, joueurs: st.joueurs, reps: st.reps, seances: st.seances })); } catch (e) {} }, 500); };
@@ -123,13 +128,22 @@ async function initFirebase() {
   F.onSnapshot(F.collection(db, 'treve'), q => { const o = {}; q.forEach(d => { const x = d.data({ serverTimestamps: 'estimate' });
     o[d.id] = { ...x, id: d.id, cree: x.cree && x.cree.toMillis ? x.cree.toMillis() : Date.now() }; }); st.treve = o; ls.set(TR_CACHE, o); trChanged(); }, e => console.warn('treve :', e.message));
   // Blessures : lisibles par le coach seulement (données de santé) → on ne s'abonne qu'une fois connecté
-  let unBl = null;
+  let unBl = null, unNo = [];
   U.onAuthStateChanged(auth, u => {
     st.user = u ? { email: u.email } : null;
     if (unBl) { unBl(); unBl = null; }
+    unNo.forEach(f => f()); unNo = [];
     st.blessures = {}; st.blErr = null;
     if (u) unBl = F.onSnapshot(F.collection(db, 'blessures'), q => { const o = {}; q.forEach(d => { o[d.id] = { ...d.data(), id: d.id }; }); st.blessures = o; st.blErr = null; blChanged(); },
       e => { st.blErr = e.code || e.message; blChanged(); });
+    // Notifications (coach) : messages envoyés à l'équipe, textes des rappels, nombre de téléphones abonnés
+    if (u) {
+      const onNo = (k, map) => q => { const o = {}; q.forEach(d => { o[d.id] = map(d); }); st.notifs[k] = o; notifSave(); if (inPres()) changed(); };
+      const warn = e => console.warn('notifications :', e.code || e.message);
+      unNo = [F.onSnapshot(F.collection(db, 'annonces'), onNo('annonces', d => ({ ...d.data(), id: d.id })), warn),
+        F.onSnapshot(F.collection(db, 'config'), onNo('cfg', d => d.data()), warn),
+        F.onSnapshot(F.collection(db, 'abonnements'), onNo('abos', d => ({ grp: d.data().grp, role: d.data().role })), warn)];
+    }
     changed();
   });
   const clean = o => JSON.parse(JSON.stringify(o));
@@ -166,6 +180,10 @@ async function initFirebase() {
     // Rappels push : abonnement de ce téléphone (document à identifiant secret « ab_ », lisible par le coach seulement)
     savePush: (id, data) => F.setDoc(F.doc(db, 'abonnements', id), clean(data)),
     deletePush: id => F.deleteDoc(F.doc(db, 'abonnements', id)),
+    // Notifications (coach) : message à l'équipe (envoyé par GitHub Actions au passage suivant) et textes des rappels du groupe
+    addAnnonce: data => F.addDoc(F.collection(db, 'annonces'), clean(data)),
+    deleteAnnonce: id => F.deleteDoc(F.doc(db, 'annonces', id)),
+    saveTextes: (g, data) => F.setDoc(F.doc(db, 'config', 'rappels_' + g), clean(data)),
     addTreve: data => F.addDoc(F.collection(db, 'treve'), { ...clean(data), cree: F.serverTimestamp() }),
     deleteTreve: id => F.deleteDoc(F.doc(db, 'treve', id)),
     login: (e, p) => U.signInWithEmailAndPassword(auth, e, p),
@@ -195,6 +213,9 @@ function initDemo() {
     deleteBlessure: async id => { delete db.blessures[id]; save(); },
     saveMaBlessure: async (id, data) => { db.blessures[id] = { ...JSON.parse(JSON.stringify(data)), id }; save(); },
     watchBl: () => {},
+    addAnnonce: async data => { const id = 'n' + Date.now().toString(36); st.notifs.annonces = { ...st.notifs.annonces, [id]: { ...JSON.parse(JSON.stringify(data)), id } }; notifSave(); changed(); return id; },
+    deleteAnnonce: async id => { const o = { ...st.notifs.annonces }; delete o[id]; st.notifs.annonces = o; notifSave(); changed(); },
+    saveTextes: async (g, data) => { st.notifs.cfg = { ...st.notifs.cfg, ['rappels_' + g]: JSON.parse(JSON.stringify(data)) }; notifSave(); changed(); },
     addTreve: async data => { const id = 't' + Date.now().toString(36); db.treve[id] = { ...JSON.parse(JSON.stringify(data)), id, cree: Date.now() }; save(); return id; },
     deleteTreve: async id => { delete db.treve[id]; save(); },
     login: async () => { ls.set('hbc-pres-demo-coach', 1); st.user = { email: 'coach (démo)' }; sync(); changed(); },
@@ -525,7 +546,7 @@ function viewCoach() {
   if (st.user) {
     $('#app').innerHTML = `<section><div class="card"><p class="read" style="margin:0">Connecté avec <b>${esc(st.user.email)}</b>.</p>
       <p class="note">Tu peux créer, modifier et supprimer des événements, gérer la liste des joueurs et répondre à la place d'un joueur.</p>
-      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>
+      <div class="actions"><a class="btn court" href="#presence-nouveau">＋ Nouvel événement</a><a class="btn ghost" href="#presence-joueurs">Joueurs</a><a class="btn ghost" href="#presence-blessures">🩹 Blessures</a><a class="btn ghost" href="#presence-notifs">🔔 Notifications</a><button type="button" class="btn ghost" data-act="logout">Se déconnecter</button></div></div></section>
       ${pushSection('coach')}`;
     return;
   }
@@ -547,6 +568,60 @@ function viewJoueurs() {
       <span>${esc(playerName(j.nom))} ${eqTags(j)}<span class="note"> · ${j.fdm ? 'feuilles de match' : 'ajouté'}${j.masque ? ' · masqué' : ''}</span></span>
       <button type="button" class="btn ghost psm" data-mask="${esc(j.id)}" data-v="${j.masque ? 0 : 1}">${j.masque ? 'Afficher' : 'Masquer'}</button></div>`).join('')}</div>
     <p class="note" style="margin-top:8px">${SEN() ? 'Les joueurs vus sur les feuilles de match de l’équipe 1 ou 2 apparaissent automatiquement, sans distinction d’équipe : chacun peut répondre pour tous les matchs. Masque' : 'Les joueurs vus sur les feuilles de match apparaissent automatiquement. Masque'} ceux qui ne sont plus dans le groupe.</p></section>`;
+}
+/* ---------- Notifications (coach) : message à l'équipe et textes des rappels du soir ---------- */
+// Mêmes textes d'origine et même remplacement des mots {…} que rappels/envoi.mjs (garder les deux identiques)
+const TXT_DEF = {
+  match: { t: '🤾 Demain : {match}', b: 'Coup d’envoi {heure} · {rdv}' },
+  relance: { t: '⏳ Tu viens ?', b: 'Réponds au présentiel : {liste}' },
+  coach: { t: '📋 Réponses pour demain' }
+};
+const TXT_EX = { prenom: 'Lucas', match: 'J10 vs Bruges 33 3', heure: '19h00', rdv: 'RDV 17h45 au gymnase', liste: '🏋️ Entraînement demain 20h30' };
+function txtFill(tpl, def, v) {
+  // Mot vide ({rdv} sans rendez-vous, {prenom} inconnu) : on retire aussi le « · » ou la virgule qui l'accompagnait
+  const s = String(tpl || def).replace(/\{(\w+)\}/g, (m, k) => (k in v ? (v[k] || '\u0000') : m))
+    .replace(/\s*·\s*\u0000|\u0000\s*·\s*/g, '').replace(/\s*\u0000\s*,?/g, ' ')
+    .replace(/[ \t]{2,}/g, ' ').replace(/ +\n|\n +/g, '\n').trim();
+  return s || String(def).replace(/\{(\w+)\}/g, (m, k) => v[k] || '').trim();
+}
+const textes = g => { const c = st.notifs.cfg['rappels_' + g] || {}; return { match: { ...TXT_DEF.match, ...(c.match || {}) }, relance: { ...TXT_DEF.relance, ...(c.relance || {}) }, coach: { ...TXT_DEF.coach, ...(c.coach || {}) } }; };
+const heureParis = () => +new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', timeZone: TZ }).slice(0, 2);
+// Instant (ms) de 18h00 heure de Paris le jour d (été comme hiver)
+function a18h(d) { const x = Date.parse(d + 'T18:00:00Z'); const h = +new Date(x).toLocaleTimeString('fr-FR', { hour: '2-digit', timeZone: TZ }).slice(0, 2); return x - (h - 18) * 36e5; }
+const fmtQuand = ms => new Date(ms).toLocaleString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: TZ }).replace(':', 'h');
+function viewNotifs() {
+  if (!isCoach()) { location.hash = 'presence-coach'; return; }
+  setHead('Notifications', grp().nom, true);
+  const g = grpKey(), T = textes(g), soir = heureParis() < 18 ? 'Ce soir à 18h' : 'Demain à 18h';
+  const abos = Object.values(st.notifs.abos).filter(a => (a.grp || 'seniors') === g);
+  const nJ = abos.filter(a => a.role !== 'coach').length;
+  const L = Object.values(st.notifs.annonces).filter(a => a.grp === g).sort((a, b) => (b.cree || 0) - (a.cree || 0)).slice(0, 15);
+  const etat = a => a.statut === 'envoye' ? `✅ Envoyé ${a.envoyeLe ? fmtQuand(a.envoyeLe) : ''} à ${a.envoyes || 0} téléphone${a.envoyes > 1 ? 's' : ''}${a.echecs ? ` · ${a.echecs} échec${a.echecs > 1 ? 's' : ''}` : ''}`
+    : a.statut === 'expire' ? '⚠️ Pas envoyé (trop de retard)' : `⏳ Envoi prévu ${a.envoi <= Date.now() ? 'dans les 10 min' : fmtQuand(a.envoi)}`;
+  const pour = a => (a.eqs && a.eqs.length ? a.eqs.map(eqLab).join(', ') : SEN() ? 'Seniors' : eqLong(g));
+  const champ = (k, part, lab, rows) => { const v = T[k][part], n = `${k}_${part}`;
+    return `<label>${lab}${rows ? `<textarea class="pinput" name="${n}" rows="${rows}" maxlength="200">${esc(v)}</textarea>` : `<input class="pinput" name="${n}" maxlength="80" value="${esc(v)}">`}
+      <span class="note pnprev" data-prev="${n}">Aperçu : ${esc(txtFill(v, TXT_DEF[k][part], TXT_EX))}</span></label>`; };
+  $('#app').innerHTML = `<section><h2>📣 Message à l’équipe</h2><form class="card pform" id="pnform">
+      ${SEN() ? `<label>Pour<select class="pinput" name="eqs"><option value="">Seniors (équipes 1 et 2)</option><option value="1">Équipe 1</option><option value="2">Équipe 2</option></select></label>` : ''}
+      <label>Titre<input class="pinput" name="titre" maxlength="60" value="📣 Message du coach"></label>
+      <label>Message<textarea class="pinput" name="texte" rows="4" maxlength="300" required placeholder="ex. Salut {prenom}, entraînement avancé à 19h30 jeudi !"></textarea></label>
+      <div class="pquand" role="radiogroup" aria-label="Quand envoyer">
+        <label><input type="radio" name="quand" value="now" checked> Dès que possible <span class="note">(dans les 10 min)</span></label>
+        <label><input type="radio" name="quand" value="soir"> ${soir}</label></div>
+      <p class="note" style="margin:0">${nJ ? `${nJ} téléphone${nJ > 1 ? 's' : ''} de joueur${nJ > 1 ? 's' : ''} abonné${nJ > 1 ? 's' : ''} aux rappels dans ce groupe.` : 'Aucun joueur de ce groupe n’a encore activé les rappels (Mon espace > Rappels).'} <b>{prenom}</b> est remplacé par le prénom de chaque joueur.</p>
+      <button class="btn court wide" type="submit">📣 Envoyer</button></form></section>
+    ${L.length ? `<section><h2>Derniers messages</h2><div class="card plist2">${L.map(a => `<div class="pnan"><div><b>${esc(a.titre || '📣 Message du coach')}</b> <span class="peq">${esc(pour(a))}</span>
+      <p class="pnan-t">${esc(a.texte)}</p><span class="note">${etat(a)}</span></div>
+      ${a.statut === 'attente' ? `<button type="button" class="btn ghost psm" data-act="an-del" data-id="${esc(a.id)}">Annuler</button>` : ''}</div>`).join('')}</div></section>` : ''}
+    <section><h2>✏️ Textes des rappels</h2><form class="card pform" id="pnxform">
+      <p class="note" style="margin:0">Mots remplacés automatiquement : <b>{prenom}</b>, <b>{match}</b> (ex. J10 vs Bruges), <b>{heure}</b> (coup d’envoi), <b>{rdv}</b> (rendez-vous ou départ), <b>{liste}</b> (séances sans réponse). Textes propres à ce groupe (${esc(grp().nom.split(' · ')[0])}).</p>
+      <h3 class="pnh">Veille de match (joueur)</h3>${champ('match', 't', 'Titre')}${champ('match', 'b', 'Texte', 2)}
+      <p class="note" style="margin:0">Si le joueur n’a pas répondu à d’autres séances, la liste est ajoutée en dessous (sauf si tu mets <b>{liste}</b> toi-même).</p>
+      <h3 class="pnh">Relance « pas encore répondu » (joueur)</h3>${champ('relance', 't', 'Titre')}${champ('relance', 'b', 'Texte', 2)}
+      <h3 class="pnh">Point du soir (coach)</h3>${champ('coach', 't', 'Titre')}
+      <p class="note" style="margin:0">Le texte du point coach (✅ ❔ ❌ par séance) reste automatique.</p>
+      <div class="pbtns"><button class="btn court" type="submit">Enregistrer les textes</button><button type="button" class="btn ghost" data-act="txt-reset">Textes d’origine</button></div></form></section>`;
 }
 function viewForm(eid) {
   if (!isCoach()) { location.hash = 'presence-coach'; return; }
@@ -1048,6 +1123,7 @@ function render() {
   if (h === '#presence-coach') return viewCoach();
   if (h === '#presence-stats') return viewStats();
   if (h === '#presence-joueurs') return viewJoueurs();
+  if (h === '#presence-notifs') return viewNotifs();
   if (h === '#presence-blessures') return viewBlessures();
   if (h === '#presence-treve') return viewTreve();
   if (h === '#presence-treve-new') return viewTreveForm();
@@ -1135,6 +1211,12 @@ document.addEventListener('click', async ev => {
         return render();
       }
       case 'push-off': await pushOff(ds.role); toast('Rappels désactivés'); return render();
+      case 'an-del': if (!confirm('Annuler ce message ? Il ne sera pas envoyé.')) return; await api.deleteAnnonce(ds.id); toast('Message annulé'); return render();
+      case 'txt-reset': {
+        const f = document.getElementById('pnxform'); if (!f) return;
+        ['match', 'relance', 'coach'].forEach(k => ['t', 'b'].forEach(p => { const x = f.querySelector(`[name=${k}_${p}]`); if (x) { x.value = TXT_DEF[k][p]; x.dispatchEvent(new Event('input', { bubbles: true })); } }));
+        toast('Textes d’origine remis : touche « Enregistrer les textes » pour les garder.'); return;
+      }
       // Essai local : vérifie que le téléphone affiche bien les notifications de l'appli (l'envoi du soir passe par le même service worker)
       case 'push-test': {
         const reg = await navigator.serviceWorker.ready;
@@ -1217,17 +1299,35 @@ document.addEventListener('change', ev => {
   const f = ev.target.closest('#pform'); if (!f || ev.target.name !== 'recur') return;
   f.querySelector('.pf-one').hidden = ev.target.checked; f.querySelector('.pf-rec').hidden = !ev.target.checked;
 });
+// Textes des rappels : aperçu mis à jour à chaque lettre tapée
+document.addEventListener('input', ev => {
+  const n = ev.target.name, pv = n && ev.target.closest('#pnxform') && document.querySelector(`[data-prev="${n}"]`);
+  if (pv) { const [k, p] = n.split('_'); pv.textContent = 'Aperçu : ' + txtFill(ev.target.value, TXT_DEF[k][p], TXT_EX); }
+});
 document.addEventListener('input', ev => {
   if (ev.target.id !== 'psearch') return;
   const q = ev.target.value.trim().toLowerCase();
   document.querySelectorAll('.pmrow[data-q]').forEach(r => { r.hidden = q && !r.dataset.q.includes(q); });
 });
 document.addEventListener('submit', async ev => {
-  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform', 'ptform', 'pmbform'].includes(f.id) && !f.dataset.mbl) return;
+  const f = ev.target; if (!['pform', 'plogin', 'pjform', 'pbform', 'ptform', 'pmbform', 'pnform', 'pnxform'].includes(f.id) && !f.dataset.mbl) return;
   ev.preventDefault();
   const F = new FormData(f), g = k => String(F.get(k) || '').trim(), btn = f.querySelector('[type=submit]');
   btn.disabled = true;
   try {
+    // Coach : message à l'équipe (parti au prochain passage de GitHub Actions, toutes les 10 min en journée)
+    if (f.id === 'pnform') {
+      const texte = g('texte').slice(0, 300); if (!texte) { toast('Écris le message.'); return; }
+      const soir = g('quand') === 'soir', envoi = soir ? a18h(heureParis() < 18 ? today() : addDays(today(), 1)) : Date.now();
+      await api.addAnnonce({ grp: grpKey(), eqs: g('eqs') ? [g('eqs')] : [], titre: g('titre').slice(0, 60) || '📣 Message du coach', texte, envoi, cree: Date.now(), statut: 'attente' });
+      f.reset(); toast(soir ? `📣 Message programmé : ${fmtQuand(envoi)}` : '📣 Message envoyé aux joueurs dans les 10 min'); changed(); return;
+    }
+    // Coach : textes des rappels du soir pour ce groupe
+    if (f.id === 'pnxform') {
+      const part = (k, p) => g(`${k}_${p}`).slice(0, p === 'b' ? 200 : 80) || TXT_DEF[k][p];
+      await api.saveTextes(grpKey(), { match: { t: part('match', 't'), b: part('match', 'b') }, relance: { t: part('relance', 't'), b: part('relance', 'b') }, coach: { t: part('coach', 't') }, maj: Date.now() });
+      toast('✏️ Textes des rappels enregistrés'); changed(); return;
+    }
     if (f.id === 'ptform') {
       const j = moiJ(); if (!j) { location.hash = 'presence-moi'; return; }
       const cat = g('cat') === 'renfo' ? 'renfo' : 'sortie', date = g('date'), duree = Math.round(+g('duree').replace(',', '.'));

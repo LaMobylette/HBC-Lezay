@@ -78,6 +78,12 @@ Ils reçoivent un seul message par jour au maximum. Le coach abonné reçoit le 
    3. Nom : `FIREBASE_SA`. Valeur : tout le contenu du fichier `.json`. Clique sur **Add secret**.
    4. Supprime ensuite le fichier `.json` de ton ordinateur.
 3. **Règles** : colle les nouvelles règles Firestore (Firestore Database > Règles > Publier).
-4. **Essai** : sur GitHub, onglet **Actions** > **Rappels push** > **Run workflow**. Coche « Simulation » pour voir les messages dans le journal sans rien envoyer.
+4. **Essai** : sur GitHub, onglet **Actions** > **Rappels push** > **Run workflow**. Coche « essai » pour envoyer une notification de test à chaque téléphone abonné, ou « Simulation » pour voir les messages dans le journal sans rien envoyer. Le bilan (téléphones abonnés, messages envoyés, échecs) s'affiche en haut de la page du passage, sans nom de joueur.
 
-Côté joueurs : **Mon espace** > **🔔 Activer les rappels**. Côté coach : **Espace coach** > **🔔 Activer les rappels**. Sur iPhone, l'appli doit d'abord être ajoutée à l'écran d'accueil (Partager > Sur l'écran d'accueil), puis ouverte depuis l'écran d'accueil.
+Côté joueurs : **Mon espace** > **🔔 Activer les rappels**. Côté coach : **Espace coach** > **🔔 Activer les rappels**. Sur iPhone, l'appli doit d'abord être ajoutée à l'écran d'accueil (Partager > Sur l'écran d'accueil), puis ouverte depuis l'écran d'accueil. Le bouton **🔔 Tester l'affichage** vérifie que le téléphone affiche bien les notifications.
+
+### Message à l'équipe et textes des rappels
+
+**Espace coach** > **🔔 Notifications** (pour le groupe choisi sur l'accueil : seniors, -15 ou -13) :
+- **Message à l'équipe** : titre, texte (300 caractères), destinataires (seniors, équipe 1 ou équipe 2 chez les seniors), envoi dès que possible ou à 18h. GitHub Actions passe toutes les 10 minutes en journée (environ 6h-23h50) : le message part au passage suivant. Un message en attente peut être annulé. La liste montre à combien de téléphones chaque message est parti.
+- **Textes des rappels** : titre et texte de la veille de match et de la relance, titre du point coach. Mots remplacés : `{prenom}`, `{match}`, `{heure}`, `{rdv}`, `{liste}`. Un aperçu s'affiche sous chaque champ. « Textes d'origine » remet les textes de départ.

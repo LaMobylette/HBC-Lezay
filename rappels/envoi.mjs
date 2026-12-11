@@ -5,7 +5,10 @@
 //  - Coach abonné : le point des réponses pour les rendez-vous du lendemain.
 // Lit Firestore avec un compte de service (secret GitHub FIREBASE_SA) et les données FFHandball de site/data*.json.
 // Options : --test (envoie même si déjà fait aujourd'hui), --sec (simulation : affiche les messages sans rien envoyer),
-//           --essai (envoie une notification d'essai à chaque téléphone abonné, sans toucher aux rappels du soir).
+//           --essai (envoie une notification d'essai à chaque téléphone abonné, sans toucher aux rappels du soir),
+//           --auto (passage programmé : envoie les messages du coach en attente, et les rappels du soir seulement entre 18h et 19h).
+// Messages du coach : collection « annonces » (Espace coach > Notifications), envoyés au premier passage après leur heure.
+// Textes des rappels : document config/rappels_<groupe> (seniors, 3, 4), sinon les textes d'origine (TXT_DEF).
 // Le dépôt est public : les journaux n'affichent jamais de nom de joueur (abonnés numérotés #1, #2…).
 // Le bilan sort aussi en annotation GitHub (lisible sans connexion sur la page du passage).
 import fs from 'node:fs';
@@ -16,6 +19,7 @@ import { getMessaging } from 'firebase-admin/messaging';
 const SITE = 'https://lamobylette.github.io/HBC-Lezay/';
 const TZ = 'Europe/Paris';
 const ARGS = process.argv.slice(2), TEST = ARGS.includes('--test'), SEC = ARGS.includes('--sec'), ESSAI = ARGS.includes('--essai');
+const AUTO = ARGS.includes('--auto');   // passage automatique (toutes les 10 min) : messages du coach à chaque fois, rappels du soir seulement à 18h
 // Bilan : annotation GitHub (visible sur la page du passage, même sans être connecté) ou simple ligne en local
 const bilan = (s, warn) => console.log(process.env.GITHUB_ACTIONS ? `::${warn ? 'warning' : 'notice'} title=Rappels push::${s}` : s);
 const EQS = { '1': 'data.json', '2': 'data-2.json', '3': 'data-3.json', '4': 'data-4.json' };
@@ -80,20 +84,76 @@ function eventOccurrences(events, from, to) {
 }
 const occLabel = (o, t) => `${o.type === 'match' ? '🤾 ' + o.titre : o.type === 'entrainement' ? '🏋️ Entraînement' : '📌 ' + o.titre} ${jourDe(o.date, t)}${o.heure ? ' ' + fmtH(o.heure) : ''}`;
 
+// Textes des rappels : ceux d'origine, remplaçables par le coach (Espace coach > Notifications, document config/rappels_<groupe>)
+// Mots remplacés : {prenom} {match} {heure} {rdv} {liste}
+const TXT_DEF = {
+  match: { t: '🤾 Demain : {match}', b: 'Coup d’envoi {heure} · {rdv}' },
+  relance: { t: '⏳ Tu viens ?', b: 'Réponds au présentiel : {liste}' },
+  coach: { t: '📋 Réponses pour demain' }
+};
+const prenomDe = nom => String(nom || '').split(/\s+/).filter(w => /[a-zà-ÿ]/.test(w)).join(' ');
+function fill(tpl, def, v) {
+  // Mot vide ({rdv} sans rendez-vous, {prenom} inconnu) : on retire aussi le « · » ou la virgule qui l'accompagnait
+  const s = String(tpl || def).replace(/\{(\w+)\}/g, (m, k) => (k in v ? (v[k] || '\u0000') : m))
+    .replace(/\s*·\s*\u0000|\u0000\s*·\s*/g, '').replace(/\s*\u0000\s*,?/g, ' ')
+    .replace(/[ \t]{2,}/g, ' ').replace(/ +\n|\n +/g, '\n').trim();
+  return s || String(def).replace(/\{(\w+)\}/g, (m, k) => v[k] || '').trim();
+}
+const txtDe = (cfg, grp, k) => ({ ...TXT_DEF[k], ...(((cfg[grp] || {})[k]) || {}) });
+
 async function main() {
   const sa = process.env.FIREBASE_SA;
   if (!sa) { bilan('Secret FIREBASE_SA absent : rappels pas encore configurés, rien à faire.', true); return; }
   initializeApp({ credential: cert(JSON.parse(sa)) });
   const db = getFirestore(), fcm = getMessaging();
   const t = today(), demain = addDays(t, 1), fin = addDays(t, 2);
+  const heure = +new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', timeZone: TZ }).slice(0, 2);
 
-  // Un seul passage par jour (le cron est doublé pour suivre l'heure d'été)
-  const logRef = db.collection('rappels').doc(t);
-  if (!TEST && !SEC && !ESSAI && (await logRef.get()).exists) { bilan(`Rappels du ${t} déjà envoyés.`); return; }
-
-  const [abQ, evQ, repQ] = await Promise.all([db.collection('abonnements').get(), db.collection('events').get(), db.collection('reponses').get()]);
+  const [abQ, cfgQ, anQ] = await Promise.all([db.collection('abonnements').get(), db.collection('config').get(), db.collection('annonces').get()]);
   const abos = abQ.docs.map((d, i) => ({ id: d.id, n: i + 1, ...d.data() })).filter(a => a.token);
   const qui = a => `${a.role === 'coach' ? 'coach' : 'joueur'} #${a.n} (${a.grp === '3' ? '-15' : a.grp === '4' ? '-13' : 'seniors'})`;
+  const cfg = {}; cfgQ.docs.forEach(d => { if (d.id.startsWith('rappels_')) cfg[d.id.slice(8)] = d.data(); });
+
+  // Envoi d'une liste de messages (simulation : affichés seulement)
+  const envoyer = async (msgs, tag) => {
+    let ok = 0, ko = 0;
+    for (const m of msgs) {
+      const url = SITE + m.url;
+      if (SEC) { console.log(`[${qui(m.a)}] ${m.title} | ${m.body.replace(/\n/g, ' / ')} | ${url}`); continue; }
+      try {
+        await fcm.send({ token: m.a.token, webpush: { headers: { Urgency: 'high', TTL: '43200' }, data: { title: m.title, body: m.body, url, tag: m.tag || tag } } });
+        ok++; console.log(`Envoyé : ${qui(m.a)}`);
+      } catch (e) {
+        ko++;
+        // Téléphone désabonné ou appli désinstallée : on oublie l'abonnement
+        const oubli = /registration-token-not-registered|invalid-registration-token|invalid-argument/.test(e.code || '');
+        if (oubli) await db.collection('abonnements').doc(m.a.id).delete().catch(() => {});
+        bilan(`Échec pour ${qui(m.a)} : ${e.code || e.message}${oubli ? ' (abonnement supprimé : réactiver les rappels sur ce téléphone)' : ''}`, true);
+      }
+    }
+    return { ok, ko };
+  };
+
+  // 1) Messages du coach en attente (Espace coach > Notifications) : partent au premier passage après leur heure d'envoi
+  const now = Date.now();
+  for (const d of anQ.docs) {
+    const an = d.data();
+    if (an.statut !== 'attente' || !(an.envoi <= now)) continue;
+    if (now - an.envoi > 864e5) { if (!SEC) await d.ref.update({ statut: 'expire' }); bilan('Message du coach trop ancien (plus de 24 h de retard) : pas envoyé.', true); continue; }
+    const eqs = Array.isArray(an.eqs) ? an.eqs : [];
+    const cibles = abos.filter(a => a.role !== 'coach' && (a.grp || 'seniors') === an.grp && (!eqs.length || (a.eqs || []).some(q => eqs.includes(q))));
+    const msgs = cibles.map(a => ({ a, title: fill(an.titre, '📣 Message du coach', { prenom: prenomDe(a.nom) }), body: fill(an.texte, ' ', { prenom: prenomDe(a.nom) }), url: '#presentiel', tag: 'hbc-msg-' + d.id }));
+    const r = await envoyer(msgs);
+    if (!SEC) await d.ref.update({ statut: 'envoye', envoyes: r.ok, echecs: r.ko, envoyeLe: Date.now() });
+    bilan(`Message du coach (${an.grp === '3' ? '-15' : an.grp === '4' ? '-13' : 'seniors'}) : ${cibles.length} téléphone(s) visé(s), ${r.ok} envoyé(s), ${r.ko} échec(s).`, r.ko > 0 || !cibles.length);
+  }
+
+  // 2) Rappels du soir : à 18h (passages automatiques), ou à la demande (lancement à la main)
+  if (AUTO && heure !== 18) return;
+  const logRef = db.collection('rappels').doc(t);
+  if (!TEST && !SEC && !ESSAI && (await logRef.get()).exists) { if (!AUTO) bilan(`Rappels du ${t} déjà envoyés.`); return; }
+
+  const [evQ, repQ] = await Promise.all([db.collection('events').get(), db.collection('reponses').get()]);
   const reps = {}; repQ.docs.forEach(d => { reps[d.id] = d.data().r || {}; });
   const occs = [...eventOccurrences(evQ.docs.map(d => ({ id: d.id, ...d.data() })), demain, fin), ...ffhbMatches().filter(o => o.date >= demain && o.date <= fin)]
     .sort((a, b) => (a.date + (a.heure || '99')).localeCompare(b.date + (b.heure || '99')));
@@ -101,7 +161,7 @@ async function main() {
 
   const msgs = [];
   if (ESSAI) for (const a of abos) msgs.push({ a, title: '🔔 Essai des rappels HBC Lezay',
-    body: a.role === 'coach' ? 'Ça marche ! Chaque soir vers 18h : le point des réponses du lendemain.' : 'Ça marche ! Tu recevras les rappels vers 18h la veille des matchs et quand tu n’as pas répondu.', url: '#presence-espace' });
+    body: a.role === 'coach' ? 'Ça marche ! Chaque soir vers 18h : le point des réponses du lendemain.' : 'Ça marche ! Tu recevras les rappels vers 18h la veille des matchs et quand tu n’as pas répondu.', url: '#presence-espace', tag: 'hbc-essai' });
   for (const a of ESSAI ? [] : abos) {
     const grp = a.grp || 'seniors', eqs = Array.isArray(a.eqs) ? a.eqs : [];
     const mine = occs.filter(o => audTeams(o.equipe).some(q => grpOfTeam(q) === grp));   // rendez-vous du présentiel de l'abonné
@@ -110,7 +170,7 @@ async function main() {
       if (!L.length) continue;
       const lignes = L.map(o => { const r = Object.values(reps[o.id] || {}), n = s => r.filter(x => x && x.s === s).length;
         return `${occLabel(o, t)} : ✅ ${n('p')} · ❔ ${n('i')} · ❌ ${n('a')}`; });
-      msgs.push({ a, title: '📋 Réponses pour demain', body: lignes.join('\n'), url: L.length === 1 ? '#presence-' + L[0].id : '#presentiel' });
+      msgs.push({ a, title: fill(txtDe(cfg, grp, 'coach').t, TXT_DEF.coach.t, {}), body: lignes.join('\n'), url: L.length === 1 ? '#presence-' + L[0].id : '#presentiel' });
       continue;
     }
     if (!a.pid) continue;
@@ -118,29 +178,18 @@ async function main() {
     const rep = o => (reps[o.id] || {})[a.pid];
     const match = pourMoi.find(o => o.type === 'match' && o.date === demain && !(rep(o) && rep(o).s === 'a'));
     const sansRep = pourMoi.filter(o => !rep(o) && o !== match);
+    const liste = sansRep.map(o => occLabel(o, t)).join(', '), prenom = prenomDe(a.nom);
     if (match) {
-      const extra = sansRep.length ? `\nTu n'as pas encore répondu : ${sansRep.map(o => occLabel(o, t)).join(', ')}` : (!rep(match) ? '\nDis au coach si tu viens.' : '');
-      msgs.push({ a, title: `🤾 Demain : ${match.titre}`, body: `Coup d'envoi ${fmtH(match.heure)}${match.rdv ? ' · ' + match.rdv : ''}${extra}`, url: '#presence-' + match.id });
+      const T = txtDe(cfg, grp, 'match'), v = { prenom, match: match.titre, heure: fmtH(match.heure), rdv: match.rdv || '', liste };
+      const extra = sansRep.length && !/\{liste\}/.test(T.t + T.b) ? `\nTu n'as pas encore répondu : ${liste}` : (!rep(match) ? '\nDis au coach si tu viens.' : '');
+      msgs.push({ a, title: fill(T.t, TXT_DEF.match.t, v), body: fill(T.b, TXT_DEF.match.b, v) + extra, url: '#presence-' + match.id });
     } else if (sansRep.length) {
-      msgs.push({ a, title: '⏳ Tu viens ?', body: `Réponds au présentiel : ${sansRep.map(o => occLabel(o, t)).join(', ')}`, url: sansRep.length === 1 ? '#presence-' + sansRep[0].id : '#presentiel' });
+      const T = txtDe(cfg, grp, 'relance'), v = { prenom, liste, match: '', heure: '', rdv: '' };
+      msgs.push({ a, title: fill(T.t, TXT_DEF.relance.t, v), body: fill(T.b, TXT_DEF.relance.b, v), url: sansRep.length === 1 ? '#presence-' + sansRep[0].id : '#presentiel' });
     }
   }
 
-  let ok = 0, ko = 0;
-  for (const m of msgs) {
-    const url = SITE + m.url;
-    if (SEC) { console.log(`[${qui(m.a)}] ${m.title} | ${m.body.replace(/\n/g, ' / ')} | ${url}`); continue; }
-    try {
-      await fcm.send({ token: m.a.token, webpush: { headers: { Urgency: 'high', TTL: '43200' }, data: { title: m.title, body: m.body, url, tag: ESSAI ? 'hbc-essai' : 'hbc-' + t } } });
-      ok++; console.log(`Envoyé : ${qui(m.a)}`);
-    } catch (e) {
-      ko++;
-      // Téléphone désabonné ou appli désinstallée : on oublie l'abonnement
-      const oubli = /registration-token-not-registered|invalid-registration-token|invalid-argument/.test(e.code || '');
-      if (oubli) await db.collection('abonnements').doc(m.a.id).delete().catch(() => {});
-      bilan(`Échec pour ${qui(m.a)} : ${e.code || e.message}${oubli ? ' (abonnement supprimé : réactiver les rappels sur ce téléphone)' : ''}`, true);
-    }
-  }
+  const { ok, ko } = await envoyer(msgs, 'hbc-' + t);
   const sans = abos.filter(a => !msgs.some(m => m.a === a)).map(qui);
   if (!SEC && !ESSAI) await logRef.set({ envoyes: ok, echecs: ko, quand: new Date().toISOString() });
   bilan(`${ESSAI ? 'Essai' : SEC ? 'Simulation (rien envoyé)' : 'Rappels'} : ${abos.length} téléphone(s) abonné(s), ${occs.length} rendez-vous du ${demain} au ${fin}, `

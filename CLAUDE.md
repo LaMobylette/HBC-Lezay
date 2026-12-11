@@ -49,6 +49,7 @@ Répondre en français.
 - À chaque changement de `firestore.rules`, régénérer `firestore-coach.rules` (local) avec l'e-mail (voir `CLAUDE.local.md`) et donner le contenu prêt à coller.
 - Les blessures (données de santé) sont lisibles par le coach seulement et ne sont jamais gardées en cache local.
 - Rappels push : abonnements dans `abonnements/ab_…` (identifiant secret gardé sur le téléphone), envoi chaque soir vers 18h par `.github/workflows/rappels.yml` → `rappels/envoi.mjs` (firebase-admin, secret GitHub `FIREBASE_SA`). L'option n'apparaît que si `vapidKey` est rempli dans `site/firebase-config.js`. Notifications affichées par `site/sw.js` (événement `push`).
+- Notifications du coach (Espace coach > 🔔 Notifications, `viewNotifs`) : messages à l'équipe dans `annonces/` (envoyés par `rappels.yml`, qui passe toutes les 10 min de 5h à 21h50 UTC avec `--auto` ; rappels du soir seulement au passage de 18h Paris) et textes des rappels dans `config/rappels_<groupe>`. `TXT_DEF` et le remplacement des mots `{…}` existent en double (presentiel.js et envoi.mjs) : les garder identiques. Journaux et annotations du workflow : jamais de nom de joueur (dépôt public), abonnés numérotés.
 - Pas de générateur de séances ni de bibliothèque d'exercices : retirés le 2026-12-11 à la demande de l'utilisateur, ne pas les reproposer.
 
 ## Mise à jour des données et publication
