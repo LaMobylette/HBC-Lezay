@@ -69,6 +69,24 @@ service cloud.firestore {
       allow get, delete: if abId(id);
       allow create, update: if abId(id) && abOk();
     }
+    // Notifications (coach seulement) : messages à l'équipe, envoyés par GitHub Actions au passage suivant (toutes les 10 min),
+    // et textes des rappels du soir de chaque groupe (config/rappels_seniors, rappels_3, rappels_4)
+    match /annonces/{id} {
+      allow read, delete: if estCoach();
+      allow create: if estCoach()
+        && request.resource.data.keys().hasOnly(['grp', 'eqs', 'titre', 'texte', 'envoi', 'cree', 'statut'])
+        && request.resource.data.grp in ['seniors', '3', '4']
+        && request.resource.data.eqs is list && request.resource.data.eqs.size() <= 4
+        && request.resource.data.titre is string && request.resource.data.titre.size() <= 60
+        && request.resource.data.texte is string && request.resource.data.texte.size() > 0 && request.resource.data.texte.size() <= 300
+        && request.resource.data.envoi is number && request.resource.data.cree is number
+        && request.resource.data.statut == 'attente';
+      allow update: if false;
+    }
+    match /config/{id} {
+      allow read: if estCoach();
+      allow write: if estCoach() && id in ['rappels_seniors', 'rappels_3', 'rappels_4'];
+    }
     // Réponses des joueurs : un document par séance, contenant seulement la liste des réponses.
     // Un joueur change UNE réponse à la fois (la sienne) : impossible d'effacer ou de réécrire toute la liste d'un coup.
     // Le coach peut tout changer (bilan de séance).

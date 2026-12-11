@@ -1,6 +1,8 @@
-# Rappels push du présentiel (rappels/envoi.mjs), chaque soir vers 18h heure de Paris.
-# Les horaires cron sont en UTC : on programme 16h et 17h UTC, et seul le passage qui tombe à 18h à Paris envoie
-# (un document « rappels/<date> » dans Firestore empêche aussi tout doublon le même jour).
+# Notifications push du présentiel (rappels/envoi.mjs).
+# Passage automatique toutes les 10 minutes en journée (5h-21h50 UTC, soit environ 6h-23h50 à Paris) :
+#  - les messages du coach en attente (Espace coach > Notifications) partent au premier passage après leur heure ;
+#  - les rappels du soir partent au premier passage de 18h (heure de Paris), une seule fois par jour
+#    (un document « rappels/<date> » dans Firestore empêche tout doublon).
 # Lancement à la main : onglet Actions > « Rappels push » > Run workflow (case « test » : renvoie même si déjà fait aujourd'hui ;
 # case « essai » : notification de test à tous les abonnés). Le bilan apparaît en annotation sur la page du passage.
 # Besoin du secret FIREBASE_SA (clé JSON d'un compte de service Firebase) : sans lui, le passage ne fait rien.
@@ -8,7 +10,7 @@ name: Rappels push
 
 on:
   schedule:
-    - cron: '7 16,17 * * *'
+    - cron: '*/10 5-21 * * *'
   workflow_dispatch:
     inputs:
       essai:
@@ -36,23 +38,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - id: h
-        run: |
-          H=$(TZ=Europe/Paris date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" != "18" ]; then GO=non; else GO=oui; fi
-          echo "Paris : $H h -> $GO"
-          echo "go=$GO" >> "$GITHUB_OUTPUT"
-      - if: steps.h.outputs.go == 'oui'
-        uses: actions/checkout@v4
-      - if: steps.h.outputs.go == 'oui'
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - if: steps.h.outputs.go == 'oui'
-        working-directory: rappels
-        run: npm install --no-audit --no-fund --omit=dev
-      - if: steps.h.outputs.go == 'oui'
-        working-directory: rappels
+          cache: npm
+          cache-dependency-path: rappels/package-lock.json
+      - working-directory: rappels
+        run: npm ci --no-audit --no-fund --omit=dev
+      - working-directory: rappels
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
-        run: node envoi.mjs ${{ inputs.essai && '--essai' || '' }} ${{ inputs.test && '--test' || '' }} ${{ inputs.simulation && '--sec' || '' }}
+        run: node envoi.mjs ${{ github.event_name == 'schedule' && '--auto' || '' }} ${{ inputs.essai && '--essai' || '' }} ${{ inputs.test && '--test' || '' }} ${{ inputs.simulation && '--sec' || '' }}
