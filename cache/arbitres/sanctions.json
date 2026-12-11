@@ -551,12 +551,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAHAXBX":  {
-                    "avert":  3,
-                    "deuxMin":  9,
-                    "bleu":  0,
-                    "rouge":  1
-                },
     "WAGRXWB":  {
                     "avert":  3,
                     "deuxMin":  11,
@@ -691,6 +685,12 @@
                 },
     "WAGTSAM":  {
                     "avert":  0,
+                    "deuxMin":  4,
+                    "bleu":  0,
+                    "rouge":  0
+                },
+    "WAGTSAG":  {
+                    "avert":  2,
                     "deuxMin":  4,
                     "bleu":  0,
                     "rouge":  0
@@ -1151,12 +1151,6 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGVVDK":  {
-                    "avert":  1,
-                    "deuxMin":  1,
-                    "bleu":  0,
-                    "rouge":  0
-                },
     "WAGWFDW":  {
                     "avert":  4,
                     "deuxMin":  7,
@@ -1505,9 +1499,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGTSAG":  {
-                    "avert":  2,
-                    "deuxMin":  4,
+    "WAGVVDK":  {
+                    "avert":  1,
+                    "deuxMin":  1,
                     "bleu":  0,
                     "rouge":  0
                 },
@@ -1703,6 +1697,12 @@
                     "bleu":  0,
                     "rouge":  0
                 },
+    "WAGSARW":  {
+                    "avert":  4,
+                    "deuxMin":  5,
+                    "bleu":  0,
+                    "rouge":  1
+                },
     "WAGSATR":  {
                     "avert":  1,
                     "deuxMin":  7,
@@ -1781,9 +1781,9 @@
                     "bleu":  0,
                     "rouge":  0
                 },
-    "WAGSARW":  {
-                    "avert":  4,
-                    "deuxMin":  5,
+    "WAHAXBX":  {
+                    "avert":  3,
+                    "deuxMin":  9,
                     "bleu":  0,
                     "rouge":  1
                 },
