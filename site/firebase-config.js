@@ -10,5 +10,5 @@ export const firebaseConfig = {
   appId: "1:532655910202:web:4088d961387f2ba72cf403"
 };
 // Rappels push : clé publique « Web Push » (console Firebase > Paramètres du projet > Cloud Messaging > Certificats Web Push).
-// Tant qu'elle vaut null, l'option « Rappels » n'est pas proposée dans l'appli.
-export const vapidKey = null;
+// Tant qu'elle vaut null, l'option « Rappels » n'est pas proposée dans l'appli. Clé publique, pas secrète.
+export const vapidKey = "BBeB8qu5OwaCsfTaNhfMdtJa8FYN585OHCujcvCfvZUfw95WLg295hvou1eJCnu_S7OylaO-qxkeGf36CvGdjIY";
