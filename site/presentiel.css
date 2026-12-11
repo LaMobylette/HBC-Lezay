@@ -1,5 +1,5 @@
 /* Onglet Présentiel (utilise les couleurs définies dans index.html) */
-:root{--t-entr:var(--court);--t-match:var(--coral);--t-evt:#8b5cf6;--s-p:var(--win);--s-i:#e0a400;--s-a:var(--loss)}
+:root{--t-entr:var(--court);--t-match:var(--coral);--t-evt:#7c3aed;--s-p:var(--win);--s-i:#e0a400;--s-a:var(--loss)}
 .pbar{display:flex;flex-direction:column;gap:10px}
 .pme{display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:16px;padding:11px 14px;box-shadow:var(--shadow);text-decoration:none;font-size:14px;font-weight:600}
 .pme b{font-weight:800}
@@ -62,7 +62,7 @@
 .prb button.on.s-a{background:var(--s-a);border-color:var(--s-a);color:#fff}
 .prb button:focus-visible,.pchip:focus-visible,.pseg button:focus-visible,.pmrow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .pfoot{display:flex;justify-content:center;gap:10px;font-size:13.5px;font-weight:800;margin:0}
-.pfoot a{color:var(--court);text-decoration:none}
+.pfoot a{color:var(--court);text-decoration:none;padding:8px 4px}
 .pdet{border-top:5px solid var(--t-entr)}
 .pdet.t-match{border-top-color:var(--t-match)} .pdet.t-evenement{border-top-color:var(--t-evt)}
 .pdt{font-family:var(--f-display);font-weight:800;font-size:22px;line-height:1.15;margin:8px 0 12px}
