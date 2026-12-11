@@ -4,7 +4,10 @@
 //    Un seul message par jour au maximum.
 //  - Coach abonné : le point des réponses pour les rendez-vous du lendemain.
 // Lit Firestore avec un compte de service (secret GitHub FIREBASE_SA) et les données FFHandball de site/data*.json.
-// Options : --test (envoie même si déjà fait aujourd'hui), --sec (simulation : affiche les messages sans rien envoyer).
+// Options : --test (envoie même si déjà fait aujourd'hui), --sec (simulation : affiche les messages sans rien envoyer),
+//           --essai (envoie une notification d'essai à chaque téléphone abonné, sans toucher aux rappels du soir).
+// Le dépôt est public : les journaux n'affichent jamais de nom de joueur (abonnés numérotés #1, #2…).
+// Le bilan sort aussi en annotation GitHub (lisible sans connexion sur la page du passage).
 import fs from 'node:fs';
 import { initializeApp, cert } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
@@ -12,7 +15,9 @@ import { getMessaging } from 'firebase-admin/messaging';
 
 const SITE = 'https://lamobylette.github.io/HBC-Lezay/';
 const TZ = 'Europe/Paris';
-const ARGS = process.argv.slice(2), TEST = ARGS.includes('--test'), SEC = ARGS.includes('--sec');
+const ARGS = process.argv.slice(2), TEST = ARGS.includes('--test'), SEC = ARGS.includes('--sec'), ESSAI = ARGS.includes('--essai');
+// Bilan : annotation GitHub (visible sur la page du passage, même sans être connecté) ou simple ligne en local
+const bilan = (s, warn) => console.log(process.env.GITHUB_ACTIONS ? `::${warn ? 'warning' : 'notice'} title=Rappels push::${s}` : s);
 const EQS = { '1': 'data.json', '2': 'data-2.json', '3': 'data-3.json', '4': 'data-4.json' };
 const AUD = { seniors: ['1', '2'], club: Object.keys(EQS) };
 const audOf = a => (EQS[a] || AUD[a] ? a : 'seniors');
@@ -77,24 +82,27 @@ const occLabel = (o, t) => `${o.type === 'match' ? '🤾 ' + o.titre : o.type ==
 
 async function main() {
   const sa = process.env.FIREBASE_SA;
-  if (!sa) { console.log('Secret FIREBASE_SA absent : rappels pas encore configurés, rien à faire.'); return; }
+  if (!sa) { bilan('Secret FIREBASE_SA absent : rappels pas encore configurés, rien à faire.', true); return; }
   initializeApp({ credential: cert(JSON.parse(sa)) });
   const db = getFirestore(), fcm = getMessaging();
   const t = today(), demain = addDays(t, 1), fin = addDays(t, 2);
 
   // Un seul passage par jour (le cron est doublé pour suivre l'heure d'été)
   const logRef = db.collection('rappels').doc(t);
-  if (!TEST && !SEC && (await logRef.get()).exists) { console.log(`Rappels du ${t} déjà envoyés.`); return; }
+  if (!TEST && !SEC && !ESSAI && (await logRef.get()).exists) { bilan(`Rappels du ${t} déjà envoyés.`); return; }
 
   const [abQ, evQ, repQ] = await Promise.all([db.collection('abonnements').get(), db.collection('events').get(), db.collection('reponses').get()]);
-  const abos = abQ.docs.map(d => ({ id: d.id, ...d.data() })).filter(a => a.token);
+  const abos = abQ.docs.map((d, i) => ({ id: d.id, n: i + 1, ...d.data() })).filter(a => a.token);
+  const qui = a => `${a.role === 'coach' ? 'coach' : 'joueur'} #${a.n} (${a.grp === '3' ? '-15' : a.grp === '4' ? '-13' : 'seniors'})`;
   const reps = {}; repQ.docs.forEach(d => { reps[d.id] = d.data().r || {}; });
   const occs = [...eventOccurrences(evQ.docs.map(d => ({ id: d.id, ...d.data() })), demain, fin), ...ffhbMatches().filter(o => o.date >= demain && o.date <= fin)]
     .sort((a, b) => (a.date + (a.heure || '99')).localeCompare(b.date + (b.heure || '99')));
   console.log(`${abos.length} abonnement(s), ${occs.length} rendez-vous du ${demain} au ${fin}.`);
 
   const msgs = [];
-  for (const a of abos) {
+  if (ESSAI) for (const a of abos) msgs.push({ a, title: '🔔 Essai des rappels HBC Lezay',
+    body: a.role === 'coach' ? 'Ça marche ! Chaque soir vers 18h : le point des réponses du lendemain.' : 'Ça marche ! Tu recevras les rappels vers 18h la veille des matchs et quand tu n’as pas répondu.', url: '#presence-espace' });
+  for (const a of ESSAI ? [] : abos) {
     const grp = a.grp || 'seniors', eqs = Array.isArray(a.eqs) ? a.eqs : [];
     const mine = occs.filter(o => audTeams(o.equipe).some(q => grpOfTeam(q) === grp));   // rendez-vous du présentiel de l'abonné
     if (a.role === 'coach') {
@@ -121,18 +129,21 @@ async function main() {
   let ok = 0, ko = 0;
   for (const m of msgs) {
     const url = SITE + m.url;
-    if (SEC) { console.log(`[${m.a.role || 'joueur'} ${m.a.nom || m.a.grp}] ${m.title} | ${m.body.replace(/\n/g, ' / ')} | ${url}`); continue; }
+    if (SEC) { console.log(`[${qui(m.a)}] ${m.title} | ${m.body.replace(/\n/g, ' / ')} | ${url}`); continue; }
     try {
-      await fcm.send({ token: m.a.token, webpush: { headers: { Urgency: 'high', TTL: '43200' }, data: { title: m.title, body: m.body, url, tag: 'hbc-' + t } } });
-      ok++;
+      await fcm.send({ token: m.a.token, webpush: { headers: { Urgency: 'high', TTL: '43200' }, data: { title: m.title, body: m.body, url, tag: ESSAI ? 'hbc-essai' : 'hbc-' + t } } });
+      ok++; console.log(`Envoyé : ${qui(m.a)}`);
     } catch (e) {
       ko++;
       // Téléphone désabonné ou appli désinstallée : on oublie l'abonnement
-      if (/registration-token-not-registered|invalid-registration-token|invalid-argument/.test(e.code || '')) await db.collection('abonnements').doc(m.a.id).delete().catch(() => {});
-      console.warn('Échec pour', m.a.nom || m.a.grp, ':', e.code || e.message);
+      const oubli = /registration-token-not-registered|invalid-registration-token|invalid-argument/.test(e.code || '');
+      if (oubli) await db.collection('abonnements').doc(m.a.id).delete().catch(() => {});
+      bilan(`Échec pour ${qui(m.a)} : ${e.code || e.message}${oubli ? ' (abonnement supprimé : réactiver les rappels sur ce téléphone)' : ''}`, true);
     }
   }
-  if (!SEC) await logRef.set({ envoyes: ok, echecs: ko, quand: new Date().toISOString() });
-  console.log(`${msgs.length} message(s) préparé(s) : ${ok} envoyé(s), ${ko} échec(s).`);
+  const sans = abos.filter(a => !msgs.some(m => m.a === a)).map(qui);
+  if (!SEC && !ESSAI) await logRef.set({ envoyes: ok, echecs: ko, quand: new Date().toISOString() });
+  bilan(`${ESSAI ? 'Essai' : SEC ? 'Simulation (rien envoyé)' : 'Rappels'} : ${abos.length} téléphone(s) abonné(s), ${occs.length} rendez-vous du ${demain} au ${fin}, `
+    + `${msgs.length} message(s) préparé(s), ${ok} envoyé(s), ${ko} échec(s).${sans.length ? ` Rien à rappeler pour : ${sans.join(', ')}.` : ''}`, ko > 0 || !abos.length);
 }
 main().catch(e => { console.error(e); process.exit(1); });

@@ -696,7 +696,7 @@ function pushSection(role) {
   let body;
   if (!pushOk() && isIOS() && !isStandalone()) body = `<p class="note" style="margin:0">Sur iPhone, les rappels marchent seulement depuis l’appli installée : touche <b>Partager</b> puis <b>Sur l’écran d’accueil</b>, ouvre l’appli depuis l’écran d’accueil et reviens ici.</p>`;
   else if (!pushOk()) body = '<p class="note" style="margin:0">Ce navigateur ne gère pas les notifications. Essaie avec Chrome, Edge ou Safari à jour.</p>';
-  else if (on) body = `<p class="read" style="margin:0 0 10px">✅ Rappels activés sur ce téléphone.</p><p class="note" style="margin:0 0 10px">${quoi}</p><button type="button" class="btn ghost" data-act="push-off" data-role="${role}">Désactiver les rappels</button>`;
+  else if (on) body = `<p class="read" style="margin:0 0 10px">✅ Rappels activés sur ce téléphone.</p><p class="note" style="margin:0 0 10px">${quoi}</p><div class="pbtns"><button type="button" class="btn ghost" data-act="push-test">🔔 Tester l’affichage</button><button type="button" class="btn ghost" data-act="push-off" data-role="${role}">Désactiver les rappels</button></div>`;
   else body = `<p class="note" style="margin:0 0 10px">${quoi}</p><button type="button" class="btn court" data-act="push-on" data-role="${role}">🔔 Activer les rappels</button>${Notification.permission === 'denied' ? '<p class="note" style="margin:8px 0 0">Les notifications sont bloquées pour cette appli : autorise-les dans les réglages du téléphone ou du navigateur.</p>' : ''}`;
   return `<section><h2>🔔 Rappels${role === 'coach' ? ' coach' : ''}</h2><div class="card">${body}</div></section>`;
 }
@@ -1135,6 +1135,12 @@ document.addEventListener('click', async ev => {
         return render();
       }
       case 'push-off': await pushOff(ds.role); toast('Rappels désactivés'); return render();
+      // Essai local : vérifie que le téléphone affiche bien les notifications de l'appli (l'envoi du soir passe par le même service worker)
+      case 'push-test': {
+        const reg = await navigator.serviceWorker.ready;
+        await reg.showNotification('🔔 Essai HBC Lezay', { body: 'Les notifications s’affichent bien sur ce téléphone.', icon: 'icons/icon-192.png', badge: 'icons/favicon-32.png', tag: 'hbc-essai', data: { url: './#presence-espace' } });
+        toast('Notification d’essai envoyée : regarde en haut de l’écran.'); return;
+      }
       case 'bilan': {
         const box = b.closest('#pbilan'), occ = box.dataset.occ, o = occById(occ); if (!o) return;
         const pres = {}; box.querySelectorAll('.pblr.on').forEach(x => { pres[x.dataset.bp] = 1; });

@@ -1,7 +1,8 @@
 # Rappels push du présentiel (rappels/envoi.mjs), chaque soir vers 18h heure de Paris.
 # Les horaires cron sont en UTC : on programme 16h et 17h UTC, et seul le passage qui tombe à 18h à Paris envoie
 # (un document « rappels/<date> » dans Firestore empêche aussi tout doublon le même jour).
-# Lancement à la main : onglet Actions > « Rappels push » > Run workflow (case « test » : renvoie même si déjà fait aujourd'hui).
+# Lancement à la main : onglet Actions > « Rappels push » > Run workflow (case « test » : renvoie même si déjà fait aujourd'hui ;
+# case « essai » : notification de test à tous les abonnés). Le bilan apparaît en annotation sur la page du passage.
 # Besoin du secret FIREBASE_SA (clé JSON d'un compte de service Firebase) : sans lui, le passage ne fait rien.
 name: Rappels push
 
@@ -10,6 +11,10 @@ on:
     - cron: '7 16,17 * * *'
   workflow_dispatch:
     inputs:
+      essai:
+        description: "Essai : envoyer une notification de test à chaque téléphone abonné (ne touche pas aux rappels du soir)"
+        type: boolean
+        default: false
       test:
         description: "Renvoyer même si les rappels du jour sont déjà partis"
         type: boolean
@@ -50,4 +55,4 @@ jobs:
         working-directory: rappels
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
-        run: node envoi.mjs ${{ inputs.test && '--test' || '' }} ${{ inputs.simulation && '--sec' || '' }}
+        run: node envoi.mjs ${{ inputs.essai && '--essai' || '' }} ${{ inputs.test && '--test' || '' }} ${{ inputs.simulation && '--sec' || '' }}

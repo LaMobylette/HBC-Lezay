@@ -61,6 +61,7 @@
 .prb button.on.s-i{background:var(--s-i);border-color:var(--s-i);color:var(--accent-ink)}
 .prb button.on.s-a{background:var(--s-a);border-color:var(--s-a);color:#fff}
 .prb button:focus-visible,.pchip:focus-visible,.pseg button:focus-visible,.pmrow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px}
 .pfoot{display:flex;justify-content:center;gap:10px;font-size:13.5px;font-weight:800;margin:0}
 .pfoot a{color:var(--court);text-decoration:none;padding:8px 4px}
 .pdet{border-top:5px solid var(--t-entr)}
