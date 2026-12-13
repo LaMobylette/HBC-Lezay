@@ -59,6 +59,12 @@
                     "lat":  "46.36062",
                     "lng":  "-0.113"
                 },
+    "1819193":  {
+                    "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
+                    "adresse":  "CHEMIN DU PRE DE L\u0027ETEUF, 79220 CHAMPDENIERS ST DENIS",
+                    "lat":  "46.4877",
+                    "lng":  "-0.40738"
+                },
     "1846309":  {
                     "salle":  "salle omnisports l\u0027agrion",
                     "adresse":  "route des courteilles, 79170 BRIOUX SUR BOUTONNE",
@@ -167,12 +173,6 @@
                     "lat":  "46.77841",
                     "lng":  "-0.56855"
                 },
-    "1819189":  {
-                    "salle":  "SALLE OMNISPORT",
-                    "adresse":  "LES CHAMPS DU PARC, 79800 LA MOTHE ST HERAY",
-                    "lat":  "46.36062",
-                    "lng":  "-0.113"
-                },
     "1821049":  {
                     "salle":  "STEHELIN",
                     "adresse":  "AVENUE MARECHAL DELATTRE DE TASSIGNY, 33200 BORDEAUX",
@@ -203,11 +203,11 @@
                     "lat":  "46.57635",
                     "lng":  "0.30405"
                 },
-    "1819193":  {
-                    "salle":  "POLE SPORTIF DU VAL D\u0027EGRAY",
-                    "adresse":  "CHEMIN DU PRE DE L\u0027ETEUF, 79220 CHAMPDENIERS ST DENIS",
-                    "lat":  "46.4877",
-                    "lng":  "-0.40738"
+    "1819189":  {
+                    "salle":  "SALLE OMNISPORT",
+                    "adresse":  "LES CHAMPS DU PARC, 79800 LA MOTHE ST HERAY",
+                    "lat":  "46.36062",
+                    "lng":  "-0.113"
                 },
     "1821052":  {
                     "salle":  "GYMNASE DU COI",
