@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643634",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRUXD",
+        "dom":  "ENTENTE VIENNE CLAIN (U18F ELITE)",
+        "ext":  "ANGOULEME CHARENTE HANDBALL",
+        "sd":  "35",
+        "se":  "31",
+        "a1":  "3019962",
+        "a2":  null,
+        "n1":  "TERRIS--ROUGIER LEO",
+        "n2":  null
+    },
+    {
+        "id":  "2643635",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGRUXE",
+        "dom":  "ST YRIEIX - GOND PONTOUVRE (U18F ELITE)",
+        "ext":  "SAM HANDBALL MONCOUTANT",
+        "sd":  "23",
+        "se":  "17",
+        "a1":  "3124588",
+        "a2":  null,
+        "n1":  "SCHMITT RAFAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2643636",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRUXF",
+        "dom":  "TERRE MARITIME HANDBALL (U18F ELITE)",
+        "ext":  "FILIERE 79 - HBC CELLES SUR BELLE (U18F ELITE)",
+        "sd":  "27",
+        "se":  "22",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2643637",
+        "date":  "2026-12-13T14:00:00+01:00",
+        "code":  "WAGRUXG",
+        "dom":  "UNION BIARD MIGNALOUX VIVONNE ITEUIL (U18F ELITE)",
+        "ext":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2320793",
+        "a2":  "1870629",
+        "n1":  "BERRE GABRIEL",
+        "n2":  "PARISOT JULES"
+    }
+]

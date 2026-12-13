@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2712328",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGVWIL",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 1",
+        "ext":  "RT AVENIR BRIOUX-LEZAY U18M",
+        "sd":  null,
+        "se":  null,
+        "a1":  "964358",
+        "a2":  null,
+        "n1":  "BRAZIL CORENTIN",
+        "n2":  null
+    },
+    {
+        "id":  "2712329",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGVWIM",
+        "dom":  "BRESSUIRE HBC1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "34",
+        "se":  "56",
+        "a1":  "2257161",
+        "a2":  null,
+        "n1":  "THIBAULT JEAN-CYRIL",
+        "n2":  null
+    },
+    {
+        "id":  "2712330",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGVWIN",
+        "dom":  "MAULEON 1",
+        "ext":  "HANDBALL SUD DEUX-SEVRES",
+        "sd":  "23",
+        "se":  "34",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2712331",
+        "date":  "2026-12-12T16:00:00+01:00",
+        "code":  "WAGVWIO",
+        "dom":  "CERIZAY COC 1",
+        "ext":  "S.C. PARTHENAY HANDBALL 1",
+        "sd":  "32",
+        "se":  "31",
+        "a1":  "985515",
+        "a2":  "2259718",
+        "n1":  "JADEAU THEO",
+        "n2":  "CHARRIER THEO"
+    },
+    {
+        "id":  "2712332",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGVWIP",
+        "dom":  "NIORT HANDBALL SOUCHEEN 3",
+        "ext":  "THOUARS UST HB 1",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2310575",
+        "a2":  null,
+        "n1":  "PINGANAUD KILLAN",
+        "n2":  null
+    },
+    {
+        "id":  "2712333",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGVWIQ",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "PRAHECQ HBC 1",
+        "sd":  "25",
+        "se":  "53",
+        "a1":  "3269709",
+        "a2":  null,
+        "n1":  "BODEY LOIC",
+        "n2":  null
+    }
+]

@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2644877",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRWTO",
+        "dom":  "ZIBERO SPORTS TARDETS 2",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  "27",
+        "se":  "24",
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    },
+    {
+        "id":  "2644878",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAHCAKH",
+        "dom":  "OSSAU HANDBALL CLUB",
+        "ext":  "HBC OLORON",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "251182",
+        "a2":  "1377737",
+        "n1":  "ABOVICI ERIC",
+        "n2":  "MABED MAHFOUD"
+    },
+    {
+        "id":  "2644879",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRWTQ",
+        "dom":  "CANEJAN HBC",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "34",
+        "se":  "18",
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2644880",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRWTR",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "BILLERE HANDBALL PAU PYRENEES 3",
+        "sd":  "29",
+        "se":  "23",
+        "a1":  "581167",
+        "a2":  "220120",
+        "n1":  "MILLET PIERRICK",
+        "n2":  "VIGNAUD ARTHUR"
+    },
+    {
+        "id":  "2644881",
+        "date":  "2026-12-12T20:30:00+01:00",
+        "code":  "WAGRWTS",
+        "dom":  "AS AMBARESIENNE",
+        "ext":  "BRUGES 33 HANDBALL 2",
+        "sd":  "30",
+        "se":  "33",
+        "a1":  "133381",
+        "a2":  "133377",
+        "n1":  "ARRIBOT BENOIT",
+        "n2":  "DARGELOSSE LAURENT"
+    },
+    {
+        "id":  "2644882",
+        "date":  "2026-12-13T14:00:00+01:00",
+        "code":  "WAGRWTT",
+        "dom":  "ASSON SPORTS 2",
+        "ext":  "STADE MONTOIS",
+        "sd":  null,
+        "se":  null,
+        "a1":  "127453",
+        "a2":  "133272",
+        "n1":  "ALTET ANTONY",
+        "n2":  "BERT AURELIE"
+    }
+]

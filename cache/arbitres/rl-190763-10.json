@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643711",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGRVAC",
+        "dom":  "UNION BIARD VIVONNE ITEUIL (U17M ELITE)",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2350111",
+        "a2":  "3357919",
+        "n1":  "DUBOIS LOU",
+        "n2":  "GAUTIER ORIANE"
+    },
+    {
+        "id":  "2643712",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAHBIEZ",
+        "dom":  "2PAM (U17M ELITE)",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M ELITE)",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "766723",
+        "a2":  null,
+        "n1":  "PETIT YANN",
+        "n2":  null
+    },
+    {
+        "id":  "2643713",
+        "date":  "2026-12-12T15:00:00+01:00",
+        "code":  "WAGRVAE",
+        "dom":  "ENTENTE ISLE - ABC HAND 87 (U17M ELITE)",
+        "ext":  "HAND BALL MOTHAIS",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    }
+]

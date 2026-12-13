@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647580",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSATW",
+        "dom":  "HANDBALL CHAMPDENIERS MAZIERES",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "2737170",
+        "a2":  null,
+        "n1":  "BOURSIER ARTHUR",
+        "n2":  null
+    },
+    {
+        "id":  "2647581",
+        "date":  "2026-12-12T20:45:00+01:00",
+        "code":  "WAGSATX",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "GRAND POITIERS HANDBALL 86 4",
+        "sd":  "38",
+        "se":  "33",
+        "a1":  "304019",
+        "a2":  null,
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2647583",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGYXPO",
+        "dom":  "MIGNALOUX BEAUVOIR",
+        "ext":  "ENTENTE SAINTES 3 - ST HILAIRE/ST JEAN HB 2 (HNR M)",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "218707",
+        "a2":  null,
+        "n1":  "HASSENE DAOUADJI MOHAMED EL HABIB",
+        "n2":  null
+    },
+    {
+        "id":  "2647584",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGSAUA",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "NIORT HB SOUCHEEN 3",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1242543",
+        "a2":  null,
+        "n1":  "CHEVALIER MATEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647585",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGSAUB",
+        "dom":  "TERRE MARITIME HANDBALL (HNR M)",
+        "ext":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1365434",
+        "a2":  "3116183",
+        "n1":  "DERES TOM",
+        "n2":  "GUYODO EVAN"
+    }
+]

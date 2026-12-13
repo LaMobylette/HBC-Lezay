@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647976",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGSBJC",
+        "dom":  "PRAHECQ HBC 2",
+        "ext":  "SAINT XANDRE HB",
+        "sd":  "23",
+        "se":  "46",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647977",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGSBJD",
+        "dom":  "HANDBALL MOTHAIS 1",
+        "ext":  "JEUNESSE ATHLETIQUE ISLE HANDBALL 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "745690",
+        "a2":  null,
+        "n1":  "RADUREAU THOMAS",
+        "n2":  null
+    },
+    {
+        "id":  "2647979",
+        "date":  "2026-12-12T20:45:00+01:00",
+        "code":  "WAGSBJF",
+        "dom":  "SAINT-JUNIEN ROCHECHOUART HANDBALL 87 3",
+        "ext":  "SAINT YRIEIX",
+        "sd":  "28",
+        "se":  "32",
+        "a1":  "558308",
+        "a2":  null,
+        "n1":  "LUCCHESE ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2647980",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSBJG",
+        "dom":  "UNION RUELLE MORNAC HANDBALL",
+        "ext":  "LIMOGES HAND 87 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "559304",
+        "a2":  null,
+        "n1":  "ADAM AUDREY",
+        "n2":  null
+    },
+    {
+        "id":  "2647981",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAHCECW",
+        "dom":  "ST HILAIRE/ST JEAN D\u0027Y HB",
+        "ext":  "COGNAC ALJO 2",
+        "sd":  "24",
+        "se":  "43",
+        "a1":  "2567345",
+        "a2":  null,
+        "n1":  "JACOBIN LESLY",
+        "n2":  null
+    }
+]

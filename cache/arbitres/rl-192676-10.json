@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2676128",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGTSGP",
+        "dom":  "S.C. PARTHENAY HANDBALL 2",
+        "ext":  "AIRVAULT FAT 1",
+        "sd":  "29",
+        "se":  "30",
+        "a1":  "302131",
+        "a2":  null,
+        "n1":  "CLUSEAU MICKAEL",
+        "n2":  null
+    },
+    {
+        "id":  "2676129",
+        "date":  "2026-12-13T14:00:00+01:00",
+        "code":  "WAGTSGQ",
+        "dom":  "PRAHECQ HBC 3",
+        "ext":  "HANDBALL MOTHAIS 3",
+        "sd":  null,
+        "se":  null,
+        "a1":  "301753",
+        "a2":  null,
+        "n1":  "AUZANNEAU LANDRY",
+        "n2":  null
+    },
+    {
+        "id":  "2676130",
+        "date":  "2026-12-12T20:00:00+01:00",
+        "code":  "WAGTSGR",
+        "dom":  "MAULEON 1",
+        "ext":  "SAINT MAIXENT HBCSM 1",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2676131",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGTSGS",
+        "dom":  "CERIZAY COC 1",
+        "ext":  "avenir hbc brioux 2",
+        "sd":  "20",
+        "se":  "19",
+        "a1":  "303020",
+        "a2":  null,
+        "n1":  "DOYEN ANITA",
+        "n2":  null
+    },
+    {
+        "id":  "2676132",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGTSGT",
+        "dom":  "COURLAY2",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1848572",
+        "a2":  null,
+        "n1":  "LOUIS SIXTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2676133",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGTSGU",
+        "dom":  "THOUARS UST HB 2",
+        "ext":  "HANDBALL MOTHAIS 4",
+        "sd":  null,
+        "se":  null,
+        "a1":  "964358",
+        "a2":  null,
+        "n1":  "BRAZIL CORENTIN",
+        "n2":  null
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647712",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGSAYY",
+        "dom":  "STADE MONTOIS 2",
+        "ext":  "ENTENTE ST PIERRE/VILLENEUVE (ERF)",
+        "sd":  "21",
+        "se":  "26",
+        "a1":  "2316523",
+        "a2":  null,
+        "n1":  "GREA JEAN",
+        "n2":  null
+    },
+    {
+        "id":  "2647713",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGSAYZ",
+        "dom":  "UNION BEARNAISE HANDBALL - OSSAU (ER F)",
+        "ext":  "LANDES COTE SUD HANDBALL (ER F)",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1150860",
+        "a2":  null,
+        "n1":  "GALAND ELSA",
+        "n2":  null
+    },
+    {
+        "id":  "2647715",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGSAZB",
+        "dom":  "SICS BOUCAU TARNOS",
+        "ext":  "SA GAZINET CESTAS",
+        "sd":  "24",
+        "se":  "30",
+        "a1":  "395797",
+        "a2":  "1622701",
+        "n1":  "GAUZERE LUCAS",
+        "n2":  "FAURET AMANDINE"
+    },
+    {
+        "id":  "2647716",
+        "date":  "2026-12-12T19:15:00+01:00",
+        "code":  "WAGSAZC",
+        "dom":  "US SAINT PALAISIENNE AMIKUZE HB",
+        "ext":  "BORDEAUX ETUDIANTS CLUB",
+        "sd":  "31",
+        "se":  "38",
+        "a1":  "2750666",
+        "a2":  null,
+        "n1":  "PETIT NEO",
+        "n2":  null
+    },
+    {
+        "id":  "2647717",
+        "date":  "2026-12-12T20:15:00+01:00",
+        "code":  "WAGSAZD",
+        "dom":  "PE2M HB",
+        "ext":  "ENTENTE BARZUNAISE",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    }
+]

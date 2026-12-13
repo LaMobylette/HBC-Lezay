@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647316",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGSAJS",
+        "dom":  "SPORTING HANDBALL CLUB SAINT PIERRE",
+        "ext":  "ARCACHON LA TESTE HBC 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2087063",
+        "a2":  "2105670",
+        "n1":  "KNOCKAERT--MARCHINA ROMAIN",
+        "n2":  "VERGELY LOUIS"
+    },
+    {
+        "id":  "2647317",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSAJT",
+        "dom":  "HBC CASTELJALOUX",
+        "ext":  "AVENIR PAILLETON",
+        "sd":  "29",
+        "se":  "31",
+        "a1":  "1837591",
+        "a2":  null,
+        "n1":  "JAMAA YANIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647319",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAHCCWU",
+        "dom":  "LA FORCE HB - PHENIX HB (HNR +16M)",
+        "ext":  "VILLENAVE HBC 2",
+        "sd":  "33",
+        "se":  "25",
+        "a1":  "2322842",
+        "a2":  null,
+        "n1":  "DROUARD SAMUEL",
+        "n2":  null
+    },
+    {
+        "id":  "2647320",
+        "date":  "2026-12-12T18:30:00+01:00",
+        "code":  "WAGSAJW",
+        "dom":  "AL AGEN HB",
+        "ext":  "GRANDS LACS HANDBALL 40 (HNR +16M)",
+        "sd":  "31",
+        "se":  "30",
+        "a1":  "1827324",
+        "a2":  null,
+        "n1":  "GAUBE ROMAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2647321",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGSAJX",
+        "dom":  "US LALINDE HANDBALL",
+        "ext":  "SARLAT HANDBALL PERIGORD NOIR",
+        "sd":  "40",
+        "se":  "26",
+        "a1":  "635298",
+        "a2":  null,
+        "n1":  "BANCAL JULIEN",
+        "n2":  null
+    }
+]

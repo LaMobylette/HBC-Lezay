@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643741",
+        "date":  "2026-12-13T14:30:00+01:00",
+        "code":  "WAGRVBG",
+        "dom":  "BRUGES 33 HANDBALL 2",
+        "ext":  "IRISARTARRAK HB",
+        "sd":  null,
+        "se":  null,
+        "a1":  "2175115",
+        "a2":  "2298865",
+        "n1":  "RABOTTEAU HUGO",
+        "n2":  "ZAARAOUI ILYES"
+    },
+    {
+        "id":  "2643742",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGRVBH",
+        "dom":  "ASSON SPORTS",
+        "ext":  "KOSTALDEA - AS URRUNARAK (U17M ELITE)",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2443317",
+        "a2":  null,
+        "n1":  "CASTERA PAUL",
+        "n2":  null
+    },
+    {
+        "id":  "2643743",
+        "date":  "2026-12-12T18:45:00+01:00",
+        "code":  "WAGRVBI",
+        "dom":  "PAU NOUSTY SPORTS - BUROS HANDBALL ( U17M ELITE)",
+        "ext":  "ANDERNOS MIOS NORD BASSIN (U17M ELITE)",
+        "sd":  "41",
+        "se":  "26",
+        "a1":  "2944147",
+        "a2":  null,
+        "n1":  "HENNEBELLE NOA",
+        "n2":  null
+    }
+]

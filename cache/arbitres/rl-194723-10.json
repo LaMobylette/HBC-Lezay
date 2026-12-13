@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2700564",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGVDZY",
+        "dom":  "COURLAY 1",
+        "ext":  "AIRVAULT FAT 1",
+        "sd":  "25",
+        "se":  "23",
+        "a1":  "2360856",
+        "a2":  null,
+        "n1":  "LOUIS JEANNE",
+        "n2":  null
+    },
+    {
+        "id":  "2700565",
+        "date":  "2026-12-12T19:15:00+01:00",
+        "code":  "WAGVDZZ",
+        "dom":  "avenir hbc brioux 1",
+        "ext":  "HANDBALL CHAMPDENIERS MAZIERES 1",
+        "sd":  "38",
+        "se":  "16",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2700567",
+        "date":  "2026-12-12T20:00:00+01:00",
+        "code":  "WAGVEAB",
+        "dom":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "ext":  "RT NIORT HBS - SUD DEUX-SEVRES PRF",
+        "sd":  "27",
+        "se":  "35",
+        "a1":  "2152307",
+        "a2":  "2352022",
+        "n1":  "TEXIER PAVEL",
+        "n2":  "HAYE JULES"
+    },
+    {
+        "id":  "2700568",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGVEAC",
+        "dom":  "S.C. PARTHENAY HANDBALL 1",
+        "ext":  "MAULEON 1",
+        "sd":  "20",
+        "se":  "17",
+        "a1":  "2579722",
+        "a2":  "3904869",
+        "n1":  "LAVAUD LOLA",
+        "n2":  "PORTIER LOU-ANNE"
+    },
+    {
+        "id":  "2700569",
+        "date":  "2026-12-13T14:00:00+01:00",
+        "code":  "WAGVEAD",
+        "dom":  "HANDBALL MOTHAIS 2",
+        "ext":  "HBC LEZAY 3",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

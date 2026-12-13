@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2711609",
+        "date":  "2026-12-12T15:00:00+01:00",
+        "code":  "WAGVVGG",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "ENTENTE CHAURAY LA CRECHE HANDBALL 2",
+        "sd":  "19",
+        "se":  "32",
+        "a1":  "1848572",
+        "a2":  null,
+        "n1":  "LOUIS SIXTINE",
+        "n2":  null
+    },
+    {
+        "id":  "2711610",
+        "date":  "2026-12-12T14:00:00+01:00",
+        "code":  "WAGVVGH",
+        "dom":  "RT COURLAY-MAULEON U18F",
+        "ext":  "HANDBALL MOTHAIS 1",
+        "sd":  "18",
+        "se":  "23",
+        "a1":  "1898467",
+        "a2":  null,
+        "n1":  "DUBRAY BASILE",
+        "n2":  null
+    },
+    {
+        "id":  "2711611",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGVVGI",
+        "dom":  "RT CHAMPDENIERS-MONCOUTANT U18F",
+        "ext":  "ENTENTE TERRITORIALE HB SUD U18F",
+        "sd":  "24",
+        "se":  "29",
+        "a1":  "1883299",
+        "a2":  null,
+        "n1":  "CHENU-BARTHE SIOBHAN",
+        "n2":  null
+    }
+]

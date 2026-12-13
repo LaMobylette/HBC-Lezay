@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645141",
+        "date":  "2026-12-12T18:30:00+01:00",
+        "code":  "WAGRXDS",
+        "dom":  "LEGE CAP-FERRET HANDBALL 2",
+        "ext":  "ZIBERO SPORTS TARDETS 2",
+        "sd":  "26",
+        "se":  "28",
+        "a1":  "121705",
+        "a2":  "1336018",
+        "n1":  "BISCAY JEAN",
+        "n2":  "CORDE LOGAN"
+    },
+    {
+        "id":  "2645142",
+        "date":  "2026-12-12T20:30:00+01:00",
+        "code":  "WAGRXDT",
+        "dom":  "BRUGES 33 HANDBALL",
+        "ext":  "LESCAR HB",
+        "sd":  "37",
+        "se":  "31",
+        "a1":  "130809",
+        "a2":  "130370",
+        "n1":  "LAMAZOU-BETBEDER FLORENT",
+        "n2":  "SALMON GILLES"
+    },
+    {
+        "id":  "2645143",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGRXDU",
+        "dom":  "BORDES SPORTS 2",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1106212",
+        "a2":  null,
+        "n1":  "LAMARQUE JEAN-LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2645144",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRXDV",
+        "dom":  "US TYROSSE",
+        "ext":  "ORTHEZ HANDBALL",
+        "sd":  "33",
+        "se":  "37",
+        "a1":  "318953",
+        "a2":  null,
+        "n1":  "FOURQUET ELODIE",
+        "n2":  null
+    },
+    {
+        "id":  "2645145",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRXDW",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "STADE HENDAYAIS HB",
+        "sd":  "37",
+        "se":  "23",
+        "a1":  "123993",
+        "a2":  "127522",
+        "n1":  "DEMATTE EMELINE",
+        "n2":  "BILLY SOPHIE"
+    },
+    {
+        "id":  "2645146",
+        "date":  "2026-12-12T20:30:00+01:00",
+        "code":  "WAGRXDX",
+        "dom":  "CM FLOIRAC CENON HANDBALL 2",
+        "ext":  "US NAFARROA HANDBALL",
+        "sd":  "23",
+        "se":  "35",
+        "a1":  "128569",
+        "a2":  "223404",
+        "n1":  "GUENANTEN FLORENT",
+        "n2":  "BOUCHON GREGORY"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647448",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSAOU",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "299927",
+        "a2":  null,
+        "n1":  "LAFFONT LAURENT",
+        "n2":  null
+    },
+    {
+        "id":  "2647449",
+        "date":  "2026-12-12T21:30:00+01:00",
+        "code":  "WAHBIIK",
+        "dom":  "HBC IZONNAIS",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "34",
+        "se":  "32",
+        "a1":  "128449",
+        "a2":  null,
+        "n1":  "DUBOSCQ JULES",
+        "n2":  null
+    },
+    {
+        "id":  "2647451",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSAOX",
+        "dom":  "VILLEBOIS",
+        "ext":  "CARBON BLANC HB",
+        "sd":  "32",
+        "se":  "36",
+        "a1":  "330809",
+        "a2":  null,
+        "n1":  "DOS REIS CALAS JORIS",
+        "n2":  null
+    },
+    {
+        "id":  "2647452",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSAOY",
+        "dom":  "ASPOM BEGLES HB 3",
+        "ext":  "ENTENTE ROYAN ST-GEORGES HB",
+        "sd":  "33",
+        "se":  "23",
+        "a1":  "129612",
+        "a2":  null,
+        "n1":  "ACURCIO BENOIT",
+        "n2":  null
+    },
+    {
+        "id":  "2647453",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGSAOZ",
+        "dom":  "PE2M HB",
+        "ext":  "MERIGNAC GIRONDE HANDBALL",
+        "sd":  "36",
+        "se":  "29",
+        "a1":  "124232",
+        "a2":  null,
+        "n1":  "CASTAY YOHANN",
+        "n2":  null
+    }
+]
