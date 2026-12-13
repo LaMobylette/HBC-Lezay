@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2643315",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGRUKS",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ES BLANQUEFORTAISE HBC",
+        "sd":  null,
+        "se":  null,
+        "a1":  "1558048",
+        "a2":  "2096231",
+        "n1":  "NAVARRO-CANO NOE",
+        "n2":  "RABINEAU GABRIEL"
+    },
+    {
+        "id":  "2643316",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRUKT",
+        "dom":  "ST LOUBES HB 2",
+        "ext":  "ENT SUKIL\u0027HAND CAMBO / IRISARTARRAK HB (N3F)",
+        "sd":  "26",
+        "se":  "23",
+        "a1":  null,
+        "a2":  "2090317",
+        "n1":  null,
+        "n2":  "PONS KYLLIAN"
+    },
+    {
+        "id":  "2643317",
+        "date":  "2026-12-12T20:30:00+01:00",
+        "code":  "WAGRUKU",
+        "dom":  "MERIGNAC GIRONDE HANDBALL 2",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "41",
+        "se":  "37",
+        "a1":  "2520788",
+        "a2":  "2053959",
+        "n1":  "NAMANE MENELLE",
+        "n2":  "GAUZERE BAPTISTE"
+    },
+    {
+        "id":  "2643318",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRUKV",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "US MIOS BIGANOS 2",
+        "sd":  "28",
+        "se":  "31",
+        "a1":  "2175584",
+        "a2":  "2930296",
+        "n1":  "BORDES AYMERICK",
+        "n2":  "HAUW TOM"
+    },
+    {
+        "id":  "2643319",
+        "date":  "2026-12-12T19:45:00+01:00",
+        "code":  "WAHBIOC",
+        "dom":  "COTE BASQUE HANDBALL (N3F)",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HANDBALL CLUB",
+        "sd":  "36",
+        "se":  "24",
+        "a1":  "1812285",
+        "a2":  "133511",
+        "n1":  "NICOLAU-PARRO JEAN-PHILIPPE",
+        "n2":  "PERICOU-HABAILLOU FREDERIC"
+    },
+    {
+        "id":  "2643320",
+        "date":  "2026-12-12T20:00:00+01:00",
+        "code":  "WAGRUKX",
+        "dom":  "GRANDS LACS HANDBALL 40 (PRN F)",
+        "ext":  "STADE MONTOIS",
+        "sd":  "31",
+        "se":  "27",
+        "a1":  "2740054",
+        "a2":  "2510488",
+        "n1":  "ZABALETA ANDONI",
+        "n2":  "ZABALETA CLEMENT"
+    }
+]

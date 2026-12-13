@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2648108",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGSBOE",
+        "dom":  "ATLANTIQUE SEUDRE HANDBALL",
+        "ext":  "HBC CHATELLERAULT",
+        "sd":  "29",
+        "se":  "26",
+        "a1":  "844864",
+        "a2":  null,
+        "n1":  "GUENOLE EWEN",
+        "n2":  null
+    },
+    {
+        "id":  "2648109",
+        "date":  "2026-12-12T18:45:00+01:00",
+        "code":  "WAGSBOF",
+        "dom":  "LOUDUN HB HAUT POITOU",
+        "ext":  "GRAND POITIERS HANDBALL 86 2",
+        "sd":  "22",
+        "se":  "24",
+        "a1":  "304019",
+        "a2":  null,
+        "n1":  "CHEDOZEAU THIERRY",
+        "n2":  null
+    },
+    {
+        "id":  "2648111",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSBOH",
+        "dom":  "BIARD HBC 2",
+        "ext":  "RE HANDBALL CLUB",
+        "sd":  "20",
+        "se":  "25",
+        "a1":  "2358285",
+        "a2":  null,
+        "n1":  "SILLON PRUNE",
+        "n2":  null
+    },
+    {
+        "id":  "2648112",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGSBOI",
+        "dom":  "HBC LEZAY 2",
+        "ext":  "GOND PONTOUVRE HB 2",
+        "sd":  "30",
+        "se":  "19",
+        "a1":  "1837911",
+        "a2":  null,
+        "n1":  "GROO CHARLOTTE",
+        "n2":  null
+    },
+    {
+        "id":  "2648113",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGSBOJ",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "ENT. CHAURAY LA CRECHE 1",
+        "sd":  "24",
+        "se":  "17",
+        "a1":  "303516",
+        "a2":  null,
+        "n1":  "SOETART DENIS",
+        "n2":  null
+    }
+]

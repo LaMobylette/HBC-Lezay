@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2643681",
+        "date":  "2026-12-12T16:30:00+01:00",
+        "code":  "WAGRUYY",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  "29",
+        "se":  "38",
+        "a1":  "2314914",
+        "a2":  "3135975",
+        "n1":  "CONIN BAPTISTE",
+        "n2":  "NOWAKOWSKI EDOUARD"
+    },
+    {
+        "id":  "2643682",
+        "date":  "2026-12-12T16:30:00+01:00",
+        "code":  "WAGRUYZ",
+        "dom":  "LA ROCHELLE AGGLO HANDBALL (U17M ELITE)",
+        "ext":  "TERRE MARITIME HANDBALL (U17M ELITE)",
+        "sd":  "31",
+        "se":  "23",
+        "a1":  "2945245",
+        "a2":  "2542786",
+        "n1":  "BELKACI LUCIEN",
+        "n2":  "GUIRAO NOLAN"
+    },
+    {
+        "id":  "2643683",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAHBMKQ",
+        "dom":  "STADE PESSACAIS UNION CLUB HANDBALL",
+        "ext":  "LORMONT HANDBALL HAUTS DE GARONNE",
+        "sd":  "30",
+        "se":  "35",
+        "a1":  "3125501",
+        "a2":  "3085730",
+        "n1":  "LAFONTAINE ETHAN",
+        "n2":  "MEUNISSIER MAHE"
+    }
+]

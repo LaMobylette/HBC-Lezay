@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645273",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRXIU",
+        "dom":  "PERIGUEUX HANDBALL 2",
+        "ext":  "PALAIS - AMBAZAC (PRN F)",
+        "sd":  "28",
+        "se":  "29",
+        "a1":  "2576979",
+        "a2":  "3123346",
+        "n1":  "PIQUEREZ LOUISE",
+        "n2":  "DUJARDIN ROMANE"
+    },
+    {
+        "id":  "2645274",
+        "date":  "2026-12-12T16:45:00+01:00",
+        "code":  "WAHAWTO",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS 3",
+        "ext":  "STADE PESSACAIS UNION CLUB HANDBALL 3",
+        "sd":  "31",
+        "se":  "26",
+        "a1":  "2276839",
+        "a2":  "2091588",
+        "n1":  "RIVIERE ETANE",
+        "n2":  "GONCALVES MARINHO JOAO-BAPTISTE"
+    },
+    {
+        "id":  "2645275",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRXIW",
+        "dom":  "ENTENTE TERRITOIRE HB SUD 79 (PRN F)",
+        "ext":  "MONCOUTANT SAM 2",
+        "sd":  "47",
+        "se":  "22",
+        "a1":  "379934",
+        "a2":  null,
+        "n1":  "MARCINIAK ANTOINE",
+        "n2":  null
+    },
+    {
+        "id":  "2645276",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAHATTJ",
+        "dom":  "CARBON BLANC HB",
+        "ext":  "MIGNALOUX BEAUVOIR",
+        "sd":  "33",
+        "se":  "22",
+        "a1":  "1652890",
+        "a2":  "2534686",
+        "n1":  "LOPEZ PACO",
+        "n2":  "BAILLET MAXIME"
+    },
+    {
+        "id":  "2645277",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAGRXIY",
+        "dom":  "CELLES SUR BELLE MELLOIS EN POITOU 3",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "31",
+        "se":  "21",
+        "a1":  "303638",
+        "a2":  null,
+        "n1":  "HEINESCH BASTIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2645278",
+        "date":  "2026-12-12T20:00:00+01:00",
+        "code":  "WAGRXIZ",
+        "dom":  "CAPO LIMOGES HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "25",
+        "se":  "31",
+        "a1":  "1556153",
+        "a2":  null,
+        "n1":  "ALVES VICTOR",
+        "n2":  null
+    }
+]

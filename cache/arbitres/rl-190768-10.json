@@ -1,0 +1,67 @@
+﻿[
+    {
+        "id":  "2647184",
+        "date":  "2026-12-12T20:45:00+01:00",
+        "code":  "WAGSAEQ",
+        "dom":  "US MIOS BIGANOS",
+        "ext":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL 2",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "298778",
+        "a2":  "370626",
+        "n1":  "FINGIER CEDRIC",
+        "n2":  "DUFOUR JULIEN"
+    },
+    {
+        "id":  "2647185",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSAER",
+        "dom":  "MIMIZAN HANDBALL CLUB",
+        "ext":  "LESCAR HB",
+        "sd":  "19",
+        "se":  "26",
+        "a1":  "122344",
+        "a2":  "380959",
+        "n1":  "LERES-GENE ROLAND",
+        "n2":  "TALAALOUT MOHAMED"
+    },
+    {
+        "id":  "2647187",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGSAET",
+        "dom":  "HANDBALL CLUB GAN",
+        "ext":  "LACANAU OCEHAND",
+        "sd":  null,
+        "se":  null,
+        "a1":  "178180",
+        "a2":  "2059021",
+        "n1":  "DIALLO CADY-DIATOU",
+        "n2":  "LATRUFFE CHRISTOPHE"
+    },
+    {
+        "id":  "2647188",
+        "date":  "2026-12-12T18:45:00+01:00",
+        "code":  "WAGSAEU",
+        "dom":  "HANDBALL BRAX 2",
+        "ext":  "STADE HENDAYAIS HB 2",
+        "sd":  "35",
+        "se":  "28",
+        "a1":  "1218615",
+        "a2":  null,
+        "n1":  "EL BADAOUI FOUAD",
+        "n2":  null
+    },
+    {
+        "id":  "2647189",
+        "date":  "2026-12-13T14:00:00+01:00",
+        "code":  "WAGSAEV",
+        "dom":  "ANDERNOS HANDBALL NORD BASSIN 2",
+        "ext":  "US CAPBRETON HB",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  "251454",
+        "a2":  null,
+        "n1":  "LAUTOUR ROMAIN",
+        "n2":  null
+    }
+]

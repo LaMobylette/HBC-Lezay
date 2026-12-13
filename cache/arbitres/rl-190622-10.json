@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645009",
+        "date":  "2026-12-12T20:30:00+01:00",
+        "code":  "WAGRWYQ",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "BIARD HBC",
+        "sd":  "22",
+        "se":  "29",
+        "a1":  "354340",
+        "a2":  "2261994",
+        "n1":  "BEGUE TITOUAN",
+        "n2":  "CLAVERIE PAUL-ALEXANDRE"
+    },
+    {
+        "id":  "2645010",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGRWYR",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "MONTPON-MENESTEROL HANDBALL",
+        "sd":  null,
+        "se":  null,
+        "a1":  "120652",
+        "a2":  "125545",
+        "n1":  "ARQUEY LUDOVIC",
+        "n2":  "BERTIN THOMAS"
+    },
+    {
+        "id":  "2645011",
+        "date":  "2026-12-12T18:45:00+01:00",
+        "code":  "WAGRWYS",
+        "dom":  "HANDBALL SUD DEUX-SEVRES",
+        "ext":  "CAPO LIMOGES HANDBALL",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "121110",
+        "a2":  "127624",
+        "n1":  "DAUBA THIERRY",
+        "n2":  "FERNANDES CESAR"
+    },
+    {
+        "id":  "2645012",
+        "date":  "2026-12-12T20:45:00+01:00",
+        "code":  "WAGRWYT",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY",
+        "ext":  "ENTENTE TERRITOIRE CHARENTE HANDBALL 2",
+        "sd":  "29",
+        "se":  "28",
+        "a1":  "300519",
+        "a2":  null,
+        "n1":  "LEMBERT GEOFFROY",
+        "n2":  null
+    },
+    {
+        "id":  "2645013",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGRWYU",
+        "dom":  "GRAND LIBOURNAIS HANDBALL (PRN M)",
+        "ext":  "HAND BALL MOTHAIS 1",
+        "sd":  "34",
+        "se":  "22",
+        "a1":  "281022",
+        "a2":  null,
+        "n1":  "PHOMMACHANH DAVID",
+        "n2":  null
+    },
+    {
+        "id":  "2645014",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGRWYV",
+        "dom":  "LIMOGES HAND 87 3",
+        "ext":  "ASPOM BEGLES HB 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "220396",
+        "a2":  "218745",
+        "n1":  "PELMOINE JULIEN",
+        "n2":  "ROBERT THIBAUD"
+    }
+]

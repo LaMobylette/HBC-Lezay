@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645787",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAHBOHN",
+        "dom":  "STADE PESSACAIS UNION CLUB HB 2",
+        "ext":  "PANA LOISIRS",
+        "sd":  "20",
+        "se":  "FO",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    },
+    {
+        "id":  "2645788",
+        "date":  "2026-12-12T16:00:00+01:00",
+        "code":  "WAGRYCW",
+        "dom":  "HANDBALL CLUB OBJAT CORREZE 2",
+        "ext":  "LEOGNAN HANDBALL",
+        "sd":  "37",
+        "se":  "33",
+        "a1":  "385844",
+        "a2":  "289794",
+        "n1":  "BALLINI DORIAN",
+        "n2":  "RAVAUD KEVIN"
+    },
+    {
+        "id":  "2645789",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRYCX",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE HB 3",
+        "ext":  "CAPO LIMOGES HANDBALL 2",
+        "sd":  "33",
+        "se":  "28",
+        "a1":  "220938",
+        "a2":  null,
+        "n1":  "MORIN SYLVAIN",
+        "n2":  null
+    },
+    {
+        "id":  "2645790",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRYCY",
+        "dom":  "ENTENTE GRAND PERIGUEUX HANDBALL (ERM)",
+        "ext":  "JA ISLE HANDBALL 2",
+        "sd":  "36",
+        "se":  "26",
+        "a1":  "297198",
+        "a2":  "739585",
+        "n1":  "ANTOINE JEAN-FRANCOIS",
+        "n2":  "DAROUECHI TOIRICAT"
+    },
+    {
+        "id":  "2645791",
+        "date":  "2026-12-12T18:45:00+01:00",
+        "code":  "WAGRYCZ",
+        "dom":  "CLUB ATHLETIQUE BEGLAIS",
+        "ext":  "GOND PONTOUVRE HB",
+        "sd":  "30",
+        "se":  "27",
+        "a1":  "1144123",
+        "a2":  null,
+        "n1":  "ANFRAY-SANCHEZ MAXIME",
+        "n2":  null
+    },
+    {
+        "id":  "2645792",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRYDA",
+        "dom":  "MEDOC HANDBALL",
+        "ext":  "AMICALE LAIQUE DU PALAIS S/ VIENNE",
+        "sd":  "32",
+        "se":  "25",
+        "a1":  "129534",
+        "a2":  "137162",
+        "n1":  "HUGUET VINCENT",
+        "n2":  "MULLER GERALDINE"
+    }
+]

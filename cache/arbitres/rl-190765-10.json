@@ -1,0 +1,54 @@
+﻿[
+    {
+        "id":  "2643578",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRUUZ",
+        "dom":  "US TYROSSE",
+        "ext":  "ENTENTE SUKIL\u0027HAND - IRISARTARRAK HB (U18F ELITE)",
+        "sd":  "35",
+        "se":  "37",
+        "a1":  "2320899",
+        "a2":  "2320889",
+        "n1":  "RIEU AMAURY",
+        "n2":  "RIEU DIEGO"
+    },
+    {
+        "id":  "2643579",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGRUVA",
+        "dom":  "US NAFARROA HANDBALL",
+        "ext":  "AS URRUNARRAK",
+        "sd":  "30",
+        "se":  "21",
+        "a1":  "1871062",
+        "a2":  "1890679",
+        "n1":  "OSSAU-TRESAUGUE MANON",
+        "n2":  "BOUTRAIS CHLOE"
+    },
+    {
+        "id":  "2643580",
+        "date":  "2026-12-12T16:00:00+01:00",
+        "code":  "WAHBWAA",
+        "dom":  "COTE BASQUE HANDBALL (U18 F ELITE)",
+        "ext":  "MIOS BASSIN D\u0027ARCACHON (U18F ELITE)",
+        "sd":  "42",
+        "se":  "11",
+        "a1":  "2878165",
+        "a2":  null,
+        "n1":  "FONTANEAU AMBRE",
+        "n2":  null
+    },
+    {
+        "id":  "2643581",
+        "date":  "2026-12-12T17:00:00+01:00",
+        "code":  "WAGRUVC",
+        "dom":  "BUROS HB / PAU NOUSTY SPORTS 2 (18F ELITE)",
+        "ext":  "ASSON SPORTS",
+        "sd":  "29",
+        "se":  "37",
+        "a1":  "2353878",
+        "a2":  null,
+        "n1":  "RODRIGO LOAN",
+        "n2":  null
+    }
+]

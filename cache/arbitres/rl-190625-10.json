@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645919",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRYHX",
+        "dom":  "AGJA BORDEAUX CAUDERAN",
+        "ext":  "GRAND POITIERS HANDBALL 86 3",
+        "sd":  "36",
+        "se":  "35",
+        "a1":  "3103013",
+        "a2":  "125975",
+        "n1":  "DIRSON CELINE",
+        "n2":  "ARRIBOT RICHARD"
+    },
+    {
+        "id":  "2645920",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAHBNHX",
+        "dom":  "UNION SPORTIVE TALENCE HANDBALL",
+        "ext":  "NIORT HB SOUCHEEN 2",
+        "sd":  "34",
+        "se":  "33",
+        "a1":  "130595",
+        "a2":  "1389754",
+        "n1":  "L\u0027HOTE DORIAN",
+        "n2":  "DAOUD M\u0027COLO BASTOINE"
+    },
+    {
+        "id":  "2645921",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRYHZ",
+        "dom":  "PRAHECQ HBC",
+        "ext":  "MONCOUTANT SAM",
+        "sd":  "29",
+        "se":  "46",
+        "a1":  "975408",
+        "a2":  null,
+        "n1":  "GHERRAS MELISSA",
+        "n2":  null
+    },
+    {
+        "id":  "2645922",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRYIA",
+        "dom":  "BIARD HBC 2",
+        "ext":  "ENTENTE SAINTES 2 - ST HILAIRE/ST JEAN HB (ERM)",
+        "sd":  "35",
+        "se":  "25",
+        "a1":  "215787",
+        "a2":  null,
+        "n1":  "LARRIERE EMILIEN",
+        "n2":  null
+    },
+    {
+        "id":  "2645923",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRYIB",
+        "dom":  "HBC LEZAY 1",
+        "ext":  "BRUGES 33 HANDBALL 3",
+        "sd":  "31",
+        "se":  "33",
+        "a1":  "1812389",
+        "a2":  "593602",
+        "n1":  "THORETON DYLAN",
+        "n2":  "DESAPHY CLEMENT"
+    },
+    {
+        "id":  "2645924",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRYIC",
+        "dom":  "TERRITOIRE AUXANCES ET CLAIN HANDBALL",
+        "ext":  "ROCHEFORT HBC",
+        "sd":  "34",
+        "se":  "25",
+        "a1":  "302001",
+        "a2":  null,
+        "n1":  "CHANTECAILLE ROMAIN",
+        "n2":  null
+    }
+]

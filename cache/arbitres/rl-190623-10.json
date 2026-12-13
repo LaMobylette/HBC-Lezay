@@ -1,0 +1,80 @@
+﻿[
+    {
+        "id":  "2645655",
+        "date":  "2026-12-12T18:30:00+01:00",
+        "code":  "WAGRXXT",
+        "dom":  "LORMONT HB HAUTS DE GARONNE 2",
+        "ext":  "PAU NOUSTY SPORTS 2",
+        "sd":  "29",
+        "se":  "36",
+        "a1":  "133761",
+        "a2":  "131158",
+        "n1":  "SANCHEZ FERNANDO",
+        "n2":  "BORELLA XAVIER"
+    },
+    {
+        "id":  "2645656",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRXXU",
+        "dom":  "EYSINES HANDBALL CLUB",
+        "ext":  "BUROS HB",
+        "sd":  "50",
+        "se":  "25",
+        "a1":  "397395",
+        "a2":  "1400518",
+        "n1":  "MAZIEUX KEVIN",
+        "n2":  "MAZIEUX MATIS"
+    },
+    {
+        "id":  "2645657",
+        "date":  "2026-12-12T19:00:00+01:00",
+        "code":  "WAGRXXV",
+        "dom":  "AS URRUNARRAK",
+        "ext":  "VILLENAVE HBC",
+        "sd":  "33",
+        "se":  "31",
+        "a1":  "977832",
+        "a2":  null,
+        "n1":  "VANDENBON CHLOE",
+        "n2":  null
+    },
+    {
+        "id":  "2645658",
+        "date":  "2026-12-12T21:00:00+01:00",
+        "code":  "WAGRXXW",
+        "dom":  "LASSEUBE HANDBALL",
+        "ext":  "GIRONDINS DE BORDEAUX BASTIDE HBC 2",
+        "sd":  "27",
+        "se":  "23",
+        "a1":  "319414",
+        "a2":  null,
+        "n1":  "JUANAVERRIA ANTHONY",
+        "n2":  null
+    },
+    {
+        "id":  "2645659",
+        "date":  "2026-12-12T20:45:00+01:00",
+        "code":  "WAGRXXX",
+        "dom":  "HANDBALL BRAX",
+        "ext":  "IRISARTARRAK HB 2",
+        "sd":  "36",
+        "se":  "25",
+        "a1":  "2112555",
+        "a2":  null,
+        "n1":  "BELLOC JEROME",
+        "n2":  null
+    },
+    {
+        "id":  "2645660",
+        "date":  "2026-12-13T16:00:00+01:00",
+        "code":  "WAGRXXY",
+        "dom":  "SA GAZINET CESTAS",
+        "ext":  "ORTHEZ HANDBALL 2",
+        "sd":  null,
+        "se":  null,
+        "a1":  "127024",
+        "a2":  "685145",
+        "n1":  "RAYNE PIERRE",
+        "n2":  "TRIBILLON HUGO"
+    }
+]
