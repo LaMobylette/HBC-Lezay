@@ -1,7 +1,8 @@
 # Notifications push du présentiel (rappels/envoi.mjs).
-# Passage automatique toutes les 10 minutes en journée (5h-21h50 UTC, soit environ 6h-23h50 à Paris) :
+# Passage automatique programmé toutes les 10 minutes en journée (5h-21h50 UTC, soit environ 6h-23h50 à Paris).
+# En pratique GitHub espace les passages programmés : souvent 40 à 100 minutes (constaté en décembre 2026).
 #  - les messages du coach en attente (Espace coach > Notifications) partent au premier passage après leur heure ;
-#  - les rappels du soir partent au premier passage de 18h (heure de Paris), une seule fois par jour
+#  - les rappels du soir partent au premier passage entre 18h et 21h (heure de Paris), une seule fois par jour
 #    (un document « rappels/<date> » dans Firestore empêche tout doublon).
 # Lancement à la main : onglet Actions > « Rappels push » > Run workflow (case « test » : renvoie même si déjà fait aujourd'hui ;
 # case « essai » : notification de test à tous les abonnés). Le bilan apparaît en annotation sur la page du passage.
@@ -41,7 +42,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: rappels/package-lock.json
       - working-directory: rappels

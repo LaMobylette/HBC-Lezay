@@ -85,5 +85,5 @@ Côté joueurs : **Mon espace** > **🔔 Activer les rappels**. Côté coach : *
 ### Message à l'équipe et textes des rappels
 
 **Espace coach** > **🔔 Notifications** (pour le groupe choisi sur l'accueil : seniors, -15 ou -13) :
-- **Message à l'équipe** : titre, texte (300 caractères), destinataires (seniors, équipe 1 ou équipe 2 chez les seniors), envoi dès que possible ou à 18h. GitHub Actions passe toutes les 10 minutes en journée (environ 6h-23h50) : le message part au passage suivant. Un message en attente peut être annulé. La liste montre à combien de téléphones chaque message est parti.
+- **Message à l'équipe** : titre, texte (300 caractères), destinataires (seniors, équipe 1 ou équipe 2 chez les seniors), envoi dès que possible ou à 18h. GitHub Actions est programmé toutes les 10 minutes en journée (environ 6h-23h50), mais espace souvent ses passages de 40 à 100 minutes : le message part au passage suivant, en général en moins d'une heure. Un message en attente peut être annulé. La liste montre à combien de téléphones chaque message est parti.
 - **Textes des rappels** : titre et texte de la veille de match et de la relance, titre du point coach. Mots remplacés : `{prenom}`, `{match}`, `{heure}`, `{rdv}`, `{liste}`. Un aperçu s'affiche sous chaque champ. « Textes d'origine » remet les textes de départ.

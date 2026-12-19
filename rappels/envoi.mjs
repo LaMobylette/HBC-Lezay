@@ -6,7 +6,7 @@
 // Lit Firestore avec un compte de service (secret GitHub FIREBASE_SA) et les données FFHandball de site/data*.json.
 // Options : --test (envoie même si déjà fait aujourd'hui), --sec (simulation : affiche les messages sans rien envoyer),
 //           --essai (envoie une notification d'essai à chaque téléphone abonné, sans toucher aux rappels du soir),
-//           --auto (passage programmé : envoie les messages du coach en attente, et les rappels du soir seulement entre 18h et 19h).
+//           --auto (passage programmé : envoie les messages du coach en attente, et les rappels du soir au premier passage après 18h).
 // Messages du coach : collection « annonces » (Espace coach > Notifications), envoyés au premier passage après leur heure.
 // Textes des rappels : document config/rappels_<groupe> (seniors, 3, 4), sinon les textes d'origine (TXT_DEF).
 // Le dépôt est public : les journaux n'affichent jamais de nom de joueur (abonnés numérotés #1, #2…).
@@ -19,7 +19,7 @@ import { getMessaging } from 'firebase-admin/messaging';
 const SITE = 'https://lamobylette.github.io/HBC-Lezay/';
 const TZ = 'Europe/Paris';
 const ARGS = process.argv.slice(2), TEST = ARGS.includes('--test'), SEC = ARGS.includes('--sec'), ESSAI = ARGS.includes('--essai');
-const AUTO = ARGS.includes('--auto');   // passage automatique (toutes les 10 min) : messages du coach à chaque fois, rappels du soir seulement à 18h
+const AUTO = ARGS.includes('--auto');   // passage programmé : messages du coach à chaque fois, rappels du soir au premier passage entre 18h et 21h
 // Bilan : annotation GitHub (visible sur la page du passage, même sans être connecté) ou simple ligne en local
 const bilan = (s, warn) => console.log(process.env.GITHUB_ACTIONS ? `::${warn ? 'warning' : 'notice'} title=Rappels push::${s}` : s);
 const EQS = { '1': 'data.json', '2': 'data-2.json', '3': 'data-3.json', '4': 'data-4.json' };
@@ -149,7 +149,8 @@ async function main() {
   }
 
   // 2) Rappels du soir : à 18h (passages automatiques), ou à la demande (lancement à la main)
-  if (AUTO && heure !== 18) return;
+  // GitHub espace les passages programmés (souvent 40 à 100 min, pas 10) : on accepte tout passage de 18h à 21h, le journal rappels/<date> évite les doublons
+  if (AUTO && (heure < 18 || heure > 21)) return;
   const logRef = db.collection('rappels').doc(t);
   if (!TEST && !SEC && !ESSAI && (await logRef.get()).exists) { if (!AUTO) bilan(`Rappels du ${t} déjà envoyés.`); return; }
 

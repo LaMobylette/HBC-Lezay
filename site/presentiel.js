@@ -597,7 +597,7 @@ function viewNotifs() {
   const nJ = abos.filter(a => a.role !== 'coach').length;
   const L = Object.values(st.notifs.annonces).filter(a => a.grp === g).sort((a, b) => (b.cree || 0) - (a.cree || 0)).slice(0, 15);
   const etat = a => a.statut === 'envoye' ? `✅ Envoyé ${a.envoyeLe ? fmtQuand(a.envoyeLe) : ''} à ${a.envoyes || 0} téléphone${a.envoyes > 1 ? 's' : ''}${a.echecs ? ` · ${a.echecs} échec${a.echecs > 1 ? 's' : ''}` : ''}`
-    : a.statut === 'expire' ? '⚠️ Pas envoyé (trop de retard)' : `⏳ Envoi prévu ${a.envoi <= Date.now() ? 'dans les 10 min' : fmtQuand(a.envoi)}`;
+    : a.statut === 'expire' ? '⚠️ Pas envoyé (trop de retard)' : `⏳ Envoi prévu ${a.envoi <= Date.now() ? 'au prochain passage (souvent moins d’une heure)' : fmtQuand(a.envoi)}`;
   const pour = a => (a.eqs && a.eqs.length ? a.eqs.map(eqLab).join(', ') : SEN() ? 'Seniors' : eqLong(g));
   const champ = (k, part, lab, rows) => { const v = T[k][part], n = `${k}_${part}`;
     return `<label>${lab}${rows ? `<textarea class="pinput" name="${n}" rows="${rows}" maxlength="200">${esc(v)}</textarea>` : `<input class="pinput" name="${n}" maxlength="80" value="${esc(v)}">`}
@@ -607,7 +607,7 @@ function viewNotifs() {
       <label>Titre<input class="pinput" name="titre" maxlength="60" value="📣 Message du coach"></label>
       <label>Message<textarea class="pinput" name="texte" rows="4" maxlength="300" required placeholder="ex. Salut {prenom}, entraînement avancé à 19h30 jeudi !"></textarea></label>
       <div class="pquand" role="radiogroup" aria-label="Quand envoyer">
-        <label><input type="radio" name="quand" value="now" checked> Dès que possible <span class="note">(dans les 10 min)</span></label>
+        <label><input type="radio" name="quand" value="now" checked> Dès que possible <span class="note">(souvent en moins d’une heure)</span></label>
         <label><input type="radio" name="quand" value="soir"> ${soir}</label></div>
       <p class="note" style="margin:0">${nJ ? `${nJ} téléphone${nJ > 1 ? 's' : ''} de joueur${nJ > 1 ? 's' : ''} abonné${nJ > 1 ? 's' : ''} aux rappels dans ce groupe.` : 'Aucun joueur de ce groupe n’a encore activé les rappels (Mon espace > Rappels).'} <b>{prenom}</b> est remplacé par le prénom de chaque joueur.</p>
       <button class="btn court wide" type="submit">📣 Envoyer</button></form></section>
@@ -1315,12 +1315,12 @@ document.addEventListener('submit', async ev => {
   const F = new FormData(f), g = k => String(F.get(k) || '').trim(), btn = f.querySelector('[type=submit]');
   btn.disabled = true;
   try {
-    // Coach : message à l'équipe (parti au prochain passage de GitHub Actions, toutes les 10 min en journée)
+    // Coach : message à l'équipe (parti au prochain passage de GitHub Actions, programmé toutes les 10 min en journée, mais GitHub espace souvent de 40 à 100 min)
     if (f.id === 'pnform') {
       const texte = g('texte').slice(0, 300); if (!texte) { toast('Écris le message.'); return; }
       const soir = g('quand') === 'soir', envoi = soir ? a18h(heureParis() < 18 ? today() : addDays(today(), 1)) : Date.now();
       await api.addAnnonce({ grp: grpKey(), eqs: g('eqs') ? [g('eqs')] : [], titre: g('titre').slice(0, 60) || '📣 Message du coach', texte, envoi, cree: Date.now(), statut: 'attente' });
-      f.reset(); toast(soir ? `📣 Message programmé : ${fmtQuand(envoi)}` : '📣 Message envoyé aux joueurs dans les 10 min'); changed(); return;
+      f.reset(); toast(soir ? `📣 Message programmé : ${fmtQuand(envoi)}` : '📣 Message en route : il part au prochain passage (souvent moins d’une heure)'); changed(); return;
     }
     // Coach : textes des rappels du soir pour ce groupe
     if (f.id === 'pnxform') {
@@ -1424,8 +1424,9 @@ trRefreshHome();   // encart de la trêve affiché dès le chargement (séances 
     .then(r => (r ? r.json() : null)).then(j => { if (j && DATA[q] === undefined) DATA[q] = j; }).catch(() => {})))
     .then(() => { if (inPres()) render(); else trRefreshHome(); }).catch(() => {});
   // Données FFHandball des équipes (matchs et joueurs des feuilles de match) et connexion Firebase en parallèle
-  const data =Promise.all(Object.entries(EQS).map(([q, f]) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' })
-    .then(r => (r.ok ? r.json() : null)).then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })))
+  // (fetchData de index.html : fichiers déjà téléchargés par l'accueil réutilisés)
+  const data = Promise.all(Object.entries(EQS).map(([q, f]) => window.fetchData(f)
+    .then(j => { DATA[q] = j; }).catch(() => { DATA[q] = null; })))
     .then(() => { RC = null; LM = {}; try { window.refreshNameFlags && window.refreshNameFlags(); } catch (e) {} });
   const conn = (async () => {
     try {

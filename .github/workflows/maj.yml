@@ -127,7 +127,9 @@ jobs:
           git add -A site cache
           git diff --cached --quiet
           if ($LASTEXITCODE -ne 0) {
-            git commit -q -m "Données du $(Get-Date -Format 'dd/MM/yyyy HH:mm')"
+            # PowerShell 5.1 lit ce script sans BOM : « é » écrit par son code (0xE9), sinon « DonnÃ©es » ; heure de Paris (le runner est en UTC)
+            $paris = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId((Get-Date).ToUniversalTime(), 'Romance Standard Time')
+            git commit -q -m ("Donn$([char]0xE9)es du " + $paris.ToString('dd/MM/yyyy HH:mm'))
             git pull -q --rebase -X theirs origin main
             git push -q origin HEAD:main
           }
