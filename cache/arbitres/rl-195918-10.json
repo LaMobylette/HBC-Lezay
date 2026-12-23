@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720622",
+        "date":  "2026-12-20T14:00:00+01:00",
+        "code":  "WAGWJGT",
+        "dom":  "TERRITOIRE NIORTAIS (U17 M)",
+        "ext":  "AS AMBARESIENNE",
+        "sd":  "32",
+        "se":  "30",
+        "a1":  "2328776",
+        "a2":  "1875241",
+        "n1":  "MOREAU LENY",
+        "n2":  "BICHON ANTONIN"
+    },
+    {
+        "id":  "2720623",
+        "date":  "2026-12-19T18:00:00+01:00",
+        "code":  "WAHCAQE",
+        "dom":  "ST MEDARD HANDBALL",
+        "ext":  "SAINTES",
+        "sd":  "34",
+        "se":  "24",
+        "a1":  "2123774",
+        "a2":  "2285748",
+        "n1":  "ZAIA CELIA",
+        "n2":  "PIERRE ALYSON"
+    },
+    {
+        "id":  "2720624",
+        "date":  "2026-12-19T16:00:00+01:00",
+        "code":  "WAGWJGV",
+        "dom":  "SAM HANDBALL MONCOUTANT",
+        "ext":  "HANDBALL OLYMPIC PONS-GEMOZAC",
+        "sd":  "39",
+        "se":  "38",
+        "a1":  "2304663",
+        "a2":  null,
+        "n1":  "CHAUVIN MARTIN",
+        "n2":  null
+    }
+]

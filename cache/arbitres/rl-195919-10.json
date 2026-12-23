@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720652",
+        "date":  "2026-12-19T14:00:00+01:00",
+        "code":  "WAGWJHX",
+        "dom":  "VERNEUIL SAINT G. HBC",
+        "ext":  "UNION BIARD VIVONNE ITEUIL (U17M R)",
+        "sd":  "42",
+        "se":  "33",
+        "a1":  "2545265",
+        "a2":  null,
+        "n1":  "DOYEN TOM",
+        "n2":  null
+    },
+    {
+        "id":  "2720653",
+        "date":  "2026-12-19T16:00:00+01:00",
+        "code":  "WAHBXWT",
+        "dom":  "ENTENTE TERRITOIRE CHARENTE / UNION RUELLE MORNAC (U17M R)",
+        "ext":  "ENTENT VIENNE ET CLAIN (U17MR)",
+        "sd":  "26",
+        "se":  "29",
+        "a1":  "2489552",
+        "a2":  "2531922",
+        "n1":  "GAUTIER MAEL",
+        "n2":  "RENAUD ANTOINE"
+    },
+    {
+        "id":  "2720654",
+        "date":  "2026-12-12T18:00:00+01:00",
+        "code":  "WAHBKYA",
+        "dom":  "TERRITOIRE NORD LIMOUSIN (U17 M)",
+        "ext":  "GOND PONTOUVRE - ST YRIEIX (U17 M)",
+        "sd":  "37",
+        "se":  "40",
+        "a1":  "946318",
+        "a2":  null,
+        "n1":  "SICAUD BENOIT",
+        "n2":  null
+    }
+]

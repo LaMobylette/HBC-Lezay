@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720386",
+        "date":  "2026-12-19T15:30:00+01:00",
+        "code":  "WAHDIZL",
+        "dom":  "SAINT PEE UNION CLUB",
+        "ext":  "LEGE CAP-FERRET / SAINT-MEDARD / LACANAU (U17F R)",
+        "sd":  "31",
+        "se":  "28",
+        "a1":  "2937398",
+        "a2":  "3250813",
+        "n1":  "SAUBADE NOLAN",
+        "n2":  "DIALLO SOHRA"
+    },
+    {
+        "id":  "2720387",
+        "date":  "2026-12-19T17:00:00+01:00",
+        "code":  "WAGWIXQ",
+        "dom":  "MIOS BASSIN D\u0027ARCACHON (U17F)",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17F)",
+        "sd":  "38",
+        "se":  "18",
+        "a1":  "2197422",
+        "a2":  null,
+        "n1":  "LUGAS CLEMENT",
+        "n2":  null
+    },
+    {
+        "id":  "2720388",
+        "date":  "2026-12-19T15:00:00+01:00",
+        "code":  "WAGWIXR",
+        "dom":  "ANGLET BIARRITZ OLYMPIQUE HANDBALL",
+        "ext":  "US TYROSSE 2",
+        "sd":  "51",
+        "se":  "21",
+        "a1":  "2443317",
+        "a2":  "3035945",
+        "n1":  "CASTERA PAUL",
+        "n2":  "SOLIGNAC YOURI"
+    }
+]

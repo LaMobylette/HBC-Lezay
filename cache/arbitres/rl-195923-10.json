@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720446",
+        "date":  "2026-12-19T16:30:00+01:00",
+        "code":  "WAGWIZX",
+        "dom":  "AUNIS HB LA ROCHELLE PERIGNY 2",
+        "ext":  "CLUB ATHLETIQUE BEGLAIS",
+        "sd":  "25",
+        "se":  "25",
+        "a1":  "3527396",
+        "a2":  "1664128",
+        "n1":  "COUDEYRE ALBANE",
+        "n2":  "BECHE GREGORY"
+    },
+    {
+        "id":  "2720447",
+        "date":  "2026-12-19T14:30:00+01:00",
+        "code":  "WAGWIZY",
+        "dom":  "HBC MARMANDAIS",
+        "ext":  "PE2M HB",
+        "sd":  "47",
+        "se":  "21",
+        "a1":  "1837591",
+        "a2":  "2082399",
+        "n1":  "JAMAA YANIS",
+        "n2":  "CHAUMONT ENZO"
+    },
+    {
+        "id":  "2720448",
+        "date":  "2026-12-19T16:00:00+01:00",
+        "code":  "WAHDCED",
+        "dom":  "ROCHEFORT HBC",
+        "ext":  "PERIGUEUX HANDBALL 2",
+        "sd":  "FO",
+        "se":  "20",
+        "a1":  null,
+        "a2":  null,
+        "n1":  null,
+        "n2":  null
+    }
+]

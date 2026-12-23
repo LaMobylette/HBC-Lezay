@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720562",
+        "date":  "2026-12-13T15:00:00+01:00",
+        "code":  "WAGZCXO",
+        "dom":  "BORDEAUX ETUDIANTS CLUB",
+        "ext":  "GRANDS LACS HANDBALL 40 (U17M)",
+        "sd":  "36",
+        "se":  "40",
+        "a1":  "2383982",
+        "a2":  "2323280",
+        "n1":  "POLY TIMEO",
+        "n2":  "MARCHAND LUCAS"
+    },
+    {
+        "id":  "2720563",
+        "date":  "2026-12-19T16:00:00+01:00",
+        "code":  "WAGWJEM",
+        "dom":  "ORTHEZ HANDBALL",
+        "ext":  "ENTENTE STADE MONTOIS / ST PIERRE DU MONT (U17M)",
+        "sd":  "22",
+        "se":  "36",
+        "a1":  "2550684",
+        "a2":  "3603949",
+        "n1":  "AUDU CLEMENT",
+        "n2":  "LOPEZ GRUOT PABLO"
+    },
+    {
+        "id":  "2720564",
+        "date":  "2026-12-19T15:00:00+01:00",
+        "code":  "WAHCLVV",
+        "dom":  "VILLENAVE HBC",
+        "ext":  "BUROS HB / PAU NOUSTY 2 (U17M R)",
+        "sd":  "50",
+        "se":  "40",
+        "a1":  "2514076",
+        "a2":  "2745126",
+        "n1":  "REBAUD LUCAS",
+        "n2":  "MARTELETTI GABRIEL"
+    }
+]

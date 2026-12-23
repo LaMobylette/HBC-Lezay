@@ -1,0 +1,41 @@
+﻿[
+    {
+        "id":  "2720416",
+        "date":  "2026-12-20T14:00:00+01:00",
+        "code":  "WAHBNHW",
+        "dom":  "LEOGNAN - TALENCE (U17F)",
+        "ext":  "ST LOUBES HB",
+        "sd":  "29",
+        "se":  "27",
+        "a1":  "2812022",
+        "a2":  null,
+        "n1":  "BOUCHET--GUIDICELLI CELIAN",
+        "n2":  null
+    },
+    {
+        "id":  "2720417",
+        "date":  "2026-12-20T14:00:00+01:00",
+        "code":  "WAGWIYU",
+        "dom":  "CLUB ATHLETIQUE BRIVE CORREZE HANDBALL",
+        "ext":  "AL AGEN HB",
+        "sd":  "31",
+        "se":  "24",
+        "a1":  "2960951",
+        "a2":  "2509662",
+        "n1":  "GROSSET JUSTINE",
+        "n2":  "GROSSET PAULINE"
+    },
+    {
+        "id":  "2720418",
+        "date":  "2026-12-19T14:00:00+01:00",
+        "code":  "WAHBNHY",
+        "dom":  "HANDBALL CLUB VALLEE VEZERE",
+        "ext":  "ENTENTE OBJAT MEYSSAC( 17F R )",
+        "sd":  "21",
+        "se":  "35",
+        "a1":  "2287944",
+        "a2":  "2928967",
+        "n1":  "USCHE ELISE",
+        "n2":  "FORESTIER LEA"
+    }
+]
